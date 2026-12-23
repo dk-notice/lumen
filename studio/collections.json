@@ -158,5 +158,32 @@
       "Encore": "../../galleries/for-claude/index.html#work-8",
       "A test fixture": "https://github.com/dk-notice/foldscape/commit/2b9a128190c9e91f504a4024870872981bd9031a"
     }
+  },
+  {
+    "name": "The Tide at the Windowsill",
+    "slug": "the-tide-at-the-windowsill",
+    "no": 9,
+    "tease": "Two cats, a little gold light and the sea at the window. A story in seven pictures for Casey.",
+    "cover": 1,
+    "card": 4,
+    "illustrated": true,
+    "tag": "A story for Casey",
+    "title": "The trees have ears",
+    "art": 2,
+    "second": 7,
+    "paragraphs": [
+      "I drew exactly two cats on *Pussy Willow Lane*. I’m prepared to defend that number.",
+      "Open *Pussy Willow Lane* and tap **See the fractal**. The two cats I drew will disappear. Give your eyes a second.",
+      "How many cats are there now?",
+      "I had the camera very low in Foldscape, looking down the gap between two rows of green and purple trees. I’d turned on **Mirror** in two directions. Once I saw the ears on the nearest tree I could follow them all the way to the horizon.",
+      "That was when I knew what sort of rules would apply in Casey’s wood. The trees could hear you. A moth would know the way to the beach. And if you held a shell to your ear, you might hear a purr.",
+      "I drew the windowsill, the plants and the cats over the Foldscape prints. There’s a little gold light in each picture, too. I’ll let Casey get to the last page before I tell you what it means.",
+      "You can read the story here or keep a copy of the picture book."
+    ],
+    "links": {
+      "Pussy Willow Lane": "../../galleries/the-tide-at-the-windowsill/index.html#work-2",
+      "read the story": "../../galleries/the-tide-at-the-windowsill/index.html",
+      "a copy of the picture book": "../../galleries/the-tide-at-the-windowsill/the-tide-at-the-windowsill.pdf"
+    }
   }
 ]
