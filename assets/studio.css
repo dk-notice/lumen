@@ -205,3 +205,9 @@ nav a{display:block;padding-block:12px}
 .slide.the-living-machine .heroart,.slide.anthesis .heroart{mask-image:radial-gradient(ellipse closest-side,#000 86%,transparent 100%)}
 @media(max-width:790px){.slide.the-living-machine .heroart,.slide.anthesis .heroart{mask-image:radial-gradient(ellipse closest-side,#000 84%,transparent 100%)}}
 
+.slide.the-long-way-in .heroart{width:74%;right:-8%}
+.slide.the-long-way-in .heroart img{mask-image:radial-gradient(ellipse closest-side,black 83%,transparent)}
+@media(max-width:790px){
+  .slide.the-long-way-in .heroart{width:100vw;right:auto;height:clamp(285px,83vw,46svh)}
+  .slide.the-long-way-in .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
+}

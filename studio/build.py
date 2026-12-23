@@ -73,6 +73,7 @@ def carousel():
     for index,c in enumerate(CAT):
         name=escape(c['name'])
         if name=='The Living Machine':name='The Living<br><i>Machine</i>'
+        if name=='The Long Way In':name='The Long<br><i>Way In</i>'
         src,caption=pic(c,c['cover'])
         h='h1' if not index else 'h2'
         state='' if not index else ' hidden'
