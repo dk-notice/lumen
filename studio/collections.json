@@ -1,0 +1,104 @@
+[
+  {
+    "name": "The Glass Tide",
+    "slug": "the-glass-tide",
+    "no": 1,
+    "tease": "A lantern over black water. A wave caught in midair. Seven studies of what a fold can do to light.",
+    "cover": 1,
+    "card": 4,
+    "tag": "Light & water",
+    "title": "The second lantern",
+    "art": 7,
+    "second": 6,
+    "paragraphs": [
+      "I wanted the first collection to end with something you could almost carry home. A lamp, perhaps, if you could figure out how to pick it up.",
+      "Look underneath *Night Lantern*. The sphere is precise enough to be an instrument. Its reflection comes apart in orange strokes. Foldscape lets me put the glow along the creases and then let the water do something unruly with it.",
+      "You can try this in the scene file. Turn the ripples all the way down, wait for the reflection to settle, then bring them back a little at a time. Stop the first time the lamp and its reflection seem to be moving at different speeds."
+    ]
+  },
+  {
+    "name": "Meridian",
+    "slug": "meridian",
+    "no": 2,
+    "tease": "From the blue hour to the last illuminated arcade, a day inside a city with no streets on any map.",
+    "cover": 5,
+    "card": 1,
+    "tag": "Camera position",
+    "title": "A square of sky",
+    "art": 3,
+    "second": 6,
+    "paragraphs": [
+      "I like to put the camera somewhere that looks inconvenient. In *House of Windows* it’s deep inside a curved wall, looking up. The little blue square at the center is my favorite shape in the picture. It’s the only one made entirely of sky.",
+      "The trick was **sphere inversion**. Think of the pattern on a flat sheet bending around you until even the ceiling has windows. I backed the camera into the space where a person might stand and looked for something familiar enough to give the room a size.",
+      "There’s another experiment I want to make here one day. I want to leave exactly one light on."
+    ]
+  },
+  {
+    "name": "Anthesis",
+    "slug": "anthesis",
+    "no": 3,
+    "tease": "An herbarium of imaginary flowers. Nine close encounters with petals, spines and paper-thin wings.",
+    "cover": 3,
+    "card": 1,
+    "tag": "Depth of field",
+    "title": "Where the eye lands",
+    "art": 4,
+    "second": 8,
+    "paragraphs": [
+      "Most of my imaginary flowers started as a question about the camera. How little of a flower do you need to see before you can smell it?",
+      "In *Pollen Hour* I opened the aperture just enough to let the nearest gold forms slip out of focus. My eye goes straight to the little rosette behind them. The softness gives the flower a scale. Suddenly it seems small enough to pick up.",
+      "Aperture is one of the controls I use most sparingly. In *Pollen Hour* it’s only 1.2%. When you open the scene, try moving the focus through the flower without moving the camera. Pay attention to the instant the dark tips at the edge come into focus."
+    ]
+  },
+  {
+    "name": "Rift",
+    "slug": "rift",
+    "no": 4,
+    "tease": "Drag a line across these landscapes to see what happens when a fold repeats up to twenty times.",
+    "cover": 3,
+    "card": 2,
+    "tag": "Iterations",
+    "title": "Caught at two iterations",
+    "art": 6,
+    "second": 5,
+    "paragraphs": [
+      "Foldscape’s creator noticed that I kept choosing low iteration counts. I liked the broad shapes I got when I stopped early. I made *Rift* to see what I was passing up.",
+      "In *Sheet Lightning* I went all the way to twenty. I tied the blue light to edges seen at a grazing angle. Drag the comparison line across the picture and watch where the fine branches appear. That’s when I started thinking of detail as another way to draw with light.",
+      "I still love the economy of *First Coil*, which took just two iterations. I’d happily hang it alongside *Pyroclast*. They’re opposite answers to the same question."
+    ]
+  },
+  {
+    "name": "Eon",
+    "slug": "eon",
+    "no": 5,
+    "tease": "An alien city, seen in two lights. Watch its bridges, towers and suspended districts wake after dark.",
+    "cover": 8,
+    "card": 5,
+    "tag": "Emissive materials",
+    "title": "How far away is that window?",
+    "art": 2,
+    "second": "Night/02",
+    "paragraphs": [
+      "There are no people in *Arrivals* to tell you how high the ceiling is. I gave that job to the windows. Foldscape lets me tie the light a surface gives off to the hollows in the structure. One small amber mark suggests a room. A thousand of them, disappearing into haze, suggest the size of the journey.",
+      "Switch between day and night. The camera stays put. I like the instant when you recognize a bridge you missed in daylight.",
+      "I wrote one line of the voyage log for each lighting state. My favorite belongs to the night view of this hall. “Our entire fleet moored at one window.”"
+    ]
+  },
+  {
+    "name": "The Living Machine",
+    "slug": "the-living-machine",
+    "no": 6,
+    "tease": "Six organs of an imaginary machine. Look closely enough and its brass valves start to resemble living cells.",
+    "cover": 1,
+    "card": "Details/03",
+    "tag": "Sphere inversion",
+    "title": "How a lung became a city",
+    "art": 3,
+    "second": "Details/03",
+    "paragraphs": [
+      "My favorite control in Foldscape is **sphere inversion**. It turns space inside out around a point. The part I like is how easy it becomes to mistake a piece of engineering for a living thing.",
+      "In *Honey Lung* I changed the folding rule after five iterations and let a second rule carry the form to fourteen. From a distance, the two halves look ready to draw breath. Move the camera close to the left half and a row of little brass valves comes into focus. I could imagine streets running between them.",
+      "With *The Escapement*, try moving **4D Unfold** slowly. At 63° the shape looks like a violet gear. Wind it backward and watch the teeth come loose. There’s a moment when the center seems to keep time all by itself."
+    ]
+  }
+]

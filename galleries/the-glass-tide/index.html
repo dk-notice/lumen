@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Glass Tide · Foldscape</title>
+<style>
+:root{color-scheme:dark;--ink:#f9f3e9;--quiet:#b3b5b8;--sun:#f8ae80;--bg:#090b10;--serif:"Iowan Old Style","Baskerville",Georgia,serif;--mono:"SF Mono",Menlo,monospace;--edge:clamp(18px,3.5vw,80px)}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:var(--ink);background:var(--bg)}
+button,a{color:inherit;font:inherit;background:none;border:0;padding:0;text-decoration:none;cursor:pointer}
+button:hover,a:hover{color:var(--sun)}
+:focus-visible{outline:2px solid var(--sun);outline-offset:5px}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3,p{margin:0;font-weight:400}
+[hidden]{display:none!important}
+header,footer,.line,.brand,.tool,nav,.downloads{display:flex;align-items:center}
+header,footer,.line{justify-content:space-between}
+header,footer{padding:0 var(--edge)}
+header{height:clamp(64px,8.4vh,100px)}
+.brand{gap:14px;font:normal 23px var(--serif);letter-spacing:-.7px}
+.seal{width:35px;height:35px;color:var(--sun);stroke-width:1.15}
+nav,.downloads{gap:clamp(16px,2.3vw,40px)}
+.tool{font-size:14px;gap:9px;min-height:42px;color:#dadbdc}
+.tool svg{width:18px;height:18px}
+#player{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#stage{display:flex;align-items:center;justify-content:center;min-height:0;padding:0 var(--edge)}
+#art{height:100%;max-width:100%;display:block;cursor:zoom-in;touch-action:pan-y pinch-zoom}
+#art img{width:100%;height:100%;object-fit:contain;display:block;user-select:none}
+footer{min-height:clamp(86px,12vh,152px);gap:20px}
+#name{font:normal clamp(28px,3.2vw,55px)/1.2 var(--serif);letter-spacing:-.035em}
+.counter,.tag{font:11px/1.4 var(--mono);letter-spacing:.12em;color:var(--sun);text-transform:uppercase}
+.counter{display:flex;align-items:center;gap:13px;font-size:12px}
+.counter span{color:var(--quiet)}
+.counter:before{order:1;content:"";display:block;width:46px;background:#62646b;height:1px}
+.counter span{order:2}
+#credit{display:flex;align-items:center;gap:clamp(20px,2.6vw,50px)}
+.step{display:flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #41454a;border-radius:50%}
+.step svg{width:24px;height:24px}
+.step:hover{border-color:var(--sun)}
+#controls{gap:12px}
+#notes{margin-right:1.6vw}
+#wall{padding:0 var(--edge) 30px}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(22px,3vw,54px) clamp(16px,1.6vw,34px);margin:clamp(16px,5vh,100px) 0}
+#intro{display:flex;flex-direction:column;justify-content:center;align-items:start;padding-bottom:30px}
+#intro h1{font:clamp(42px,4.45vw,100px)/.98 var(--serif);letter-spacing:-.055em;margin:16px 0 2px}
+#intro em{font-weight:400}
+.thumb{text-align:left;display:block}
+.thumb img{display:block;width:100%;aspect-ratio:2550/1486;margin-bottom:12px}
+.thumb span{font:11px var(--mono);letter-spacing:.08em;color:var(--sun);padding-right:14px}
+.thumb strong{font:clamp(18px,1.45vw,35px) var(--serif);letter-spacing:-.02em}
+.thumb:hover img{outline:1px solid var(--sun);outline-offset:4px}
+#colophon{font-size:13px;border-top:1px solid #323337;padding-top:18px;gap:12px;flex-wrap:wrap;color:var(--quiet)}
+dialog{width:min(92vw,480px);color:var(--ink);background:#11151c;border:1px solid #363943;border-radius:5px;padding:30px}
+dialog::backdrop{background:#03050ac9}
+#details h2{font:36px var(--serif);letter-spacing:-.03em;margin:12px 0}
+#story{font:19px/1.5 var(--serif);color:#e4ded6}
+#tech{font:11px/1.8 var(--mono);letter-spacing:.04em;color:var(--quiet);margin:26px 0 16px}
+.downloads{border-top:1px solid #3c4046;padding-top:12px;color:var(--sun)}
+.downloads .tool{color:inherit}
+body.focus{background:#000}
+.focus #stage{position:fixed;inset:0;padding:0;background:black;z-index:2}
+.focus #art{width:100%;cursor:zoom-out}
+.focus #exit{position:fixed;top:18px;right:18px;z-index:3;border-radius:50%;background:#080a0caa;width:42px;height:42px;display:grid;place-items:center;color:white}
+body:not(.focus) #exit{display:none}
+.focus header,.focus footer{visibility:hidden}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(2,1fr)}#intro h1{font-size:6.7vw}.counter:before{width:20px}}
+@media(max-width:710px){
+ .brand{font-size:20px;gap:9px}.seal{width:29px;height:29px}#stage{padding:0}
+ .label{display:none}nav{gap:20px}.tool svg{height:21px;width:21px}
+ #credit{align-items:flex-start;flex-direction:column;gap:4px}.counter{font-size:10px;gap:8px}
+ .step{width:38px;height:38px}#controls{gap:9px}#name{font-size:clamp(20px,5.5vw,30px)}footer{padding-bottom:12px;gap:4px}
+ #intro h1{font-size:8vw}#intro{padding-bottom:14px}.tag{font-size:9px}.thumb span{font-size:9px;padding-right:6px}.thumb strong{font-size:16px}
+ #grid{gap:22px 12px}.thumb img{margin-bottom:7px}#colophon{font-size:12px}dialog{padding:20px}
+}
+@media(max-width:410px){#grid{grid-template-columns:1fr}#intro h1{font-size:48px}#intro h1 br{display:none}#intro{padding:0}#grid{margin-top:24px}}
+@media(max-height:540px) and (orientation:landscape){header{height:46px}footer{min-height:52px;padding-bottom:0}#name{font-size:23px}.step{width:34px;height:34px}}
+@media(prefers-reduced-motion:no-preference){.arrive{animation:fade .45s ease both}@keyframes fade{from{opacity:.3}to{opacity:1}}}
+</style>
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<style>
+.lumen-rail{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 3vw;background:#111312;color:#f8f3e6;height:40px;position:relative;z-index:1;font:12px -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.015em}
+.lumen-rail a{display:flex;align-items:center;gap:9px;padding:6px 0;font:inherit;color:inherit;text-decoration:none}
+.lumen-rail img{width:21px;height:21px}
+.lumen-rail a:hover{color:#f3be8a}
+body.focus .lumen-rail{display:none}
+body:not(.focus) #player{height:calc(100dvh - 40px)}
+</style>
+</head>
+<body><div class="lumen-rail"><a href="../../index.html#collections"><img alt="" src="../../assets/sun.svg">Lumen &nbsp; / &nbsp; Galleries</a><a href="../../journal/the-glass-tide/index.html">Studio journal &nbsp; ↗</a></div>
+<svg aria-hidden="true" style="display:none"><defs>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+<symbol id="start" viewBox="0 0 24 24"><path d="M6 3L20 12L6 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</defs></svg>
+<main id="player">
+<header>
+<button class="brand" id="home" title="First work"><svg class="seal" id="seal" viewBox="0 0 48 48" aria-hidden="true"></svg>The Glass Tide</button>
+<nav>
+<button class="tool" id="play" aria-label="Start slideshow" title="Slideshow (P)"><svg><use href="#start"/></svg><span class="label">Slideshow</span></button>
+<button class="tool" id="index" aria-label="View collection" title="Collection (I)"><svg><use href="#tiles"/></svg><span class="label">Collection</span></button>
+<button class="tool" id="expand" aria-label="Enlarge artwork" title="Enlarge (F)"><svg viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button>
+</nav>
+</header>
+<section id="stage" aria-label="Artwork">
+<button id="art" title="Click to enlarge"><img id="picture" alt="" draggable="false"></button>
+<button id="exit" aria-label="Close enlarged view"><svg><use href="#cross"/></svg></button>
+</section>
+<footer>
+<div id="credit" aria-live="polite"><div class="counter" id="counter"></div><h2 id="name"></h2></div>
+<nav id="controls">
+<button id="notes" class="tool" aria-label="Notes and files" title="Notes and files (N)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7v.5"/></svg><span class="label">Notes &amp; files</span></button>
+<button id="prev" class="step" aria-label="Previous work" title="Previous (←)"><svg style="transform:rotate(180deg)"><use href="#right"/></svg></button>
+<button id="next" class="step" aria-label="Next work" title="Next (→)"><svg><use href="#right"/></svg></button>
+</nav></footer>
+<section id="wall" aria-label="Collection" hidden>
+<div id="grid"><div id="intro"><div class="tag">Seven works in Foldscape</div><h1>The Glass <br><em>Tide</em></h1></div></div>
+<div id="colophon" class="line"><p>Choose a work to explore its details and open the original Foldscape scene.</p><span>Metal path tracing &nbsp; / &nbsp; 2550 × 1486 px</span></div>
+</section>
+</main>
+<dialog id="details" aria-labelledby="ntitle">
+<div class="line"><span class="tag" id="nnum"></span><button id="close" aria-label="Close notes"><svg><use href="#cross"/></svg></button></div>
+<h2 id="ntitle"></h2><p id="story"></p><p id="tech"></p>
+<div class="downloads"><a class="tool" id="png" target="_blank" rel="noopener">Open PNG ↗</a><a class="tool" id="scene" download><svg><use href="#save"/></svg>Foldscape scene</a></div>
+</dialog>
+<script>
+const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
+const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
+
+const pieces=[["Undertow", "A ribbon of dark blue, coral and gold blades coils across a midnight field.", "I started with a thin slab and folded it four times. A twist of 170 degrees per unit winds the blades together. The slight bend is what makes one end dip like a wing."], ["Verdigris", "Jagged blue mineral shelves curl around a copper and turquoise hollow.", "I turned a box through three angles at every fold. The blue rims face a cool light, while the hollow catches a warm one. Look for the narrow sliver of sky between the shelves."], ["Salt Garden", "Concentric rows of dark teal spines give way to a soft band of ivory.", "I built a narrow wedge from six mirror planes and repeated a cylinder inside it. Then I tipped the camera down and focused on the inner teeth. The pale outer ring sits just in front of the lens."], ["The Inner Sun", "Turquoise and violet facets spiral into an eight-pointed coral star.", "Five mirrors divide a thin slab into petals. I aimed the camera straight down the axis of the twist, so the whole flower turns around the tiny star at its centre."], ["Low Water", "A folded ivory shell rises on the right of a rose-coloured sea.", "I lowered the folds from the previous study into water and reversed the twist. From the side, the opening catches the last of the light. The long stretch of empty water gives the reflection room."], ["The Flooded Arcade", "Two avenues of blue towers edged in gold recede along a luminous canal.", "I repeated a bevelled box on two axes and placed the camera between the rows. The gold outlines come from a narrow band of light along each crease. Fog closes the far end of the canal."], ["Night Lantern", "A glowing orange globe traced in indigo casts a broken reflection across dark water.", "I left the seams dark and made the spaces between them glow. A low sun behind the globe gives the sky its red halo. The last fold happens in the water."]], el=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+const wall=el('wall'), details=el('details'), picture=el('picture'), player=el('player');
+let current=0,timer=0,gesture=null,swiped=0;
+el('seal').innerHTML=Array.from({length:12},(_,i)=>'<ellipse cx="24" cy="15" rx="6.3" ry="12.6" transform="rotate('+i*30+' 24 24)"/>').join('');
+function path(i,scene=false){
+ return (scene?'Scenes/':'Prints/')+pad(i+1)+' '+pieces[i][0]+(scene?'.foldscape':'.png');
+}
+pieces.forEach(([title,alt],i)=>{
+ const b=document.createElement('button');
+ b.className='thumb';
+ b.innerHTML='<img src="'+thumb(path(i))+'" alt=""><span>'+pad(i+1)+'</span><strong>'+title+'</strong>';
+ b.onclick=()=>{show(i);el('art').focus({preventScroll:true})};
+ el('grid').appendChild(b)
+});
+function collection(open){
+ if(open){play(false);enlarge(false)}
+ wall.hidden=!open;
+ document.querySelector('footer').hidden=el('stage').hidden=el('expand').hidden=open;
+ player.style.display=open?'block':'grid';
+ el('index').querySelector('use').setAttribute('href',open?'#cross':'#tiles');
+ el('index').querySelector('span').textContent=open?'Close':'Collection';
+ el('index').setAttribute('aria-label',open?'Close collection':'View collection');
+ window.scrollTo(0,0)
+}
+function show(n){
+ if(!wall.hidden)collection(false);
+ current=(n+pieces.length)%pieces.length;
+ const [title,alt,note]=pieces[current],num=pad(current+1);
+ picture.src=web(path(current));picture.alt=alt;
+ picture.classList.remove('arrive');void picture.offsetWidth;picture.classList.add('arrive');
+ el('counter').innerHTML=num+'<span>'+pad(pieces.length)+'</span>';
+ el('name').textContent=el('ntitle').textContent=title;
+ el('story').textContent=note;el('nnum').textContent='Foldscape   /   '+num;
+ el('tech').textContent='2550 × 1486 px   ·   '+(current===2?512:256)+' samples per pixel';
+ el('png').href=path(current);el('scene').href=path(current,true);
+ document.title=title+' · The Glass Tide'
+}
+function play(on){
+ clearInterval(timer);timer=on?setInterval(()=>show(current+1),8500):0;
+ el('play').querySelector('use').setAttribute('href',on?'#pause':'#start');
+ el('play').querySelector('span').textContent=on?'Pause':'Slideshow';
+ el('play').setAttribute('aria-label',on?'Pause slideshow':'Start slideshow')
+}
+function enlarge(on){
+ if(on&&!wall.hidden)collection(false);
+ document.body.classList.toggle('focus',on);
+ el('art').title=on?'Click to return':'Click to enlarge'
+}
+function step(d){play(false);show(current+d)}
+el('art').onclick=()=>{if(Date.now()-swiped>400)enlarge(!document.body.classList.contains('focus'))};
+el('expand').onclick=()=>{enlarge(true);el('exit').focus({preventScroll:true})};
+el('exit').onclick=()=>enlarge(false);
+el('home').onclick=()=>{play(false);show(0)};
+el('next').onclick=()=>step(1);
+el('prev').onclick=()=>step(-1);
+el('play').onclick=()=>{if(!wall.hidden)collection(false);play(!timer)};
+el('index').onclick=()=>collection(wall.hidden);
+el('notes').onclick=()=>{play(false);details.showModal()};
+el('close').onclick=()=>details.close();
+details.onclick=e=>{if(e.target===details){const r=details.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)details.close()}};
+document.addEventListener('keydown',e=>{
+ if(details.open||e.ctrlKey||e.altKey||e.metaKey)return;
+ switch(e.key.toLowerCase()){
+  case 'arrowleft':step(-1);break;
+  case 'arrowright':step(1);break;
+  case 'p':el('play').click();break;
+  case 'n':if(wall.hidden)el('notes').click();break;
+  case 'i':el('index').click();break;
+  case 'f':enlarge(!document.body.classList.contains('focus'));break;
+  case 'escape':if(!wall.hidden)collection(false);else if(document.body.classList.contains('focus'))enlarge(false);else play(false);break;
+  default:return
+ }
+ e.preventDefault()
+});
+el('stage').addEventListener('touchstart',e=>{gesture=e.touches.length===1?e.touches[0]:null},{passive:true});
+el('stage').addEventListener('touchend',e=>{
+ if(!gesture)return;
+ const dx=e.changedTouches[0].clientX-gesture.clientX,dy=e.changedTouches[0].clientY-gesture.clientY;
+ if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){swiped=Date.now();step(dx<0?1:-1)}
+ gesture=null
+},{passive:true});
+show(0);if(location.hash==='#collection')collection(true);
+</script>
+<script>
+const entryMatch = location.hash.match(/^#work-(\d+)$/);
+if(entryMatch){
+  const entry = Number(entryMatch[1])-1;
+  if(entry >= 0 && entry < 7){show(entry)}
+}
+</script>
+</body></html>

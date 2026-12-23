@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthesis · Foldscape 03</title>
+<style>
+:root{color-scheme:dark;--ink:#f9f3df;--gold:#e9ef9b;--soft:#afafa4;--rule:#383934;--serif:Baskerville,"Iowan Old Style",Georgia,serif;--side:min(92svh,60vw,1240px)}
+*{box-sizing:border-box}body{margin:0;background:#10110f;color:var(--ink);font:15px -apple-system,BlinkMacSystemFont,sans-serif}button,a{color:inherit;background:none;border:0;margin:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+#album{display:flex;align-items:center;justify-content:center;gap:min(6.4vw,9svh);min-height:100svh;padding:3.5svh 0}
+#spine{width:min(28vw,45svh,543px);display:flex;flex-direction:column;min-height:var(--side);justify-content:space-between;gap:2.1svh}
+.small,.no{font:11px/1.25 "SF Mono",Menlo,monospace;letter-spacing:.13em;text-transform:uppercase}
+.seal{display:flex;align-items:center;gap:14px;color:var(--gold)}
+.seal svg{width:clamp(34px,5.2svh,72px);height:auto}
+h1,h2,p{margin:0}h1{font:italic min(8.28vw,13.25svh,160px)/.98 var(--serif);letter-spacing:-.048em;margin-left:-.02em}
+.sub{font: min(1.99vw,3.2svh,39px)/1.2 var(--serif);color:#d1cbbb;margin-top:1.2vh}
+#list{display:grid;border-top:1px solid var(--rule)}
+.row{display:flex;align-items:center;gap:1.22em;text-align:left;border-bottom:1px solid var(--rule);padding:.78svh .22em;font:min(1.55vw,2.5svh,30px)/1.1 var(--serif);transition:color .2s}
+.no{color:var(--soft);font-size:clamp(9px,1.18svh,14px);letter-spacing:.04em}
+.dot{width:.38em;height:.38em;border-radius:100%;background:var(--swatch);margin-left:auto;transition:transform .2s}
+.row.hot,.row.hot .no{color:var(--gold)}.hot .dot{transform:scale(1.6)}
+#tiles{width:var(--side);height:var(--side);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(5px,.85svh,13px)}
+.tile{display:block;position:relative;isolation:isolate;min-width:0;min-height:0;background:#030304;overflow:hidden}
+.tile img{position:absolute;width:100%;height:100%;inset:0;display:block;transition:transform .55s ease}
+.tile.hot img{transform:scale(1.075)}.tile.hot:after{content:'';position:absolute;inset:0;border:1px solid var(--gold)}
+.tile .no{position:absolute;bottom:5%;left:5%;color:#ffffed;text-shadow:0 1px 4px #000,0 0 10px #111}
+.actions{display:flex;align-items:center;gap:1.35em;font-size:clamp(13px,1.6svh,18px)}
+.pill{border-radius:40px;border:1px solid #525449;padding:.78em 1.3em;display:inline-flex;gap:1.3em;align-items:center;justify-content:center;white-space:nowrap}
+.primary{color:#171a0f;background:var(--gold);border-color:var(--gold)}
+.pill:hover{background:var(--ink);color:#151612;border-color:var(--ink)}
+.play{display:flex;align-items:center;gap:.6em}.play:hover,#reader button:hover,.link:hover{color:var(--gold)}
+svg{display:block}
+#reader{min-height:100svh;background:#0b0c0b;display:flex;align-items:center;justify-content:center;gap:4vw;padding:2svh 3vw}
+#frame{position:relative;overflow:hidden;width:min(96svh,64vw);aspect-ratio:1;touch-action:none;cursor:zoom-in;background:#030303;flex:none;user-select:none}
+#frame:focus{outline:none}#art{display:block;position:absolute;width:100%;height:100%;inset:0;pointer-events:none}
+#notes{width:min(25vw,480px);height:min(88svh,64vw);min-height:490px;display:flex;flex-direction:column;justify-content:space-between}
+#reader header,#bar,.tools,.nav{display:flex;gap:14px;align-items:center;justify-content:space-between}
+#reader button,.link{padding:9px 0;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+#notes .small{color:var(--gold);display:block;margin-bottom:2svh}
+h2{font:italic clamp(48px,5.1vw,110px)/.96 var(--serif);letter-spacing:-.036em}
+#poem{font:clamp(21px,1.85vw,38px)/1.26 var(--serif);margin:3.2svh 0;color:#dad3c4;max-width:22em}
+#caption{color:var(--soft);line-height:1.5;font-size:clamp(14px,1vw,19px);max-width:36ch}
+#bar{border-top:1px solid var(--rule);padding-top:1.3svh;margin-top:1.3svh}
+#reader .circle{border:1px solid #55564a;width:40px;height:40px;border-radius:50%;display:grid;place-content:center;padding:0}
+.tools{justify-content:flex-start;gap:23px}.link{border-bottom:1px solid #797961}
+#reader.solo{padding:0;min-height:100svh;background:black}#reader.solo #notes{display:none}#reader.solo #frame{width:min(100svh,100vw)}
+#reader #return{display:none}#reader.solo #return{display:flex;position:fixed;top:16px;right:18px;padding:11px;background:#111b;border-radius:50%;opacity:.58}#reader.solo #return:hover{opacity:1}
+@media(max-width:860px),(max-aspect-ratio:11/10){
+#album{flex-direction:column;padding:4vw;gap:4vw;justify-content:center}
+#spine,#tiles{width:min(92vw,76svh);min-height:0}#tiles{height:min(92vw,76svh)}
+#spine{gap:1.6svh}#list{display:none}h1{font-size:min(18vw,12svh)}.sub{font-size:min(5vw,3.6svh);margin:0}.seal svg{width:32px}.tile .no{font-size:10px}
+#reader{flex-direction:column;justify-content:flex-start;gap:0;padding:0 0 24px}
+#frame{width:min(100vw,70svh)}#notes{width:90vw;min-height:0;height:auto;gap:26px;padding-top:20px}
+#notes header{order:0}#notes section{order:2}#notes footer{display:contents}#bar{order:1;border:0;padding:0;margin:0}.tools{order:3}
+#notes .small{margin-bottom:12px}#poem{margin:18px 0}#reader.solo{justify-content:center}
+}
+@media(max-height:630px) and (min-aspect-ratio:11/10) and (min-width:861px){
+#spine{gap:10px}.row{font-size:15px}#notes{min-height:440px}#poem{font-size:19px;margin:14px 0}h2{font-size:42px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<style>
+.lumen-rail{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 3vw;background:#111312;color:#f8f3e6;height:40px;position:relative;z-index:1;font:12px -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.015em}
+.lumen-rail a{display:flex;align-items:center;gap:9px;padding:6px 0;font:inherit;color:inherit;text-decoration:none}
+.lumen-rail img{width:21px;height:21px}
+.lumen-rail a:hover{color:#f3be8a}
+body:has(#album[hidden]) .lumen-rail{display:none}
+body:not(.focus) #player{height:calc(100dvh - 40px)}
+</style>
+</head>
+<body><div class="lumen-rail"><a href="../../index.html#collections"><img alt="" src="../../assets/sun.svg">Lumen &nbsp; / &nbsp; Galleries</a><a href="../../journal/anthesis/index.html">Studio journal &nbsp; ↗</a></div>
+<main id="album">
+<div id="spine">
+<div class="seal small"><svg aria-hidden="true" id="mark" viewBox="-51 -51 102 102" fill="none" stroke="currentColor" stroke-width="1.6"></svg>Foldscape &nbsp; / &nbsp; Collection 03</div>
+<div><h1>Anthesis</h1><p class="sub">An imaginary herbarium</p></div>
+<nav id="list" aria-label="Plate index"></nav>
+<div class="actions"><button id="enter" class="pill primary">View plates <span data-icon="right"></span></button><button id="play" class="play"><span data-icon="play"></span> Slideshow</button></div>
+</div>
+<div id="tiles"></div>
+</main>
+<main id="reader" hidden>
+<div id="frame" tabindex="0" role="button" aria-label="Click to zoom, drag to pan" title="Click to zoom · Drag to pan"><img id="art" draggable="false" alt=""></div>
+<aside id="notes">
+<header><button id="back"><span data-icon="grid"></span>Index</button><button id="expand" title="Show image alone (F)"><span data-icon="expand"></span>Image only</button></header>
+<section aria-live="polite"><span id="count" class="small"></span><h2 id="name"></h2><p id="poem"></p><p id="caption"></p></section>
+<footer>
+<div class="tools"><a id="print" title="Open the 2400 × 2400 print" class="link" target="_blank" rel="noopener">Full PNG <span data-icon="open"></span></a><a id="scene" class="link" title="Save a copy of this Foldscape scene" download>Scene <span data-icon="save"></span></a><button id="zoom" aria-label="Zoom in"><span data-icon="zoom"></span></button></div>
+<div id="bar"><button id="auto"></button><div class="nav"><button id="prev" class="circle" aria-label="Previous plate"><span data-icon="left"></span></button><button id="next" class="circle" aria-label="Next plate"><span data-icon="right"></span></button></div></div>
+</footer>
+</aside>
+<button id="return" title="Return to notes (Esc)" aria-label="Return to notes"><span data-icon="close"></span></button>
+</main>
+<script>
+const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
+const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
+
+const works=[["First Coil","#c8e84c","A globe of green latticework with a yellow center and a fringe of short spines.","The first leaves uncurl. The thorns come last.","Two passes through six mirrors leave rows of triangular windows. A small light sits above the hollow."],["Foxglove","#ed97af","Ivory and pink flutes curling around a dark, wine-colored opening.","A bee could spend the afternoon in here.","The lens is focused on the near lip. Beyond it, the far side dissolves into plum."],["Moth Orchid","#ee6176","An orchid of plum and scarlet with a luminous yellow throat.","At dusk the flower becomes its own lure.","A warm spherical light sits between the folds. The outer edges catch a second light from behind."],["Pollen Hour","#ffb52a","A close view of golden florets circling an orange disk.","Every fold holds a smaller sun.","Five passes through the mirrors break a thin slab into florets. The camera is just off the axis of the flower."],["The Pilot Light","#ff4e39","A deep red rosette of crimped petals folded around a glowing orange funnel.","Even with the petals shut, one small flame stays lit.","A twist draws the scalloped edges out of alignment. A lamp tucked inside the funnel lights the innermost rings."],["Blue Hour","#679be7","An indigo petal seen close up, with a fine rim of copper light.","The last of the sun catches on a single seam.","Six iterations of a folded cylinder make the ripples. A warm light from the far side traces their edges."],["Vesper","#c995ff","Lilac petals grouped around a pale center.","The garden turns violet from the outside in.","The two stars come from the same folded cylinder. A radial gradient changes from honey at the heart to violet at the tips."],["Paper Wing","#efc796","Pleated ivory fins with hints of amber.","What remains of summer is thin enough to fold.","The folds turn like the blades of a fan, catching the light along their leading edges."],["Last Seed","#d7e8dd","A hollow filigree seed case in pale gold and blue.","The wind takes the flower and leaves the drawing.","I folded a thin ring into a shell. Through the gaps you can see the far side of the lace."]]
+;
+const $=id=>document.getElementById(id), el=(tag,cls)=>Object.assign(document.createElement(tag),{className:cls});
+const pad=n=>String(n).padStart(2,'0'), path=i=>pad(i+1)+' '+works[i][0];
+const icons={right:'M4 12h16m-7-7 7 7-7 7',left:'M20 12H4m7-7-7 7 7 7',grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',play:'M6 3l14 9-14 9Z',pause:'M8 4v16M16 4v16',open:'M5 19 19 5M7 5h12v12',save:'M12 3v13m-6-6 6 6 6-6M4 20h16',zoom:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0ZM16 16l6 6M6 10h8M10 6v8',close:'M5 5l14 14M19 5 5 19'};
+function icon(name){return '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="'+icons[name]+'"/></svg>'}
+document.querySelectorAll('[data-icon]').forEach(e=>e.innerHTML=icon(e.dataset.icon));
+$('mark').innerHTML=Array.from({length:18},(_,i)=>'<ellipse transform="rotate('+i*20+')" cx="0" cy="-28" rx="9" ry="20"/>').join('');
+let now=0,timer=0,scale=1,x=0,y=0,drag=null,origin;
+const frame=$('frame'),art=$('art'),reader=$('reader');
+works.forEach(([name,color,desc],i)=>{
+ let row=el('button','row'),tile=el('button','tile'),num=el('span','no'),img=new Image();
+ num.textContent=pad(i+1);row.style.setProperty('--swatch',color);
+ row.append(num,name,el('span','dot'));img.src=thumb('Prints/'+path(i)+'.png');img.alt=desc;
+ tile.append(img,num.cloneNode(true));tile.setAttribute('aria-label',name);
+ for(let b of [tile,row]){
+  b.onclick=()=>show(i);
+  for(let type of ['mouseenter','mouseleave','focus','blur'])b.addEventListener(type,()=>[tile,row].forEach(a=>a.classList.toggle('hot',type==='mouseenter'||type==='focus')));
+ }
+ $('list').append(row);$('tiles').append(tile);
+});
+function show(i){
+ if(reader.hidden)origin=document.activeElement;
+ now=(i+works.length)%works.length;
+ document.querySelectorAll('.hot').forEach(b=>b.classList.remove('hot'));
+ let [title,,alt,line,note]=works[now];
+ $('album').hidden=true;reader.hidden=false;
+ $('count').textContent='Plate '+pad(now+1)+'   /   '+pad(works.length);
+ $('name').textContent=title;$('poem').textContent=line;$('caption').textContent=note;
+ $('print').href='Prints/'+path(now)+'.png';art.src=web('Prints/'+path(now)+'.png');art.alt=alt;
+ $('scene').href='Scenes/'+path(now)+'.foldscape';
+ $('scene').download=path(now)+'.foldscape';
+ reset();window.scrollTo(0,0);
+ if(reader.contains(document.activeElement)===false)frame.focus({preventScroll:true});
+}
+function play(on){
+ clearInterval(timer);timer=0;
+ if(on){reset();timer=setInterval(()=>show(now+1),8500)}
+ $('auto').innerHTML=on?icon('pause')+' Pause':icon('play')+' Slideshow';
+}
+function go(n){play(false);show(now+n)}
+function solo(on){reader.classList.toggle('solo',on);reset();frame.focus({preventScroll:true});window.scrollTo(0,0)}
+function home(){play(false);solo(false);reader.hidden=true;$('album').hidden=false;if(origin && origin!==document.body)origin.focus({preventScroll:true})}
+function apply(){
+ frame.style.touchAction=scale===1?'pan-y':'none';
+ const m=(scale-1)*frame.clientWidth/2;
+ x=Math.max(-m,Math.min(x,m));y=Math.max(-m,Math.min(y,m));
+ art.style.transform='translate('+x+'px,'+y+'px) scale('+scale+')';
+ frame.style.cursor=scale>1?'grab':'zoom-in';
+ $('zoom').innerHTML=icon(scale>1?'expand':'zoom');
+ $('zoom').setAttribute('aria-label',scale>1?'Fit image':'Zoom in');
+}
+function reset(){scale=1;x=y=0;drag=null;apply()}
+function zoom(factor,u=0,v=0){
+ play(false);const s=Math.max(1,Math.min(scale*factor,6));x=u-(u-x)*s/scale;y=v-(v-y)*s/scale;scale=s;apply();
+}
+function toggle(){if(scale>1)reset();else zoom(2.5)}
+frame.onpointerdown=e=>{if(e.button!==0)return;drag={u:e.clientX,v:e.clientY,x,y};frame.setPointerCapture(e.pointerId)};
+frame.onpointermove=e=>{if(!drag||scale===1)return;x=drag.x+e.clientX-drag.u;y=drag.y+e.clientY-drag.v;apply()};
+frame.onpointercancel=()=>drag=null;
+frame.onpointerup=e=>{
+ if(!drag)return;
+ if(Math.hypot(e.clientX-drag.u,e.clientY-drag.v)<6){if(scale>1)reset();else zoom(2.5,e.offsetX-frame.clientWidth/2,e.offsetY-frame.clientHeight/2)}
+ else if(scale===1&&Math.abs(e.clientX-drag.u)>50)go(e.clientX<drag.u?1:-1);
+ drag=null;
+};
+frame.onwheel=e=>{e.preventDefault();zoom(Math.exp(-e.deltaY*.003),e.offsetX-frame.clientWidth/2,e.offsetY-frame.clientHeight/2)};
+$('zoom').onclick=toggle;$('back').onclick=home;$('next').onclick=()=>go(1);$('prev').onclick=()=>go(-1);
+$('expand').onclick=()=>solo(true);$('return').onclick=()=>solo(false);
+$('enter').onclick=()=>show(0);$('play').onclick=()=>{show(0);play(true)};$('auto').onclick=()=>play(!timer);
+window.onresize=apply;
+document.onkeydown=e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||reader.hidden)return;
+ switch(e.key.toLowerCase()){
+ case 'escape':if(scale>1)reset();else if(reader.classList.contains('solo'))solo(false);else home();break;
+ case 'arrowright':go(1);break;case 'arrowleft':go(-1);break;
+ case 'f':solo(!reader.classList.contains('solo'));break;
+ case ' ':if(e.target!==frame)return;play(!timer);break;
+ case 'enter':if(e.target!==frame)return;toggle();break;
+ case '+':case '=':zoom(1.4);break;case '-':zoom(1/1.4);break;case '0':reset();break;
+ default:return;
+ }e.preventDefault();
+};
+play(false);
+</script><script>
+const entryMatch = location.hash.match(/^#work-(\d+)$/);
+if(entryMatch){
+  const entry = Number(entryMatch[1])-1;
+  if(entry >= 0 && entry < 9){show(entry)}
+}
+</script>
+</body></html>
