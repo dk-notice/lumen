@@ -106,7 +106,7 @@ figcaption,.reference span,.about-pic span{font-size:14px;color:var(--quiet);gap
 .projected .textlink{margin-top:25px}
 .about{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center}
 .bio p{font-size:clamp(18px,1.44vw,24px)}
-.bio p a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.writing p a,.bio p a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 @media(hover:hover){
 nav a:hover,.textlink:hover,.detail:hover,.foot a:hover,.entry:hover,.continue:hover,.future:hover,.card a:hover,.diptych a:hover figcaption,.projected a:hover span{color:var(--accent)}
 .action:hover{background:var(--accent)}
@@ -210,4 +210,11 @@ nav a{display:block;padding-block:12px}
 @media(max-width:790px){
   .slide.the-long-way-in .heroart{width:100vw;right:auto;height:clamp(285px,83vw,46svh)}
   .slide.the-long-way-in .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
+}
+
+.slide.for-claude .heroart{width:77%;right:-9%}
+.slide.for-claude .heroart img{mask-image:radial-gradient(ellipse closest-side,black 78%,transparent 100%)}
+@media(max-width:790px){
+  .slide.for-claude .heroart{width:100vw;right:auto;height:clamp(255px,73vw,45svh)}
+  .slide.for-claude .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
 }
