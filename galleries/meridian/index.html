@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MERIDIAN — A day in an impossible city</title>
+<style>
+:root{--paper:#f7f3e9;--ink:#1a1a18;--red:#c83b17;--line:#c6c2b7;--mono:"SF Mono",Menlo,monospace;--serif:"Iowan Old Style",Baskerville,Georgia,serif;--gutter:clamp(16px,3vw,56px)}
+*{box-sizing:border-box}body{background:var(--paper);color:var(--ink);margin:0;font:15px/1.42 "Helvetica Neue",Helvetica,Arial,sans-serif}
+h1,h2,p,figure{margin:0}
+button,a{appearance:none;background:none;color:inherit;padding:0;cursor:pointer;text-decoration:none;font:inherit;border:none}
+button:hover,a:hover{color:var(--red)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+[hidden]{display:none!important}
+.row,.action,.lockup,.pager,.num,.links,.top,.line{display:flex;align-items:center}
+.row,.top,.line{justify-content:space-between}
+.action{gap:9px;font-size:14px;font-weight:500;min-height:40px}
+.lockup{gap:.17em;font-size:clamp(52px,min(6.1vw,8.7vh),110px);font-weight:750;letter-spacing:-.076em;line-height:.94}
+.mark{height:.82em;width:.82em;stroke:none;color:var(--red);flex:none}
+.micro,.num,.time{font:11px/1.25 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+.num{color:var(--red);gap:9px}
+#cover{width:min(93vw,max(1000px,137vh),1640px);margin:auto}
+#cover header{padding:clamp(20px,3.6vh,62px) 0 clamp(17px,2.6vh,42px);border-bottom:2px solid;gap:22px}
+#cover .lead{font:italic clamp(20px,1.7vw,35px)/1.16 var(--serif);letter-spacing:-.035em;margin-left:auto}
+#begin{background:var(--ink);border-radius:40px;padding:0 20px;color:var(--paper);gap:18px;margin-left:1.4vw;min-height:43px}
+#begin:hover{background:var(--red)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vh,44px) clamp(12px,1.2vw,28px);padding:clamp(14px,2.1vh,40px) 0 clamp(18px,2.6vh,40px)}
+.card{min-width:0;text-align:left}
+.card img{width:100%;height:auto;display:block;aspect-ratio:4/5}
+.card:hover img{outline:2px solid var(--red);outline-offset:3px}
+.line{gap:7px;margin-top:10px}
+.line b{flex:1;font-size:clamp(13px,1.06vw,20px);line-height:1.15;letter-spacing:-.028em;font-weight:550}
+.time{letter-spacing:0;color:#504d48}
+#cover footer{border-top:1px solid;padding:14px 0 20px;gap:12px;flex-wrap:wrap;color:#55524c}
+#reader{display:grid;grid-template-columns:minmax(0,1fr) clamp(316px,29vw,520px);height:100vh;height:100dvh;gap:var(--gutter);padding:clamp(12px,2.6vh,32px) var(--gutter)}
+#stage{display:flex;justify-content:center;align-items:center;min-height:0;min-width:0}
+#art{width:100%;height:100%;cursor:zoom-in;display:flex;align-items:center;justify-content:center;touch-action:pan-y pinch-zoom}
+#picture{display:block;width:100%;height:100%;object-fit:contain;user-select:none}
+#side{display:flex;flex-direction:column;min-height:0;overflow:auto;padding-right:4px}
+.top{border-bottom:1.5px solid;padding:4px 0 16px;gap:12px}
+.top .lockup{font-size:25px;letter-spacing:-.064em}
+#copy{margin:auto 0;padding:clamp(24px,4vh,58px) 0}
+#plate{font-size:12px}
+h2{font-weight:550;font-size:clamp(38px,4.3vw,77px);line-height:.98;letter-spacing:-.061em;margin:18px 0}
+#verse{font:italic clamp(21px,1.85vw,32px)/1.2 var(--serif);letter-spacing:-.025em;max-width:22em}
+#path{display:block;width:100%;height:clamp(56px,9vh,126px);color:#939085;margin:clamp(18px,3vh,34px) 0}
+#story{font-size:clamp(14px,1.1vw,19px);line-height:1.52;letter-spacing:-.012em;color:#45423d;max-width:34em}
+#meta{color:#68635b;font:11px/1.5 var(--mono);margin:14px 0 8px}
+.links{gap:22px;flex-wrap:wrap}
+.links a{font-size:14px;font-weight:550;text-decoration:underline;text-underline-offset:4px}
+.pager{gap:10px}.turn{width:44px;height:44px;display:grid;place-items:center;border:1px solid;border-radius:50%}.turn svg{width:23px;height:23px}
+#prev svg{transform:rotate(180deg)}
+#bar{border-top:1.5px solid;padding:16px 0 5px}
+#big{display:none}
+#viewer{padding:0;background:#0a0a0b;color:white;max-width:none;max-height:none;width:100%;height:100%;border:0;overflow:hidden}
+#viewer::backdrop{background:#0a0a0b}
+#pan{position:absolute;inset:0;display:grid;place-items:center;overflow:auto;overscroll-behavior:contain;cursor:zoom-in;touch-action:pan-y pinch-zoom}
+#zoom{width:100vw;height:100vh;height:100dvh;object-fit:contain;display:block;user-select:none}
+#pan.detail{display:block;cursor:zoom-out;touch-action:auto}
+.detail #zoom{width:max(1680px,130vw);height:auto}
+#float{position:absolute;top:18px;right:18px;background:#151515db;color:white;padding:3px 12px;display:flex;align-items:center;gap:14px}
+#float .action{color:white}
+#float .action:hover{color:#fcb083}
+#float span{font:11px var(--mono)}
+@media(prefers-reduced-motion:no-preference){.fade{animation:arrive .42s ease-out}@keyframes arrive{from{opacity:.45}to{opacity:1}}}
+@media(min-width:901px) and (max-height:745px){#copy{padding:14px 0}#path{height:45px;margin:14px 0}h2{font-size:39px;margin:10px 0}#verse{font-size:21px}#story{font-size:14px}#bar{padding:10px 0}.top{padding:0 0 6px}}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(2,1fr);gap:26px 17px}#cover{width:min(92vw,800px)}.lockup{font-size:6vw}#cover .lead{font-size:19px}#begin{padding:0 15px;margin-left:0;gap:8px}.line b{font-size:16px}}
+@media(max-width:830px) and (orientation:portrait),(max-width:670px){
+ #cover header{display:grid;grid-template-columns:1fr auto;gap:12px}.lockup{grid-column:1/-1;font-size:clamp(42px,13vw,82px)}
+ #cover .lead{font-size:clamp(17px,4vw,22px);margin:0}#begin{padding:0 14px;min-height:37px;font-size:13px}
+ .line{display:grid;grid-template-columns:1fr 1fr;gap:4px}.time{text-align:right}.line b{grid-column:1/-1;grid-row:2;font-size:15px}
+ #reader{display:flex;flex-direction:column;gap:15px;height:auto;position:relative;padding:72px 16px 18px;max-width:650px;margin:auto}
+ #stage{height:min(60svh,115vw)}#side{display:contents}.top{position:absolute;left:16px;right:16px;top:8px;padding-bottom:7px}
+ #copy{order:3;margin:0;padding:4px 0 26px}#bar{order:2;border-top:0;border-bottom:1px solid;padding:0 0 12px}#path{height:60px;margin:16px 0}
+ h2{margin:10px 0;font-size:40px}#verse{font-size:22px}
+}
+@media(max-width:390px){#cover .lead{max-width:14ch}.micro{font-size:9px}.line b{font-size:14px}#grid{gap:21px 11px}}
+</style><link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<style>
+.lumen-rail{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 3vw;background:#111312;color:#f8f3e6;height:40px;position:relative;z-index:1;font:12px -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.015em}
+.lumen-rail a{display:flex;align-items:center;gap:9px;padding:6px 0;font:inherit;color:inherit;text-decoration:none}
+.lumen-rail img{width:21px;height:21px}
+.lumen-rail a:hover{color:#f3be8a}
+body:has(#cover[hidden]) .lumen-rail{display:none}
+body:not(.focus) #player{height:calc(100dvh - 40px)}
+</style>
+</head>
+<body><div class="lumen-rail"><a href="../../index.html#collections"><img alt="" src="../../assets/sun.svg">Lumen &nbsp; / &nbsp; Galleries</a><a href="../../journal/meridian/index.html">Studio journal &nbsp; ↗</a></div>
+<svg style="display:none" aria-hidden="true"><defs>
+<symbol viewBox="0 0 80 80" id="sun"><path fill="currentColor" d="M1 40a39 39 0 0 1 78 0v1H1zm.25 5h77.5l-1.1 6H2.35zm2.6 10h72.3l-3.1 6H6.95zm6.1 10h60.1l-6.1 6h-48zm12 10h36.1a39 39 0 0 1-36.1 0"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3l14 9-14 9Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+</defs></svg>
+<main>
+<section id="cover" aria-label="Print index">
+<header class="row"><h1 class="lockup"><svg class="mark" aria-hidden="true"><use href="#sun"/></svg>MERIDIAN</h1>
+<p class="lead">A day in an impossible city</p>
+<button class="action" id="begin">Enter gallery <svg><use href="#right"/></svg></button></header>
+<div id="grid"></div>
+<footer class="row micro"><span>Foldscape &nbsp; / &nbsp; Collection 02</span><span>Eight architectural studies &nbsp; · &nbsp; 2026</span></footer>
+</section>
+<section id="reader" aria-label="Gallery" hidden>
+<div id="stage"><button id="art" title="Enlarge print (F)"><img id="picture" alt="" draggable="false"></button></div>
+<div id="side">
+<header class="top">
+<button id="brand" class="lockup" title="Back to index"><svg class="mark"><use href="#sun"/></svg>MERIDIAN</button>
+<button id="index" class="action" title="Index (I)"><svg><use href="#tiles"/></svg>Index</button></header>
+<div id="copy">
+<div aria-live="polite"><div class="row num" id="plate"></div><h2 id="title"></h2><p id="verse"></p></div>
+<svg id="path" aria-hidden="true" viewBox="0 0 320 74" preserveAspectRatio="none"></svg>
+<p id="story"></p><p id="meta"></p>
+<div class="links"><a id="print" target="_blank" rel="noopener">Open print ↗</a><a download id="scene">Foldscape scene ↓</a></div>
+</div>
+<nav id="bar" class="row"><button class="action" id="auto" title="Slideshow (P)"><svg><use href="#play"/></svg><span>Slideshow</span></button>
+<div class="pager"><button id="prev" class="turn" aria-label="Previous print"><svg><use href="#right"/></svg></button><button id="next" class="turn" aria-label="Next print"><svg><use href="#right"/></svg></button></div></nav>
+</div>
+</section>
+</main>
+<dialog id="viewer" aria-label="Enlarged print"><div id="pan"><img id="zoom" alt="" draggable="false"></div>
+<div id="float"><span id="count"></span><button class="action" id="scale">Detail</button><button class="action" id="exit" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div></dialog>
+<script>
+const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
+const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
+
+const works=[["The Sleeping Quarter", "05:32", "Red towers hover over a strip of blue haze. Small pools of light lie on the ground.", "The first light reaches the roofs. Down here, it comes through in small, separate pieces.", "I lowered the camera to the gap beneath a row of floating blocks. A little fog separates the lowest step from its shadow.", 256], ["East Gate", "06:18", "Interlocking ochre beams frame a narrow avenue full of dawn light.", "For a few minutes each morning the street has no end.", "I folded a thin slab twice, repeated it along two axes and set the sun low at the far end of the passage. A slight turn of the light sends one long shadow across the foreground.", 256], ["House of Windows", "08:45", "Hundreds of square windows curve around a cobalt patch of sky in a pale blue vault.", "Every window looks into the same courtyard. Even the ones overhead.", "I used sphere inversion to curl a perforated cube over the camera. A cool light from below reaches the shaded plaster, leaving the high ledges warm.", 512], ["The Bellows", "10:24", "Stepped yellow ridges cast deep red shadows on a folded tower against a blue sky.", "The wall keeps time. One by one the ribs fall into shadow.", "I shifted the centre of the folds so each pass sets the next ledge back a little. A small, hard sun draws the zigzag across the face of the building.", 256], ["Zenith", "12:00", "A vermilion spiral of sunlit flutes encloses a deep blue opening.", "From the bottom of the tower, noon is a blue hole in the roof.", "I arranged cylinders around a vertical axis and twisted the whole shaft by 91 degrees per unit. The camera sits just off centre, looking almost straight up.", 512], ["The Stepwell", "15:40", "An intricate bowl of red and gold steps descends between four great terraces.", "The square goes down much farther than the towers go up.", "I carved a sphere out of the central block in a grid. From above, the exposed floors form a single bowl. A shallow focus keeps the eye on the ring of steps.", 256], ["Sun Vault", "18:06", "A dark stepped monument with a gold disk inside hangs above an orange plain.", "At sunset the city puts the sun away.", "I cut into a stack of dark slabs and gave the cut faces their own light. The disk is a view into that cavity. A gap under the building lets its shadow drift away.", 256], ["Night Arcade", "19:38", "Luminous arches span a blue square above ranks of dark windows.", "After dark, the underside of the city lights the way home.", "I stood inside a spherical cut and looked past its edge toward the next block. Only the newly exposed faces emit light, tracing a canopy against the sky.", 256]],$=id=>document.getElementById(id),pad=n=>String(n).padStart(2,'0'),viewer=$('viewer'),pan=$('pan');
+let current=0,timer=null,touch=null,lastSwipe=0;
+function file(i,scene=false){return(scene?'Scenes/':'Prints/')+pad(i+1)+' '+works[i][0]+(scene?'.foldscape':'.png')}
+works.forEach(([title,time,alt],i)=>{
+ const b=document.createElement('button');b.className='card';
+ b.innerHTML='<img src="'+thumb(file(i))+'" alt="'+alt+'"><span class="line"><span class="num">'+pad(i+1)+'</span><b>'+title+'</b><span class="time">'+time+'</span></span>';
+ b.onclick=()=>read(i);$('grid').appendChild(b)
+})
+function clock(i){
+ const f=(t)=>[10+300*t,61-52*Math.sin(t*Math.PI)];
+ let line='',marks='';
+ for(let j=0;j<=100;j++){const [x,y]=f(j/100);line+=(j?'L':'M')+x+' '+y}
+ works.forEach(([,time],j)=>{
+  const [hr,min]=time.split(':').map(Number);const [x,y]=f((hr+min/60-5)/15);
+  marks+='<path stroke-width="1" d="M'+x+' 58v6"/><circle fill="'+(i===j?'#c83b17':'#656660')+'" stroke="none" cx="'+x+'" cy="'+y+'" r="'+(i===j?7:2.5)+'"/>';
+  if(i===j)marks+='<path d="M'+x+' '+y+'V61" stroke="#c83b17" stroke-width="1" stroke-dasharray="2 3"/>'
+ })
+ $('path').innerHTML='<path d="'+line+'M6 61h308" stroke-width=".85"/>'+marks
+}
+function read(i){
+ const entering=!$('cover').hidden;current=(i+works.length)%works.length;
+ const [title,time,alt,verse,note,samples]=works[current],num=pad(current+1);
+ $('cover').hidden=true;$('reader').hidden=false;
+ $('picture').src=web(file(current));$('picture').alt=alt;
+ $('title').textContent=title;$('verse').textContent=verse;$('story').textContent=note;
+ $('plate').innerHTML='<span>Plate '+num+' / 08</span><span>'+time+'</span>';
+ $('meta').textContent='1680 × 2100 px  ·  '+samples+' samples per pixel';
+ $('print').href=file(current);$('scene').href=file(current,true);
+ document.title=title+' — MERIDIAN';clock(current);
+ if(viewer.open){detail(false);zoomImage()}
+ else{window.scrollTo(0,0);$('side').scrollTop=0;if(entering)$('art').focus({preventScroll:true})}
+ const img=viewer.open?$('zoom'):$('picture');img.classList.remove('fade');void img.offsetWidth;img.classList.add('fade')
+}
+function play(on){
+ clearInterval(timer);timer=on?setInterval(()=>read(current+1),9500):null;
+ $('auto').querySelector('use').setAttribute('href',on?'#pause':'#play');
+ $('auto').querySelector('span').textContent=on?'Pause':'Slideshow'
+}
+function step(d){play(false);read(current+d)}
+function index(){
+ play(false);if(viewer.open)viewer.close();$('reader').hidden=true;$('cover').hidden=false;
+ document.title='MERIDIAN — A day in an impossible city';$('grid').children[current].focus({preventScroll:true});$('grid').children[current].scrollIntoView({block:'nearest'})
+}
+function zoomImage(){
+ $('zoom').src=web(file(current));$('zoom').alt=works[current][2];$('count').textContent=pad(current+1)+' / 08'
+}
+function full(){
+ if(viewer.open){viewer.close();return}
+ if(!$('cover').hidden)read(0);
+ zoomImage();viewer.showModal();document.body.style.overflow='hidden'
+}
+function detail(on,e){
+ if(on)play(false);
+ const w=pan.clientWidth,h=pan.clientHeight,iw=Math.min(w,h*.8),ih=iw*1.25;
+ const x=e?(e.clientX-(w-iw)/2)/iw:.5,y=e?(e.clientY-(h-ih)/2)/ih:.5;
+ pan.classList.toggle('detail',on);$('scale').textContent=on?'Fit':'Detail';
+ if(on){pan.scrollLeft=x*pan.scrollWidth-w/2;pan.scrollTop=y*pan.scrollHeight-h/2}
+ else pan.scrollTo(0,0)
+}
+$('scale').onclick=()=>detail(!pan.classList.contains('detail'));
+pan.onclick=e=>{if(Date.now()-lastSwipe>420)detail(!pan.classList.contains('detail'),e)};
+$('exit').onclick=()=>viewer.close();
+viewer.onclose=()=>{document.body.style.overflow='';detail(false)};
+$('art').onclick=()=>{if(Date.now()-lastSwipe>420)full()};
+$('begin').onclick=()=>read(0);$('index').onclick=$('brand').onclick=index;
+$('next').onclick=()=>step(1);$('prev').onclick=()=>step(-1);$('auto').onclick=()=>play(!timer);
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey)return;
+ const key=e.key.toLowerCase();
+ if(!$('cover').hidden){
+  if(key==='arrowright')read(0);else if(key==='arrowleft')read(7);else if(key>='1'&&key<='8'&&key.length===1)read(Number(key)-1);else return
+ }else switch(key){
+  case 'arrowleft':step(-1);break;
+  case 'arrowright':step(1);break;
+  case 'f':full();break;
+  case 'p':if(!pan.classList.contains('detail'))play(!timer);break;
+  case 'i':index();break;
+  case 'escape':if(viewer.open){if(pan.classList.contains('detail'))detail(false);else viewer.close()}else index();break;
+  default:return
+ }
+ e.preventDefault()
+})
+for(const area of [pan,$('stage')]){
+ area.addEventListener('touchstart',e=>{touch=e.touches.length===1&&!pan.classList.contains('detail')?e.touches[0]:null},{passive:true});
+ area.addEventListener('touchend',e=>{
+  if(!touch)return;const dx=e.changedTouches[0].clientX-touch.clientX,dy=e.changedTouches[0].clientY-touch.clientY;
+  if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.4){lastSwipe=Date.now();step(dx<0?1:-1)}touch=null
+ },{passive:true})
+}
+</script><script>
+const entryMatch = location.hash.match(/^#work-(\d+)$/);
+if(entryMatch){
+  const entry = Number(entryMatch[1])-1;
+  if(entry >= 0 && entry < 8){read(entry)}
+}
+</script>
+</body></html>
