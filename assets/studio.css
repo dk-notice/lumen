@@ -218,3 +218,16 @@ nav a{display:block;padding-block:12px}
   .slide.for-claude .heroart{width:100vw;right:auto;height:clamp(255px,73vw,45svh)}
   .slide.for-claude .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
 }
+
+.slide.the-tide-at-the-windowsill .heroart img{mix-blend-mode:normal}
+@media(min-width:791px){
+  .slide.the-tide-at-the-windowsill .heroart{right:-4%;width:61%;bottom:6%}
+  .slide.the-tide-at-the-windowsill :is(h1,h2){font-size:min(6.3vw,122px)}
+  .slide.the-tide-at-the-windowsill .herotext{width:42%}
+  .slide.the-tide-at-the-windowsill p{max-width:92%}
+}
+@media(max-width:790px){
+  .slide.the-tide-at-the-windowsill .heroart{height:62.5vw;mask-image:linear-gradient(black 91%,transparent)}
+  .slide.the-tide-at-the-windowsill .herotext{margin-top:22px}
+  .slide.the-tide-at-the-windowsill :is(h1,h2){font-size:clamp(43px,13vw,78px)}
+}

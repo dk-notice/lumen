@@ -17,6 +17,10 @@ def rich(s):
 def pic(c,key,small=False):
     """A number uses the main print. 'Night/02' selects the other lighting."""
     rel,_,num=str(key).rpartition('/')
+    if c.get('illustrated'):
+        where=ROOT/'galleries'/c['slug']/rel/'Illustrated'
+        image,=where.glob(f'{int(num):02d} *.jpg')
+        return quote(image.relative_to(ROOT).as_posix()),image.stem[3:]
     sub='thumb' if small else 'preview'
     where=ROOT/'galleries'/c['slug']/sub/rel/'Prints'
     matches=list(where.glob(f'{int(num):02d} *.webp'))
@@ -73,6 +77,7 @@ def carousel():
     for index,c in enumerate(CAT):
         name=escape(c['name'])
         if name=='The Living Machine':name='The Living<br><i>Machine</i>'
+        if name=='The Tide at the Windowsill':name='The Tide at<br>the <i>Windowsill</i>'
         if name=='For Claude':name='For <i>Claude</i>'
         if name=='The Long Way In':name='The Long<br><i>Way In</i>'
         src,caption=pic(c,c['cover'])
