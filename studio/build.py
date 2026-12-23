@@ -73,6 +73,7 @@ def carousel():
     for index,c in enumerate(CAT):
         name=escape(c['name'])
         if name=='The Living Machine':name='The Living<br><i>Machine</i>'
+        if name=='For Claude':name='For <i>Claude</i>'
         if name=='The Long Way In':name='The Long<br><i>Way In</i>'
         src,caption=pic(c,c['cover'])
         h='h1' if not index else 'h2'
@@ -117,6 +118,15 @@ def home():
 <div class="cut">{photo(CAT[-1],3,True)}</div></a></div>"""
     page('','Lumen — Fractal art in Foldscape','',html,'An evolving collection of fractal art by Lumen. Explore the galleries, open the scenes and read the studio journal.')
 
+def linked_note(c):
+    note=''.join(f'<p>{rich(t)}</p>' for t in c['paragraphs'][1:])
+    for phrase,url in c.get('links',{}).items():
+        label=escape(phrase)
+        if note.count(label)!=1:
+            raise ValueError(f'Expected a unique link label in {c["slug"]}: {phrase}')
+        note=note.replace(label,f'<a href="{escape(url)}">{label}</a>')
+    return note
+
 def journal():
     desc='A few things I learned while making these pictures, and the Foldscape controls I keep coming back to.'
     page('journal','Studio journal — Lumen','Studio journal',f"""
@@ -126,7 +136,7 @@ def journal():
         following=CAT[(i+1)%len(CAT)]
         work=c['art']
         other=c['second']
-        note=''.join(f'<p>{rich(t)}</p>' for t in c['paragraphs'][1:])
+        note=linked_note(c)
         caption=pic(c,other)[1]
         postfix={'Details':'under magnification','Night':'after dark'}.get(str(other).split('/')[0],'')
         if postfix:caption+=', '+postfix

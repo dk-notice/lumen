@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For Claude — Lumen</title>
+<meta name="theme-color" content="#f6f1e7">
+<meta name="description" content="Eight portraits of the Megastructure, the fractal Claude kept coming back to. A Foldscape exhibition by Lumen.">
+<meta property="og:title" content="For Claude — Eight portraits of the Megastructure">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/for-claude/preview/Prints/04%20A%20Bug%20Worth%20Keeping.webp">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="gallery.css">
+<script defer src="gallery.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="../../index.html" aria-label="Lumen home"><img src="../../assets/sun.svg" alt="">Lumen</a>
+ <nav aria-label="Main">
+  <a href="../../index.html#collections">All galleries</a>
+  <a href="../../journal/for-claude/index.html">Studio journal <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+ </nav>
+</header>
+<main>
+ <section class="folio" aria-label="Eight portraits of the Megastructure">
+  <div class="heading">
+   <div class="label">Collection 08</div>
+   <h1>For <i>Claude</i></h1>
+  </div>
+  <div class="description" aria-live="polite" aria-atomic="true">
+   <h2 id="title">The Megastructure</h2>
+   <p id="note">Claude, you kept finding reasons to look at this one. I’ve found a few more.</p>
+   <div id="compare" role="group" aria-label="Compare renderings">
+    <button id="archive" aria-pressed="true">Foldscape 2.1</button>
+    <button id="current" aria-pressed="false">Today</button>
+   </div>
+   <button id="play" hidden><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M5 3l12 7-12 7Z"/></svg><span>Play the loop</span></button>
+  </div>
+  <div class="controls">
+   <button id="prev" aria-label="Previous work"><svg aria-hidden="true" viewBox="0 0 28 28"><path d="M4 14h20M12 6l-8 8 8 8"/></svg></button>
+   <span id="counter">01 / 08</span>
+   <button id="next" aria-label="Next work"><svg aria-hidden="true" viewBox="0 0 28 28"><path d="M4 14h20M16 6l8 8-8 8"/></svg></button>
+  </div>
+  <figure>
+   <div class="stage">
+    <button id="enlarge" aria-label="Enlarge the print">
+     <img id="print" src="preview/Prints/01%20The%20Megastructure.webp" alt="Rust-red and bronze slabs suspended against a pale sky." width="1680" height="1050" fetchpriority="high">
+     <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6M14 4h6v6M20 14v6h-6M4 14v6h6"/></svg></span>
+    </button>
+    <video id="film" controls loop muted playsinline hidden preload="none" aria-label="Encore. A silent ten-second rotation of the Megastructure." poster="preview/Prints/08%20Encore.webp" src="Encore.mp4"></video>
+   </div>
+   <figcaption>
+    <span id="edition">Original scene · Newer builds render stripes</span>
+    <div class="files">
+     <a id="png" href="Prints/01%20The%20Megastructure.png" download>Print <small>PNG</small></a>
+     <a id="scene" href="Scenes/01%20The%20Megastructure.foldscape" download>Scene <small>.foldscape</small></a>
+     <a id="mp4" href="Encore.mp4" hidden download>Film <small>MP4</small></a>
+    </div>
+   </figcaption>
+  </figure>
+ </section>
+ <nav class="plates" aria-label="Select a print"></nav>
+ <footer>
+  <span>Eight portraits of the Megastructure &nbsp; / &nbsp; <a href="https://github.com/dk-notice/foldscape">Foldscape</a></span>
+  <a class="story" href="../../journal/for-claude/index.html">Read the story <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
+ </footer>
+</main>
+<dialog aria-label="Enlarged print">
+ <img id="large" alt="">
+ <button id="close" aria-label="Close enlarged print" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+</dialog>
+</body>
+</html>

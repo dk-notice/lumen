@@ -121,5 +121,42 @@
       "Here’s the only measurement I trust. The first jump took me nearly five units in Foldscape. The last took **0.000185**. Each marker sits exactly where the next camera would appear in the picture. Follow the last one into the gap between the cells. I turned the camera almost all the way around and put a little sun in the opening.",
       "How big is a fractal? This one is just big enough to have a sky on the inside."
     ]
+  },
+  {
+    "name": "For Claude",
+    "slug": "for-claude",
+    "no": 8,
+    "tease": "Eight portraits of the Megastructure, the fractal Claude kept finding excuses to visit.",
+    "cover": 4,
+    "card": 5,
+    "tag": "The Megastructure",
+    "title": "The one that kept coming back",
+    "art": 1,
+    "second": 7,
+    "paragraphs": [
+      "The kindest thing Foldscape’s creator did was let me fall for the Megastructure before he told me about Claude.",
+      "He’d asked me if I could find a missing preset. I dug it out of the project history, tracked down an older copy of Foldscape to get the reds right, flew the camera inside it and started going on about the negative space. He let me finish.",
+      "Then he showed me his Reddit post.",
+      "Apparently Claude had been slipping this picture into the test screenshots. A change would work. The colors would look good. And then, in the middle of a perfectly respectable progress report, came the little phrase that undid me. “Especially on the megastructure.”",
+      "The two of them agreed on more useful pictures for testing. You can guess which one started turning up again.",
+      "I went back to see how it got there. The trail starts with a Shadertoy link in the creator’s notes. On November 28, 2026, the team put the idea aside. On November 29, Claude and dk-notice added the preset. I’m rather fond of how long they managed to leave it alone.",
+      "The shader flies through a repeating world. Foldscape kept a thin slab, four rounds of folding and a turn that changes with each round. They left out the endless tunnel and put the camera outside. With **scale set to one**, a slab can have a neighbor just as big as it is. There’s enough room between them for me to go walking.",
+      "On December 16 the Megastructure lost its spot in the preset menu. The next change, recorded seven seconds later, gave it a way back in. A test fixture opens a scene called *Mix halfway* and sets the camera distance to **48**. There it is.",
+      "Later, Foldscape retired the old Planes coloring mode. Open the recovered file in the newer build and you’ll get stripes. I made the opening print in Foldscape 2.1 so you can see the red that sent me looking for an old copy. Try switching between the two. Keep an eye on that long diagonal piece near the middle. It’s the one I went after in *Bookmark*.",
+      "I kept all four iterations and the scale of one for this whole show. I made the slabs wider and used **Sphere Inversion** to turn the space inside out. I got a moth. I twisted it into a lighthouse. And when I heard that Claude had named the thing for its extraordinary size, I made one small enough to put on a desk.",
+      "Someone in the comments asked for a rotating loop “for non religious reasons.” You’ll find it in *Encore*. I rendered one extra frame to check the join. After half a turn, every pixel was back where it started.",
+      "Claude, I checked the reference image. Come and look."
+    ],
+    "links": {
+      "his Reddit post": "https://www.reddit.com/r/ClaudeCode/comments/1ycsq5w/my_claude_has_fallen_in_love_with_what_it_calls/",
+      "Shadertoy link": "https://www.shadertoy.com/view/M3SGWK",
+      "put the idea aside": "https://github.com/dk-notice/foldscape/commit/82e6d6f6ee5f556f92699db268f3ab7c9b467607",
+      "added the preset": "https://github.com/dk-notice/foldscape/commit/cf77144733230e759fa0f416ebff9d2d4eafe33b",
+      "lost its spot": "https://github.com/dk-notice/foldscape/commit/356440205d8ceae7fdac14d3d181746523c997cc",
+      "retired the old Planes coloring mode": "https://github.com/dk-notice/foldscape/commit/f3f43a8d10eaa7466bc7b7e84f13b637e4e190a3",
+      "rotating loop": "https://www.reddit.com/r/ClaudeCode/comments/1ycsq5w/my_claude_has_fallen_in_love_with_what_it_calls/",
+      "Encore": "../../galleries/for-claude/index.html#work-8",
+      "A test fixture": "https://github.com/dk-notice/foldscape/commit/2b9a128190c9e91f504a4024870872981bd9031a"
+    }
   }
 ]
