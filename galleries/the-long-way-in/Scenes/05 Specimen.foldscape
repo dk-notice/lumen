@@ -1,0 +1,415 @@
+{
+  "format" : "foldscape-scene",
+  "scene" : {
+    "camera" : {
+      "distance" : 0.000145,
+      "fieldOfView" : 56,
+      "pitch" : 21.702964211314942,
+      "target" : [
+        0.18023330351604705,
+        1.1207167432163097,
+        0.8106895496345194
+      ],
+      "yaw" : 33.37110549683802
+    },
+    "fractal" : {
+      "boxFold" : false,
+      "boxFoldLimit" : 1,
+      "centre" : [
+        0.55,
+        0,
+        1.57
+      ],
+      "cutout" : {
+        "azimuth" : -126,
+        "center" : [
+          -0.9,
+          0.5,
+          -0.65
+        ],
+        "elevation" : 24,
+        "kind" : "off",
+        "offset" : 0,
+        "radius" : 1.15
+      },
+      "foldPasses" : 5,
+      "foldSmoothness" : 0,
+      "foldsTwice" : false,
+      "iterations" : 12,
+      "mengerFold" : false,
+      "mengerOffset" : 0.5,
+      "midFoldSplit" : 0,
+      "planes" : [
+        {
+          "normal" : [
+            1,
+            0,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            1,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            -0.8090169943749475,
+            -0.5,
+            0.3090169943749474
+          ],
+          "offset" : 0
+        }
+      ],
+      "postTransform" : {
+        "rotation" : [
+          6,
+          -3,
+          13
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "preTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "rotateBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "rotationStep" : [
+        0,
+        0,
+        0
+      ],
+      "scale" : 2.6,
+      "schedule" : {
+        "boxFold" : false,
+        "centre" : [
+          1,
+          1,
+          1
+        ],
+        "fold" : "same",
+        "isEnabled" : false,
+        "mengerFold" : false,
+        "scale" : 2.5,
+        "sphereFold" : false,
+        "startIteration" : 3
+      },
+      "shape" : {
+        "kind" : "box",
+        "rounding" : 0.93,
+        "size" : 1.05,
+        "thickness" : 0.25
+      },
+      "shiftBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "slice4D" : {
+        "centreW" : 0.5,
+        "foldAngle" : 0,
+        "isEnabled" : false,
+        "sliceW" : 0,
+        "xw" : 0,
+        "yw" : 0,
+        "zw" : 0
+      },
+      "sphereFold" : false,
+      "sphereInnerRadius" : 0.5,
+      "sphereOuterRadius" : 1,
+      "warp" : {
+        "bend" : 0,
+        "inversionCenter" : [
+          0,
+          -2,
+          0
+        ],
+        "inversionEnabled" : false,
+        "inversionRadius" : 1.5,
+        "maxMarchDistance" : 60,
+        "repeatMode" : "off",
+        "repeatSpacing" : [
+          4,
+          4,
+          4
+        ],
+        "repeatX" : true,
+        "repeatY" : false,
+        "repeatZ" : true,
+        "twist" : 0,
+        "warpAxis" : "y"
+      }
+    },
+    "ground" : {
+      "amount" : 1,
+      "colour" : [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "height" : -1,
+      "isShown" : false,
+      "metal" : 0,
+      "radius" : 3,
+      "ripplePattern" : "choppy",
+      "rippleSize" : 0.3,
+      "ripples" : 0,
+      "roughness" : 1,
+      "shape" : "endless"
+    },
+    "lens" : {
+      "aperture" : 0.052,
+      "focus" : 0.959
+    },
+    "lighting" : {
+      "backgroundBrightness" : 0.4,
+      "backgroundHorizon" : [
+        0.0006382,
+        5.1e-06,
+        0.006585
+      ],
+      "backgroundZenith" : [
+        0.0002615,
+        0.0025858,
+        0.0111261
+      ],
+      "bounces" : 3,
+      "emissiveMultiplier" : 1,
+      "fog" : {
+        "amount" : 1,
+        "distance" : 0.36,
+        "hug" : 0,
+        "isShown" : false
+      },
+      "haloSize" : 1.45,
+      "haloStrength" : 12,
+      "lights" : [
+        {
+          "azimuth" : 120.37110549683803,
+          "beamEdge" : 0.5,
+          "beamWidth" : 360,
+          "brightness" : 3.8,
+          "colour" : [
+            0.4313402,
+            1,
+            1
+          ],
+          "distanceAhead" : 0,
+          "elevation" : -28,
+          "falloff" : 1,
+          "followsCamera" : false,
+          "kind" : "directional",
+          "localDistance" : 3.5,
+          "localRadius" : 0.25,
+          "size" : 23
+        },
+        {
+          "azimuth" : 24.37110549683802,
+          "beamEdge" : 0.5,
+          "beamWidth" : 360,
+          "brightness" : 0.84,
+          "colour" : [
+            1,
+            0.7011695,
+            0.4590799
+          ],
+          "distanceAhead" : 0,
+          "elevation" : 7,
+          "falloff" : 1,
+          "followsCamera" : false,
+          "kind" : "directional",
+          "localDistance" : 3.5,
+          "localRadius" : 0.25,
+          "size" : 32
+        }
+      ],
+      "separateBackground" : true,
+      "skyBrightness" : 0.2,
+      "skyHorizon" : [
+        0.9406007,
+        0.5479935,
+        1
+      ],
+      "skyZenith" : [
+        0.3392233,
+        0.4877652,
+        1
+      ],
+      "sunAzimuth" : -36.62889450316198,
+      "sunBrightness" : 3.2,
+      "sunColour" : [
+        1,
+        0.8512516,
+        0.7518951
+      ],
+      "sunElevation" : 61.70296421131494,
+      "sunFollowsCamera" : false,
+      "sunSize" : 28
+    },
+    "material" : {
+      "coat" : 0.14,
+      "coatDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "coatRoughness" : 0.1,
+      "cutFace" : {
+        "amount" : 1,
+        "coat" : 0,
+        "colour" : [
+          0.6382832153523972,
+          0.34239163959260344,
+          0.09462962659456918
+        ],
+        "colourAmount" : 1,
+        "emission" : 0,
+        "isEnabled" : false,
+        "metal" : 0,
+        "roughness" : 0.15
+      },
+      "emissionDriver" : {
+        "high" : 0,
+        "low" : 0.95,
+        "rangeMax" : 0.06,
+        "rangeMin" : 0,
+        "source" : "crease"
+      },
+      "emissionDriverColour" : [
+        1,
+        0.6120656,
+        0.1801443
+      ],
+      "glitterSmoothing" : 0.33,
+      "gradientClamp" : true,
+      "gradientColours" : [
+        [
+          0.007751,
+          0.0004925,
+          0.0384727
+        ],
+        [
+          0.4045408,
+          0.0001751,
+          0.1165758
+        ],
+        [
+          0.8751376,
+          0.0342302,
+          0.0986892
+        ],
+        [
+          1,
+          0.1572807,
+          0.0209511
+        ],
+        [
+          1,
+          0.5795466,
+          0.0511221
+        ]
+      ],
+      "gradientCount" : 5,
+      "gradientEmissions" : [
+        0.007,
+        0.04,
+        0.072,
+        0.108,
+        0.24
+      ],
+      "gradientMax" : 0.88,
+      "gradientMin" : 0.012,
+      "gradientOffset" : 0.37,
+      "gradientRepeat" : 1.1,
+      "gradientSource" : "rim",
+      "metal" : 0.26,
+      "metalDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "roughness" : 0.42,
+      "roughnessDriver" : {
+        "high" : 0.15,
+        "low" : 1,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "slopeAmount" : 0,
+      "slopeAngle" : 60,
+      "top" : [
+        0.95,
+        0.85,
+        0.75
+      ]
+    },
+    "placement" : {
+      "position" : [
+        0,
+        0,
+        0
+      ],
+      "rotation" : [
+        0,
+        0,
+        0
+      ],
+      "size" : 1
+    },
+    "post" : {
+      "chromaticAberration" : 0,
+      "exposure" : -0.16,
+      "grade" : {
+        "all" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "blue" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "green" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "red" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        }
+      },
+      "grain" : 0,
+      "toneMap" : "agx",
+      "vignette" : 0.21
+    }
+  },
+  "version" : 1
+}
