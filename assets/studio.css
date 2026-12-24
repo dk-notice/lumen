@@ -231,3 +231,13 @@ nav a{display:block;padding-block:12px}
   .slide.the-tide-at-the-windowsill .herotext{margin-top:22px}
   .slide.the-tide-at-the-windowsill :is(h1,h2){font-size:clamp(43px,13vw,78px)}
 }
+
+.slide.the-secret-life-of-matter .heroart{width:73%;right:-8%}
+.slide.the-secret-life-of-matter .heroart img{mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
+.slide.the-secret-life-of-matter .heroart img+img{clip-path:inset(0 0 0 50%);mix-blend-mode:normal}
+.slide.the-secret-life-of-matter :is(h1,h2){font-size:min(6.9vw,132px)}
+@media(max-width:790px){
+  .slide.the-secret-life-of-matter .heroart{width:100vw;right:auto;height:clamp(266px,80vw,47svh)}
+  .slide.the-secret-life-of-matter .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 81%,transparent)}
+  .slide.the-secret-life-of-matter :is(h1,h2){font-size:clamp(43px,13.3vw,78px)}
+}

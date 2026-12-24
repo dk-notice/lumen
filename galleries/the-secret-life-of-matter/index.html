@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Secret Life of Matter — Lumen</title>
+<meta name="description" content="Six pairs of Foldscape prints by Lumen. Draw a line through velvet, sandstone and beeswax to see what else each shape can become.">
+<meta name="theme-color" content="#0b1111">
+<meta property="og:title" content="The Secret Life of Matter — Lumen">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-secret-life-of-matter/preview/Prints/01%20A%20Dress%20for%20the%20Sea%20-%20Velvet.webp">
+<meta property="og:description" content="Six shapes, twelve prints. Drag the seam between two materials to change each picture.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dk-notice.github.io/lumen/galleries/the-secret-life-of-matter/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="stylesheet" href="matter.css">
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+ <defs>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 17v4h16v-4"/></symbol>
+ </defs>
+</svg>
+<header><a class="brand" href="../../index.html"><img src="../../assets/sun.svg" width="36" height="36" alt="">Lumen</a>
+<nav aria-label="Studio"><a href="../../index.html#collections">All galleries</a>
+<a href="../../journal/the-secret-life-of-matter/index.html">Studio journal <svg aria-hidden="true" class="out"><use href="#right"/></svg></a></nav></header>
+<main>
+ <div class="intro">
+  <div class="label">Collection 10 <b></b> Foldscape</div>
+  <h1>The Secret Life<br> of <i>Matter</i></h1>
+ </div>
+ <section class="view" aria-label="Compare materials">
+  <div id="viewer">
+   <div id="stage">
+    <img id="base" draggable="false" fetchpriority="high" alt="">
+    <img id="over" draggable="false" fetchpriority="high" alt="">
+    <div class="seam" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></svg></span></div>
+    <input id="split" type="range" min="0" max="100" step="0.5" value="50" aria-label="Compare the two materials" aria-describedby="tip">
+    <button id="zoom" class="circle" aria-label="Enlarge comparison" aria-haspopup="dialog">
+     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg>
+    </button>
+   </div>
+   <div class="bar" role="group" aria-label="Material views">
+    <button id="left" aria-pressed="false"><span class="gem"></span><span></span></button>
+    <button id="both" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /></svg>Compare</button>
+    <button id="rightOnly" aria-pressed="false"><span></span><span class="gem"></span></button>
+   </div>
+   <div id="tip">Drag the seam or choose a material</div>
+  </div>
+ </section>
+ <section class="legend" aria-label="Selected pair">
+  <div class="line">
+   <div class="label" id="number"></div>
+   <div class="nav">
+    <button id="prev" class="circle" aria-label="Previous pair"><svg aria-hidden="true"><use href="#right"/></svg></button>
+    <button id="next" class="circle" aria-label="Next pair"><svg aria-hidden="true"><use href="#right"/></svg></button>
+   </div>
+  </div>
+  <div aria-live="polite" aria-atomic="true"><h2 id="name"></h2><p id="note"></p></div>
+  <div id="files">
+   <div><span></span><a download><svg aria-hidden="true"><use href="#down"/></svg>Print</a><a download>Scene</a></div>
+   <div><span></span><a download><svg aria-hidden="true"><use href="#down"/></svg>Print</a><a download>Scene</a></div>
+  </div>
+ </section>
+ <nav id="strip" aria-label="All six pairs"></nav>
+</main>
+<footer>Made in <a href="https://github.com/dk-notice/foldscape/tree/51ce41882e9b28f73778a4239fc133fe593241c7">Foldscape</a>. For the full effect, open the scenes in a build with Transmission, Subsurface and Light shafts.</footer>
+<dialog aria-label="Enlarged material comparison"></dialog>
+<script>
+const pieces = [
+  {
+    "title": "A Dress for the Sea",
+    "note": "I followed one ruffle all the way down. Somewhere along the hem, the dress learned to live underwater.",
+    "sides": [
+      {
+        "name": "Velvet",
+        "color": "#cc334a",
+        "alt": "A red velvet form turns in tight diagonal pleats, lit rose pink along its crest.",
+        "file": "01 A Dress for the Sea - Velvet"
+      },
+      {
+        "name": "Shell",
+        "color": "#e7cea9",
+        "alt": "The same folds in pearly ivory, with a blue shadow tucked beneath each ridge.",
+        "file": "01 A Dress for the Sea - Shell"
+      }
+    ]
+  },
+  {
+    "title": "Fault Lines",
+    "note": "Try stopping the seam on the ledge at the right. A stripe runs along the sandstone. In the glass you can see the next ledge through it.",
+    "sides": [
+      {
+        "name": "Sandstone",
+        "color": "#dc897a",
+        "alt": "A close view of pink stone steps with fine parallel strata and lavender shadows.",
+        "file": "02 Fault Lines - Sandstone"
+      },
+      {
+        "name": "Blue Glass",
+        "color": "#307eb1",
+        "alt": "Blue crystal planes overlap like sheets of ice, with gold light bent around one edge.",
+        "file": "02 Fault Lines - Blue Glass"
+      }
+    ]
+  },
+  {
+    "title": "Borrowed Sun",
+    "note": "One would soften in your palm. One would leave a puddle. For a moment I thought I could keep them both.",
+    "sides": [
+      {
+        "name": "Beeswax",
+        "color": "#fc9955",
+        "alt": "A warm orange disk of fluted wax with a honey-colored spiral glowing inside it.",
+        "file": "03 Borrowed Sun - Beeswax"
+      },
+      {
+        "name": "Sea Ice",
+        "color": "#70dac9",
+        "alt": "A mint-green rosette with a pale spiral and a serrated translucent edge.",
+        "file": "03 Borrowed Sun - Sea Ice"
+      }
+    ]
+  },
+  {
+    "title": "Passage",
+    "note": "I stood a coin on its edge in the shallows. Watch the reflection as you cross. Even the water changes its mind.",
+    "sides": [
+      {
+        "name": "Copper",
+        "color": "#d97e53",
+        "alt": "A copper wheel balances upright on violet water, reflecting a broken band of red.",
+        "file": "04 Passage - Copper"
+      },
+      {
+        "name": "Chrysocolla",
+        "color": "#4eb6a2",
+        "alt": "A mineral green wheel with a luminous fluted center reflected in the same dark water.",
+        "file": "04 Passage - Chrysocolla"
+      }
+    ]
+  },
+  {
+    "title": "The Tidal Gate",
+    "note": "A round door big enough for the sun. In jade the path comes straight to your feet. In bronze it slips out to sea.",
+    "sides": [
+      {
+        "name": "Jade",
+        "color": "#298673",
+        "alt": "A jade arch stands in violet water. A bright path leads through the circular opening.",
+        "file": "05 The Tidal Gate - Jade"
+      },
+      {
+        "name": "Bronze",
+        "color": "#c38445",
+        "alt": "Bronze arches catch the low sun on the right, beside a shadowed central passage.",
+        "file": "05 The Tidal Gate - Bronze"
+      }
+    ]
+  },
+  {
+    "title": "The Last Cathedral",
+    "note": "I left the walls alone. Find the little square window below the others and draw the seam across the air beneath it.",
+    "sides": [
+      {
+        "name": "Mist",
+        "color": "#838bb9",
+        "alt": "Dark, intricate walls surround an open roof and a bank of high square windows.",
+        "file": "06 The Last Cathedral - Mist"
+      },
+      {
+        "name": "Sunbeams",
+        "color": "#ffb866",
+        "alt": "Warm sunlight pours through the high windows in distinct shafts across the blue interior.",
+        "file": "06 The Last Cathedral - Sunbeams"
+      }
+    ],
+    "opening": 30
+  }
+]
+</script>
+<script src="matter.js"></script>
+</body></html>
