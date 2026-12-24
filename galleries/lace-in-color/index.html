@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lace in Color · Lumen</title>
+<meta name="description" content="An original Foldscape print and seven color studies by Lumen. Slide between porcelain, foliage and fire on the very same thread.">
+<meta property="og:title" content="Lace in Color · Lumen">
+<meta property="og:description" content="One thread, eight prints. Drag across the bridge to watch porcelain turn to fire.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/lace-in-color/preview/Prints/07%20Verdigris.webp">
+<meta name="theme-color" content="#121214">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#121214;--dim:#bfbdb7;--line:#ffffff30;--text:#f6f3eb;--tint:#a5c2ec;--serif:Georgia,serif;--cut:50%;color-scheme:dark}
+body{margin:0;background:var(--paper);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+main{margin:auto;width:min(91%,1440px,max(1080px,151svh))}
+button,a,select{background:transparent;color:inherit;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}
+button:hover,a:hover,select:hover{color:var(--tint)}
+:focus-visible{outline:2px solid var(--tint);outline-offset:4px}
+.bar,.brand,.spread,.row,.options,.compare,.foot,.pair,.mark,.swatch{display:flex;align-items:center}
+.bar,.foot,.row,.options{justify-content:space-between}
+.bar{margin-bottom:clamp(22px,4vh,56px);height:76px;border-bottom:1px solid var(--line)}
+.brand{font:italic 29px/1 var(--serif);letter-spacing:-1px;gap:12px}
+.lumen-rail,.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:6px clamp(16px,2.5vw,32px)}
+.lumen-rail a{padding:10px 0;font-size:14px}
+.lumen-rail a:last-child,.foot a{color:var(--tint)}
+.foot a:hover,.lumen-rail a:hover{text-decoration:underline;text-underline-offset:4px}
+.edition,.type,#counter,.foot,.words{font:500 11px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.15em;text-transform:uppercase;font-variant-numeric:tabular-nums;color:var(--dim)}
+.spread{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(355px,1fr);gap:clamp(30px,5.5vw,98px);align-items:center}
+figure,p,h1,h2{margin:0}
+figure{min-width:0}
+#stage{aspect-ratio:1;position:relative;overflow:hidden;background:#212126;isolation:isolate;touch-action:pan-y pinch-zoom}
+#stage img{position:absolute;inset:0;width:100%;height:100%;-webkit-user-drag:none;user-select:none}
+.before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#blade{position:absolute;top:0;left:var(--cut);transform:translateX(-50%);height:100%;background:white;pointer-events:none;width:1.5px;box-shadow:0 0 7px #0008}
+#blade span{position:absolute;top:77%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;background:#151515d6;color:white;border:1px solid white;font:18px Arial;border-radius:50%;width:44px;height:44px}
+#split{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+#stage:has(#split:focus-visible){outline:2px solid var(--tint);outline-offset:3px}
+.options{position:absolute;inset:16px 16px auto;pointer-events:none;color:white;font-size:12px}
+.options span{background:#131317bc;border-radius:3px;padding:5px 10px}
+#strip{display:grid;grid-template-columns:repeat(8,1fr);margin-top:20px;gap:clamp(6px,1vw,17px)}
+#strip img{width:100%;display:block}
+#strip button{position:relative;transition:opacity .2s;opacity:.77}
+#strip button[aria-current],#strip button:hover{opacity:1}
+#strip button[aria-current]:after{position:absolute;content:'';inset:-4px;border:1px solid var(--text)}
+.pair{gap:8px}
+.pair button{display:grid;place-items:center;border:1px solid var(--line);width:40px;height:40px;border-radius:50%}
+.pair button:hover{border-color:var(--tint)}
+.pair svg{height:22px;width:22px}
+h1,h2{font:normal 1em/1.03 var(--serif);letter-spacing:-.05em}
+h1{font-size:clamp(47px,4.8vw,78px);margin:16px 0 15px}
+h1 i{color:var(--tint);transition:color .25s}
+.lead{color:var(--dim);font-size:15px;max-width:43ch;line-height:1.62;text-wrap:pretty}
+hr{border:none;border-top:1px solid var(--line);margin:clamp(18px,3vh,36px) 0}
+#counter{color:var(--tint)}
+h2{font-size:clamp(33px,3vw,50px);margin:7px 0 14px}
+#note{font:clamp(17px,1.45vw,22px)/1.45 var(--serif);text-wrap:pretty;min-height:4.35em}
+#paint{display:grid;grid-template-columns:repeat(5,1fr);margin-top:22px}
+.swatch{flex-direction:column;gap:8px;min-width:0}
+.swatch b{height:30px;width:100%}
+.swatch small{font:11px ui-monospace,Menlo,monospace;color:var(--dim)}
+#recipe{margin:17px 0 19px;font-size:13px;color:var(--dim)}
+#recipe strong{font-weight:500;color:var(--text)}
+.compare{flex-wrap:wrap;gap:10px;min-height:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.compare label{display:flex;align-items:center;gap:8px;cursor:pointer}
+input[type=checkbox]{margin:0;accent-color:var(--tint);width:17px;height:17px}
+select{flex:1;max-width:185px;font-weight:500;border:1px solid var(--line);border-radius:4px;padding:6px 8px;background:var(--paper);font-size:14px}
+.downloads{padding-top:10px}
+.downloads a{font-size:14px;color:var(--tint);padding:9px 0}
+.downloads a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot{margin-top:clamp(30px,5vh,68px);border-top:1px solid var(--line);padding:21px 0 35px;gap:12px}
+[hidden]{display:none!important}
+@media(max-width:950px){main{max-width:650px}.spread{display:flex;flex-direction:column;align-items:stretch;gap:22px}.bar{height:57px;margin-bottom:17px}.brand{font-size:24px}.brand img{width:27px;height:27px}.foot,.edition{font-size:9px}.lead{max-width:100%}aside{display:contents}.intro{order:-1}h1{font-size:42px;margin:2px 0 8px}.lead{font-size:14px}.intro hr,.intro .type{display:none}#strip{margin-top:14px}.foot{margin-top:26px}#note{min-height:0}.row{min-height:32px}h2{font-size:36px;margin-top:0}.swatch small{font-size:10px}select{font-size:16px}.compare{gap:8px}.options{inset:10px 10px auto}}
+@media(max-width:440px){.edition{letter-spacing:.09em}.foot{letter-spacing:.07em}.pair button{height:36px;width:36px}#strip button[aria-current]:after{inset:-3px}#strip{gap:7px}#recipe{font-size:12px}.compare{font-size:13px}select{min-width:0;padding-left:4px}.swatch small{font-size:9px}.intro .lead{font-size:13px;line-height:1.42}}
+@media(max-width:950px){
+ section{display:flex;flex-direction:column}
+ .compare{order:-1;border-top:0;padding:0 0 12px;margin:0 0 12px;min-height:42px}
+ .downloads{padding:6px 0;border-top:1px solid var(--line)}
+}
+@media(min-width:951px) and (max-height:780px){
+ .bar{height:55px;margin-bottom:17px}
+ .spread{grid-template-columns:minmax(0,1.42fr) minmax(355px,1fr);gap:4vw}
+ main{max-width:max(950px,143svh)}
+ h1{margin:9px 0 12px;font-size:52px}
+ hr{margin:14px 0}
+ #paint{margin-top:14px}
+ #note{font-size:18px}
+ .foot{margin-top:20px}
+}
+@media(max-width:440px){
+ .lumen-rail a,.downloads a{font-size:13px}
+ .lumen-rail,.downloads{column-gap:14px}
+ .brand{gap:7px}
+ .foot{flex-wrap:wrap}
+ #strip button{min-height:40px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<main>
+<div class="bar">
+<a class="brand" href="../../index.html" aria-label="Lumen home"><img src="../../assets/sun.svg" width="34" height="34" alt="">Lumen</a>
+<nav class="lumen-rail" aria-label="Lumen"><a href="../../index.html#collections">Galleries</a><a href="../../journal/lace-in-color/index.html">Studio journal ↗</a></nav>
+</div>
+<noscript>
+<style>.spread{display:none}</style><h1>Lace in <i>Color</i></h1>
+<p>Enable JavaScript to compare prints, or download them here.</p>
+<figure><a href="Prints/01%20Ivory.png"><img width="100%" src="preview/Prints/01%20Ivory.webp" alt="A chalky bridge over a soft blue-gray field."></a><figcaption>Ivory · <a href="Prints/01%20Ivory.png" download>Print</a> · <a href="Scenes/01%20Ivory.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/02%20Delft.png"><img width="100%" src="preview/Prints/02%20Delft.webp" alt="Cobalt openings under a creamy white glaze."></a><figcaption>Delft · <a href="Prints/02%20Delft.png" download>Print</a> · <a href="Scenes/02%20Delft.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/03%20Hibiscus.png"><img width="100%" src="preview/Prints/03%20Hibiscus.webp" alt="A ribbon of pink sweeping through pale apricot lace."></a><figcaption>Hibiscus · <a href="Prints/03%20Hibiscus.png" download>Print</a> · <a href="Scenes/03%20Hibiscus.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/04%20Canopy.png"><img width="100%" src="preview/Prints/04%20Canopy.webp" alt="Luminous flecks in a web of emerald and moss."></a><figcaption>Canopy · <a href="Prints/04%20Canopy.png" download>Print</a> · <a href="Scenes/04%20Canopy.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/05%20Foxfire.png"><img width="100%" src="preview/Prints/05%20Foxfire.webp" alt="A luminous cyan rim around a web of indigo cells."></a><figcaption>Foxfire · <a href="Prints/05%20Foxfire.png" download>Print</a> · <a href="Scenes/05%20Foxfire.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/06%20Orchid%20Hour.png"><img width="100%" src="preview/Prints/06%20Orchid%20Hour.webp" alt="Violet lace threaded with warm pink light."></a><figcaption>Orchid Hour · <a href="Prints/06%20Orchid%20Hour.png" download>Print</a> · <a href="Scenes/06%20Orchid%20Hour.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/07%20Verdigris.png"><img width="100%" src="preview/Prints/07%20Verdigris.webp" alt="Turquoise and warm copper patches on a metallic lattice."></a><figcaption>Verdigris · <a href="Prints/07%20Verdigris.png" download>Print</a> · <a href="Scenes/07%20Verdigris.foldscape" download>Scene</a></figcaption></figure>
+<figure><a href="Prints/08%20Kiln.png"><img width="100%" src="preview/Prints/08%20Kiln.webp" alt="Embers in a dark copper-red network."></a><figcaption>Kiln · <a href="Prints/08%20Kiln.png" download>Print</a> · <a href="Scenes/08%20Kiln.foldscape" download>Scene</a></figcaption></figure>
+</noscript>
+<div class="spread">
+<figure>
+<div id="stage">
+<img id="current" alt="">
+<div id="reveal" hidden>
+<img class="before" id="other" alt="">
+<div id="blade"><span>↔</span></div>
+<div class="options"><span id="left"></span><span id="right"></span></div>
+<input type="range" min="0" max="100" step="1" value="50" id="split" aria-label="Reveal the comparison print">
+</div></div>
+<div id="strip" role="group" aria-label="Choose a study"></div>
+</figure>
+<aside>
+<div class="intro"><div class="type">Collection 13 &nbsp; / &nbsp; The Weight of Lace</div>
+<h1>Lace in <i>Color</i></h1>
+<p class="lead">One bridge, eight prints. I kept the folds, camera and focus still. Choose a print below the picture. With Compare on, drag across it to see where the colors meet.</p><hr></div>
+<section>
+<div class="row"><div id="counter"></div>
+<div class="pair"><button id="previous" aria-label="Previous study"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M20 12H4L11 5M4 12L11 19"/></svg></button>
+<button id="next" aria-label="Next study"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M4 12H20L13 5M20 12L13 19"/></svg></button></div></div>
+<div aria-live="polite"><h2 id="name"></h2><p id="note"></p></div>
+<div id="paint" aria-label="Five gradient colors"></div>
+<p id="recipe"></p>
+<div class="compare"><label><input type="checkbox" id="toggle">Compare with</label>
+<select id="choice" aria-label="Choose a comparison print"></select></div>
+<div class="downloads"><a download id="print">↓ &nbsp; Full print (PNG)</a>
+<a download id="download">↓ &nbsp; Foldscape scene</a></div>
+</section>
+</aside></div>
+<div class="foot"><span>10 iterations &nbsp; · &nbsp; Tetrahedral folds</span><a href="../../journal/lace-in-color/index.html">I put the porcelain back in the kiln ↗</a></div>
+</main>
+<script>
+const prints=[
+  {
+    "title": "Ivory",
+    "accent": "#e2c4af",
+    "alt": "A chalky bridge over a soft blue-gray field.",
+    "text": "I started with warm ivory and let the violet collect in the little pockets. Keep an eye on the narrow thread between the two halves.",
+    "colors": [
+      "#F59A42",
+      "#AC3340",
+      "#44215E",
+      "#E9B79C",
+      "#FBE0D0"
+    ],
+    "source": "Cavity",
+    "range": "Clamp &nbsp; 0 → 0.438",
+    "image": "preview/Prints/01%20Ivory.webp",
+    "thumb": "thumb/Prints/01%20Ivory.webp",
+    "filename": "01 Ivory.foldscape",
+    "scene": "Scenes/01%20Ivory.foldscape",
+    "print": "Prints/01%20Ivory.png"
+  },
+  {
+    "title": "Delft",
+    "accent": "#a9c5ff",
+    "alt": "Cobalt openings under a creamy white glaze.",
+    "text": "I reversed the Cavity range so the blue sinks into the hollows. It looks as if someone dipped the whole object in cobalt and wiped the high points clean.",
+    "colors": [
+      "#FFF5DA",
+      "#FBF0D9",
+      "#064DD2",
+      "#001F62",
+      "#070942"
+    ],
+    "source": "Cavity",
+    "range": "Clamp &nbsp; 0.44 → 0.2",
+    "image": "preview/Prints/02%20Delft.webp",
+    "thumb": "thumb/Prints/02%20Delft.webp",
+    "filename": "02 Delft.foldscape",
+    "scene": "Scenes/02%20Delft.foldscape",
+    "print": "Prints/02%20Delft.png"
+  },
+  {
+    "title": "Hibiscus",
+    "accent": "#ffadac",
+    "alt": "A ribbon of pink sweeping through pale apricot lace.",
+    "text": "I wrapped the Strata gradient until a band of hibiscus pink fell right across the thinnest part. Follow it from one opening to the next.",
+    "colors": [
+      "#4A0744",
+      "#B21344",
+      "#F73953",
+      "#FF9131",
+      "#FFE384"
+    ],
+    "source": "Strata",
+    "range": "Repeat 6.25× &nbsp; · &nbsp; Offset 0.48",
+    "image": "preview/Prints/03%20Hibiscus.webp",
+    "thumb": "thumb/Prints/03%20Hibiscus.webp",
+    "filename": "03 Hibiscus.foldscape",
+    "scene": "Scenes/03%20Hibiscus.foldscape",
+    "print": "Prints/03%20Hibiscus.png"
+  },
+  {
+    "title": "Canopy",
+    "accent": "#b6d98a",
+    "alt": "Luminous flecks in a web of emerald and moss.",
+    "text": "I repeated the Orbit palette just over seven times. The flecks of gold gather in little colonies, like sunlight caught in the leaves.",
+    "colors": [
+      "#FBBE37",
+      "#779B33",
+      "#0C5E47",
+      "#054D48",
+      "#070E24"
+    ],
+    "source": "Orbit",
+    "range": "Repeat 7.17× &nbsp; · &nbsp; Offset 0.014",
+    "image": "preview/Prints/04%20Canopy.webp",
+    "thumb": "thumb/Prints/04%20Canopy.webp",
+    "filename": "04 Canopy.foldscape",
+    "scene": "Scenes/04%20Canopy.foldscape",
+    "print": "Prints/04%20Canopy.png"
+  },
+  {
+    "title": "Foxfire",
+    "accent": "#81e0ef",
+    "alt": "A luminous cyan rim around a web of indigo cells.",
+    "text": "I let the edges give off light where the surface turns away from us. The blue outlines make it easy to trace a single opening through the dark.",
+    "colors": [
+      "#E0FFFF",
+      "#4BF9FF",
+      "#007397",
+      "#202267",
+      "#090726"
+    ],
+    "source": "Rim",
+    "range": "Clamp &nbsp; 0.91 → 0.41",
+    "image": "preview/Prints/05%20Foxfire.webp",
+    "thumb": "thumb/Prints/05%20Foxfire.webp",
+    "filename": "05 Foxfire.foldscape",
+    "scene": "Scenes/05%20Foxfire.foldscape",
+    "print": "Prints/05%20Foxfire.png"
+  },
+  {
+    "title": "Orchid Hour",
+    "accent": "#e4b2fc",
+    "alt": "Violet lace threaded with warm pink light.",
+    "text": "I gave the brightest color to the creases. I love the fine threads of light where the two sides are almost pulled apart.",
+    "colors": [
+      "#FFBF62",
+      "#E88FAE",
+      "#A156BD",
+      "#351458",
+      "#150B43"
+    ],
+    "source": "Creases",
+    "range": "Clamp &nbsp; 0 → 1.42",
+    "image": "preview/Prints/06%20Orchid%20Hour.webp",
+    "thumb": "thumb/Prints/06%20Orchid%20Hour.webp",
+    "filename": "06 Orchid Hour.foldscape",
+    "scene": "Scenes/06%20Orchid%20Hour.foldscape",
+    "print": "Prints/06%20Orchid%20Hour.png"
+  },
+  {
+    "title": "Verdigris",
+    "accent": "#76d6c2",
+    "alt": "Turquoise and warm copper patches on a metallic lattice.",
+    "text": "Veining lets the blue-green patches wander across the ribs. I left a few places where the copper looks freshly rubbed.",
+    "colors": [
+      "#081229",
+      "#07596A",
+      "#1C9281",
+      "#D4773E",
+      "#FFB248"
+    ],
+    "source": "Veining",
+    "range": "Clamp &nbsp; 0.275 → 0.67",
+    "image": "preview/Prints/07%20Verdigris.webp",
+    "thumb": "thumb/Prints/07%20Verdigris.webp",
+    "filename": "07 Verdigris.foldscape",
+    "scene": "Scenes/07%20Verdigris.foldscape",
+    "print": "Prints/07%20Verdigris.png"
+  },
+  {
+    "title": "Kiln",
+    "accent": "#ffa27c",
+    "alt": "Embers in a dark copper-red network.",
+    "text": "Delft went back into the kiln. The same Cavity signal puts a little light inside the pores, and the bridge starts to look hot enough to stretch.",
+    "colors": [
+      "#FFA13D",
+      "#FF5022",
+      "#900E26",
+      "#200A19",
+      "#080B1A"
+    ],
+    "source": "Cavity",
+    "range": "Clamp &nbsp; 0.09 → 0.39",
+    "image": "preview/Prints/08%20Kiln.webp",
+    "thumb": "thumb/Prints/08%20Kiln.webp",
+    "filename": "08 Kiln.foldscape",
+    "scene": "Scenes/08%20Kiln.foldscape",
+    "print": "Prints/08%20Kiln.png"
+  }
+];
+const byId=id=>document.getElementById(id), match=byId('choice'), toggle=byId('toggle'),divider=byId('split');
+let index=7;
+const thumbs=prints.map((p,i)=>{
+ const b=document.createElement('button');
+ b.innerHTML='<img alt="" src="'+p.thumb+'">';
+ b.title=p.title;b.setAttribute('aria-label',p.title);
+ b.onclick=()=>setPrint(i);byId('strip').append(b);
+ match.add(new Option(p.title,String(i)));
+ return b;
+});
+function move(){
+ const v=Number(divider.value);
+ byId('stage').style.setProperty('--cut',v+'%');
+ divider.setAttribute('aria-valuetext',Math.round(v)+' percent '+prints[Number(match.value)].title);
+}
+function compare(){
+ const a=prints[Number(match.value)],b=prints[index];
+ divider.setAttribute('aria-label','Compare '+a.title+' on the left with '+b.title+' on the right');
+ byId('reveal').hidden=!toggle.checked;
+ if(toggle.checked){
+  byId('other').src=a.image;byId('other').alt=a.title+' — '+a.alt;
+ }
+ byId('left').textContent=a.title;byId('right').textContent=b.title;move();
+}
+function setPrint(i,update=true){
+ const last=index;index=(i+prints.length)%prints.length;
+ if(index===Number(match.value))match.value=String(last===index?(index+1)%prints.length:last);
+ Array.from(match.options).forEach((o,j)=>o.disabled=j===index);
+ const p=prints[index];
+ document.documentElement.style.setProperty('--tint',p.accent);
+ byId('current').src=p.image;byId('current').alt=p.title+' — '+p.alt;
+ byId('name').textContent=p.title;byId('note').textContent=p.text;
+ byId('counter').textContent=index?'Study 0'+index+' / 07':'Original print';
+ byId('paint').innerHTML=p.colors.map(c=>'<div class="swatch"><b style="background:'+c+'"></b><small>'+c+'</small></div>').join('');
+ byId('recipe').innerHTML='<strong>'+p.source+'</strong> &nbsp; · &nbsp; '+p.range;
+ const file=byId('download');file.href=p.scene;file.download=p.filename;
+ const png=byId('print');png.href=p.print;png.download=p.filename.replace('.foldscape','.png');
+ png.setAttribute('aria-label','Download '+p.title+' print (PNG)');
+ file.setAttribute('aria-label','Download '+p.title+' Foldscape scene');
+ thumbs.forEach((b,j)=>j===index?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+ compare();
+ if(update)reflectSelection();
+}
+function reflectSelection(){
+ const hash=toggle.checked?'#compare-'+(Number(match.value)+1)+'-'+(index+1):'#work-'+(index+1);
+ history.replaceState(null,'',hash);
+}
+function openSelection(){
+ const single=/^#work-([1-8])$/.exec(location.hash);
+ const pair=/^#compare-([1-8])-([1-8])$/.exec(location.hash);
+ toggle.checked=!single;
+ divider.value='50';
+ // Open on Delft against Kiln unless a visitor followed a specific print or pairing.
+ const current=single?Number(single[1])-1:pair?Number(pair[2])-1:7;
+ const comparison=pair?Number(pair[1])-1:1;
+ match.value=String(comparison===current?(current===1?7:1):comparison);
+ setPrint(current,false);
+}
+toggle.onchange=()=>{divider.value='50';compare();reflectSelection()};
+match.onchange=()=>{toggle.checked=true;divider.value='50';compare();reflectSelection()};
+divider.oninput=move;
+byId('previous').onclick=()=>setPrint(index-1);
+byId('next').onclick=()=>setPrint(index+1);
+document.addEventListener('keydown',e=>{
+ if(['INPUT','SELECT'].includes(e.target.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
+ if(e.key==='ArrowLeft')setPrint(index-1);
+ if(e.key==='ArrowRight')setPrint(index+1);
+});
+window.addEventListener('hashchange',openSelection);
+openSelection();
+</script></body></html>

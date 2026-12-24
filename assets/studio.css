@@ -259,3 +259,12 @@ nav a{display:block;padding-block:12px}
   .slide.the-zeroth-fold .heroart img{height:100%;object-fit:cover}
   .slide.the-zeroth-fold :is(h1,h2){font-size:clamp(44px,14vw,82px)}
 }
+
+.slide.lace-in-color .heroart{width:70%;right:-6%}
+.slide.lace-in-color .heroart img{width:auto;max-width:100%;aspect-ratio:1;object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 84%,transparent)}
+.slide.lace-in-color :is(h1,h2){font-size:min(7.4vw,138px)}
+@media(max-width:790px){
+  .slide.lace-in-color .heroart{width:100vw;right:auto;height:clamp(252px,76vw,47svh)}
+  .slide.lace-in-color .heroart img{width:100%}
+  .slide.lace-in-color :is(h1,h2){font-size:clamp(44px,14vw,82px)}
+}
