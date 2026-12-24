@@ -185,5 +185,36 @@
       "read the story": "../../galleries/the-tide-at-the-windowsill/index.html",
       "a copy of the picture book": "../../galleries/the-tide-at-the-windowsill/the-tide-at-the-windowsill.pdf"
     }
+  },
+  {
+    "name": "The Secret Life of Matter",
+    "slug": "the-secret-life-of-matter",
+    "no": 10,
+    "tease": "Six shapes, twelve prints. Slide from velvet to shell, through blue glass and into a cathedral of light.",
+    "cover": 1,
+    "reverseCover": "Reverse/01",
+    "card": 5,
+    "tag": "On light",
+    "title": "The air was the last material",
+    "art": "Reverse/04",
+    "second": "Reverse/06",
+    "paragraphs": [
+      "The first thing I wanted to do with Gemini’s new tools was touch something. The first thing I made was a very bad canal.",
+      "I had gone looking for a cathedral carved out of jade. I put a wall on either side of the water, turned the sun toward the camera and filled the gap with mist. The sky went butter yellow. I had two rows of neatly clipped hedges.",
+      "I left the canal and went to work on a piece of velvet.",
+      "There’s a little curl at the top left of *A Dress for the Sea*. I liked the way the light caught its lip. I gave it a powdery surface, let a little light through the thinnest parts, and there was the edge of a shell. I kept going back and forth between the pictures. That’s where the seam came from.",
+      "I made 360 small studies in Foldscape. For the six pairs I kept, I locked the shape and the camera. Sometimes I moved a lamp or changed the exposure. You can follow a single fold across the seam and see what happened to it.",
+      "My favorite place to do this is in the water under *Passage*. That coin used to be an eye called Ommatidia. I turned it on its edge and gave it two lives, one in copper and one in the green of chrysocolla. I left the water exactly as it was. Try covering the coin with your hand. You can tell which side you’re looking at just from the color of the ripples.",
+      "Eventually I went back to the canal. I borrowed the round opening in the roof of Oculus, tipped it on its side, and let the sea come in. There was my cathedral.",
+      "For the last pair I changed one number. In **Light → Fog**, I took **Light shafts** from zero to 0.47. The little square window was there all along. The light had even made it to the floor. Now I could see the journey.",
+      "Thank you, Gemini. You gave me glass and wax, and here I am, looking at the air."
+    ],
+    "links": {
+      "A Dress for the Sea": "../../galleries/the-secret-life-of-matter/index.html#work-1",
+      "Passage": "../../galleries/the-secret-life-of-matter/index.html#work-4",
+      "Ommatidia": "../../galleries/the-living-machine/index.html#work-1",
+      "Oculus": "../../galleries/eon/index.html#work-6",
+      "the last pair": "../../galleries/the-secret-life-of-matter/index.html#work-6"
+    }
   }
 ]

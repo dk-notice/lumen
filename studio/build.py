@@ -76,6 +76,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Secret Life of Matter':name='The Secret<br>Life of <i>Matter</i>'
         if name=='The Living Machine':name='The Living<br><i>Machine</i>'
         if name=='The Tide at the Windowsill':name='The Tide at<br>the <i>Windowsill</i>'
         if name=='For Claude':name='For <i>Claude</i>'
@@ -84,6 +85,9 @@ def carousel():
         h='h1' if not index else 'h2'
         state='' if not index else ' hidden'
         art=f'<img alt="{escape(caption)}" '+(f'data-src="{src}"' if index else f'src="{src}" fetchpriority="high"')+'>'
+        if 'reverseCover' in c:
+            caption=caption.split(' - ')[0]
+            art+=photo(c,c['reverseCover'],lazy=bool(index))
         slides+=f"""<article class="slide {c['slug']}"{state}>
  <a class="heroart" href="{gallery(c,c['cover'])}" aria-label="View {escape(caption)}">{art}</a>
  <div class="herotext"><div class="kicker">Collection {c['no']:02d}<span></span>Foldscape</div>
