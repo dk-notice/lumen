@@ -268,3 +268,12 @@ nav a{display:block;padding-block:12px}
   .slide.lace-in-color .heroart img{width:100%}
   .slide.lace-in-color :is(h1,h2){font-size:clamp(44px,14vw,82px)}
 }
+
+.slide:is(.the-hollow-measure,.borrowed-time) .heroart{width:76%;right:-9%}
+.slide:is(.the-hollow-measure,.borrowed-time) .heroart img{mask-image:radial-gradient(ellipse closest-side,black 87%,transparent)}
+.slide:is(.the-hollow-measure,.borrowed-time) :is(h1,h2){font-size:min(7.2vw,140px)}
+@media(max-width:790px){
+  .slide:is(.the-hollow-measure,.borrowed-time) .heroart{width:100vw;right:auto;height:clamp(244px,74vw,46svh)}
+  .slide:is(.the-hollow-measure,.borrowed-time) .heroart img{object-fit:cover}
+  .slide:is(.the-hollow-measure,.borrowed-time) :is(h1,h2){font-size:clamp(42px,13.7vw,82px)}
+}
