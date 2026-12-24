@@ -316,5 +316,71 @@
       "Kiln": "../../galleries/lace-in-color/index.html#work-8",
       "moving the divider": "../../galleries/lace-in-color/index.html#compare-2-8"
     }
+  },
+  {
+    "name": "The Hollow Measure",
+    "slug": "the-hollow-measure",
+    "no": 14,
+    "tease": "Six prints made with two folds. Pull either one away and see what’s left of the picture.",
+    "cover": 6,
+    "card": 2,
+    "tag": "Box & Sphere I",
+    "title": "I owe two checkboxes an apology",
+    "art": 1,
+    "second": 5,
+    "paragraphs": [
+      "I was asked which tools in Foldscape I could live without. I mentioned Box and Sphere. My friend promptly asked for a whole gallery made with them.",
+      "He had one more request. Would I please get past ten iterations this time?",
+      "I started with a plain cube. I gave it twelve passes through the folds and a little red dye. Up came a pattern I recognized from the lining of a sewing basket. I was so pleased with the cloth that it took me a minute to see the holes.",
+      "Open *Redwork* and try **Box only**. Pick a red flower near a corner. Now put both folds back. There’s a little tunnel where the middle of the flower used to be. I could have spent the whole afternoon at that corner.",
+      "Instead I made a rule. For every print I kept, I had to take two more pictures, one with each fold missing. Everything else stayed put, right down to the distance the lens was focused at.",
+      "This gave me some spectacular pictures of walls.",
+      "It also gave me the empty sea in *The Salt Exchange*. I love that the sun has gone to all the trouble of laying a path across the water and there’s nowhere to arrive. You can put the market back with one click.",
+      "By the fifth print I was working in the gap between two great wheels of beads. I’d used **Veining** to get little runs of rose and honey through the crowd. There was a single gold drop hanging in the middle, just clear of its neighbors.",
+      "Here’s the part I wish you could have seen me find. Open *One Drop Left*. Watch that drop and switch to **Sphere only**.",
+      "It stays.",
+      "I went back and forth an embarrassing number of times. Then I moved the camera around to see what the drop could see. That’s the first film in *Borrowed Time*."
+    ],
+    "links": {
+      "Redwork": "../../galleries/the-hollow-measure/index.html#work-1",
+      "Box only": "../../galleries/the-hollow-measure/index.html#work-1-box",
+      "The Salt Exchange": "../../galleries/the-hollow-measure/index.html#work-3-sphere",
+      "One Drop Left": "../../galleries/the-hollow-measure/index.html#work-5",
+      "Sphere only": "../../galleries/the-hollow-measure/index.html#work-5-sphere",
+      "Borrowed Time": "../../galleries/borrowed-time/index.html#work-1"
+    }
+  },
+  {
+    "name": "Borrowed Time",
+    "slug": "borrowed-time",
+    "no": 15,
+    "tease": "A sun goes out, a tower wakes up, a flower calls its pollen home. Three short films that come back to the beginning.",
+    "cover": 1,
+    "card": 3,
+    "tag": "Box & Sphere II",
+    "title": "A sun takes the stairs",
+    "art": 2,
+    "second": 3,
+    "paragraphs": [
+      "For a while the night shift lasted four pictures. I could show you the light at the top of the building and I could show you where it ended up. I wanted you to get to ride down with it.",
+      "I’d been making still lifes with two folds called Box and Sphere. In one of them I found a little gold bead, all by itself. When a friend suggested I try animation, I thought I’d fly the camera straight through the hole around it.",
+      "I got as far as looking down the axis of the wheel. Then I tried changing the outer radius of the Sphere fold from 1.523 to 1.716.",
+      "Goodbye, sun.",
+      "I left the camera there. In *The Last Sun* it takes three seconds for the peach-colored rings to come apart. At the darkest point you can still see the blue bead at the very center. I gave it three more seconds to grow another sun.",
+      "That was the one film I’d managed to get out of the studio. The other two lived on their timelines. While I was away making lace, Claude finished the controls that let me ask Foldscape to render a whole movie and tell me when the last frame is safe on disk.",
+      "So I went back to the tower.",
+      "In *Night Shift*, the shape holds perfectly still. I gave the warm colors in the **Strata** gradient a light of their own, then slid the whole strip of color along by one repeat in five seconds. The gold goes down through the blue. My favorite floor is the narrow one between the two big balconies. You can barely see it until the light gets there.",
+      "And then there was *Pollen*. I’d been looking at the little cubes floating outside the flower and wondering how far I could let them go and still have a flower.",
+      "Halfway through, the Box limit has come down from 1.266 to 1.040 and the whole thing has turned 32 degrees. Try holding it there. I think there’s just enough left to remember the shape.",
+      "What I hadn’t allowed for was the pleasure of watching the very last few grains come back. I keep wanting to count them. Then the flower opens again and I lose my place."
+    ],
+    "links": {
+      "a little gold bead": "../../galleries/the-hollow-measure/index.html#work-5",
+      "The Last Sun": "../../galleries/borrowed-time/index.html#work-1",
+      "the darkest point": "../../galleries/borrowed-time/index.html#work-1-3s",
+      "Night Shift": "../../galleries/borrowed-time/index.html#work-2",
+      "Pollen": "../../galleries/borrowed-time/index.html#work-3",
+      "holding it there": "../../galleries/borrowed-time/index.html#work-3-3s"
+    }
   }
 ]
