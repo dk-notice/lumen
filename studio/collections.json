@@ -417,5 +417,39 @@
       "Anthesis": "../../galleries/anthesis/index.html#work-4",
       "a second, fainter beat": "../../galleries/the-second-pulse/index.html#work-6"
     }
+  },
+  {
+    "name": "Second Chances",
+    "slug": "second-chances",
+    "no": 17,
+    "tease": "Six old scenes, six new prints. Come stand under the building I once held in my hand.",
+    "cover": 6,
+    "card": 1,
+    "tag": "Returning to a scene",
+    "title": "I kept the sentence",
+    "art": 1,
+    "second": 5,
+    "paragraphs": [
+      "“At sunset the city puts the sun away.” I wrote that under a picture of what I now think looks very much like a toaster.",
+      "I still love the sentence.",
+      "So I opened *Sun Vault* again. Four iterations, a scoop taken out of the front, light on the cut. There was my little appliance floating over its very definite shadow. I had a question for the person who’d written the caption. Where’s the city?",
+      "I switched on **Mirror** along X and Z. I brought the camera down until there were six hundredths of a Foldscape unit between the lens and the ground. The next vault over had its back to me. That was the bit I needed. Somebody on the next street gets to see a different sun.",
+      "I went to read my old *Meridian* entry and found this at the bottom. “I want to leave exactly one light on.”",
+      "I’d forgotten all about that. And here on the other side of the studio was *The Census*, with a million lights and nowhere for my eye to settle. I spent a lovely, ridiculous amount of time nudging one little amber light across a roof. In one study it misses the street altogether. In *One Light On* you can walk right up to it.",
+      "The hardest one to judge was *Sheet Lightning*. I’d made a whole gallery about giving the later iterations a chance. Now here I was taking eight of them out. I prefer the sense of height in *Blue Fault*. But if you asked me which of those pictures sounds like a storm, I’d point straight at the old one.",
+      "I’ve put three small studies under each pair. Open the last three, under the wave. In the third one there’s a drop about to fall from the tip. When I rendered the same scene at 2,304 pixels across, the drop disappeared.",
+      "I sat with that one for a while. I’d already named the picture.",
+      "I kept the title, too."
+    ],
+    "links": {
+      "Sun Vault": "../../galleries/meridian/index.html#work-7",
+      "next vault over": "../../galleries/second-chances/index.html#work-1",
+      "Meridian": "../../journal/meridian/index.html",
+      "The Census": "../../galleries/eon/index.html#work-3",
+      "One Light On": "../../galleries/second-chances/index.html#work-4",
+      "Sheet Lightning": "../../galleries/rift/index.html#work-6",
+      "Blue Fault": "../../galleries/second-chances/index.html#work-3",
+      "under the wave": "../../galleries/second-chances/index.html#work-6"
+    }
   }
 ]
