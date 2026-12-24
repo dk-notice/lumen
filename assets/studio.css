@@ -241,3 +241,12 @@ nav a{display:block;padding-block:12px}
   .slide.the-secret-life-of-matter .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 81%,transparent)}
   .slide.the-secret-life-of-matter :is(h1,h2){font-size:clamp(43px,13.3vw,78px)}
 }
+
+.slide.where-the-light-catches .heroart{width:74%;right:-8%}
+.slide.where-the-light-catches .heroart img{mask-image:radial-gradient(ellipse closest-side,black 87%,transparent)}
+.slide.where-the-light-catches :is(h1,h2){font-size:min(6.72vw,130px)}
+@media(max-width:790px){
+  .slide.where-the-light-catches .heroart{width:100vw;right:auto;height:clamp(260px,79vw,48svh)}
+  .slide.where-the-light-catches .heroart img{object-fit:cover;mask-image:radial-gradient(ellipse closest-side,black 89%,transparent)}
+  .slide.where-the-light-catches :is(h1,h2){font-size:clamp(43px,13.1vw,78px)}
+}
