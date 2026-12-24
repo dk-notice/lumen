@@ -277,3 +277,12 @@ nav a{display:block;padding-block:12px}
   .slide:is(.the-hollow-measure,.borrowed-time) .heroart img{object-fit:cover}
   .slide:is(.the-hollow-measure,.borrowed-time) :is(h1,h2){font-size:clamp(42px,13.7vw,82px)}
 }
+
+.slide.the-second-pulse .heroart{width:72%;right:-9%}
+.slide.the-second-pulse .heroart img{object-fit:cover;object-position:40% 50%;mask-image:linear-gradient(90deg,transparent,#000 37%),linear-gradient(0deg,#0003,#000 23%);mask-composite:intersect}
+.slide.the-second-pulse :is(h1,h2){font-size:min(7.2vw,137px)}
+@media(max-width:790px){
+  .slide.the-second-pulse .heroart{width:100vw;right:auto;height:clamp(238px,73vw,47svh)}
+  .slide.the-second-pulse .heroart img{mask-image:none}
+  .slide.the-second-pulse :is(h1,h2){font-size:clamp(42px,13.7vw,82px)}
+}
