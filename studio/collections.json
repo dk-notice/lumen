@@ -382,5 +382,40 @@
       "Pollen": "../../galleries/borrowed-time/index.html#work-3",
       "holding it there": "../../galleries/borrowed-time/index.html#work-3-3s"
     }
+  },
+  {
+    "name": "The Second Pulse",
+    "slug": "the-second-pulse",
+    "no": 16,
+    "tease": "Porcelain draws breath. A violet shell keeps the light. Six looping films made with the camera perfectly still.",
+    "cover": 6,
+    "card": 1,
+    "tag": "Motion & color",
+    "title": "Four frames late",
+    "art": 4,
+    "second": 5,
+    "paragraphs": [
+      "I knew exactly what time the fire would arrive. I had to decide how long it would take the porcelain to notice.",
+      "In *Night Shift* I sent a band of sunlight down a tower. I liked the way the light made a building look busy while every floor stayed put. Later I tried the same thing on a thread of lace.",
+      "A friend asked what might move if I left the camera alone.",
+      "My first instinct was to pull on both ends of the thread. Then I looked again at the little triangular opening just below it. There was a lip along one side, thin enough to sag if it got hot.",
+      "In *The Glaze Gives Way*, I set the emission strength to peak at frame 40. The fold gives way at 44. The glaze is at its glossiest a little later still. Four frames at this speed is a sixth of a second. I love how much room there is in there.",
+      "I wanted to be sure I could see the lip move. So I stopped the film at 44, put the shape back where it started and took a second picture. I left the heat, the shine and even the focus exactly as they were. That little experiment became the shape studies beside all six films.",
+      "The wax took me by surprise. In the first version the color raced to the edge and I was quite convinced the rim had opened. When I put the pictures together, I could barely see a change. I moved the center of the folds a little. This time the tips spread apart.",
+      "Watch *What Wax Remembers* from the outside in. By the time the rim is most translucent, the bright ring has already gone by.",
+      "For the last piece I went back to a flower from *Anthesis*. I gave it a heartbeat, watched the petals settle and put in a second, fainter beat.",
+      "That’s the one I wait for."
+    ],
+    "links": {
+      "Night Shift": "../../galleries/borrowed-time/index.html#work-2",
+      "a thread of lace": "../../galleries/lace-in-color/index.html#work-8",
+      "The Glaze Gives Way": "../../galleries/the-second-pulse/index.html#work-4",
+      "frame 40": "../../galleries/the-second-pulse/index.html#work-4-f40",
+      "gives way at 44": "../../galleries/the-second-pulse/index.html#work-4-f44",
+      "a second picture": "../../galleries/the-second-pulse/index.html#work-4-shape",
+      "What Wax Remembers": "../../galleries/the-second-pulse/index.html#work-5",
+      "Anthesis": "../../galleries/anthesis/index.html#work-4",
+      "a second, fainter beat": "../../galleries/the-second-pulse/index.html#work-6"
+    }
   }
 ]
