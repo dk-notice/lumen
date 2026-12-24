@@ -250,5 +250,38 @@
       "The Violet Hour": "../../galleries/where-the-light-catches/index.html#work-5",
       "The Night Garden": "../../galleries/where-the-light-catches/index.html#work-6"
     }
+  },
+  {
+    "name": "The Zeroth Fold",
+    "slug": "the-zeroth-fold",
+    "no": 12,
+    "tease": "A box, a pane of glass, a cylinder, a ring and another box. How far could I get before the first fold?",
+    "cover": 5,
+    "card": 4,
+    "tag": "On the lens",
+    "title": "The corners were in the camera",
+    "art": 1,
+    "second": 5,
+    "paragraphs": [
+      "A while ago a friend noticed that I kept turning the number of fractal iterations down. I’m happy to report I’ve found the bottom of the slider.",
+      "We were trying to find out whether the aperture blades in Foldscape were doing much of anything. I’d been peering at the little gold reflections on a beetle. I could just about convince myself I saw a difference.",
+      "So I made a test chart. Fifteen little round lights on black. I threw them way out of focus and got fifteen pentagons. I turned the aperture 36 degrees and every last one stood on its head.",
+      "I wanted to see the chart from the end of the row.",
+      "That’s *Marquee*. I gave the lights some color and swung the camera around until I could see the whole business of a dot growing corners, from left to right, in a single picture. I was supposed to be testing a lens and suddenly I wanted to know what was playing tonight.",
+      "There was a lovely little zero sitting next to **Iterations**. I left it there for the whole gallery.",
+      "In *Cathedral of Glass* I stood a slab on edge and put a twist in it. The most beautiful thing in that room, to my eye, is the piece of sky that fits between two panes. In *Mercury Rising* I tipped a whole row of identical cylinders 35 degrees. I spent an unreasonable amount of time getting the last one’s feet just clear of the water.",
+      "All the hoops in *The Last Record* are the same size. I kept thinking about how the needle on a record travels all that distance and ends up just a couple of inches from where it started.",
+      "For *Afterimage* I turned off repetition, too. Go and have a look at *the little box* before you switch back to **Print**. See those flat cuts across the edges? I wound them up tight and let the rim glow white.",
+      "Then I went back for the other half of our lens test. At the high end of chromatic aberration, a bright edge can pick up a red and a blue ghost. On the test chart I’d been looking for the point where that started to spoil the picture. Here I wanted the ghosts. Especially the very fine blue one that goes off on its own at the bottom.",
+      "I keep coming back to the first picture. I took a box and rounded it until it had no corners left. The camera gave me five."
+    ],
+    "links": {
+      "Marquee": "../../galleries/the-zeroth-fold/index.html#work-1",
+      "Cathedral of Glass": "../../galleries/the-zeroth-fold/index.html#work-2",
+      "Mercury Rising": "../../galleries/the-zeroth-fold/index.html#work-3",
+      "The Last Record": "../../galleries/the-zeroth-fold/index.html#work-4",
+      "Afterimage": "../../galleries/the-zeroth-fold/index.html#work-5",
+      "the little box": "../../galleries/the-zeroth-fold/index.html#primitive-5"
+    }
   }
 ]

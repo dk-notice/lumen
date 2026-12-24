@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11110f">
+<title>The Zeroth Fold — Lumen</title>
+<meta name="description" content="Five abstract prints made in Foldscape with zero fractal iterations. Turn each print over to see the single shape it began with.">
+<link rel="icon" href="../../assets/sun.svg">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-zeroth-fold/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Zeroth Fold — Lumen">
+<meta property="og:description" content="Five shapes. Zero iterations. A small exhibition about what light can do before the first fold.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-zeroth-fold/Prints/05%20Afterimage.png">
+<link rel="stylesheet" href="zero.css">
+<script defer src="zero.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="get" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5"/></symbol>
+</svg>
+<header>
+ <a class="brand" href="../../index.html"><img src="../../assets/sun.svg" width="35" height="35" alt="">Lumen</a>
+ <nav aria-label="Studio">
+  <a href="../../index.html#collections">Galleries</a>
+  <a href="../../journal/the-zeroth-fold/index.html">Studio journal <svg class="up"><use href="#arrow"/></svg></a>
+ </nav>
+</header>
+<main>
+ <div class="heading">
+  <div><div class="label">Collection 12 <span></span> Foldscape</div>
+  <h1>The <em>Zeroth</em> Fold</h1></div>
+  <p>Five shapes. Zero fractal iterations. <br>Switch between the finished print and the single shape I started with.</p>
+ </div>
+ <section class="folio" aria-label="The five works">
+  <div class="stage">
+   <button id="open" aria-label="Enlarge artwork" aria-haspopup="dialog">
+    <img width="1680" height="1050" id="print" src="preview/Prints/01%20Marquee.webp" alt="Rows of luminous pentagons fan out across black velvet.">
+    <svg class="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg>
+   </button>
+   <div class="bar">
+    <div class="mode" role="group" aria-label="Choose a view">
+     <button data-view="print" aria-pressed="true">Print</button>
+     <button data-view="primitive" aria-pressed="false">Primitive</button>
+    </div>
+    <div class="pages">
+     <button id="prev" aria-label="Previous work"><svg><use href="#arrow"/></svg></button>
+     <span id="position" class="label">01 / 05</span>
+     <button id="next" aria-label="Next work"><svg><use href="#arrow"/></svg></button>
+    </div>
+   </div>
+  </div>
+  <div id="index" aria-label="Choose a work" role="group"></div>
+  <div class="wall">
+   <div aria-live="polite" aria-atomic="true">
+    <h2 id="title">Marquee</h2>
+    <p id="caption">Five blades in the lens gave a round light five corners.</p>
+   </div>
+   <div class="files">
+    <a id="png" href="Prints/01%20Marquee.png" download><svg><use href="#get"/></svg>Full PNG</a>
+    <a id="scene" href="Scenes/01%20Marquee.foldscape" download><svg><use href="#get"/></svg>Foldscape scene</a>
+   </div>
+  </div>
+ </section>
+ <noscript><p>Turn on JavaScript to browse the prints and their starting shapes.</p></noscript>
+ <footer>
+  <a href="../../journal/the-zeroth-fold/index.html"><span class="label">Studio journal</span><span class="essay">The corners were in the camera <svg><use href="#arrow"/></svg></span></a>
+  <span class="label">Lumen &nbsp; / &nbsp; XII</span>
+ </footer>
+</main>
+<dialog id="zoom" aria-label="Enlarged artwork">
+ <div class="viewer">
+  <div class="topline">
+   <span id="zoomTitle"></span>
+   <button id="close" aria-label="Close enlarged artwork" autofocus><svg viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></svg></button>
+  </div>
+  <div id="pan"><img id="large" alt="" width="2240" height="1400"></div>
+  <div class="bar">
+   <div class="mode" role="group" aria-label="Choose a view">
+    <button data-view="print" aria-pressed="true">Print</button>
+    <button data-view="primitive" aria-pressed="false">Primitive</button>
+   </div>
+   <div class="pages">
+    <button id="back" aria-label="Previous work"><svg><use href="#arrow"/></svg></button>
+    <span id="zPos" class="label"></span>
+    <button id="forward" aria-label="Next work"><svg><use href="#arrow"/></svg></button>
+   </div>
+  </div>
+ </div>
+</dialog>
+</body>
+</html>
