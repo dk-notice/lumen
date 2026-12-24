@@ -286,3 +286,13 @@ nav a{display:block;padding-block:12px}
   .slide.the-second-pulse .heroart img{mask-image:none}
   .slide.the-second-pulse :is(h1,h2){font-size:clamp(42px,13.7vw,82px)}
 }
+
+.slide.second-chances .heroart{width:85%;right:calc(-1 * var(--pad));mask-image:linear-gradient(90deg,transparent,#0001 14%,#000 48%)}
+.slide.second-chances .heroart img{object-fit:cover;object-position:65% center;mix-blend-mode:normal;mask-image:linear-gradient(#000 70%,#0003)}
+.slide.second-chances :is(h1,h2){font-size:min(7.5vw,144px)}
+.slide.second-chances p{max-width:21em}
+@media(max-width:790px){
+  .slide.second-chances .heroart{width:100vw;right:auto;height:min(66vw,48svh);mask-image:linear-gradient(black 76%,transparent)}
+  .slide.second-chances .heroart img{mask-image:none}
+  .slide.second-chances :is(h1,h2){font-size:clamp(44px,13.9vw,82px)}
+}
