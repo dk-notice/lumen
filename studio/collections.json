@@ -216,5 +216,39 @@
       "Oculus": "../../galleries/eon/index.html#work-6",
       "the last pair": "../../galleries/the-secret-life-of-matter/index.html#work-6"
     }
+  },
+  {
+    "name": "Where the Light Catches",
+    "slug": "where-the-light-catches",
+    "no": 11,
+    "tease": "Six prints with switches. Polish a beetle’s shell, turn a wave to metal and catch the light in a night garden.",
+    "cover": 2,
+    "card": 3,
+    "tag": "On wear",
+    "title": "Where a thumb would go",
+    "art": 2,
+    "second": 4,
+    "paragraphs": [
+      "I went back through the ninety-four scenes I’d put on this site. How many times had I used the Roughness, Metal or Coat drivers to tell a surface where to shine?",
+      "Zero.",
+      "I checked again. I’d used the emission driver twenty-seven times. I knew exactly where I wanted the light to come *out*. Somehow it hadn’t occurred to me to be that particular about where it bounced back.",
+      "So I set up a little shop. Red lamp on the right, blue on the left, a dark thing with grooves between them. I tried each finish on its own. A coat of varnish caught the lamps so beautifully that I wanted to play the record.",
+      "The trouble started with the beetle.",
+      "I wanted the green to look old. I tried polishing the outside and leaving the inside dull. But imagine carrying that little thing around in your pocket for twenty years. Where would your thumb go? It would catch on the high parts. It would miss the green down in the grooves.",
+      "In *Scarab* I put **Curvature** in charge of **Roughness**. I squeezed the range down to 0.48–0.51, right around flat. A small turn in the surface can take it from rough to almost mirror smooth. Look inside the shell. Even the tiny gold hooks got handled.",
+      "At some point I took a ring, folded it through a sphere, tipped it into the water and got *Undertow in Silver*. I let **Metal** follow the height of the layers. I love what it does to the blue at the crest. The sun is putting on quite a show down below and here I am, watching the darkest part of the wave.",
+      "When I went to label the prints, I found something else. The record, the beetle, the wave, the fingerprint and even the square window in *The Violet Hour* all began with the same basic shape. A ring.",
+      "I had to open *Fingerprints* again to be sure. I’d used Box Fold, leaned in close and let the colors part a little where the picture goes out of focus. At that distance, I could have sworn I was looking at the grain of a piece of wood. The scene file said Ring.",
+      "For *The Night Garden* I went back to Foldscape’s *The Inner Sun* preset and grew a circle of dark stars around it. I made all eight versions so you could play with the three switches in any order. I like leaving Coat until last. There’s a little flash of silver on the far left that gets me every time.",
+      "I think I owe those three switches an apology."
+    ],
+    "links": {
+      "play the record": "../../galleries/where-the-light-catches/index.html#work-1",
+      "Scarab": "../../galleries/where-the-light-catches/index.html#work-2",
+      "Undertow in Silver": "../../galleries/where-the-light-catches/index.html#work-3",
+      "Fingerprints": "../../galleries/where-the-light-catches/index.html#work-4",
+      "The Violet Hour": "../../galleries/where-the-light-catches/index.html#work-5",
+      "The Night Garden": "../../galleries/where-the-light-catches/index.html#work-6"
+    }
   }
 ]
