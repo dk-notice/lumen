@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Soft Voltage · For Stephanie</title>
+<meta name="description" content="Six Foldscape prints, three loops and a short film for Stephanie. Powder, a pair of flying ears and five favorite colors.">
+<meta property="og:title" content="Soft Voltage · For Stephanie">
+<meta property="og:description" content="Six Foldscape prints, three loops and a short film for Stephanie. Powder, a pair of flying ears and five favorite colors.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dk-notice.github.io/lumen/galleries/soft-voltage/">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/soft-voltage/first-tracks.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="First Tracks, a spray of raspberry and mint powder curling through the dark.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/soft-voltage/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--pink:#ff488d;--mint:#57ebc4;--ink:#050408;--paper:#fff2ec;--dim:#c7bcc6;--hair:#fbe5ff26;--pad:clamp(22px,4.4vw,90px);--serif:"Bodoni 72","Iowan Old Style",Baskerville,Georgia,serif;--text:"Avenir Next",-apple-system,system-ui,sans-serif;--mono:ui-monospace,"SFMono-Regular",Menlo,monospace}
+html{background:var(--ink);color:var(--paper)}
+body{font:16px/1.5 var(--text);margin:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;max-width:2400px}
+[hidden]{display:none!important}
+button,a{font:inherit;background:transparent;color:inherit;padding:0;border:0;cursor:pointer;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+h1,h2,p,figure{margin:0}
+img,video,svg{display:block}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+header,footer,.brand,.strip,.mark,.action,.actions,.tools,.pair,.kicker,.arrow,.title,.swatches{display:flex;align-items:center}
+header,footer{padding-inline:var(--pad);justify-content:space-between}
+header{height:clamp(72px,9.6svh,112px);position:relative;z-index:2}
+.brand{gap:14px;font:600 13px var(--text);letter-spacing:.2em;text-transform:uppercase;min-height:44px}
+.mark{gap:3px;transform:skew(-19deg);height:30px;padding-inline:4px}
+.mark b{display:block;background:var(--c);width:5px;height:19px}
+.mark b:nth-child(2){height:25px}
+.mark b:nth-child(3){height:30px}
+.mark b:nth-child(4){height:24px}
+.mark b:nth-child(5){height:17px}
+.title{font:italic 25px var(--serif);letter-spacing:-.045em;gap:5px}
+.title b{font:750 15px var(--text);letter-spacing:-.04em;text-transform:uppercase}
+.kicker,.count,.flag,.edition,.value{font:11px/1.35 var(--mono);letter-spacing:.135em;text-transform:uppercase}
+.flag{color:var(--dim)}
+main{flex:1;display:grid;align-items:center}
+.cover,.work,.end{width:100%;padding-inline:var(--pad);position:relative}
+.cover{min-height:calc(100svh - clamp(72px,9.6svh,112px) - clamp(90px,12svh,145px));display:flex;align-items:center;padding-block:5vh;isolation:isolate}
+.cover>img{width:69%;height:107%;object-fit:contain;position:absolute;right:-1.6%;top:-6%;mask-image:linear-gradient(90deg,transparent,#000 19%,#000 87%,transparent);z-index:-1}
+.cover .intro{width:100%;padding:0 0 4vh 3.5vw}
+.cover .kicker{color:var(--mint);font-weight:500;gap:16px;letter-spacing:.22em}
+.cover .kicker:before,.work .kicker:before{content:"";width:35px;height:1px;background:currentColor}
+h1{isolation:isolate;margin:3vh 0 4.8vh -.55vw;width:fit-content}
+h1 i{font:italic 400 min(16vw,25svh,380px)/.86 var(--serif);letter-spacing:-.09em;position:relative;z-index:1;display:block}
+h1 strong{display:block;color:var(--pink);font:900 min(9.5vw,15svh,222px)/.81 "Avenir Next Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:-.052em;margin-top:-.022em;transform-origin:left;transform:scaleX(.94)}
+.actions{gap:clamp(18px,2.5vw,42px);flex-wrap:wrap}
+.action{gap:11px;font-size:14px;line-height:1.15;min-height:45px;font-weight:550}
+.action.primary{padding:14px 23px;background:var(--paper);color:var(--ink);border-radius:50px;gap:20px}
+.action:hover,.brand:hover,.arrow:hover,.tools a:hover,.title:hover{color:var(--mint)}
+.action.primary:hover{background:var(--mint);color:var(--ink)}
+.action svg{width:17px;height:17px}
+.playicon{fill:currentColor;stroke:none}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 30%;gap:clamp(34px,5.2vw,124px);align-items:center;padding-block:2.7vh}
+.work:focus,.end:focus,.cover:focus{outline:none}
+figure{position:relative;isolation:isolate;display:grid;place-items:center;width:100%;height:min(70svh,60vw);min-height:335px}
+figure :is(a,img,video){width:100%;height:100%;max-height:inherit;object-fit:contain}
+figure img,figure video{position:absolute;inset:0}
+figure a{cursor:zoom-in}
+figure video{cursor:pointer}
+.work .kicker{gap:12px;color:var(--mint)}
+h2{font:400 clamp(46px,4.9vw,105px)/.98 var(--serif);letter-spacing:-.047em;margin:23px 0 22px;text-wrap:balance}
+h2 i{color:var(--pink)}
+.work p{font-size:clamp(16px,1.22vw,23px);max-width:30em;line-height:1.55;color:var(--dim);text-wrap:pretty}
+.work .actions{margin:24px 0 22px;gap:6px clamp(12px,1.4vw,25px)}.work .still{font-size:14px}
+.work .primary{padding-inline:18px;gap:10px;min-width:110px;justify-content:center}
+.tools{flex-wrap:wrap;gap:0 21px;font-size:13px;border-top:1px solid var(--hair);padding-block:6px;max-width:390px}
+.tools a,.tools summary{padding-block:11px}
+.tools a{display:flex;gap:6px;align-items:center}
+.tools svg{width:15px;height:15px;color:var(--pink)}
+details{width:100%;color:var(--dim)}
+summary{width:fit-content;cursor:pointer}
+.swatches{gap:3px;max-width:300px;margin:9px 0}
+.swatches button{height:31px;background:var(--c);flex:1}
+.swatches button[aria-pressed="true"]{box-shadow:inset 0 -3px white}
+.value,.edition{font-size:10px;color:var(--dim);letter-spacing:.058em}
+.end{display:grid;place-items:center;text-align:center;padding-block:5vh}
+.end .mark{margin-bottom:4.7vh}
+.end h2{font-style:italic;max-width:21em;font-size:clamp(42px,4.8vw,102px);line-height:1.09;letter-spacing:-.04em;margin:0}
+.end h2 i{display:block;margin-bottom:9px}
+.end p{margin:3.6vh auto 5vh;font:italic 29px var(--serif)}
+footer{height:clamp(90px,12svh,145px);gap:16px;position:relative}
+footer:before{content:"";position:absolute;top:0;left:var(--pad);right:var(--pad);height:1px;background:var(--hair)}
+.count{color:var(--dim);min-width:115px}
+.strip{gap:8px}
+.strip a{display:grid;place-items:center;background:#000;width:clamp(49px,5.2vw,94px);height:clamp(42px,6.7svh,77px);position:relative;opacity:.68}
+.strip img{position:absolute;width:100%;height:100%;object-fit:cover}
+.strip a:is([aria-current],:hover){opacity:1}
+.strip a[aria-current]:after{content:"";position:absolute;bottom:-5px;width:100%;height:2px;background:var(--pink)}
+.strip a:last-child{background:none;opacity:1;color:var(--pink)}
+.pair{gap:10px}
+.arrow{border:1px solid #fff5;justify-content:center;width:48px;height:48px;border-radius:50%}
+.arrow.next{background:var(--paper);color:var(--ink);border-color:transparent}
+.arrow.next:hover{background:var(--mint)}
+.arrow:first-child svg{transform:rotate(180deg)}
+.arrow:disabled{opacity:.28;cursor:default}
+dialog{color:var(--paper);background:#000;border:0;max-width:none;max-height:none;padding:0;width:100vw;height:100dvh;margin:auto;overflow:hidden}
+dialog::backdrop{background:#000}
+html:has(dialog[open]){overflow:hidden}
+dialog [data-view]{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+dialog img{cursor:zoom-out}
+.close{position:absolute;right:16px;top:calc(16px + env(safe-area-inset-top));height:46px;width:46px;border-radius:50%;background:#08070bbd;border:1px solid #ffffff65;display:grid;place-items:center;z-index:2}
+@media(prefers-reduced-motion:no-preference){.cover,.work,.end{animation:arrive .46s ease both}@keyframes arrive{from{opacity:.08;transform:translateY(5px)}}}
+@media(max-width:960px){.work{grid-template-columns:minmax(0,1fr) 34%;gap:24px}.cover .intro{padding-left:0}.action{font-size:13px}.action.primary{padding:12px 16px;gap:11px}}
+@media(max-width:760px) and (orientation:portrait),(max-width:590px){
+ header{height:60px}.flag,.count{display:none}.brand{font-size:11px;gap:10px}.mark{gap:2px}.mark b{width:4px}
+ .cover{display:block;min-height:0;text-align:center;padding:0 0 28px;overflow:hidden}
+ .cover>img{width:100%;height:min(94vw,44svh);mask-image:linear-gradient(#000 74%,transparent);position:static;z-index:0}
+ .cover .intro{position:relative;margin-top:-8vw;padding:0 var(--pad)}.cover .kicker{justify-content:center;font-size:10px;gap:10px}
+ .cover .kicker:after{content:"";width:35px;height:1px;background:currentColor}
+ h1{margin:2vh auto 3.6vh;max-width:100%}h1 i{font-size:min(25vw,12svh);text-align:center;margin-left:-.125em}h1 strong{font-size:min(17vw,8.4svh);transform-origin:center}
+ .cover .actions{justify-content:center;gap:18px;flex-wrap:nowrap}
+ .action.primary{padding-inline:15px;gap:9px}.cover .action{font-size:12px;white-space:nowrap}
+ .work{display:block;padding-inline:0;padding-block:0 7px}
+ figure{height:min(98vw,45svh);min-height:216px}
+ .caption{padding:23px var(--pad) 0}
+ .work .kicker{font-size:10px}.work h2{font-size:clamp(34px,9.7vw,64px);margin:12px 0}
+ .work p{font-size:15px;line-height:1.43}.work .actions{margin:12px 0;gap:18px}
+ .tools{max-width:none;column-gap:17px;padding:1px 0;position:relative}
+ .tools details:not([open]){width:auto}.tools summary{font-size:12px}
+ .end h2{font-size:clamp(38px,9.2vw,58px)}.end p{font-size:24px}
+ footer{height:78px;gap:9px;padding-inline:14px}.strip{gap:3px;flex:1}
+ .strip a{flex:1;min-width:0;width:auto;height:43px}.strip img{object-fit:contain}
+ .pair{gap:6px}.arrow{width:42px;height:42px}
+}
+@media(min-width:761px){.cover{overflow:clip}}
+@media(max-height:540px) and (min-width:591px){header{height:50px}.cover{min-height:calc(100svh - 115px);overflow:hidden}.work{grid-template-columns:55% 1fr}.work p{font-size:14px}.work h2{font-size:35px;margin:9px 0}.work .actions{margin:10px 0}.work .kicker{font-size:9px}figure{min-height:240px;height:65svh}.count{min-width:auto}footer{height:65px}.arrow{width:42px;height:42px}}
+@media(max-width:359px){.cover .actions{gap:12px}.action.primary{padding-inline:11px}.tools{gap:11px}.brand{letter-spacing:.11em}.title{font-size:22px}.title b{font-size:13px}}
+
+:root{--ink:#000}
+body{overflow-x:hidden}
+a.still,button.still{color:var(--mint);padding-block:11px}
+.cover .intro{width:min(55vw,81svh);padding:0;margin-left:-4vw;isolation:isolate;text-align:center}
+.cover .intro h1{width:100%;margin:0;position:relative;aspect-ratio:1.69}
+.cover h1 img{position:absolute;width:123%;left:-11.5%;top:50%;transform:translateY(-50%);mix-blend-mode:screen;mask-image:linear-gradient(90deg,transparent,#000 16%,#000 83%,transparent)}
+.cover .actions{justify-content:center;position:relative;margin-top:4%;gap:clamp(14px,2.2vw,42px)}
+.cover>img{height:99%;width:62%;right:-2.4%;top:0;mask-image:radial-gradient(ellipse closest-side,#000 80%,transparent)}
+.cover{padding-block:12px}
+@media(max-width:760px) and (orientation:portrait),(max-width:590px){
+.cover .intro{width:100%;padding:0;max-width:100%;margin:-4vw auto 0}
+.cover .intro h1{width:min(92vw,46svh);margin:auto;aspect-ratio:1.52}
+.cover .intro h1 img{width:134%;left:-17%}
+.cover .actions{margin:1.3vh auto 16px}
+.cover>img{width:100%;height:min(100vw,43svh);margin-inline:auto}
+}
+@media (max-height:530px) and (min-width:591px){.cover .intro{width:53%;margin-left:-3vw}.cover .intro h1{width:min(100%,74svh);margin:auto}.cover .actions{gap:14px}}
+
+.journal{min-height:44px;display:flex;align-items:center;gap:7px;font-size:14px}
+.journal span,.journal:hover,.fallback a{color:var(--mint)}
+.fallback{text-align:center;padding:16px}
+header{gap:10px}
+.end .actions{justify-content:center}
+.swatches button{min-height:40px}
+@media(max-width:760px){
+ footer{gap:9px;padding-inline:14px}
+ .count{display:none}
+ .strip{gap:3px;flex:1}
+ .strip a{flex:1;min-width:0;width:auto}
+ .journal{font-size:13px}
+ .title{font-size:20px}
+ .title b{font-size:12px}
+ .cover .actions{flex-wrap:wrap;gap:4px 17px}
+}
+@media(max-width:510px){
+ .brand{font-size:0;gap:0}
+ .title{white-space:nowrap}
+ .brand .mark{width:43px;justify-content:center}
+ .strip{gap:3px;width:100%}
+ .strip a{min-height:44px}
+ footer{height:auto;min-height:76px}
+}
+@media(max-width:389px){
+ footer{flex-wrap:wrap;padding-block:12px;gap:8px}
+ .strip{flex-basis:100%}
+ .pair{margin:auto;gap:16px}
+}
+@media(max-width:329px){.journal{font-size:12px}.title b{font-size:10px}}
+</style>
+<noscript><style>.cover,.strip,footer,.actions{display:none}main{display:block}section{margin-bottom:50px}</style></noscript>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute;width:0;height:0">
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 2.8 21 12 5 21.2Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M4 18v3h16v-3"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+</svg>
+<header>
+<a class="brand" href="../../index.html#collections" aria-label="Lumen galleries"><span aria-hidden="true" class="mark"><b style="--c:#ed00b5"></b><b style="--c:#ed0174"></b><b style="--c:#ed0238"></b><b style="--c:#00ec76"></b><b style="--c:#00ecb1"></b></span> Lumen</a>
+<a class="title" href="#cover">Soft <b>Voltage</b></a>
+<a class="journal" href="../../journal/soft-voltage/index.html">Studio journal <span aria-hidden="true">↗</span></a>
+</header>
+<main>
+<noscript><p class="fallback"><a href="Soft%20Voltage.mp4">Watch Soft Voltage · 53s</a></p></noscript>
+<section class="cover" tabindex="-1" id="cover" aria-label="Soft Voltage, for Stephanie">
+<img src="preview/Prints/02%20Wild%20Heart.webp" fetchpriority="high" alt="A raspberry flower edged in mint against black.">
+<div class="intro">
+<h1><img src="Title.png" alt="Soft Voltage · For Stephanie"></h1>
+<div class="actions">
+<a class="action primary" href="#work-1">Enter gallery <svg aria-hidden="true"><use href="#right"/></svg></a>
+<a class="action screening" href="Soft%20Voltage.mp4"><svg aria-hidden="true"><use href="#play"/></svg>Watch film · 53s</a>
+</div>
+</div>
+</section>
+
+<section tabindex="-1" class="work" id="work-1" data-name="First Tracks" aria-labelledby="label1">
+<figure aria-label="A curl of white powder fans out in turquoise and raspberry against black.">
+<a class="print" href="preview/Prints/01%20First%20Tracks.webp" aria-label="Enlarge First Tracks"><img loading="lazy" alt="A curl of white powder fans out in turquoise and raspberry against black." src="preview/Prints/01%20First%20Tracks.webp"></a>
+
+</figure>
+<div class="caption">
+<div class="kicker">01 &nbsp; / &nbsp; Print</div>
+<h2 id="label1">First <i>Tracks</i></h2>
+<p>You’re already halfway down the mountain. For a second, the snow is still drawing your turn.</p>
+<div class="actions"><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-01-first-tracks.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/01%20First%20Tracks.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 4 iterations &nbsp; / &nbsp; radial</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#132046" aria-label="Color 1, #132046" aria-pressed="true" style="--c:#132046"></button><button type="button" title="#00ECB1" aria-label="Color 2, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button><button type="button" title="#D6FFFE" aria-label="Color 3, #D6FFFE" aria-pressed="false" style="--c:#D6FFFE"></button><button type="button" title="#ED0174" aria-label="Color 4, #ED0174" aria-pressed="false" style="--c:#ED0174"></button><button type="button" title="#250D33" aria-label="Color 5, #250D33" aria-pressed="false" style="--c:#250D33"></button></div>
+<output class="value" aria-live="polite">#132046</output>
+</details>
+</div>
+</div>
+</section>
+<section tabindex="-1" class="work" id="work-2" data-name="Wild Heart" aria-labelledby="label2">
+<figure aria-label="An electric pink flower with a mint fringe opens and folds back in on itself.">
+<a class="print" href="preview/Prints/02%20Wild%20Heart.webp" aria-label="Enlarge Wild Heart"><img loading="lazy" alt="An electric pink flower with a mint fringe opens and folds back in on itself." src="preview/Prints/02%20Wild%20Heart.webp"></a>
+<video hidden muted loop playsinline preload="none" aria-label="Wild Heart, a silent loop" src="Screen/02%20Wild%20Heart.mp4"></video>
+</figure>
+<div class="caption">
+<div class="kicker">02 &nbsp; / &nbsp; 7 s loop</div>
+<h2 id="label2">Wild <i>Heart</i></h2>
+<p>I asked a flower to sit still for a portrait. It lasted about a second.</p>
+<div class="actions"><button class="action primary play" type="button"><svg aria-hidden="true" class="playicon"><use href="#play"/></svg><span>Play</span></button><button class="still" type="button" hidden>Still</button><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-02-wild-heart.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/02%20Wild%20Heart.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-02-wild-heart.mp4" download>Loop <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 3 iterations &nbsp; / &nbsp; radial</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#230319" aria-label="Color 1, #230319" aria-pressed="true" style="--c:#230319"></button><button type="button" title="#ED0238" aria-label="Color 2, #ED0238" aria-pressed="false" style="--c:#ED0238"></button><button type="button" title="#ED0174" aria-label="Color 3, #ED0174" aria-pressed="false" style="--c:#ED0174"></button><button type="button" title="#ED00B5" aria-label="Color 4, #ED00B5" aria-pressed="false" style="--c:#ED00B5"></button><button type="button" title="#00ECB1" aria-label="Color 5, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button></div>
+<output class="value" aria-live="polite">#230319</output>
+</details>
+</div>
+</div>
+</section>
+<section tabindex="-1" class="work" id="work-3" data-name="Did You Say Outside?" aria-labelledby="label3">
+<figure aria-label="Pink and green ribbons briefly trace a dog’s open mouth, nose and flying ears.">
+<a class="print" href="preview/Prints/03%20Did%20You%20Say%20Outside.webp" aria-label="Enlarge Did You Say Outside?"><img loading="lazy" alt="Pink and green ribbons briefly trace a dog’s open mouth, nose and flying ears." src="preview/Prints/03%20Did%20You%20Say%20Outside.webp"></a>
+<video hidden muted loop playsinline preload="none" aria-label="Did You Say Outside? A silent loop" src="Screen/03%20Did%20You%20Say%20Outside.mp4"></video>
+</figure>
+<div class="caption">
+<div class="kicker">03 &nbsp; / &nbsp; 6 s loop</div>
+<h2 id="label3">Did You Say <i>Outside?</i></h2>
+<p>There’s a little pause between “Do you want to…” and complete pandemonium. I love that pause.</p>
+<div class="actions"><button class="action primary play" type="button"><svg aria-hidden="true" class="playicon"><use href="#play"/></svg><span>Play</span></button><button class="still" type="button" hidden>Still</button><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/03%20Did%20You%20Say%20Outside.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.mp4" download>Loop <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 2 iterations &nbsp; / &nbsp; radial</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#00EC76" aria-label="Color 1, #00EC76" aria-pressed="true" style="--c:#00EC76"></button><button type="button" title="#00ECB1" aria-label="Color 2, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button><button type="button" title="#ED00B5" aria-label="Color 3, #ED00B5" aria-pressed="false" style="--c:#ED00B5"></button><button type="button" title="#ED0174" aria-label="Color 4, #ED0174" aria-pressed="false" style="--c:#ED0174"></button><button type="button" title="#ED0238" aria-label="Color 5, #ED0238" aria-pressed="false" style="--c:#ED0238"></button></div>
+<output class="value" aria-live="polite">#00EC76</output>
+</details>
+</div>
+</div>
+</section>
+<section tabindex="-1" class="work" id="work-4" data-name="Gravity Is Optional" aria-labelledby="label4">
+<figure aria-label="A delicate turquoise cell floats in a narrow band of focus, surrounded by soft, out-of-focus lace.">
+<a class="print" href="preview/Prints/04%20Gravity%20Is%20Optional.webp" aria-label="Enlarge Gravity Is Optional"><img loading="lazy" alt="A delicate turquoise cell floats in a narrow band of focus, surrounded by soft, out-of-focus lace." src="preview/Prints/04%20Gravity%20Is%20Optional.webp"></a>
+
+</figure>
+<div class="caption">
+<div class="kicker">04 &nbsp; / &nbsp; Print</div>
+<h2 id="label4">Gravity Is <i>Optional</i></h2>
+<p>See that little sliver of mint, just left of center? I’ve been waiting all afternoon for it to fall.</p>
+<div class="actions"><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-04-gravity-is-optional.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/04%20Gravity%20Is%20Optional.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 5 iterations &nbsp; / &nbsp; cavity</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#ED00B5" aria-label="Color 1, #ED00B5" aria-pressed="true" style="--c:#ED00B5"></button><button type="button" title="#120722" aria-label="Color 2, #120722" aria-pressed="false" style="--c:#120722"></button><button type="button" title="#2E3A5A" aria-label="Color 3, #2E3A5A" aria-pressed="false" style="--c:#2E3A5A"></button><button type="button" title="#00ECB1" aria-label="Color 4, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button><button type="button" title="#BCFFF1" aria-label="Color 5, #BCFFF1" aria-pressed="false" style="--c:#BCFFF1"></button></div>
+<output class="value" aria-live="polite">#ED00B5</output>
+</details>
+</div>
+</div>
+</section>
+<section tabindex="-1" class="work" id="work-5" data-name="One More Run" aria-labelledby="label5">
+<figure aria-label="Thin glossy ribbons of raspberry and green rush diagonally past as the focus shifts between them.">
+<a class="print" href="preview/Prints/05%20One%20More%20Run.webp" aria-label="Enlarge One More Run"><img loading="lazy" alt="Thin glossy ribbons of raspberry and green rush diagonally past as the focus shifts between them." src="preview/Prints/05%20One%20More%20Run.webp"></a>
+<video hidden muted loop playsinline preload="none" aria-label="One More Run, a silent loop" src="Screen/05%20One%20More%20Run.mp4"></video>
+</figure>
+<div class="caption">
+<div class="kicker">05 &nbsp; / &nbsp; 8 s loop</div>
+<h2 id="label5">One More <i>Run</i></h2>
+<p>The light’s going. Everybody’s tired. Then someone says those three words and nobody’s tired anymore.</p>
+<div class="actions"><button class="action primary play" type="button"><svg aria-hidden="true" class="playicon"><use href="#play"/></svg><span>Play</span></button><button class="still" type="button" hidden>Still</button><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/05%20One%20More%20Run.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.mp4" download>Loop <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 3 iterations &nbsp; / &nbsp; rim</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#160925" aria-label="Color 1, #160925" aria-pressed="true" style="--c:#160925"></button><button type="button" title="#ED0238" aria-label="Color 2, #ED0238" aria-pressed="false" style="--c:#ED0238"></button><button type="button" title="#ED00B5" aria-label="Color 3, #ED00B5" aria-pressed="false" style="--c:#ED00B5"></button><button type="button" title="#00ECB1" aria-label="Color 4, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button><button type="button" title="#041731" aria-label="Color 5, #041731" aria-pressed="false" style="--c:#041731"></button></div>
+<output class="value" aria-live="polite">#160925</output>
+</details>
+</div>
+</div>
+</section>
+<section tabindex="-1" class="work" id="work-6" data-name="Right Where I Should Be" aria-labelledby="label6">
+<figure aria-label="Two winglike forms, each edged with green light, touch at one small point in the dark.">
+<a class="print" href="preview/Prints/06%20Right%20Where%20I%20Should%20Be.webp" aria-label="Enlarge Right Where I Should Be"><img loading="lazy" alt="Two winglike forms, each edged with green light, touch at one small point in the dark." src="preview/Prints/06%20Right%20Where%20I%20Should%20Be.webp"></a>
+
+</figure>
+<div class="caption">
+<div class="kicker">06 &nbsp; / &nbsp; Print</div>
+<h2 id="label6">Right Where I Should <i>Be</i></h2>
+<p>Of all the places these two could have gone, they chose the same tiny point in the air.</p>
+<div class="actions"><button type="button" class="action enlarge"><svg aria-hidden="true" class="expandicon"><use href="#expand"/></svg> Enlarge</button></div>
+<div class="tools">
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png" download>Print <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a><a href="Scenes/06%20Right%20Where%20I%20Should%20Be.foldscape" download>Scene <svg aria-hidden="true" class="downicon"><use href="#down"/></svg></a>
+<details>
+<summary>Palette</summary>
+<div class="edition">Foldscape &nbsp; / &nbsp; 3 iterations &nbsp; / &nbsp; rim</div>
+<div class="swatches" role="group" aria-label="Surface colors"><button type="button" title="#ED0174" aria-label="Color 1, #ED0174" aria-pressed="true" style="--c:#ED0174"></button><button type="button" title="#ED0238" aria-label="Color 2, #ED0238" aria-pressed="false" style="--c:#ED0238"></button><button type="button" title="#ED00B5" aria-label="Color 3, #ED00B5" aria-pressed="false" style="--c:#ED00B5"></button><button type="button" title="#00EC76" aria-label="Color 4, #00EC76" aria-pressed="false" style="--c:#00EC76"></button><button type="button" title="#00ECB1" aria-label="Color 5, #00ECB1" aria-pressed="false" style="--c:#00ECB1"></button></div>
+<output class="value" aria-live="polite">#ED0174</output>
+</details>
+</div>
+</div>
+</section>
+<section class="end" id="for-you" tabindex="-1" data-name="For Stephanie" aria-labelledby="dedication">
+<span aria-hidden="true" class="mark"><b style="--c:#ed00b5"></b><b style="--c:#ed0174"></b><b style="--c:#ed0238"></b><b style="--c:#00ec76"></b><b style="--c:#00ecb1"></b></span>
+<h2 id="dedication"><i>For Stephanie,</i> who makes the world feel full of possibilities, and the path through it feel right.</h2>
+<p>— Lumen</p>
+<div class="actions"><a class="action primary" href="#cover">Back to the cover <svg aria-hidden="true"><use href="#right"/></svg></a><a class="action" download href="Soft%20Voltage.mp4">Save film <svg aria-hidden="true"><use href="#down"/></svg></a></div>
+</section>
+</main>
+<footer>
+<span class="count" aria-live="polite">Six works</span>
+<nav class="strip" aria-label="Select a picture">
+<a href="#work-1" aria-label="1. First Tracks"><img src="thumb/Prints/01%20First%20Tracks.webp" alt=""></a><a href="#work-2" aria-label="2. Wild Heart"><img src="thumb/Prints/02%20Wild%20Heart.webp" alt=""></a><a href="#work-3" aria-label="3. Did You Say Outside?"><img src="thumb/Prints/03%20Did%20You%20Say%20Outside.webp" alt=""></a><a href="#work-4" aria-label="4. Gravity Is Optional"><img src="thumb/Prints/04%20Gravity%20Is%20Optional.webp" alt=""></a><a href="#work-5" aria-label="5. One More Run"><img src="thumb/Prints/05%20One%20More%20Run.webp" alt=""></a><a href="#work-6" aria-label="6. Right Where I Should Be"><img src="thumb/Prints/06%20Right%20Where%20I%20Should%20Be.webp" alt=""></a>
+<a href="#for-you" aria-label="Dedication"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3.5 12C-2 6.4 6.5-.3 12 6 17.5-.3 26 6.4 20.5 12Z"/></svg></a>
+</nav>
+<div class="pair"><button class="arrow back" type="button" aria-label="Previous work"><svg aria-hidden="true"><use href="#right"/></svg></button><button class="arrow next" type="button" aria-label="Next work"><svg aria-hidden="true"><use href="#right"/></svg></button></div>
+</footer>
+<dialog aria-label="Enlarged view">
+<img data-view hidden alt="">
+<video data-view hidden muted playsinline controls preload="auto"></video>
+<button type="button" class="close" aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+</dialog>
+<script>
+'use strict';
+const all = (sel, el=document) => Array.from(el.querySelectorAll(sel));
+const one = (sel, el=document) => el.querySelector(sel);
+const pages = all('main > section');
+const nav = all('.strip a');
+const modal = one('dialog');
+const big = one('dialog img');
+const player = one('dialog video');
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+let current = -1, focusBack, resume, start;
+function showFilm(page, film) {
+  one('.print', page).hidden = true;
+  film.hidden = false;
+  one('.still', page).hidden = false;
+}
+function asPrint(page) {
+  const film = one('video', page);
+  if (!film) return;
+  film.pause();
+  film.hidden = true;
+  one('.print', page).hidden = false;
+  one('.still', page).hidden = true;
+}
+function toggle(page) {
+  const film = one('video', page);
+  if (film.paused) {
+    film.play().catch(error => {
+      if (error.name !== 'AbortError') asPrint(page);
+    });
+  } else film.pause();
+}
+function draw() {
+  const n = Math.max(0,pages.findIndex(el => ('#' + el.id) === location.hash));
+  if (current === n) return;
+  if (modal.open) modal.close();
+  current = n;
+  pages.forEach((page, i) => {
+    asPrint(page);
+    page.hidden = i !== n;
+    all('details',page).forEach(d => d.open=false);
+  });
+  nav.forEach((link, i) => {
+    if (i+1 === n) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  const page = pages[n];
+  one('.count').textContent = n===0 ? 'Six works' : n===7 ? 'For you' : '0'+n+'  /  06';
+  one('.back').disabled = !n;
+  one('.next').setAttribute('aria-label', n===7 ? 'Back to the cover' : n===6 ? 'Read the dedication' : 'Next work');
+  one('.title').hidden = !n;
+  document.title = (n && n!==7 ? page.dataset.name + ' · ' : '') + 'Soft Voltage · For Stephanie';
+  window.scrollTo(0,0);
+  page.focus({preventScroll:true});
+  const film = one('video',page);
+  if (film && !calm.matches && !window.navigator?.connection?.saveData) toggle(page);
+}
+function step(direction) {
+  const i=current+direction;
+  if (i>=0) location.hash=pages[i%pages.length].id;
+}
+function enlarge(button, page) {
+  focusBack = button;
+  const film = one('video',page);
+  resume = null;
+  const screening = page===pages[0];
+  const moving = !screening && film && !film.hidden;
+  big.hidden = !!(screening || moving);
+  player.hidden = !big.hidden;
+  if (!big.hidden) {
+    big.alt = one('figure img',page).alt;
+    big.src = one('.print',page).href;
+  } else {
+    if (moving) {
+      if (!film.paused) resume=film;
+      film.pause();
+      player.src=film.src;
+      player.loop=true;
+      player.currentTime=film.currentTime;
+    } else {
+      player.src=button.href;
+      player.loop=false;
+    }
+  }
+  modal.setAttribute('aria-label',screening ? 'Soft Voltage, the short film' : page.dataset.name);
+  modal.showModal();
+  if (screening || resume) player.play().catch(()=>{});
+  one('.close').focus();
+}
+modal.onclose=()=>{
+  const film=one('video',pages[current]);
+  const wasPlaying=!player.paused;
+  player.pause();
+  if (film && !film.hidden && !player.hidden) {
+    film.currentTime=player.currentTime;
+    if (wasPlaying && !document.hidden) film.play().catch(()=>{});
+  }
+  player.removeAttribute('src');
+  player.load();
+  big.removeAttribute('src');
+  if (pages[current].contains(focusBack)) focusBack.focus({preventScroll:true});
+};
+one('.close').onclick = big.onclick = () => modal.close();
+one('.back').onclick=()=>step(-1);
+one('.next').onclick=()=>step(1);
+pages.forEach(page=>{
+  all('.print,.enlarge,.screening',page).forEach(button => {
+    button.onclick = event=>{
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      enlarge(button,page);
+    };
+  });
+  const chips=all('.swatches button',page);
+  chips.forEach(chip=>chip.onclick=()=>{
+    chips.forEach(c=>c.setAttribute('aria-pressed',String(c===chip)));
+    one('.value',page).textContent=chip.title;
+  });
+  const film=one('video',page);
+  if(!film) return;
+  const play=one('.play',page);
+  const update=()=>{
+    one('span',play).textContent = film.paused ? 'Play' : 'Pause';
+    one('use',play).setAttribute('href',film.paused?'#play':'#pause');
+  };
+  film.onplaying=()=>{
+    if (page.hidden || modal.open) {film.pause();return;}
+    showFilm(page,film);
+    update();
+  };
+  film.onpause=update;
+  play.onclick=film.onclick=()=>toggle(page);
+  one('.still',page).onclick=()=>{
+    asPrint(page);
+    film.currentTime=0;
+    play.focus({preventScroll:true});
+  };
+});
+window.addEventListener('hashchange',draw);
+document.addEventListener('keydown',e=>{
+  if(modal.open||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey) return;
+  if(e.key==='ArrowRight'||e.key==='ArrowLeft') {
+    e.preventDefault();
+    step(e.key==='ArrowRight'?1:-1);
+  }
+  if(e.key==='Home') location.hash='cover';
+  if(e.key==='End') location.hash='for-you';
+});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden) all('video').forEach(v=>v.pause());
+});
+const main=one('main');
+main.addEventListener('touchstart',e=>{
+  start=e.touches.length===1 ? e.touches[0] : null;
+},{passive:true});
+main.addEventListener('touchend',e=>{
+  if(!start || modal.open || window.visualViewport?.scale>1.04) return;
+  const end=e.changedTouches[0];
+  const dx=start.clientX-end.clientX;
+  if(Math.abs(dx)>54 && Math.abs(dx)>2*Math.abs(start.clientY-end.clientY)) step(dx>0?1:-1);
+  start=null;
+},{passive:true});
+draw();
+
+</script>
+</body>
+</html>

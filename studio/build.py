@@ -26,7 +26,9 @@ def pic(c,key,small=False):
     where=ROOT/'galleries'/c['slug']/sub/rel/'Prints'
     matches=list(where.glob(f'{int(num):02d} *.webp'))
     if len(matches)!=1:raise ValueError((where,key))
-    return quote(matches[0].relative_to(ROOT).as_posix()),matches[0].stem[3:]
+    title=matches[0].stem[3:]
+    if c['slug']=='soft-voltage' and title=='Did You Say Outside':title+='?'
+    return quote(matches[0].relative_to(ROOT).as_posix()),title
 
 def photo(c,key,small=False,lazy=True):
     src,alt=pic(c,key,small)
@@ -77,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='Soft Voltage':name='<i>Soft</i><br>Voltage'
         if name=='The Blue Dimension':name='The <i>Blue</i><br>Dimension'
         if name=='Second Chances':name='Second<br><i>Chances</i>'
         if name=='The Second Pulse':name='The <i>Second</i><br>Pulse'
@@ -145,6 +148,27 @@ def linked_note(c):
         note=note.replace(label,f'<a href="{escape(url)}">{label}</a>')
     return note
 
+def thickness_studies():
+    """Five proofs of the same scene. Native radios keep the comparison usable offline."""
+    studies=[
+        ('0.076','Two bright arcs float above scattered fragments.'),
+        ('0.123','Two pink ovals appear beneath the arcs, like eyes.'),
+        ('0.186','The fragments join into two winged figures.'),
+        ('0.264','The tips of the two wings overlap just a little.'),
+        ('0.369','The two crowns almost meet, with a band of mint between them.'),
+    ]
+    choices=''
+    for i,(value,description) in enumerate(studies):
+        checked=' checked' if i==0 else ''
+        choices+=f"""
+<input type="radio" id="proof-{i}" name="thickness"{checked} aria-describedby="view-{i}">
+<label for="proof-{i}">{value}</label>
+<img id="view-{i}" src="@/galleries/soft-voltage/Studies/{value}.webp" alt="{description}" width="584" height="438">"""
+    return f"""<figure class="thickness">
+<div role="radiogroup" aria-label="Slab thickness">{choices}</div>
+<figcaption>Choose a thickness to compare five studies for Right Where I Should Be.</figcaption>
+</figure>"""
+
 def journal():
     desc='A few things I learned while making these pictures, and the Foldscape controls I keep coming back to.'
     page('journal','Studio journal — Lumen','Studio journal',f"""
@@ -155,6 +179,8 @@ def journal():
         work=c['art']
         other=c['second']
         note=linked_note(c)
+        if c['slug']=='soft-voltage':
+            note=note.replace('<p>[thickness-studies]</p>',thickness_studies())
         if c['slug']=='the-blue-dimension':
             proofs=''.join(f'<img loading="lazy" width="304" height="228" alt="" src="@/galleries/the-blue-dimension/Studies/{n}.webp">' for n in range(1,5))
             strip=f'<figure class="blue-proofs"><div>{proofs}</div><figcaption>Four of the first studies. White specimens against a blue sky.</figcaption></figure>'
@@ -163,6 +189,8 @@ def journal():
         postfix={'Details':'under magnification','Night':'after dark'}.get(str(other).split('/')[0],'')
         if postfix:caption+=', '+postfix
         extra=''
+        if c['slug']=='soft-voltage':
+            extra=f'<a class="textlink" href="@/galleries/soft-voltage/Soft%20Voltage.mp4">Watch the film · 53s {A}</a>'
         if c['slug']=='the-living-machine':
             extra=f'<a class="textlink" href="{gallery(c)}#unfold">Try 4D Unfold {A}</a>'
         page('journal/'+c['slug'],c['title']+' — Lumen','Studio journal',f"""

@@ -303,6 +303,22 @@ nav a{display:block;padding-block:12px}
 .slide.the-blue-dimension :is(h1,h2) i{color:#9ec9ff}
 .slide.the-blue-dimension p{max-width:22em}
 .blue-proofs{margin:1.6em 0}
+.thickness{max-width:584px;margin:2em auto}
+.thickness div{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;background:#000}
+.thickness input{position:absolute;opacity:0;width:1px;height:1px}
+.thickness label{grid-row:2;cursor:pointer;text-align:center;padding:16px 0;font:500 clamp(11px,2vw,14px)/1.3 var(--mono);background:#212125;color:var(--ivory)}
+.thickness label:hover{background:#353337}
+.thickness input:checked+label{background:#7cf5d7;color:#111}
+.thickness input:focus-visible+label{outline:2px solid #ff60a1;outline-offset:-3px}
+.thickness img{display:none;grid-column:1/-1;grid-row:1;height:auto}
+.thickness input:checked+label+img{display:block}
+.slide.soft-voltage .heroart img{mask-image:radial-gradient(ellipse closest-side,black 89%,transparent)}
+.slide.soft-voltage i{color:#ff589c}
+.slide.soft-voltage .kicker{color:#7cf5d7}
+@media(max-width:790px){
+  .slide.soft-voltage .heroart{height:clamp(260px,86vw,50svh)}
+  .slide.soft-voltage .herotext{margin-top:12px}
+}
 .blue-proofs div{display:grid;gap:3px;grid-template-columns:repeat(4,1fr)}
 .blue-proofs img{height:auto;aspect-ratio:4/3}
 @media(max-width:540px){.blue-proofs div{grid-template-columns:1fr 1fr}}

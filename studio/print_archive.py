@@ -5,6 +5,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = json.loads((ROOT / 'studio/prints.json').read_text())
+LOOPS = json.loads((ROOT / 'studio/loops.json').read_text())
 SCRIPT = ROOT / 'assets/print-links.js'
 PREFIX = 'https://github.com/dk-notice/lumen/releases/download/'
 
@@ -23,7 +24,8 @@ function printURL(gallery, file) {
 
 def check_releases():
     """Optional online check. Verify published metadata without fetching the images."""
-    tags = {row['url'].removeprefix(PREFIX).split('/')[0] for row in ARCHIVE.values()}
+    originals = ARCHIVE | LOOPS
+    tags = {row['url'].removeprefix(PREFIX).split('/')[0] for row in originals.values()}
     assets = {}
     for tag in sorted(tags):
         output = subprocess.check_output([
@@ -36,10 +38,10 @@ def check_releases():
         for item in release['assets']:
             if item['state'] == 'uploaded':
                 assets[item['url']] = (item['size'], item['digest'])
-    for path, row in ARCHIVE.items():
+    for path, row in originals.items():
         if assets.get(row['url']) != (row['bytes'], 'sha256:' + row['sha256']):
             raise SystemExit(f'Missing or different release file for {path}')
-    print(len(ARCHIVE), 'published PNG sizes and SHA-256 digests verified.')
+    print(len(ARCHIVE), 'prints and', len(LOOPS), 'original loops verified by size and SHA-256 digest.')
 
 
 if __name__ == '__main__':

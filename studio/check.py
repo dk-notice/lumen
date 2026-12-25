@@ -3,7 +3,7 @@ from pathlib import Path
 import json, re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-from print_archive import ARCHIVE, PREFIX, SCRIPT, print_script
+from print_archive import ARCHIVE, LOOPS, PREFIX, SCRIPT, print_script
 
 ROOT=Path(__file__).resolve().parents[1]
 links=[]
@@ -57,6 +57,17 @@ for key,record in ARCHIVE.items():
     urls.add(url)
 
 galleries=ROOT/'galleries'
+for key,record in LOOPS.items():
+    url=record['url']
+    if url in urls or not re.fullmatch(re.escape(PREFIX)+r'[\w.-]+/[\w.-]+\.mp4',url):
+        errors.append('Duplicate or invalid loop URL for '+key)
+    if not re.fullmatch('[0-9a-f]{64}',record['sha256']) or record['bytes']<=0:
+        errors.append('Invalid loop metadata for '+key)
+    screen=galleries/key
+    page=screen.parent.parent/'index.html'
+    if not screen.is_file() or not page.is_file() or (page,url) not in links:
+        errors.append('Missing screen copy or original loop download for '+key)
+    urls.add(url)
 expected=set()
 for c in items:
     base=galleries/c['slug']
@@ -68,7 +79,7 @@ for c in items:
     body=page.read_text()
     # Some galleries store the link in embedded JSON instead of an anchor.
     direct=set(re.findall(re.escape(PREFIX)+r'[^"\s<>]+',body))
-    for url in direct-urls:errors.append(f'Unknown print in {page}: {url}')
+    for url in direct-urls:errors.append(f'Unknown release download in {page}: {url}')
     dynamic='src="../../assets/print-links.js"' in body
     if dynamic:
         scripts=body+'\n'.join(p.read_text() for p in base.glob('*.js'))

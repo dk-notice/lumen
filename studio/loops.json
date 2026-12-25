@@ -1,0 +1,17 @@
+{
+  "soft-voltage/Screen/02 Wild Heart.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-02-wild-heart.mp4",
+    "bytes": 14086097,
+    "sha256": "ba6e94e4502d5f907f850e684328e214b8b33257c2f3024850bd07742d6cbf41"
+  },
+  "soft-voltage/Screen/03 Did You Say Outside.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.mp4",
+    "bytes": 5565738,
+    "sha256": "81a6fe6364c517d9fdd5942c4ba5261fad615b2a1a4792fcc97d4e85aae41452"
+  },
+  "soft-voltage/Screen/05 One More Run.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.mp4",
+    "bytes": 52471228,
+    "sha256": "9f7cce395cd70ec0cbec799fecbfa1090591368c1ff01e3303b6408cacdeae36"
+  }
+}
