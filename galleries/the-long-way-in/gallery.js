@@ -60,7 +60,7 @@ async function show(){
   const img = loadPhoto(rail[index]);
   try { await img.decode(); }
   catch {
-    img.src = item.print;
+    img.src = item.preview.replace(/^preview\//, 'thumb/');
     try { await img.decode(); }
     catch {
       if (ticket === requested) {
@@ -120,11 +120,6 @@ function enlarge(){
   picture.src = item.preview;
   picture.alt = item.alt;
   dialog.showModal();
-  const print = new Image();
-  print.src = item.print;
-  print.decode().then(() => {
-    if (current >= 0 && item === rail[current].dataset) picture.src = print.src;
-  }).catch(() => { el('printTitle').textContent = item.name + ' · Preview'; });
 }
 el('expand').onclick = el('enlarge').onclick = enlarge;
 el('close').onclick = () => dialog.close();

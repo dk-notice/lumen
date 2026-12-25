@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Find a print · Lumen</title>
+<link rel="stylesheet" href="/lumen/assets/studio.css">
+<script src="/lumen/assets/print-links.js"></script>
+</head>
+<body>
+<main class="wrap block">
+<a class="brand" href="/lumen/"><img src="/lumen/assets/sun.svg" alt="">Lumen</a>
+<div class="block">
+<h1>Page not found</h1>
+<p>Find the artwork in the gallery or browse the print archive.</p>
+<div class="links">
+<a class="action" id="archive" href="https://github.com/dk-notice/lumen/releases">Print archive ↓</a>
+<a class="textlink" id="gallery" href="/lumen/#collections">All galleries ↗</a>
+</div>
+</div>
+</main>
+<script>
+// GitHub Pages serves this page for older bookmarks to individual PNGs.
+const prefix = '/lumen/galleries/';
+if (location.pathname.startsWith(prefix)) {
+  const key = decodeURIComponent(location.pathname.slice(prefix.length));
+  if (Object.hasOwn(printLinks, key)) {
+    const title = key.split('/').pop().slice(3, -4);
+    document.title = title + ' · Lumen';
+    document.querySelector('h1').textContent = title;
+    document.querySelector('p').textContent = 'The original print has moved to GitHub Releases.';
+    const file = document.querySelector('#archive');
+    file.href = printLinks[key];
+    file.textContent = 'Download PNG ↓';
+    const gallery = document.querySelector('#gallery');
+    gallery.href = prefix + key.split('/')[0] + '/';
+    gallery.textContent = 'Visit the gallery ↗';
+  }
+}
+</script>
+</body>
+</html>

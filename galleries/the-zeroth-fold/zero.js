@@ -41,7 +41,7 @@ function path(i,study,kind) {
   const name = encodeURIComponent(pad(i+1)+' '+works[i].title+(study?' - Primitive':''))
   const dir = study ? 'Primitive/' : ''
   if (kind==='scene') return dir+'Scenes/'+name+'.foldscape'
-  if (kind==='png') return dir+'Prints/'+name+'.png'
+  if (kind==='png') return printURL('the-zeroth-fold', dir+'Prints/'+name+'.png')
   return kind+'/'+dir+'Prints/'+name+'.webp'
 }
 

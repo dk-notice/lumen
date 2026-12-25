@@ -51,7 +51,7 @@
       image.alt = k ? item.alt + ' ' + item.labels[k] + '. ' + item.hints[k] : item.alt;
       picture.setAttribute('aria-label','Enlarge ' + item.name + '. ' + image.alt);
       if (box.open) {
-        find('#large').src = src === item.poster ? item.print : src;
+        find('#large').src = src;
         find('#large').alt = image.alt;
         label('#lightname', item.name + (k ? ' · ' + item.labels[k] : ''));
       }

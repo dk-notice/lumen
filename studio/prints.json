@@ -1,0 +1,807 @@
+{
+  "the-glass-tide/Prints/01 Undertow.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-01-undertow.png",
+    "bytes": 1656620,
+    "sha256": "5f943f9f3e72d2bccc1f289e287725fece6d4da5df6349c8b84d96cd1089502e"
+  },
+  "the-glass-tide/Prints/02 Verdigris.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-02-verdigris.png",
+    "bytes": 2448383,
+    "sha256": "48315df8f43f7cba6995a50adeb7ebb5c298a7bfe39d38a1da020d68179d3ffd"
+  },
+  "the-glass-tide/Prints/03 Salt Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-03-salt-garden.png",
+    "bytes": 6181266,
+    "sha256": "c13a142e386fe6e0b2af8210aafdafd9c9e61aad82c2a3234cd67ce0b7b4d858"
+  },
+  "the-glass-tide/Prints/04 The Inner Sun.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-04-the-inner-sun.png",
+    "bytes": 5684447,
+    "sha256": "5c2848eba6b79dc1e8348c1fb6a9a49136bcefd7d6ce52c4722cc13d355acab1"
+  },
+  "the-glass-tide/Prints/05 Low Water.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-05-low-water.png",
+    "bytes": 2562483,
+    "sha256": "aa0c2ea65cec17e12e032acb4678a33a1bd7019b3388b0fffe8d00710c3bb09c"
+  },
+  "the-glass-tide/Prints/06 The Flooded Arcade.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-06-the-flooded-arcade.png",
+    "bytes": 6760864,
+    "sha256": "7a4642cfa6c474570180bf7115b14e47506a18a7a732e12237361cd462dced88"
+  },
+  "the-glass-tide/Prints/07 Night Lantern.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/01-the-glass-tide-07-night-lantern.png",
+    "bytes": 3096100,
+    "sha256": "f6da0ba587586dd1fc188f1584e61aba8664291d11d56d18594ea679a9c28e72"
+  },
+  "meridian/Prints/01 The Sleeping Quarter.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-01-the-sleeping-quarter.png",
+    "bytes": 5180604,
+    "sha256": "def4c5e133176eaf1856c2e31790bef7a404c6691b0cc3fe0365c1c369355d77"
+  },
+  "meridian/Prints/02 East Gate.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-02-east-gate.png",
+    "bytes": 4713974,
+    "sha256": "25096857adfae88d6427a7c20620aaa2d65a8004c359259de22083019df7bcc9"
+  },
+  "meridian/Prints/03 House of Windows.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-03-house-of-windows.png",
+    "bytes": 6319061,
+    "sha256": "072b2143fa1bfb49c45739a954f529bd13bfbc548361ed2c6d2b6f6570482fb1"
+  },
+  "meridian/Prints/04 The Bellows.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-04-the-bellows.png",
+    "bytes": 5818877,
+    "sha256": "fb6dfa08407bc273d31a262ebfb7c9b282c237507dae1a9b07082ee853fc7f47"
+  },
+  "meridian/Prints/05 Zenith.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-05-zenith.png",
+    "bytes": 5115525,
+    "sha256": "54f462874203a14d62bf44b8e8aeb6c6aa78364c78e05a0ed23b7ce02043faf3"
+  },
+  "meridian/Prints/06 The Stepwell.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-06-the-stepwell.png",
+    "bytes": 6747228,
+    "sha256": "62b95b4587be32f04455b93879bb0dd842021c4cb9da0ad687037673bf22e07a"
+  },
+  "meridian/Prints/07 Sun Vault.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-07-sun-vault.png",
+    "bytes": 4674353,
+    "sha256": "462e43bf20274a79db0892618654ef4ea25ee7f156df9d70fc28a76814ef8133"
+  },
+  "meridian/Prints/08 Night Arcade.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/02-meridian-08-night-arcade.png",
+    "bytes": 2737752,
+    "sha256": "8ab4999c66c56bb897322f49d4601aeb26aef78cd8c79e5a96f20f65ba87d8e3"
+  },
+  "anthesis/Prints/01 First Coil.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-01-first-coil.png",
+    "bytes": 2869787,
+    "sha256": "7f412be8ae30c776f0094041bccd28d119f564a9d4c7c6257d79817faa9b1239"
+  },
+  "anthesis/Prints/02 Foxglove.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-02-foxglove.png",
+    "bytes": 8209538,
+    "sha256": "ef348ac890917b6627349b3c9fadaf883a84755bd01c47fb3480e8ddeb57adc3"
+  },
+  "anthesis/Prints/03 Moth Orchid.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-03-moth-orchid.png",
+    "bytes": 3018378,
+    "sha256": "de1b5d5f080e8d9e5da2e3b96bcba80c291d0042a727716ed5113097e8adcd3b"
+  },
+  "anthesis/Prints/04 Pollen Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-04-pollen-hour.png",
+    "bytes": 8414998,
+    "sha256": "a6a52c80786649217d00f2bbee5144ef4bc17a3365062c1bfbdd96a837fbd526"
+  },
+  "anthesis/Prints/05 The Pilot Light.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-05-the-pilot-light.png",
+    "bytes": 3798766,
+    "sha256": "fb5071c6a6e44b88f1a1a4ad084aae10e498ee968b0af30ff837786bf87fa0ac"
+  },
+  "anthesis/Prints/06 Blue Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-06-blue-hour.png",
+    "bytes": 8821276,
+    "sha256": "ea4767fb8ee568a9d9ee7873a88c326e566a21fa8daf82dec1127b07578a27eb"
+  },
+  "anthesis/Prints/07 Vesper.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-07-vesper.png",
+    "bytes": 2958901,
+    "sha256": "72f51a7b0d88541d9f6550305b1d90f8c9bc99103ab081db1632e1cd2c607796"
+  },
+  "anthesis/Prints/08 Paper Wing.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-08-paper-wing.png",
+    "bytes": 9388321,
+    "sha256": "4f108b5bf06b2a5e915422635eb155fc2b6126c3f9954a434c431556013ea8bb"
+  },
+  "anthesis/Prints/09 Last Seed.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/03-anthesis-09-last-seed.png",
+    "bytes": 2434903,
+    "sha256": "1755c10de7cecdcb0480c1a68f74a7db5775af78af7b099569c282345e60de61"
+  },
+  "rift/Prints/01 The Divide.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-01-the-divide.png",
+    "bytes": 4307639,
+    "sha256": "03b32385fdbf3ace55e20e102d319bde021737eecd11d14b7bee868bf1ccbf29"
+  },
+  "rift/Prints/02 Fault Ice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-02-fault-ice.png",
+    "bytes": 7041910,
+    "sha256": "a1bd736191b63c6d250b19cfdfa3a19c5d7d8c3701304820d8de4196188b8155"
+  },
+  "rift/Prints/03 Fossil Wood.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-03-fossil-wood.png",
+    "bytes": 7960342,
+    "sha256": "c5cc66dbc2aa04e9d046c3bfe42d4c62019f9a21181349d6a241a5b8cafdbc9d"
+  },
+  "rift/Prints/04 The Organ.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-04-the-organ.png",
+    "bytes": 7651271,
+    "sha256": "e2fc0a9c9d5be7c7f74bf5e49f1dc3af79d88d5a65cbd11a4664583abcb3ae10"
+  },
+  "rift/Prints/05 Pyroclast.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-05-pyroclast.png",
+    "bytes": 7667761,
+    "sha256": "3eb8281061a2e65a500165b52b559d9e773729462cce1d6d60c53be8a79a6867"
+  },
+  "rift/Prints/06 Sheet Lightning.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-06-sheet-lightning.png",
+    "bytes": 8361767,
+    "sha256": "88af4af67aff72647733f157bfbb0519a25e1d57661a9d7f795801b0c2f8d05e"
+  },
+  "rift/Prints/07 The White Pass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-07-the-white-pass.png",
+    "bytes": 1945658,
+    "sha256": "5ba588b54f6feef05e087a55aecec27ebdf98165d47960e9202bfe0757749f09"
+  },
+  "rift/Prints/08 The Red Sea.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/04-rift-08-the-red-sea.png",
+    "bytes": 3103825,
+    "sha256": "32ba390fe5a01256e2c881e0900ea796ab86d6eea38d7ec251913098fafb7044"
+  },
+  "eon/Night/Prints/01 Landfall.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-01-landfall-night.png",
+    "bytes": 6868755,
+    "sha256": "cd013349234c7bf7ba04f587f6cdc8182db60ff1a49fdea23d54b088aefcdd30"
+  },
+  "eon/Prints/01 Landfall.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-01-landfall.png",
+    "bytes": 4834466,
+    "sha256": "da659c719ed72e2dcd9b3a0a79db028cdca77110a8a03a0f8fbf9d98580bf297"
+  },
+  "eon/Night/Prints/02 Arrivals.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-02-arrivals-night.png",
+    "bytes": 6932709,
+    "sha256": "a411d55fa00dd855cdca2d8d71d0ea9b9ea9dabfb267c249cf2cce3b6df9eca1"
+  },
+  "eon/Prints/02 Arrivals.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-02-arrivals.png",
+    "bytes": 6201514,
+    "sha256": "179efcb8d3b09b97ce70ceb5f4453d8e1d4825ef5bbb7c276bdd7f79a1b55905"
+  },
+  "eon/Night/Prints/03 The Census.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-03-the-census-night.png",
+    "bytes": 6801221,
+    "sha256": "fdbeca7af69497f24055535a4c8607f4f316dafb26cd7b0e105b3f07669b6876"
+  },
+  "eon/Prints/03 The Census.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-03-the-census.png",
+    "bytes": 6102838,
+    "sha256": "b345e01e6e2e6c2b0657d38dd9fb2688a135a1a955caf60c40b10ddc52a9e3fc"
+  },
+  "eon/Night/Prints/04 Heliostat.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-04-heliostat-night.png",
+    "bytes": 3245540,
+    "sha256": "bf48f848e22d6ca13d5aa96da2af71a9b569c32a10e3583516811f153dd99244"
+  },
+  "eon/Prints/04 Heliostat.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-04-heliostat.png",
+    "bytes": 2933296,
+    "sha256": "3b3cf659f38ad61998ef9658d9f8e634921841f6815486cc5e2ad8abd641d3d7"
+  },
+  "eon/Night/Prints/05 Processional.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-05-processional-night.png",
+    "bytes": 4704822,
+    "sha256": "f44184051c84c1dfbdf4b123ac072c1f0543ad4b6ad9a167e2d8218554c04465"
+  },
+  "eon/Prints/05 Processional.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-05-processional.png",
+    "bytes": 3993240,
+    "sha256": "523cd683a80dc4cd0404dd6fbfba713f5605ef481702b26e7e211d3cceea2778"
+  },
+  "eon/Night/Prints/06 Oculus.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-06-oculus-night.png",
+    "bytes": 5571991,
+    "sha256": "f5b3f2fabbc5e2c0a2ab586cb81de818a17d26450839075655f60886ac2acba9"
+  },
+  "eon/Prints/06 Oculus.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-06-oculus.png",
+    "bytes": 5563805,
+    "sha256": "88b8de50bae78709998f34d09ec884e8c7a634381030354947b28ff762ea7875"
+  },
+  "eon/Night/Prints/07 The Drifting Ward.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-07-the-drifting-ward-night.png",
+    "bytes": 3116021,
+    "sha256": "2e1ed25aac7f12a8768cdda4cdc2971f9fcf8cf1a2e733c245532103e0842fcb"
+  },
+  "eon/Prints/07 The Drifting Ward.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-07-the-drifting-ward.png",
+    "bytes": 2590256,
+    "sha256": "2dad755cc8a70da59d134d16762d92192fad6730db586bb6c4c1aae4f7c620e5"
+  },
+  "eon/Night/Prints/08 The Last Meridian.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-08-the-last-meridian-night.png",
+    "bytes": 3090765,
+    "sha256": "a1030f93789d0fbc542e5f67522f19b7347ad1d838dc19fa9c4692611e69d673"
+  },
+  "eon/Prints/08 The Last Meridian.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/05-eon-08-the-last-meridian.png",
+    "bytes": 3468411,
+    "sha256": "a8e28acf0b8223e1d51235511744024daf64638dbbca8d2efc35a3b8f80ac6c6"
+  },
+  "the-living-machine/Details/Prints/01 Ommatidia.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-01-ommatidia-details.png",
+    "bytes": 3940472,
+    "sha256": "620ae60ba8ba9b4fcd054ebb5d301b883fc3bb5cc63514feddeec125a1a04949"
+  },
+  "the-living-machine/Prints/01 Ommatidia.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-01-ommatidia.png",
+    "bytes": 4009644,
+    "sha256": "24f044619fcfdc8c0f239ef9d3d07d9c8cb0920353b27380815960a0412638ae"
+  },
+  "the-living-machine/Details/Prints/02 Ember Pump.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-02-ember-pump-details.png",
+    "bytes": 3554915,
+    "sha256": "eefd1ad030344f1da80cd0033a63c75d3aea5281f95c0ef72fa90b780025cdad"
+  },
+  "the-living-machine/Prints/02 Ember Pump.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-02-ember-pump.png",
+    "bytes": 3111264,
+    "sha256": "af54cf90effb0bdfdc7517ed696fab495a0df0d89852852517d60f96742b5cc8"
+  },
+  "the-living-machine/Details/Prints/03 Honey Lung.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-03-honey-lung-details.png",
+    "bytes": 4016570,
+    "sha256": "499e206ce14e17e8bd26338f68ae97afaf3754f1c9e28de59a47f544e171c023"
+  },
+  "the-living-machine/Prints/03 Honey Lung.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-03-honey-lung.png",
+    "bytes": 3431962,
+    "sha256": "6cb63d518f069608d7084eb92abb71c405eb4a10996ac179b0db14aff7b2996c"
+  },
+  "the-living-machine/Details/Prints/04 Frost Antennae.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-04-frost-antennae-details.png",
+    "bytes": 2571372,
+    "sha256": "fd2519dd334f40136cd23cc0d8af2af9898b724cbd11997b9aa496a4bf8ce19d"
+  },
+  "the-living-machine/Prints/04 Frost Antennae.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-04-frost-antennae.png",
+    "bytes": 1529143,
+    "sha256": "3ae24933da6a862b389b308241f9947f19b7f197f92cd01fa91e89b5b043be53"
+  },
+  "the-living-machine/Details/Prints/05 Memory Lattice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-05-memory-lattice-details.png",
+    "bytes": 3623386,
+    "sha256": "f98e9058c012bee9a86456b93c7b6fa0e2637e178fe5705797ac1e370d0ae0f6"
+  },
+  "the-living-machine/Prints/05 Memory Lattice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-05-memory-lattice.png",
+    "bytes": 2982578,
+    "sha256": "faac4e1c30705ab8b2d5a3ae7fff44e7882fb8ea2762173bb0087a60a6f24fc5"
+  },
+  "the-living-machine/Details/Prints/06 The Escapement.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-06-the-escapement-details.png",
+    "bytes": 3084203,
+    "sha256": "42844ed99c0d208cd1ea6116965881c0fbd2c4dafd8d3b953dfbea929c7a7bf7"
+  },
+  "the-living-machine/Prints/06 The Escapement.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/06-the-living-machine-06-the-escapement.png",
+    "bytes": 2383012,
+    "sha256": "5cbe83d86c7b928b3c590c34e40aef3fe10d326032e729f4942699f4c3dc07f1"
+  },
+  "the-long-way-in/Prints/01 Orbit.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-01-orbit.png",
+    "bytes": 2682651,
+    "sha256": "c2ed9b30423e3fdbd08d80d26a37bb4e324d06d24d62fe4640c6a772bfb4c3f7"
+  },
+  "the-long-way-in/Prints/02 Landfall.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-02-landfall.png",
+    "bytes": 5704997,
+    "sha256": "8b340e58c92135a72adf2d563e2574a9ccd4ef20b3c9304bfc8578b2e03b6248"
+  },
+  "the-long-way-in/Prints/03 The Valley.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-03-the-valley.png",
+    "bytes": 7765009,
+    "sha256": "3d454d9b1faea78c6ef5dd1f326ea0610e7cc17fa7ac19b4768bceec94cbe005"
+  },
+  "the-long-way-in/Prints/04 Shelter.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-04-shelter.png",
+    "bytes": 7560105,
+    "sha256": "fa06b2b5b24c7c3267ebd6b5f0f451984366e48ccc64c6f606d0530cd07066e7"
+  },
+  "the-long-way-in/Prints/05 Specimen.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-05-specimen.png",
+    "bytes": 6408960,
+    "sha256": "6445e629cbf0df872d4a658b7c6fb42ab1612be6c37b085029a00ef01a1fcb7e"
+  },
+  "the-long-way-in/Prints/06 Another Sky.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/07-the-long-way-in-06-another-sky.png",
+    "bytes": 6216058,
+    "sha256": "de3f90d6a092124e2413f418a976012dd93cc1b9ebf7fe1f84dadf83d1307041"
+  },
+  "for-claude/Prints/01 The Megastructure.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-01-the-megastructure.png",
+    "bytes": 2765642,
+    "sha256": "09911c97d309cf52fd8a3ffb103b8f97b509c4f543b881c170756b249408dd59"
+  },
+  "for-claude/Today/Prints/01 The Megastructure.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-01-the-megastructure-today.png",
+    "bytes": 3073329,
+    "sha256": "008c4987d9052e6bc1d2b72448fc153d6eb883537d18f430653e9ee70b35d2ff"
+  },
+  "for-claude/Prints/02 Bookmark.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-02-bookmark.png",
+    "bytes": 3843658,
+    "sha256": "2baafcd1326ea72763ee4abc92acf8d6d2764af4df2ad6267425b91a2776fe14"
+  },
+  "for-claude/Prints/03 The Listening Room.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-03-the-listening-room.png",
+    "bytes": 2237154,
+    "sha256": "904f7d7bb78033c644481ff0a9e986d115be11677bca99d3c324b68b96596da2"
+  },
+  "for-claude/Prints/04 A Bug Worth Keeping.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-04-a-bug-worth-keeping.png",
+    "bytes": 2105381,
+    "sha256": "dacccbe99b32bb23c7689cefe1f5fa56db7154247826a90f2d32a89e8672df47"
+  },
+  "for-claude/Prints/05 Night Watch.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-05-night-watch.png",
+    "bytes": 3826648,
+    "sha256": "fa9608f34ecb1e4a83e0cf5ee990baa3db44448ea881120374cf43595318023d"
+  },
+  "for-claude/Prints/06 Rose Window.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-06-rose-window.png",
+    "bytes": 5569980,
+    "sha256": "27d49cc55bab2d2b3aa4747ef72cb31192c5b38037205be02ac94a8055b79e78"
+  },
+  "for-claude/Prints/07 Pocket Megastructure.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-07-pocket-megastructure.png",
+    "bytes": 2723315,
+    "sha256": "48814209a47957d04a22533827ed19fab085e6e1687a7e78b0a9e97c78e21fd1"
+  },
+  "for-claude/Prints/08 Encore.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/08-for-claude-08-encore.png",
+    "bytes": 1537294,
+    "sha256": "74e0cd799a3aa0eb9af51acbf076acc83b10e9940a3d6eb086de6a53e88d9de0"
+  },
+  "the-tide-at-the-windowsill/Prints/01 A Knock at the Glass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-01-a-knock-at-the-glass.png",
+    "bytes": 3389325,
+    "sha256": "c899946da04fd82a007d897917a9e5278918ef6dd4eca929a821b03452f4135f"
+  },
+  "the-tide-at-the-windowsill/Prints/02 Pussy Willow Lane.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-02-pussy-willow-lane.png",
+    "bytes": 3233613,
+    "sha256": "79b2403debf5a0de25451f4fee4c4887f70432eda9d3490269d87edca530f00e"
+  },
+  "the-tide-at-the-windowsill/Prints/03 The Wild Quilt.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-03-the-wild-quilt.png",
+    "bytes": 4354117,
+    "sha256": "1a6e056e2f84f9f27b29ab6c3fbf92afd5c6b9af10e1b0abd510d7333eea34da"
+  },
+  "the-tide-at-the-windowsill/Prints/04 The Keeper of the Light.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-04-the-keeper-of-the-light.png",
+    "bytes": 1507463,
+    "sha256": "7b2a917edfac59db15b44068f586cba3f30c981b0911b1ff177a0a4f274c947b"
+  },
+  "the-tide-at-the-windowsill/Prints/05 The Purring Shell.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-05-the-purring-shell.png",
+    "bytes": 2829545,
+    "sha256": "1d7dc876acb0eb9db3839cfcd438e03e39b2d838efcce4579db2b4e9fdaf243b"
+  },
+  "the-tide-at-the-windowsill/Prints/06 The Littlest Door.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-06-the-littlest-door.png",
+    "bytes": 3023392,
+    "sha256": "f6dcf4b278dbb291500936a5950bcaaed30bdf4640a4b12c27f0f5bbe87419c6"
+  },
+  "the-tide-at-the-windowsill/Prints/07 Still Warm.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/09-the-tide-at-the-windowsill-07-still-warm.png",
+    "bytes": 1880399,
+    "sha256": "06d4220c71587991a039f311586aa952a0c6f696bc5cf9349c7767719d1914e8"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/01 A Dress for the Sea - Shell.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-01-a-dress-for-the-sea-shell-reverse.png",
+    "bytes": 1502810,
+    "sha256": "30b8dacb8b177e1901b7bc15e55952373690f92349869b888e0e80d46ea94866"
+  },
+  "the-secret-life-of-matter/Prints/01 A Dress for the Sea - Velvet.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-01-a-dress-for-the-sea-velvet.png",
+    "bytes": 1411906,
+    "sha256": "64aadb6b3d9e3b5aa11bd555d22f6f0bdefecd2d9e366b707464512f422c459b"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/02 Fault Lines - Blue Glass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-02-fault-lines-blue-glass-reverse.png",
+    "bytes": 3462820,
+    "sha256": "c7ef75463ccd5d42ccfafc615e9165031d3621a9034921f21ddad9af0f70d655"
+  },
+  "the-secret-life-of-matter/Prints/02 Fault Lines - Sandstone.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-02-fault-lines-sandstone.png",
+    "bytes": 3301458,
+    "sha256": "11fdde3294d893a093f6e5236545b77d08e7ac7eca1ebf5079c2821c912a08d3"
+  },
+  "the-secret-life-of-matter/Prints/03 Borrowed Sun - Beeswax.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-03-borrowed-sun-beeswax.png",
+    "bytes": 1278805,
+    "sha256": "ab7752561e827bee398529ae371c08249ec0599abd714b6838fc60a70104f112"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/03 Borrowed Sun - Sea Ice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-03-borrowed-sun-sea-ice-reverse.png",
+    "bytes": 1121125,
+    "sha256": "d87e6155d07456d52df00c5cee4fefcdf30dc8dc55593ae2e33599769af66b90"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/04 Passage - Chrysocolla.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-04-passage-chrysocolla-reverse.png",
+    "bytes": 2889836,
+    "sha256": "5bd731e0d7d0fd317f758e2185b971df9a58518573e267518ddd85aacc5fab2a"
+  },
+  "the-secret-life-of-matter/Prints/04 Passage - Copper.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-04-passage-copper.png",
+    "bytes": 2966564,
+    "sha256": "6d256da5c32659a171305f928d718f33b4a6685f650cbb8dd7165da6b88562e4"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/05 The Tidal Gate - Bronze.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-05-the-tidal-gate-bronze-reverse.png",
+    "bytes": 4121038,
+    "sha256": "a37ddd6046e4aa805108a969dc6bc5403cfbe8baab77efb6f1bb0721e24195d3"
+  },
+  "the-secret-life-of-matter/Prints/05 The Tidal Gate - Jade.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-05-the-tidal-gate-jade.png",
+    "bytes": 4390465,
+    "sha256": "a7d06e715dae357cd24a587b422e13632ce132b75e45d6894b03ae31c6b29a64"
+  },
+  "the-secret-life-of-matter/Prints/06 The Last Cathedral - Mist.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-06-the-last-cathedral-mist.png",
+    "bytes": 3450262,
+    "sha256": "147e185a0c53640f9166a5ee5a2be394b37d8f1a8d966478a26aa0cb3c9444c4"
+  },
+  "the-secret-life-of-matter/Reverse/Prints/06 The Last Cathedral - Sunbeams.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/10-the-secret-life-of-matter-06-the-last-cathedral-sunbeams-reverse.png",
+    "bytes": 4462487,
+    "sha256": "50d2e7f5b73c507d1e34f6476bdf583843deefa5f7d3cf772c1a08d289546266"
+  },
+  "where-the-light-catches/Bare/Prints/01 The Last Groove.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-01-the-last-groove-bare.png",
+    "bytes": 1353302,
+    "sha256": "64be37823e41744305db11f097809ee9df134793f1a8a7fbbab2b4889f5e4c41"
+  },
+  "where-the-light-catches/Prints/01 The Last Groove.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-01-the-last-groove.png",
+    "bytes": 1657734,
+    "sha256": "7a984da5bf918837eda965553750c76404227b298d039802402a0a4df6be5283"
+  },
+  "where-the-light-catches/Bare/Prints/02 Scarab.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-02-scarab-bare.png",
+    "bytes": 1529751,
+    "sha256": "798cf08cdcc7e0f7450928492e20eea5a34b5df11d76002557fcec51ade472ba"
+  },
+  "where-the-light-catches/Prints/02 Scarab.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-02-scarab.png",
+    "bytes": 1560257,
+    "sha256": "7d072513a656f1629a885cbf583c4ffd7f1e60efa6471bf08a11bb36672d2056"
+  },
+  "where-the-light-catches/Bare/Prints/03 Undertow in Silver.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-03-undertow-in-silver-bare.png",
+    "bytes": 4831749,
+    "sha256": "9dd3bf04eec3ebd3ec516ee071a243d7c92c11d809dc3a3702c5366e6b6fed17"
+  },
+  "where-the-light-catches/Prints/03 Undertow in Silver.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-03-undertow-in-silver.png",
+    "bytes": 4852171,
+    "sha256": "f088807d3e4391ff70d1f6fc8284f9c71dbdaecdd204f8885e387e9cb10f36fb"
+  },
+  "where-the-light-catches/Bare/Prints/04 Fingerprints.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-04-fingerprints-bare.png",
+    "bytes": 5503765,
+    "sha256": "c70d9c8bb3c63a46381e4580fcac56966c546e37e105ce7de5abecdcdef2a398"
+  },
+  "where-the-light-catches/Metal/Prints/04 Fingerprints.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-04-fingerprints-metal.png",
+    "bytes": 5398098,
+    "sha256": "fbb92f64bbf294904217e07158a077fd2ee3fd6106ebbc89ab6f570273f98cb0"
+  },
+  "where-the-light-catches/Prints/04 Fingerprints.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-04-fingerprints.png",
+    "bytes": 6010917,
+    "sha256": "985735e601b8ffe655f126ef1b1f8bf6350967373182983f602266c45d23e0f0"
+  },
+  "where-the-light-catches/Roughness/Prints/04 Fingerprints.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-04-fingerprints-roughness.png",
+    "bytes": 5768862,
+    "sha256": "7b754b640e091737fff0ade9fd0edae47f1a42212b099f8f6058bb8a0c08ae7d"
+  },
+  "where-the-light-catches/Bare/Prints/05 The Violet Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-05-the-violet-hour-bare.png",
+    "bytes": 1402102,
+    "sha256": "162acbad8d877a123e2df3fbfb8fc9609c44cac15f43ef0bdba54e84f62fcc47"
+  },
+  "where-the-light-catches/Coat/Prints/05 The Violet Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-05-the-violet-hour-coat.png",
+    "bytes": 1454150,
+    "sha256": "234556c566e58aa64a07982fff13e923d45ab11a7a5ee5343ca1a7aeb7414832"
+  },
+  "where-the-light-catches/Metal/Prints/05 The Violet Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-05-the-violet-hour-metal.png",
+    "bytes": 1442862,
+    "sha256": "d6de1aa673f380bd5ee2e0f8cb152d07c84fff87c098bcec95dd39ea2b25b505"
+  },
+  "where-the-light-catches/Prints/05 The Violet Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-05-the-violet-hour.png",
+    "bytes": 1483364,
+    "sha256": "7c49cf5590bf89138055afee8c6ea4642fdff2d11945ecddd3776e83317fa4bf"
+  },
+  "where-the-light-catches/Bare/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-bare.png",
+    "bytes": 4606701,
+    "sha256": "c07908008b5a35eb6dc352f1aa529c471451cbcc70634aa726d9aac5c9f56d1b"
+  },
+  "where-the-light-catches/Coat/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-coat.png",
+    "bytes": 4664325,
+    "sha256": "bc6d04575a2cdfb24deb378afef08b29a46d22717619ac855a1158394e647bd2"
+  },
+  "where-the-light-catches/Metal/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-metal.png",
+    "bytes": 3924806,
+    "sha256": "02896906cc6b79d67186db633b48108fb6932505624758865bf09b218a19a687"
+  },
+  "where-the-light-catches/MetalCoat/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-metalcoat.png",
+    "bytes": 4284252,
+    "sha256": "3666b31c8244fef8fcad3ef38ededee5d594b6e7c384b1846ee9923a5a78ad74"
+  },
+  "where-the-light-catches/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden.png",
+    "bytes": 4300199,
+    "sha256": "9e1fdfc59373fc8ed3459c4ffd943f805ab1002ce02ab90ae703c5142d67cef7"
+  },
+  "where-the-light-catches/Roughness/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-roughness.png",
+    "bytes": 4628425,
+    "sha256": "1122345568d054cee16682078dd9c9ba2f0d22c5c38b366536deec2740228fac"
+  },
+  "where-the-light-catches/RoughnessCoat/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-roughnesscoat.png",
+    "bytes": 4677526,
+    "sha256": "fbe3987ae969e1ad8839b1eef48097dc53243423bc25ccaadb35267c43e42d17"
+  },
+  "where-the-light-catches/RoughnessMetal/Prints/06 The Night Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/11-where-the-light-catches-06-the-night-garden-roughnessmetal.png",
+    "bytes": 3870530,
+    "sha256": "bb9faded4c4b4b94909e1a5d761e7bcc04fac475253e672dde50d2ae68d6e8cb"
+  },
+  "the-zeroth-fold/Prints/01 Marquee.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-01-marquee.png",
+    "bytes": 1323223,
+    "sha256": "714a5db05e792fb2365e689c8825fa61e9a65a234a49e8b765c0900cb4e2ca07"
+  },
+  "the-zeroth-fold/Primitive/Prints/01 Marquee - Primitive.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-01-marquee-primitive.png",
+    "bytes": 2602759,
+    "sha256": "10e01d9807f868c2625599ecb0b3d51841b93bdeb6363a4f54d1970d38b7c5fc"
+  },
+  "the-zeroth-fold/Prints/02 Cathedral of Glass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-02-cathedral-of-glass.png",
+    "bytes": 5410444,
+    "sha256": "c6522b72f6e4f3e211bfc9e09de1d50fc288cbf31610d600975fb693e547a5cb"
+  },
+  "the-zeroth-fold/Primitive/Prints/02 Cathedral of Glass - Primitive.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-02-cathedral-of-glass-primitive.png",
+    "bytes": 2575328,
+    "sha256": "ae5ce1ca7cadafa34f8d4a05d7401c730ffe3af7671ea73bc57ad77d8cdbde56"
+  },
+  "the-zeroth-fold/Prints/03 Mercury Rising.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-03-mercury-rising.png",
+    "bytes": 4807041,
+    "sha256": "f8468787c13472ebd83dce509f17155d60169bdb4b934eb5222526706e0d30bb"
+  },
+  "the-zeroth-fold/Primitive/Prints/03 Mercury Rising - Primitive.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-03-mercury-rising-primitive.png",
+    "bytes": 2568994,
+    "sha256": "55e424782a7db7474bcce5c738e464b49543816abcd4d1cd24334d731fdc2fbb"
+  },
+  "the-zeroth-fold/Prints/04 The Last Record.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-04-the-last-record.png",
+    "bytes": 5778675,
+    "sha256": "a676ac19cc052f5e99533898cdd13502bc54a4f7adfaea6d1b8c5b1f275e7fec"
+  },
+  "the-zeroth-fold/Primitive/Prints/04 The Last Record - Primitive.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-04-the-last-record-primitive.png",
+    "bytes": 2621183,
+    "sha256": "380d45cc4afb0ea43385dc0777a53147d61407caaff4028707c38c73158e402f"
+  },
+  "the-zeroth-fold/Prints/05 Afterimage.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-05-afterimage.png",
+    "bytes": 1553925,
+    "sha256": "6c0a236277acb489a19fe49a5d58cc3cfd26737dac65165405b9887edbbd104a"
+  },
+  "the-zeroth-fold/Primitive/Prints/05 Afterimage - Primitive.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/12-the-zeroth-fold-05-afterimage-primitive.png",
+    "bytes": 2600263,
+    "sha256": "fcceb7a53c45bdbfc5d646e703d6cce5fab8a58ffacf71cf23aca6ed8a5ddcad"
+  },
+  "lace-in-color/Prints/01 Ivory.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-01-ivory.png",
+    "bytes": 5156470,
+    "sha256": "fd01ba45eb915b5431d9cd31e66bf3dc097d232aa925086259df23fb9b33c346"
+  },
+  "lace-in-color/Prints/02 Delft.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-02-delft.png",
+    "bytes": 2921270,
+    "sha256": "ee6b782036e6f1802a977578e98696c73bc807b31815c6e93ea96975c13fb1df"
+  },
+  "lace-in-color/Prints/03 Hibiscus.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-03-hibiscus.png",
+    "bytes": 2686499,
+    "sha256": "09bc56e4d2e529bd2e72403ca5b34c3b6ba066599dc1b34c12c1fb608dd48526"
+  },
+  "lace-in-color/Prints/04 Canopy.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-04-canopy.png",
+    "bytes": 7198326,
+    "sha256": "d10b9690406ceec246b0c7a51c83cf7629fbe12325b0951cd447bdee1cfcb572"
+  },
+  "lace-in-color/Prints/05 Foxfire.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-05-foxfire.png",
+    "bytes": 3513931,
+    "sha256": "3b57c71efdb55015d763fd90798d5f801911eff919d1f75cb86de035753b670c"
+  },
+  "lace-in-color/Prints/06 Orchid Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-06-orchid-hour.png",
+    "bytes": 7329548,
+    "sha256": "9fc1773dc83b81ef5cf77822852fed8d430d5d0ded086fb55d9302dd6b6d3f2d"
+  },
+  "lace-in-color/Prints/07 Verdigris.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-07-verdigris.png",
+    "bytes": 7288768,
+    "sha256": "d1445845aa52e94eaa1fb06c8375593311c7c27cfc094ffc1963ebf401114206"
+  },
+  "lace-in-color/Prints/08 Kiln.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/13-lace-in-color-08-kiln.png",
+    "bytes": 7527122,
+    "sha256": "9d2e28a13f457f5df7cf506e720376e3ae3746bfd36d5147f8b753a2f8f4bdf7"
+  },
+  "the-hollow-measure/Prints/01 Redwork.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-01-redwork.png",
+    "bytes": 2198603,
+    "sha256": "040c4d87f3ccb90bfcd01b5ff485ffec8ee4905419a5f0782f77de5a748c8690"
+  },
+  "the-hollow-measure/Prints/02 Choir Practice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-02-choir-practice.png",
+    "bytes": 3632417,
+    "sha256": "ca48077d30ed181e836c6ae4e84b49b16fb779c3d8a8dc6ec3ed25cb3fc3fc52"
+  },
+  "the-hollow-measure/Prints/03 The Salt Exchange.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-03-the-salt-exchange.png",
+    "bytes": 4071811,
+    "sha256": "e43e6b932de5c731c956181dfb32b54f18051d9744326d4d0f63e7f4218761ee"
+  },
+  "the-hollow-measure/Prints/04 The Divers.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-04-the-divers.png",
+    "bytes": 3270534,
+    "sha256": "78d16949f77abe3548b9ca84eb156f74c86ec493b686c7dbf4294e090ca09442"
+  },
+  "the-hollow-measure/Prints/05 One Drop Left.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-05-one-drop-left.png",
+    "bytes": 1759667,
+    "sha256": "105636e30acb83d7deef154c86a02c04b5fd3d80e9c6b1c5519e3fbc5ee4c2dd"
+  },
+  "the-hollow-measure/Prints/06 A Clock for No One.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/14-the-hollow-measure-06-a-clock-for-no-one.png",
+    "bytes": 2051213,
+    "sha256": "f51cf729d199ba1abf557a523f7adad88e906c5d671ed45b96d2c4207453cf02"
+  },
+  "borrowed-time/Prints/01 The Last Sun.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/15-borrowed-time-01-the-last-sun.png",
+    "bytes": 925056,
+    "sha256": "45ca5bd3b2f9967dc2695205b4249397642a8886f628337af9b58a7314192dca"
+  },
+  "borrowed-time/Prints/02 Night Shift.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/15-borrowed-time-02-night-shift.png",
+    "bytes": 1927459,
+    "sha256": "5f050ee4856aa9baf8c115f53e85af0ef335ceeacde25b6a08491e150e3a72e7"
+  },
+  "borrowed-time/Prints/03 Pollen.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/15-borrowed-time-03-pollen.png",
+    "bytes": 1496153,
+    "sha256": "3cdae96e84608dda500f8c1052dcec48eb293b387f65d948016c9018e80e7fb0"
+  },
+  "the-second-pulse/Prints/01 A Mouthful of Air.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-01-a-mouthful-of-air.png",
+    "bytes": 2755403,
+    "sha256": "c5b92ede2e5d255bae07f818915751d478b493e26f3e4c2355146e12cb0541eb"
+  },
+  "the-second-pulse/Prints/02 Selvedge.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-02-selvedge.png",
+    "bytes": 2124858,
+    "sha256": "edb3ef095d3b7a410c552f250f2b5bcb138c24c62a1cebaa87b57fb65ec10b42"
+  },
+  "the-second-pulse/Prints/03 Undertow.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-03-undertow.png",
+    "bytes": 2601603,
+    "sha256": "1d96d127440d513442dd5003ebf26abc219f516b0ff5357b0d053a90474edf57"
+  },
+  "the-second-pulse/Prints/04 The Glaze Gives Way.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-04-the-glaze-gives-way.png",
+    "bytes": 2578346,
+    "sha256": "6d8b2dbaa3d6b65f2067b5457ccb536d97ae8f09f6b97ca35a3c69f59df77b06"
+  },
+  "the-second-pulse/Prints/05 What Wax Remembers.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-05-what-wax-remembers.png",
+    "bytes": 1429170,
+    "sha256": "42ac0b67d872089bc8be957623deccf5178944fafc55533c6562fb4bbcafe8fc"
+  },
+  "the-second-pulse/Prints/06 The Second Pulse.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/16-the-second-pulse-06-the-second-pulse.png",
+    "bytes": 2604818,
+    "sha256": "f0e2856f59c43102a1086ba3d31a3e7904751d513cb569019b0fb0fec2908a37"
+  },
+  "second-chances/Prints/01 A Place to Keep the Sun.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-01-a-place-to-keep-the-sun.png",
+    "bytes": 5312836,
+    "sha256": "5e185abee395985bf6472a6711f4afc27f3a9a220291bf90cf160b87603ffc06"
+  },
+  "second-chances/Prints/02 The Loose Stitch.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-02-the-loose-stitch.png",
+    "bytes": 3969997,
+    "sha256": "072be9f2647fba79b435671812dc68e23fa9950c1969efe34d65eb87f952fe7b"
+  },
+  "second-chances/Prints/03 Blue Fault.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-03-blue-fault.png",
+    "bytes": 5793256,
+    "sha256": "2791328f5adc822e71f6102895d443300027fb593f254af71729277ac2a1b3bd"
+  },
+  "second-chances/Prints/04 One Light On.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-04-one-light-on.png",
+    "bytes": 3926856,
+    "sha256": "f039fdb983ade3d6b4e21283b3284d65e1e8cca552d5314a918927f5481cd2f4"
+  },
+  "second-chances/Prints/05 The Keeper of Winter.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-05-the-keeper-of-winter.png",
+    "bytes": 3790434,
+    "sha256": "c728156034a126bed6301624764857a14a25c0b1004ebd574cc9c6eb411d87f7"
+  },
+  "second-chances/Prints/06 One Drop Still to Fall.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/17-second-chances-06-one-drop-still-to-fall.png",
+    "bytes": 3622557,
+    "sha256": "983233c2a2f253173e0237c5d3c3e1b47ceaa4c5deaebfafac1269ec0f56f1ac"
+  },
+  "the-blue-dimension/Prints/01 Porcelain.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-01-porcelain.png",
+    "bytes": 1334000,
+    "sha256": "7dbfaab50ebd9ce49d8532c6fcdde656b7891246f434bb8cb708a4617d9893d4"
+  },
+  "the-blue-dimension/Prints/02 Bathypelagic.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-02-bathypelagic.png",
+    "bytes": 1697971,
+    "sha256": "84d0edd64fe889f436a977b12d1e01a51bff12cb0acf18e1a5da62d7f029a445"
+  },
+  "the-blue-dimension/Prints/03 Reliquary.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-03-reliquary.png",
+    "bytes": 4921835,
+    "sha256": "b50ce07cc1abde9300a324dcdd5ed5705c549a3d30666b676ac9631cc6b6cbd4"
+  },
+  "the-blue-dimension/Prints/04 Glacier.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-04-glacier.png",
+    "bytes": 2746181,
+    "sha256": "eb291fd5d7b735fff779eaea9c62f9fa40edf2fb2ac4cc880621b8254a1932f1"
+  },
+  "the-blue-dimension/Prints/05 Blueprint of Heaven.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-05-blueprint-of-heaven.png",
+    "bytes": 6449445,
+    "sha256": "90921d908e035a13eae93ad6d3ef49be657d9c9918ea852d56601f51923f845b"
+  },
+  "the-blue-dimension/Prints/06 The Fourth Sea.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-06-the-fourth-sea.png",
+    "bytes": 2167067,
+    "sha256": "63d7e414bc7590179e32c398560ea7de600dab8c799e7e955b43abe9f48abf68"
+  }
+}

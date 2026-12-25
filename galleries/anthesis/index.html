@@ -84,12 +84,13 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <header><button id="back"><span data-icon="grid"></span>Index</button><button id="expand" title="Show image alone (F)"><span data-icon="expand"></span>Image only</button></header>
 <section aria-live="polite"><span id="count" class="small"></span><h2 id="name"></h2><p id="poem"></p><p id="caption"></p></section>
 <footer>
-<div class="tools"><a id="print" title="Open the 2400 × 2400 print" class="link" target="_blank" rel="noopener">Full PNG <span data-icon="open"></span></a><a id="scene" class="link" title="Save a copy of this Foldscape scene" download>Scene <span data-icon="save"></span></a><button id="zoom" aria-label="Zoom in"><span data-icon="zoom"></span></button></div>
+<div class="tools"><a id="print" title="Download the 2400 × 2400 print" class="link" download>Full PNG ↓</a><a id="scene" class="link" title="Save a copy of this Foldscape scene" download>Scene <span data-icon="save"></span></a><button id="zoom" aria-label="Zoom in"><span data-icon="zoom"></span></button></div>
 <div id="bar"><button id="auto"></button><div class="nav"><button id="prev" class="circle" aria-label="Previous plate"><span data-icon="left"></span></button><button id="next" class="circle" aria-label="Next plate"><span data-icon="right"></span></button></div></div>
 </footer>
 </aside>
 <button id="return" title="Return to notes (Esc)" aria-label="Return to notes"><span data-icon="close"></span></button>
 </main>
+<script src="../../assets/print-links.js"></script>
 <script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
@@ -123,7 +124,7 @@ function show(i){
  $('album').hidden=true;reader.hidden=false;
  $('count').textContent='Plate '+pad(now+1)+'   /   '+pad(works.length);
  $('name').textContent=title;$('poem').textContent=line;$('caption').textContent=note;
- $('print').href='Prints/'+path(now)+'.png';art.src=web('Prints/'+path(now)+'.png');art.alt=alt;
+ $('print').href=printURL('anthesis', 'Prints/'+path(now)+'.png');art.src=web('Prints/'+path(now)+'.png');art.alt=alt;
  $('scene').href='Scenes/'+path(now)+'.foldscape';
  $('scene').download=path(now)+'.foldscape';
  reset();window.scrollTo(0,0);

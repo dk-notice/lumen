@@ -122,8 +122,9 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <dialog id="details" aria-labelledby="ntitle">
 <div class="line"><span class="tag" id="nnum"></span><button id="close" aria-label="Close notes"><svg><use href="#cross"/></svg></button></div>
 <h2 id="ntitle"></h2><p id="story"></p><p id="tech"></p>
-<div class="downloads"><a class="tool" id="png" target="_blank" rel="noopener">Open PNG ↗</a><a class="tool" id="scene" download><svg><use href="#save"/></svg>Foldscape scene</a></div>
+<div class="downloads"><a class="tool" id="png" download>PNG ↓</a><a class="tool" id="scene" download><svg><use href="#save"/></svg>Foldscape scene</a></div>
 </dialog>
+<script src="../../assets/print-links.js"></script>
 <script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
@@ -162,7 +163,7 @@ function show(n){
  el('name').textContent=el('ntitle').textContent=title;
  el('story').textContent=note;el('nnum').textContent='Foldscape   /   '+num;
  el('tech').textContent='2550 × 1486 px   ·   '+(current===2?512:256)+' samples per pixel';
- el('png').href=path(current);el('scene').href=path(current,true);
+ el('png').href=printURL('the-glass-tide', path(current));el('scene').href=path(current,true);
  document.title=title+' · The Glass Tide'
 }
 function play(on){

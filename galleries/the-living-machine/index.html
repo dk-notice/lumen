@@ -246,7 +246,8 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
   <div id="time" class="row"><button id="run"></button><input type="range" id="dial" min="0" max="60" step="1" value="0" aria-label="4D unfold angle"><output id="angle" class="data" for="dial"></output></div>
   <div class="row"><span class="dim data">4D Unfold</span><span class="space"></span><a download href="The Escapement.mp4" title="Save the full loop">MP4</a><span class="dim">·</span><a download id="phase" title="Open the PNG in Foldscape to edit its scene"><svg viewBox="0 0 24 24"><use href="#save"/></svg>Save frame</a></div>
  </div>
-</section><script>
+</section><script src="../../assets/print-links.js"></script>
+<script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
 
@@ -292,7 +293,7 @@ function show(i){
   pic.alt=m?detail:wide;pic.src=web(path(page,m));
   for(const a of [$('png'+m),$('scene'+m)]){
    const sc=a.id.startsWith('scene');
-   a.href=path(page,m,sc);a.download=base(page)+(m?' — Detail':'')+(sc?'.foldscape':'.png');
+   a.href=sc ? path(page,m,true) : printURL('the-living-machine', path(page,m));a.download=base(page)+(m?' — Detail':'')+(sc?'.foldscape':'.png');
   }
  }
 }
