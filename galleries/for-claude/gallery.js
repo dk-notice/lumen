@@ -47,7 +47,7 @@ function show(today = false) {
   $('print').src = 'preview/' + path + '.webp'
   $('print').alt = today ? 'The same floating slabs, now banded in red, green, ochre and blue.' : alt
   $('edition').textContent = first ? (today ? 'Current scene · Orbit gradient' : 'Original scene · Newer builds render stripes') : (last ? '10 seconds · Silent loop' : '2400 × 1500')
-  $('png').href = path + '.png'
+  $('png').href = printURL('for-claude', path + '.png')
   $('scene').href = base + 'Scenes/' + filename(active) + '.foldscape'
   $('play').hidden = $('mp4').hidden = !last
   $('counter').textContent = number(active + 1) + ' / ' + number(works.length)
@@ -67,7 +67,7 @@ function advance(by) {
 }
 function loadLarge() {
   $('large').alt = $('print').alt
-  $('large').src = $('png').href
+  $('large').src = $('print').src
 }
 $('enlarge').onclick = () => {
   loadLarge()

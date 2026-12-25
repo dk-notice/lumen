@@ -122,12 +122,13 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <div aria-live="polite"><div id="meta" class="micro signal"></div><h2 id="title"></h2></div>
 <p id="note"></p>
 <div class="group">
-<a id="print" target="_blank" rel="noopener" title="Open the 2560 × 1440 print">Full PNG <span data-i="open"></span></a>
+<a id="print" download title="Download the 2560 × 1440 print">Full PNG ↓</a>
 <a id="scene" download title="Download the Foldscape scene">Scene <span data-i="save"></span></a>
 <div class="arrows"><button class="round" id="prev" aria-label="Previous"><span data-i="left"></span></button><button class="round" id="next" aria-label="Next"><span data-i="right"></span></button></div>
 </div></footer>
 <button id="leave" class="round" aria-label="Show controls"><span data-i="close"></span></button>
 </main>
+<script src="../../assets/print-links.js"></script>
 <script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
@@ -194,7 +195,7 @@ function openWork(i){
  $('meta').textContent=pad(now+1)+' / 08   ·   '+hi+' iterations';
  $('final').src=web('Prints/'+file(now)+'.png');$('final').alt=alt;
  $('study').src=web('Studies/'+file(now)+'.png');$('study').alt=name+' at '+lo+' iterations';
- $('print').href='Prints/'+file(now)+'.png';$('scene').href='Scenes/'+file(now)+'.foldscape';$('scene').download=file(now)+'.foldscape';
+ $('print').href=printURL('rift', 'Prints/'+file(now)+'.png');$('scene').href='Scenes/'+file(now)+'.foldscape';$('scene').download=file(now)+'.foldscape';
  $('early').textContent=lo+' iterations';$('late').textContent=hi+' iterations';
  reset();range.value=50;slide();window.scrollTo(0,0);
 }

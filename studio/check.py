@@ -1,8 +1,9 @@
 """Check links, print/scene pairs, previews, and the gallery catalog."""
 from pathlib import Path
-import json
+import json, re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+from print_archive import ARCHIVE, PREFIX, SCRIPT, print_script
 
 ROOT=Path(__file__).resolve().parents[1]
 links=[]
@@ -18,7 +19,7 @@ class Links(HTMLParser):
         el=dict(attrs)
         if 'id' in el:
             anchors[self.file].add(el['id'])
-        for k in ['href','src','data-src']:
+        for k in ['href','src','data-src','data-print','data-preview','data-scene','poster']:
             if el.get(k):links.append((self.file,el[k]))
 
 for page in ROOT.rglob('*.html'):
@@ -29,7 +30,12 @@ for page in ROOT.rglob('*.html'):
 for page,link in links:
     url=urlsplit(link)
     if url.scheme=='https':continue
-    dest=(page.parent/unquote(url.path)).resolve() if url.path else page
+    path=unquote(url.path)
+    if path.startswith('/lumen/'):
+        dest=(ROOT/path.removeprefix('/lumen/')).resolve()
+        if dest.is_dir():dest=dest/'index.html'
+    else:
+        dest=(page.parent/path).resolve() if path else page
     if not dest.is_file() or not dest.is_relative_to(ROOT):
         errors.append(f'{page.name} links to a missing file: {link}')
     if url.fragment and dest in anchors and 'galleries' not in dest.parts and url.fragment not in anchors[dest]:
@@ -39,20 +45,51 @@ items=json.loads((ROOT/'studio/collections.json').read_text())
 for key in ['slug','no']:
     if len({c[key] for c in items})!=len(items):errors.append(f'Duplicate {key}')
 
+if SCRIPT.read_text()!=print_script():
+    errors.append('Outdated print links. Run python3 studio/build.py.')
+urls=set()
+for key,record in ARCHIVE.items():
+    url=record['url']
+    if url in urls or not re.fullmatch(re.escape(PREFIX)+r'[\w.-]+/[\w.-]+\.png',url):
+        errors.append('Duplicate or invalid print URL for '+key)
+    if not re.fullmatch('[0-9a-f]{64}',record['sha256']) or record['bytes']<=0:
+        errors.append('Invalid print metadata for '+key)
+    urls.add(url)
+
+galleries=ROOT/'galleries'
+expected=set()
 for c in items:
-    base=ROOT/'galleries'/c['slug']
-    if not (base/'index.html').exists() or not (base/'Prints').exists():
-        errors.append('Missing gallery '+c['slug'])
-    for print_file in base.rglob('Prints/*.png'):
-        scene=print_file.parent.parent/'Scenes'/(print_file.stem+'.foldscape')
-        if not scene.is_file() or not json.loads(scene.read_text()).get('scene'):
-            errors.append(f'Bad or missing scene for {print_file.name}')
+    base=galleries/c['slug']
+    page=base/'index.html'
+    scenes=list(base.rglob('*.foldscape'))
+    if not page.is_file() or not scenes:
+        errors.append('Missing gallery or scenes for '+c['slug'])
+        continue
+    body=page.read_text()
+    # Some galleries store the link in embedded JSON instead of an anchor.
+    direct=set(re.findall(re.escape(PREFIX)+r'[^"\s<>]+',body))
+    for url in direct-urls:errors.append(f'Unknown print in {page}: {url}')
+    dynamic='src="../../assets/print-links.js"' in body
+    if dynamic:
+        scripts=body+'\n'.join(p.read_text() for p in base.glob('*.js'))
+        if "printURL('"+c['slug']+"'," not in scripts:
+            errors.append('Missing dynamic print lookup for '+c['slug'])
+    for scene in scenes:
+        if not json.loads(scene.read_text()).get('scene'):
+            errors.append(f'Bad scene for {scene}')
+        print_file=scene.parent.parent/'Prints'/(scene.stem+'.png')
+        key=print_file.relative_to(galleries).as_posix()
+        expected.add(key)
+        if key not in ARCHIVE:
+            errors.append('No archived print for '+key)
+        elif not dynamic and ARCHIVE[key]['url'] not in direct:
+            errors.append('Missing gallery download for '+key)
         for folder in ('thumb','preview'):
             web=base/folder/print_file.relative_to(base).with_suffix('.webp')
             if not web.is_file():errors.append('Missing '+str(web))
-    for f in base.rglob('*.foldscape'):
-        if not (f.parent.parent/'Prints'/(f.stem+'.png')).is_file():
-            errors.append('No print for '+str(f))
+for key in ARCHIVE.keys()-expected:errors.append('No scene for '+key)
+for p in galleries.rglob('Prints/*.png'):
+    errors.append(f'Publish the original through Releases and exclude it from Pages: {p}')
 if errors:raise SystemExit('\n'.join(errors))
 print(len(anchors),'pages checked,',len(links),'links,',len(items),'collections,',len(list((ROOT/'galleries').rglob('*.foldscape'))),'scene/print pairs.')
 

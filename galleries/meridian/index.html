@@ -112,7 +112,7 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <div aria-live="polite"><div class="row num" id="plate"></div><h2 id="title"></h2><p id="verse"></p></div>
 <svg id="path" aria-hidden="true" viewBox="0 0 320 74" preserveAspectRatio="none"></svg>
 <p id="story"></p><p id="meta"></p>
-<div class="links"><a id="print" target="_blank" rel="noopener">Open print ↗</a><a download id="scene">Foldscape scene ↓</a></div>
+<div class="links"><a id="print" download>Print ↓</a><a download id="scene">Foldscape scene ↓</a></div>
 </div>
 <nav id="bar" class="row"><button class="action" id="auto" title="Slideshow (P)"><svg><use href="#play"/></svg><span>Slideshow</span></button>
 <div class="pager"><button id="prev" class="turn" aria-label="Previous print"><svg><use href="#right"/></svg></button><button id="next" class="turn" aria-label="Next print"><svg><use href="#right"/></svg></button></div></nav>
@@ -121,6 +121,7 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 </main>
 <dialog id="viewer" aria-label="Enlarged print"><div id="pan"><img id="zoom" alt="" draggable="false"></div>
 <div id="float"><span id="count"></span><button class="action" id="scale">Detail</button><button class="action" id="exit" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M5 19L19 5"/></svg></button></div></dialog>
+<script src="../../assets/print-links.js"></script>
 <script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
@@ -152,7 +153,7 @@ function read(i){
  $('title').textContent=title;$('verse').textContent=verse;$('story').textContent=note;
  $('plate').innerHTML='<span>Plate '+num+' / 08</span><span>'+time+'</span>';
  $('meta').textContent='1680 × 2100 px  ·  '+samples+' samples per pixel';
- $('print').href=file(current);$('scene').href=file(current,true);
+ $('print').href=printURL('meridian', file(current));$('scene').href=file(current,true);
  document.title=title+' — MERIDIAN';clock(current);
  if(viewer.open){detail(false);zoomImage()}
  else{window.scrollTo(0,0);$('side').scrollTop=0;if(entering)$('art').focus({preventScroll:true})}

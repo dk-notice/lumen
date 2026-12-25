@@ -64,7 +64,7 @@ function refresh() {
   work.setAttribute('aria-busy','true')
   work.src = preview
   work.alt = works[index].alt
-  byId('png').href = dir + 'Prints/' + file + '.png'
+  byId('png').href = printURL('where-the-light-catches', dir + 'Prints/' + file + '.png')
   byId('png').download = download + '.png'
   byId('scene').href = dir + 'Scenes/' + file + '.foldscape'
   byId('scene').download = download + '.foldscape'

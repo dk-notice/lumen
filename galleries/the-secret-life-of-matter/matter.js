@@ -15,7 +15,7 @@ const paths = (piece,side) => {
   return {
     thumb: 'thumb/'+prefix+'Prints/'+name+'.webp',
     preview: 'preview/'+prefix+'Prints/'+name+'.webp',
-    print: prefix+'Prints/'+name+'.png',
+    print: printURL('the-secret-life-of-matter', prefix+'Prints/'+name+'.png'),
     scene: prefix+'Scenes/'+name+'.foldscape'
   }
 }

@@ -197,6 +197,7 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <button class="icon" id="next" title="Next (→)" aria-label="Next"><svg viewBox="0 0 24 24"><use href="#arrow"/></svg></button></div>
 </div>
 </section>
+<script src="../../assets/print-links.js"></script>
 <script>
 const thumb = filename => 'thumb/'+filename.slice(0,-4)+'.webp';
 const web = filename => 'preview/'+filename.slice(0,-4)+'.webp';
@@ -247,7 +248,7 @@ function details(){
  $('desc').textContent=works[page][dark?2:1];
  for(const a of [$('print'),$('scene')]){
   const scene=a.id==='scene';
-  a.href=file(page,dark,scene);
+  a.href=scene ? file(page,dark,true) : printURL('eon', file(page,dark));
   a.download=name(page)+(dark?' — Night':' — Day')+(scene?'.foldscape':'.png');
  }
 }
