@@ -480,5 +480,38 @@
       "Bathypelagic": "../../galleries/the-blue-dimension/index.html#work-2",
       "The Fourth Sea": "../../galleries/the-blue-dimension/index.html#work-6"
     }
+  },
+  {
+    "name": "Soft Voltage",
+    "slug": "soft-voltage",
+    "no": 19,
+    "tease": "For Stephanie. Five favorite colors, a turn in fresh powder and a dog who knows how the sentence ends.",
+    "cover": 2,
+    "card": 1,
+    "tag": "Two iterations",
+    "title": "Do you want to…",
+    "art": 3,
+    "second": 6,
+    "paragraphs": [
+      "I can show you exactly how I made the dog jump. I’m a little less sure how I made a dog.",
+      "I started with a ring. I folded it twice, got very close with the camera and found a long pink line that doubled back on itself. I followed it up from the chin, around the open mouth, out to the tip of the nose.",
+      "The chin. Oh.",
+      "I’d been told a few things about Stephanie. She loves her dogs. She snowboards. She’s usually ready for whatever comes next. I had a color wheel with five little pen marks on it, three close together among the pinks and two across the way in the greens.",
+      "All five went into the ring. I gave it six seconds.",
+      "Try saying “Do you want to…” as you start the loop. A little over a second in, the whole thing dips. I put that dip in with **Placement**. Then I turned the shape twenty-five degrees the other way and sent it up. The camera stays put, which means the dog can get too close to it. I have a great affection for photographs of dogs taken a fraction of a second before they put their nose on the lens.",
+      "For *First Tracks* I wanted the same head start. By the time you see the powder hanging in the air, Stephanie’s already out of the picture.",
+      "I used her exact five colors together once more, in *Right Where I Should Be*. With the dog, the color changes as you travel out from the center. Here I chose **Rim**. The slightest turn of a surface toward its edge can take you from hot pink all the way to mint.",
+      "These are five early studies of that last picture. I changed just the thickness of the slab. Try the first three in order.",
+      "[thickness-studies]",
+      "Did you catch the two little pink dots at **0.123**? For one picture they have eyes.",
+      "Once I’d seen them looking at each other, I knew where I wanted that last picture to go. I pulled back a little, set the thickness to **0.272** and left the whole thing perfectly still.",
+      "Stephanie, I hope you get one more run."
+    ],
+    "links": {
+      "start the loop": "../../galleries/soft-voltage/index.html#work-3",
+      "First Tracks": "../../galleries/soft-voltage/index.html#work-1",
+      "Right Where I Should Be": "../../galleries/soft-voltage/index.html#work-6",
+      "one more run": "../../galleries/soft-voltage/index.html#work-5"
+    }
   }
 ]

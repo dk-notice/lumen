@@ -160,7 +160,13 @@ const printLinks = {
   "the-blue-dimension/Prints/03 Reliquary.png": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-03-reliquary.png",
   "the-blue-dimension/Prints/04 Glacier.png": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-04-glacier.png",
   "the-blue-dimension/Prints/05 Blueprint of Heaven.png": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-05-blueprint-of-heaven.png",
-  "the-blue-dimension/Prints/06 The Fourth Sea.png": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-06-the-fourth-sea.png"
+  "the-blue-dimension/Prints/06 The Fourth Sea.png": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-06-the-fourth-sea.png",
+  "soft-voltage/Prints/01 First Tracks.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-01-first-tracks.png",
+  "soft-voltage/Prints/02 Wild Heart.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-02-wild-heart.png",
+  "soft-voltage/Prints/03 Did You Say Outside.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.png",
+  "soft-voltage/Prints/04 Gravity Is Optional.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-04-gravity-is-optional.png",
+  "soft-voltage/Prints/05 One More Run.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.png",
+  "soft-voltage/Prints/06 Right Where I Should Be.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png"
 };
 
 function printURL(gallery, file) {

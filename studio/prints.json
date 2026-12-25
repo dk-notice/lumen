@@ -803,5 +803,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-01-18/18-the-blue-dimension-06-the-fourth-sea.png",
     "bytes": 2167067,
     "sha256": "63d7e414bc7590179e32c398560ea7de600dab8c799e7e955b43abe9f48abf68"
+  },
+  "soft-voltage/Prints/01 First Tracks.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-01-first-tracks.png",
+    "bytes": 2677098,
+    "sha256": "1428b289573cb6eb6fb4df07764d24f86fde80bcfb97488366fc1133afdfa614"
+  },
+  "soft-voltage/Prints/02 Wild Heart.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-02-wild-heart.png",
+    "bytes": 3197865,
+    "sha256": "7ac79b12513841e18db6e25070b1d1dff69da4cb74db715b81e38854e13b3e3f"
+  },
+  "soft-voltage/Prints/03 Did You Say Outside.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.png",
+    "bytes": 990316,
+    "sha256": "f995f36d6de97c108e09f47f154fdfc1716045ff29234e028576dc15a1845f91"
+  },
+  "soft-voltage/Prints/04 Gravity Is Optional.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-04-gravity-is-optional.png",
+    "bytes": 4200804,
+    "sha256": "4d4779fb1a2af1f27e257ef14f09501266d6dd1dba774952cb17fbca00a1a043"
+  },
+  "soft-voltage/Prints/05 One More Run.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.png",
+    "bytes": 5247828,
+    "sha256": "62bff16286f9693ab736748d7f10ac906fb9a2655afb3e95a199c06627d44b58"
+  },
+  "soft-voltage/Prints/06 Right Where I Should Be.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png",
+    "bytes": 1677545,
+    "sha256": "8f586ec7e0175bc85d38763adb73dd43231b56dd1af6c0d4a67d9df4e5201dc0"
   }
 }
