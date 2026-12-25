@@ -76,6 +76,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Blue Dimension':name='The <i>Blue</i><br>Dimension'
         if name=='Second Chances':name='Second<br><i>Chances</i>'
         if name=='The Second Pulse':name='The <i>Second</i><br>Pulse'
         if name=='Borrowed Time':name='Borrowed<br><i>Time</i>'
@@ -153,6 +154,10 @@ def journal():
         work=c['art']
         other=c['second']
         note=linked_note(c)
+        if c['slug']=='the-blue-dimension':
+            proofs=''.join(f'<img loading="lazy" width="304" height="228" alt="" src="@/galleries/the-blue-dimension/Studies/{n}.webp">' for n in range(1,5))
+            strip=f'<figure class="blue-proofs"><div>{proofs}</div><figcaption>Four of the first studies. White specimens against a blue sky.</figcaption></figure>'
+            note=note.replace('</p>', '</p>'+strip, 1)
         caption=pic(c,other)[1]
         postfix={'Details':'under magnification','Night':'after dark'}.get(str(other).split('/')[0],'')
         if postfix:caption+=', '+postfix

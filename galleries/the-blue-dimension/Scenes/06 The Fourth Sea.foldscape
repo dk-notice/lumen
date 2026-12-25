@@ -1,0 +1,1080 @@
+{
+  "format" : "foldscape-scene",
+  "scene" : {
+    "camera" : {
+      "distance" : 6.19,
+      "fieldOfView" : 36,
+      "pitch" : 2.6,
+      "target" : [
+        -0.32,
+        -0.03,
+        0
+      ],
+      "yaw" : 11
+    },
+    "fractal" : {
+      "boxFold" : false,
+      "boxFoldLimit" : 1,
+      "centre" : [
+        1.22,
+        0.92,
+        0.36
+      ],
+      "cutout" : {
+        "azimuth" : -126,
+        "center" : [
+          -0.9,
+          0.5,
+          -0.65
+        ],
+        "elevation" : 24,
+        "kind" : "off",
+        "offset" : 0,
+        "radius" : 1.15
+      },
+      "foldPasses" : 1,
+      "foldSmoothness" : 0.16,
+      "foldsTwice" : false,
+      "iterations" : 3,
+      "mengerFold" : false,
+      "mengerOffset" : 0.5,
+      "midFoldSplit" : 0,
+      "planes" : [
+        {
+          "normal" : [
+            1,
+            0,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            1,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            0,
+            1
+          ],
+          "offset" : 0
+        }
+      ],
+      "postTransform" : {
+        "rotation" : [
+          23,
+          21,
+          7
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "preTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "rotateBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "rotationStep" : [
+        0,
+        0,
+        0
+      ],
+      "scale" : 2.35,
+      "schedule" : {
+        "boxFold" : false,
+        "centre" : [
+          1,
+          1,
+          1
+        ],
+        "fold" : "same",
+        "isEnabled" : false,
+        "mengerFold" : false,
+        "scale" : 2.5,
+        "sphereFold" : false,
+        "startIteration" : 3
+      },
+      "shape" : {
+        "kind" : "slab",
+        "rounding" : 0.06,
+        "size" : 1.08,
+        "thickness" : 0.069
+      },
+      "shiftBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "slice4D" : {
+        "centreW" : 0.73,
+        "foldAngle" : 17,
+        "isEnabled" : true,
+        "sliceW" : 1.65,
+        "xw" : -5,
+        "yw" : 12,
+        "zw" : 17
+      },
+      "sphereFold" : false,
+      "sphereInnerRadius" : 0.5,
+      "sphereOuterRadius" : 1,
+      "warp" : {
+        "bend" : 0,
+        "inversionCenter" : [
+          0,
+          -2,
+          0
+        ],
+        "inversionEnabled" : false,
+        "inversionRadius" : 1.5,
+        "maxMarchDistance" : 60,
+        "repeatMode" : "off",
+        "repeatSpacing" : [
+          4,
+          4,
+          4
+        ],
+        "repeatX" : true,
+        "repeatY" : false,
+        "repeatZ" : true,
+        "twist" : 0,
+        "warpAxis" : "y"
+      }
+    },
+    "ground" : {
+      "amount" : 1,
+      "colour" : [
+        0.09305896284668745,
+        0.03189603307301153,
+        0.09989872824711389
+      ],
+      "height" : -0.57,
+      "isShown" : true,
+      "metal" : 0.647,
+      "radius" : 2.4,
+      "rippleAngle" : 0,
+      "ripplePattern" : "rings",
+      "ripplePhase" : 0,
+      "rippleSize" : 0.254,
+      "ripples" : 0.036,
+      "roughness" : 0.094,
+      "shape" : "endless"
+    },
+    "lens" : {
+      "aperture" : 0,
+      "bokehBlades" : 0,
+      "bokehRotation" : 0,
+      "focus" : 1
+    },
+    "lighting" : {
+      "backgroundBrightness" : 1.05,
+      "backgroundHorizon" : [
+        1,
+        0.4178850708481375,
+        0.19120168274079138
+      ],
+      "backgroundZenith" : [
+        0.11443537382697373,
+        0.009134058702220787,
+        0.043735029256973465
+      ],
+      "bounces" : 2,
+      "emissiveMultiplier" : 1,
+      "fog" : {
+        "amount" : 1,
+        "anisotropy" : 0.6,
+        "distance" : 61,
+        "hug" : 0.21,
+        "isShown" : true,
+        "scatter" : 0
+      },
+      "haloSize" : 13.70415528025014,
+      "haloStrength" : 0,
+      "lights" : [
+        {
+          "azimuth" : 42,
+          "beamEdge" : 0.5,
+          "beamWidth" : 360,
+          "brightness" : 3.25,
+          "colour" : [
+            0.5840784178911641,
+            0.7835377915261935,
+            1
+          ],
+          "distanceAhead" : 0,
+          "elevation" : 31,
+          "falloff" : 1,
+          "followsCamera" : false,
+          "kind" : "directional",
+          "localDistance" : 3.5,
+          "localRadius" : 0.25,
+          "size" : 21
+        },
+        {
+          "azimuth" : -64,
+          "beamEdge" : 0.5,
+          "beamWidth" : 360,
+          "brightness" : 1.58,
+          "colour" : [
+            0.07036009569659588,
+            0.20863687014525575,
+            0.8549926081242338
+          ],
+          "distanceAhead" : 0,
+          "elevation" : 3,
+          "falloff" : 1,
+          "followsCamera" : false,
+          "kind" : "directional",
+          "localDistance" : 3.5,
+          "localRadius" : 0.25,
+          "size" : 5
+        }
+      ],
+      "separateBackground" : true,
+      "skyBrightness" : 0.38,
+      "skyHorizon" : [
+        0.9130986517934192,
+        0.4072402119017367,
+        0.31854677812509186
+      ],
+      "skyZenith" : [
+        0.162029375639111,
+        0.08865558628577294,
+        0.6104955708078648
+      ],
+      "sunAzimuth" : 143,
+      "sunBrightness" : 3.8,
+      "sunColour" : [
+        1,
+        0.665387298282272,
+        0.3277780980565422
+      ],
+      "sunElevation" : 9,
+      "sunFollowsCamera" : false,
+      "sunSize" : 5.4
+    },
+    "material" : {
+      "absorptionDepth" : 0.5,
+      "bump" : 0,
+      "bumpPattern" : "grain",
+      "bumpSize" : 0.08,
+      "coat" : 0.315,
+      "coatDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "coatRoughness" : 0.04,
+      "cutFace" : {
+        "amount" : 1,
+        "coat" : 0,
+        "colour" : [
+          0.6382832153523972,
+          0.34239163959260344,
+          0.09462962659456918
+        ],
+        "colourAmount" : 1,
+        "emission" : 0,
+        "isEnabled" : false,
+        "metal" : 0,
+        "roughness" : 0.15
+      },
+      "emissionDriver" : {
+        "high" : 3,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "emissionDriverColour" : [
+        1,
+        0.47699978456654196,
+        0.0835351274258047
+      ],
+      "glitterSmoothing" : 0.25,
+      "gradientClamp" : false,
+      "gradientColours" : [
+        [
+          0,
+          0.004391442037410293,
+          0.0382043715953465
+        ],
+        [
+          0,
+          0.04970656598412723,
+          0.24620132670783548
+        ],
+        [
+          0,
+          0.03433980680868217,
+          0.18116424424986022
+        ],
+        [
+          0.0015176349177441874,
+          0.0382043715953465,
+          0.14412847085805777
+        ],
+        [
+          0.005181516702338386,
+          0.19806931955994886,
+          0.7230551289219693
+        ]
+      ],
+      "gradientCount" : 5,
+      "gradientEmissions" : [
+        0,
+        0.016,
+        0.023,
+        0.031,
+        0.082
+      ],
+      "gradientMax" : 1,
+      "gradientMin" : 0,
+      "gradientOffset" : 0.42,
+      "gradientRepeat" : 1.67,
+      "gradientSource" : "radial",
+      "ior" : 1.5,
+      "metal" : 0.38,
+      "metalDriver" : {
+        "high" : 0.96,
+        "low" : 0,
+        "rangeMax" : 0.02,
+        "rangeMin" : 0.14,
+        "source" : "crease"
+      },
+      "roughness" : 0.366,
+      "roughnessDriver" : {
+        "high" : 0.15,
+        "low" : 1,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "sheen" : 0,
+      "sheenColour" : [
+        0.8900054069935289,
+        0.8688993866725532,
+        0.8275708303626798
+      ],
+      "sheenRoughness" : 0.5,
+      "slopeAmount" : 0,
+      "slopeAngle" : 60,
+      "subsurface" : 0,
+      "subsurfaceColour" : [
+        0.8900054069935289,
+        0.47699978456654196,
+        0.26327340845612224
+      ],
+      "subsurfaceDepth" : 0.15,
+      "top" : [
+        0.6038273388553378,
+        0.5542217602988447,
+        0.46236136930676214
+      ],
+      "translucency" : 0,
+      "translucencyColour" : [
+        1,
+        0.5704815954749093,
+        0.23302199930143813
+      ],
+      "translucencyDepth" : 0.15,
+      "transmission" : 0
+    },
+    "placement" : {
+      "position" : [
+        0,
+        0,
+        0
+      ],
+      "rotation" : [
+        0,
+        0,
+        0
+      ],
+      "size" : 1
+    },
+    "post" : {
+      "bloom" : 0.046,
+      "bloomRadius" : 0.84,
+      "bloomThreshold" : 0.92,
+      "chromaticAberration" : 0.0005,
+      "curve" : {
+        "all" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "blue" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "green" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "red" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        }
+      },
+      "depthAberration" : 0,
+      "exposure" : -0.25,
+      "grade" : {
+        "all" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "blue" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "green" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "red" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        }
+      },
+      "grain" : 0,
+      "lensDistortion" : 0,
+      "toneMap" : "aces",
+      "vignette" : 0.06
+    }
+  },
+  "timeline" : {
+    "cameraPath" : "smooth",
+    "length" : 9,
+    "tracks" : {
+      "shape" : [
+        {
+          "easing" : "ease",
+          "id" : "165ACA87-E6F6-4B0E-8677-60E7F3564E10",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : false,
+              "boxFoldLimit" : 1,
+              "centre" : [
+                1.22,
+                0.92,
+                0.36
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0.16,
+              "foldsTwice" : false,
+              "iterations" : 3,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  23,
+                  21,
+                  7
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.35,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "slab",
+                "rounding" : 0.06,
+                "size" : 1.08,
+                "thickness" : 0.069
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.73,
+                "foldAngle" : 17,
+                "isEnabled" : true,
+                "sliceW" : 1.65,
+                "xw" : -5,
+                "yw" : 12,
+                "zw" : 17
+              },
+              "sphereFold" : false,
+              "sphereInnerRadius" : 0.5,
+              "sphereOuterRadius" : 1,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "ease",
+          "id" : "5D00D901-1575-4E60-A697-6518A375D0CA",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : false,
+              "boxFoldLimit" : 1,
+              "centre" : [
+                1.22,
+                0.92,
+                0.36
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0.16,
+              "foldsTwice" : false,
+              "iterations" : 3,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  23,
+                  21,
+                  7
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.35,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "slab",
+                "rounding" : 0.06,
+                "size" : 1.08,
+                "thickness" : 0.069
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.73,
+                "foldAngle" : 15,
+                "isEnabled" : true,
+                "sliceW" : 0.09,
+                "xw" : 1,
+                "yw" : 12,
+                "zw" : 17
+              },
+              "sphereFold" : false,
+              "sphereInnerRadius" : 0.5,
+              "sphereOuterRadius" : 1,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 4.5
+        },
+        {
+          "easing" : "ease",
+          "id" : "4EE61932-FF29-435F-881E-CF78E8D45474",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : false,
+              "boxFoldLimit" : 1,
+              "centre" : [
+                1.22,
+                0.92,
+                0.36
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0.16,
+              "foldsTwice" : false,
+              "iterations" : 3,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  23,
+                  21,
+                  7
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.35,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "slab",
+                "rounding" : 0.06,
+                "size" : 1.08,
+                "thickness" : 0.069
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.73,
+                "foldAngle" : 17,
+                "isEnabled" : true,
+                "sliceW" : 1.65,
+                "xw" : -5,
+                "yw" : 12,
+                "zw" : 17
+              },
+              "sphereFold" : false,
+              "sphereInnerRadius" : 0.5,
+              "sphereOuterRadius" : 1,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 9
+        }
+      ],
+      "sky" : [
+        {
+          "easing" : "steady",
+          "id" : "CFFF8B86-25BB-4DC4-8154-22C99FFAB9BD",
+          "settings" : {
+            "backgroundBrightness" : 1.05,
+            "backgroundHorizon" : [
+              1,
+              0.4178850708481375,
+              0.19120168274079138
+            ],
+            "backgroundZenith" : [
+              0.11443537382697373,
+              0.009134058702220787,
+              0.043735029256973465
+            ],
+            "bounces" : 2,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 61,
+              "hug" : 0.21,
+              "isShown" : true,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.09305896284668745,
+                0.03189603307301153,
+                0.09989872824711389
+              ],
+              "height" : -0.57,
+              "isShown" : true,
+              "metal" : 0.647,
+              "radius" : 2.4,
+              "rippleAngle" : 0,
+              "ripplePattern" : "rings",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.254,
+              "ripples" : 0.036,
+              "roughness" : 0.094,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.38,
+            "skyHorizon" : [
+              0.9130986517934192,
+              0.4072402119017367,
+              0.31854677812509186
+            ],
+            "skyZenith" : [
+              0.162029375639111,
+              0.08865558628577294,
+              0.6104955708078648
+            ]
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "ease",
+          "id" : "53D1D047-0AF4-4691-98E5-4E8E872DDDAA",
+          "settings" : {
+            "backgroundBrightness" : 1.05,
+            "backgroundHorizon" : [
+              1,
+              0.4178850708481375,
+              0.19120168274079138
+            ],
+            "backgroundZenith" : [
+              0.11443537382697373,
+              0.009134058702220787,
+              0.043735029256973465
+            ],
+            "bounces" : 2,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 61,
+              "hug" : 0.21,
+              "isShown" : true,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.09305896284668745,
+                0.03189603307301153,
+                0.09989872824711389
+              ],
+              "height" : -0.57,
+              "isShown" : true,
+              "metal" : 0.647,
+              "radius" : 2.4,
+              "rippleAngle" : 0,
+              "ripplePattern" : "rings",
+              "ripplePhase" : 4,
+              "rippleSize" : 0.254,
+              "ripples" : 0.036,
+              "roughness" : 0.094,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.38,
+            "skyHorizon" : [
+              0.9130986517934192,
+              0.4072402119017367,
+              0.31854677812509186
+            ],
+            "skyZenith" : [
+              0.162029375639111,
+              0.08865558628577294,
+              0.6104955708078648
+            ]
+          },
+          "time" : 9
+        }
+      ]
+    }
+  },
+  "version" : 2
+}

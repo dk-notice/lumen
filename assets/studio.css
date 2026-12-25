@@ -296,3 +296,18 @@ nav a{display:block;padding-block:12px}
   .slide.second-chances .heroart img{mask-image:none}
   .slide.second-chances :is(h1,h2){font-size:clamp(44px,13.9vw,82px)}
 }
+
+.slide.the-blue-dimension .heroart{width:76%;right:-11%}
+.slide.the-blue-dimension .heroart img{object-fit:contain}
+.slide.the-blue-dimension :is(h1,h2){font-size:min(6.8vw,134px)}
+.slide.the-blue-dimension :is(h1,h2) i{color:#9ec9ff}
+.slide.the-blue-dimension p{max-width:22em}
+.blue-proofs{margin:1.6em 0}
+.blue-proofs div{display:grid;gap:3px;grid-template-columns:repeat(4,1fr)}
+.blue-proofs img{height:auto;aspect-ratio:4/3}
+@media(max-width:540px){.blue-proofs div{grid-template-columns:1fr 1fr}}
+@media(max-width:790px){
+  .slide.the-blue-dimension .heroart{width:100vw;right:auto;height:min(74vw,47svh);mask-image:none}
+  .slide.the-blue-dimension :is(h1,h2){font-size:clamp(43px,13vw,82px)}
+  .slide.the-blue-dimension p{max-width:33em}
+}
