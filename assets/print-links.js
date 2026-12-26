@@ -166,7 +166,13 @@ const printLinks = {
   "soft-voltage/Prints/03 Did You Say Outside.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-03-did-you-say-outside.png",
   "soft-voltage/Prints/04 Gravity Is Optional.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-04-gravity-is-optional.png",
   "soft-voltage/Prints/05 One More Run.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-05-one-more-run.png",
-  "soft-voltage/Prints/06 Right Where I Should Be.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png"
+  "soft-voltage/Prints/06 Right Where I Should Be.png": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png",
+  "the-days-between/Prints/01 The Last Star.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-01-the-last-star.png",
+  "the-days-between/Prints/02 Rime.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-02-rime.png",
+  "the-days-between/Prints/03 The Quiet Street.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-03-the-quiet-street.png",
+  "the-days-between/Prints/04 The Hour Keepers.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-04-the-hour-keepers.png",
+  "the-days-between/Prints/05 Paperwhite.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-05-paperwhite.png",
+  "the-days-between/Prints/06 Where It Landed.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-06-where-it-landed.png"
 };
 
 function printURL(gallery, file) {

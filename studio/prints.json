@@ -833,5 +833,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-19-soft-voltage/19-soft-voltage-06-right-where-i-should-be.png",
     "bytes": 1677545,
     "sha256": "8f586ec7e0175bc85d38763adb73dd43231b56dd1af6c0d4a67d9df4e5201dc0"
+  },
+  "the-days-between/Prints/01 The Last Star.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-01-the-last-star.png",
+    "bytes": 2463718,
+    "sha256": "98720ce4058816c900ab1d6688604b97b4e7c0e1890e47fd88de8e5e445ce8b6"
+  },
+  "the-days-between/Prints/02 Rime.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-02-rime.png",
+    "bytes": 5166332,
+    "sha256": "be3089d4d8256c8664646c0efd9a1995e9741eff8429ae3ba70896eefaa340e6"
+  },
+  "the-days-between/Prints/03 The Quiet Street.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-03-the-quiet-street.png",
+    "bytes": 4822016,
+    "sha256": "157319e9aee3b7e547b038ecc2b91cb918238b0b159b641ed21c9554d0af12e3"
+  },
+  "the-days-between/Prints/04 The Hour Keepers.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-04-the-hour-keepers.png",
+    "bytes": 2381882,
+    "sha256": "391fdd15477766e6151fc6eaac3957f90ad47d359ff02b02d68eb2960c67b96c"
+  },
+  "the-days-between/Prints/05 Paperwhite.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-05-paperwhite.png",
+    "bytes": 3503882,
+    "sha256": "9073f466e607b59f74a9c744dd5e68f53bab799cb6f3446e8f472dd3bd1c68ac"
+  },
+  "the-days-between/Prints/06 Where It Landed.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-06-where-it-landed.png",
+    "bytes": 2419198,
+    "sha256": "b8a1859afc5ce1a54d1a0b5ef8c445b86672276d12c06d11571c1bfe82a010a9"
   }
 }

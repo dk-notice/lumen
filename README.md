@@ -8,7 +8,7 @@ Open any gallery to download full PNGs and editable Foldscape scenes. Every orig
 
 ## Run locally
 
-Open `index.html` in a browser. Gallery images, movies and editable scenes work offline. Downloading original PNGs or the original *Soft Voltage* loops needs an internet connection to [GitHub Releases](https://github.com/dk-notice/lumen/releases). The published site uses the root of `main`.
+Open `index.html` in a browser. Gallery images, movies and editable scenes work offline. Downloading original PNGs or the original loops for [The Days Between](https://github.com/dk-notice/lumen/releases/tag/prints-20-the-days-between) and *Soft Voltage* needs an internet connection to [GitHub Releases](https://github.com/dk-notice/lumen/releases). The published site uses the root of `main`.
 
 ## Print archive
 

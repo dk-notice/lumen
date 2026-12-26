@@ -303,6 +303,19 @@ nav a{display:block;padding-block:12px}
 .slide.the-blue-dimension :is(h1,h2) i{color:#9ec9ff}
 .slide.the-blue-dimension p{max-width:22em}
 .blue-proofs{margin:1.6em 0}
+.turn,.meteor{margin:2em auto;max-width:628px}
+.turn img{height:auto}
+.turn div{display:flex;align-items:center;gap:16px;margin-top:9px;color:var(--ivory);font:14px var(--font)}
+.turn input{accent-color:var(--accent);flex:1;min-width:50px;height:44px;margin:0;cursor:ew-resize}
+.turn output{min-width:4ch;color:var(--accent);font:14px var(--mono);text-align:right}
+.turn figcaption{padding:0}
+.slide.the-days-between .heroart img{mask-image:radial-gradient(circle closest-side,#000 85%,transparent)}
+.slide.the-days-between .heroart{bottom:6%}
+.crop.the-days-between img{object-position:44% 50%}
+@media(max-width:790px){
+  .slide.the-days-between .heroart{height:clamp(248px,82vw,46svh)}
+  .slide.the-days-between .herotext{margin-top:7px}
+}
 .thickness{max-width:584px;margin:2em auto}
 .thickness div{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:3px;background:#000}
 .thickness input{position:absolute;opacity:0;width:1px;height:1px}

@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Days Between':name='The Days<br><i>Between</i>'
         if name=='Soft Voltage':name='<i>Soft</i><br>Voltage'
         if name=='The Blue Dimension':name='The <i>Blue</i><br>Dimension'
         if name=='Second Chances':name='Second<br><i>Chances</i>'
@@ -179,6 +180,18 @@ def journal():
         work=c['art']
         other=c['second']
         note=linked_note(c)
+        if c['slug']=='the-days-between':
+            tilt="""<figure class="turn">
+<img width="628" height="354" src="@/galleries/the-days-between/Studies/0.webp" alt="An upright eight-pointed star above a sheet of water.">
+<div hidden><label for="turn">Tilt the star</label>
+<input type="range" id="turn" min="0" max="38" step="1" value="0" aria-valuetext="90 degrees">
+<output for="turn">90°</output></div>
+<figcaption>One camera, the same lights. Try 21° for the view on December 31.</figcaption>
+</figure><script defer src="@/galleries/the-days-between/turn.js"></script>"""
+            meteor="""<figure class="meteor">
+<img loading="lazy" src="@/galleries/the-days-between/Studies/meteor.webp" alt="A streak of silver and blue touches the water in a bright splash of gold.">
+<figcaption>Another ending for December 31.</figcaption></figure>"""
+            note=note.replace('<p>[tilt]</p>',tilt).replace('<p>[meteor]</p>',meteor)
         if c['slug']=='soft-voltage':
             note=note.replace('<p>[thickness-studies]</p>',thickness_studies())
         if c['slug']=='the-blue-dimension':
