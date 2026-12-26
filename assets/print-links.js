@@ -172,7 +172,17 @@ const printLinks = {
   "the-days-between/Prints/03 The Quiet Street.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-03-the-quiet-street.png",
   "the-days-between/Prints/04 The Hour Keepers.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-04-the-hour-keepers.png",
   "the-days-between/Prints/05 Paperwhite.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-05-paperwhite.png",
-  "the-days-between/Prints/06 Where It Landed.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-06-where-it-landed.png"
+  "the-days-between/Prints/06 Where It Landed.png": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-06-where-it-landed.png",
+  "the-substance-of-infinity/Prints/01 Porcelain Reef.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-01-porcelain-reef.png",
+  "the-substance-of-infinity/Prints/02 The Velvet Garden.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-02-the-velvet-garden.png",
+  "the-substance-of-infinity/Prints/03 Amber Anatomy.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-03-amber-anatomy.png",
+  "the-substance-of-infinity/Prints/04 Silver Mycelium.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-04-silver-mycelium.png",
+  "the-substance-of-infinity/Prints/05 Fossil Bloom.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-05-fossil-bloom.png",
+  "the-substance-of-infinity/Prints/06 The Copper Cathedral.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-06-the-copper-cathedral.png",
+  "the-substance-of-infinity/Prints/07 A City Made of Glass.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-07-a-city-made-of-glass.png",
+  "the-substance-of-infinity/Prints/08 The Salt Monastery.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-08-the-salt-monastery.png",
+  "the-substance-of-infinity/Prints/09 The Obsidian Engine.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-09-the-obsidian-engine.png",
+  "the-substance-of-infinity/Prints/10 The Gilded Depths.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-10-the-gilded-depths.png"
 };
 
 function printURL(gallery, file) {

@@ -551,5 +551,42 @@
       "Paperwhite": "../../galleries/the-days-between/index.html#work-5",
       "the island": "../../galleries/the-days-between/index.html#work-6"
     }
+  },
+  {
+    "name": "The Substance of Infinity",
+    "slug": "the-substance-of-infinity",
+    "no": 21,
+    "tease": "From the edge of a pore to a city of glass. Ten fractals, each tried in four different finishes.",
+    "cover": 4,
+    "card": 3,
+    "tag": "Material studies",
+    "title": "A wall big enough to reflect the sky",
+    "art": 9,
+    "second": 8,
+    "paragraphs": [
+      "I owe Car Paint an apology.",
+      "I’d been lining up little spheres. Teal ones, then coral ones, then a row the color of a pearl. I was helping decide which materials in Foldscape had earned their place. On my list of the weakest, I put Car Paint first.",
+      "There was a small problem with my test. Foldscape draws fractals.",
+      "Could I even see the difference between two finishes on a surface that had been folded sixteen times? I went back to the fine webs of *Lace in Color* and the enormous rooms of *The Long Way In*. I made ten new views, each with twelve to sixteen iterations. Everything had to work in **Chalk** first.",
+      "Nine pictures in, I found a building.",
+      "I could see into the little rooms on the right. A few had lights on. I could even see the smaller rooms inside those rooms. What I couldn’t quite see was how far the building went.",
+      "I tried Car Paint.",
+      "Watch the upper left corner of the wall. Switch the coat on and off a few times, then look at the windows on the right while you do it.",
+      "[coat-study]",
+      "The blue was there all along. I’d given the coat credit for that. What it added was the white edge of the reflection. My eye followed that edge across hundreds of windows and, in one lovely instant, I was standing at the foot of a single wall.",
+      "The first time I tried this I’d switched between two presets. That changed the roughness too. So I went back, left **Roughness** at 0.5 and **Metal** at 1, and rendered a second copy of the Car Paint scene with just **Coat** switched off. Those are the two views above.",
+      "I tried the same little experiment on the silver threads of *Silver Mycelium*. I’d been very pleased with the way I’d made the metal follow the edges. With that driver switched off and Metal left at 0.72, I had to lean in to see what I’d done.",
+      "I’ve put the five pairs on one sheet. The pair I keep coming back to is *Fossil Bloom*. Look at the lines that run straight through the little triangles. I can almost tell you which layer of that rock would come away in my hand.",
+      "And then there’s *The Salt Monastery*. I tried to give it a mineral surface. Eventually I noticed that the grain I liked was already in the first picture.",
+      "I kept the chalk."
+    ],
+    "links": {
+      "Lace in Color": "../../galleries/lace-in-color/index.html",
+      "The Long Way In": "../../galleries/the-long-way-in/index.html",
+      "Silver Mycelium": "../../galleries/the-substance-of-infinity/index.html#work-4",
+      "five pairs on one sheet": "../../galleries/the-substance-of-infinity/sheets/index.html#isolate",
+      "Fossil Bloom": "../../galleries/the-substance-of-infinity/index.html#work-5",
+      "The Salt Monastery": "../../galleries/the-substance-of-infinity/index.html#work-8"
+    }
   }
 ]

@@ -863,5 +863,55 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-20-the-days-between/20-the-days-between-06-where-it-landed.png",
     "bytes": 2419198,
     "sha256": "b8a1859afc5ce1a54d1a0b5ef8c445b86672276d12c06d11571c1bfe82a010a9"
+  },
+  "the-substance-of-infinity/Prints/01 Porcelain Reef.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-01-porcelain-reef.png",
+    "bytes": 2041604,
+    "sha256": "962441b249c40bd8082ad03ced6f00ce9ce22b3284b03d28e85cc01f64a517fd"
+  },
+  "the-substance-of-infinity/Prints/02 The Velvet Garden.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-02-the-velvet-garden.png",
+    "bytes": 2032858,
+    "sha256": "fac8d07752218ee2ef390a96406665e72fa4968b4e733650445ea4f9cd1bd001"
+  },
+  "the-substance-of-infinity/Prints/03 Amber Anatomy.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-03-amber-anatomy.png",
+    "bytes": 1881048,
+    "sha256": "6304fdd2ee6be0cfc27d6d73a3d0fb092f53c05de04bf2127359003d38e9b833"
+  },
+  "the-substance-of-infinity/Prints/04 Silver Mycelium.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-04-silver-mycelium.png",
+    "bytes": 2148860,
+    "sha256": "20e577dce42e568a3095f21ce6b6b8ec252fbee28f1048955508d65a951df5c9"
+  },
+  "the-substance-of-infinity/Prints/05 Fossil Bloom.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-05-fossil-bloom.png",
+    "bytes": 1940121,
+    "sha256": "a900f1c2517c3560ddda42b1f14f3a45428d0c6547c3d7ade9474f883c76023c"
+  },
+  "the-substance-of-infinity/Prints/06 The Copper Cathedral.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-06-the-copper-cathedral.png",
+    "bytes": 2446840,
+    "sha256": "0ca1434f44263dfd625ba9bb1d9f4b08b534c8d9e196522bc29ed100d4d0091e"
+  },
+  "the-substance-of-infinity/Prints/07 A City Made of Glass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-07-a-city-made-of-glass.png",
+    "bytes": 2406670,
+    "sha256": "16a88451b6968d5d65fad3dadb405d5847a8f54fbb7c9d58ef7a82b351eb7c2d"
+  },
+  "the-substance-of-infinity/Prints/08 The Salt Monastery.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-08-the-salt-monastery.png",
+    "bytes": 1649788,
+    "sha256": "46267282f8e38dace1bc169333de8545e3f1ee8a8598a674f607d86fc74cf351"
+  },
+  "the-substance-of-infinity/Prints/09 The Obsidian Engine.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-09-the-obsidian-engine.png",
+    "bytes": 2574991,
+    "sha256": "4ecd9b4db59eccf486b7dbfab91b34ade854eea1ad0e0538876b25a365b2d9c1"
+  },
+  "the-substance-of-infinity/Prints/10 The Gilded Depths.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-10-the-gilded-depths.png",
+    "bytes": 1874679,
+    "sha256": "8eca782acc92eea904515881a80f3791eb0793b6167c061a1280315066fab173"
   }
 }

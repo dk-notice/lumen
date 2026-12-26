@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Substance of Infinity':name='The Substance<br>of <i>Infinity</i>'
         if name=='The Days Between':name='The Days<br><i>Between</i>'
         if name=='Soft Voltage':name='<i>Soft</i><br>Voltage'
         if name=='The Blue Dimension':name='The <i>Blue</i><br>Dimension'
@@ -180,6 +181,18 @@ def journal():
         work=c['art']
         other=c['second']
         note=linked_note(c)
+        if c['slug']=='the-substance-of-infinity':
+            coat="""<figure class="coat-study">
+<fieldset>
+<legend>The Obsidian Engine · 16 iterations</legend>
+<label><input type="radio" name="coat" value="off" checked> Coat off</label>
+<label><input type="radio" name="coat" value="on"> Coat on</label>
+<img width="624" height="416" src="@/galleries/the-substance-of-infinity/Web/84.webp" alt="A broad blue reflection above a wall of amber windows.">
+<img width="624" height="416" src="@/galleries/the-substance-of-infinity/Web/82.webp" alt="The same wall with a bright white edge along the reflection.">
+</fieldset>
+<figcaption>Car Paint with one setting changed. Both views use 128 samples per pixel.</figcaption>
+</figure>"""
+            note=note.replace('<p>[coat-study]</p>',coat)
         if c['slug']=='the-days-between':
             tilt="""<figure class="turn">
 <img width="628" height="354" src="@/galleries/the-days-between/Studies/0.webp" alt="An upright eight-pointed star above a sheet of water.">
@@ -202,6 +215,8 @@ def journal():
         postfix={'Details':'under magnification','Night':'after dark'}.get(str(other).split('/')[0],'')
         if postfix:caption+=', '+postfix
         extra=''
+        if c['slug']=='the-substance-of-infinity':
+            extra=f'<a class="textlink" href="@/galleries/the-substance-of-infinity/sheets/index.html">All three comparison sheets {A}</a>'
         if c['slug']=='soft-voltage':
             extra=f'<a class="textlink" href="@/galleries/soft-voltage/Soft%20Voltage.mp4">Watch the film · 53s {A}</a>'
         if c['slug']=='the-living-machine':

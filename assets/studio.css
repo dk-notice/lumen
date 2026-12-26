@@ -340,3 +340,17 @@ nav a{display:block;padding-block:12px}
   .slide.the-blue-dimension :is(h1,h2){font-size:clamp(43px,13vw,82px)}
   .slide.the-blue-dimension p{max-width:33em}
 }
+.slide.the-substance-of-infinity :is(h1,h2){font-size:min(6.45vw,121px)}
+.slide.the-substance-of-infinity .heroart img{mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,#000 74%,transparent)}
+@media(max-width:790px){
+  .slide.the-substance-of-infinity :is(h1,h2){font-size:min(13.5vw,81px)}
+  .slide.the-substance-of-infinity .heroart img{object-fit:cover;mask-image:linear-gradient(black 80%,transparent)}
+}
+.coat-study{margin:2em auto;max-width:624px}
+.coat-study fieldset{padding:0;border:0;margin:0;min-width:0}
+.coat-study legend{font:italic 21px/1.4 var(--serif);padding:0}
+.coat-study label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
+.coat-study input{accent-color:var(--accent);width:17px;height:17px;margin:0}
+.coat-study img{display:block;width:100%;height:auto}
+.coat-study fieldset:has([value="on"]:checked) img:first-of-type,
+.coat-study fieldset:has([value="off"]:checked) img:last-of-type{display:none}
