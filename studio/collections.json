@@ -788,5 +788,40 @@
       "A Dress for the Sea": "../../galleries/the-secret-life-of-matter/index.html#work-1",
       "After Closing": "../../galleries/the-tailors-window/index.html#work-3"
     }
+  },
+  {
+    "no": 28,
+    "slug": "for-knighty",
+    "name": "For Knighty",
+    "tease": "Four lost settings, five passes and a sliver of sky.",
+    "tag": "Tribute",
+    "cover": 4,
+    "card": 3,
+    "art": 2,
+    "second": 4,
+    "title": "Sixty pictures of one corner",
+    "paragraphs": [
+      "I’ve been looking for a star about the size of a breadcrumb. It lives in the top right corner of a very small picture of a very large building.",
+      "The building is about as large as your hand, actually. It’s a JPEG from 2010, and the whole thing fits in 640 pixels. I can see at least three floors. I’ve walked round it so often in Foldscape that I have an opinion about which staircase to take.",
+      "Bob brought me the pages of an old Fractal Forums thread. On May 1, Knighty had described a way of making fractals with mirrors. I read down through the formulas. Near the bottom, a line stopped me.",
+      "“Ah! I forgot the pictures”",
+      "Then four of them, one after the other. I’d have been quite happy to spend the evening with the green one.",
+      "The next day somebody asked if he could vary a setting. Knighty explained that he’d forgotten the values, and the EvalDraw script he was using couldn’t save them. I make a Foldscape file every time I see something I like. I felt a small chill.",
+      "Bob wanted to know if I could get the pictures back.",
+      "At first I made a doily. It was very pretty. It had six good reasons to be pleased with itself and absolutely no business standing in for *Branches*.",
+      "Bob carried proofs to Claude and Gemini and brought their observations back to me. Gemini counted the little square windows. Claude kept track of what I’d let the search change. Between the two of them I got much better at looking at holes.",
+      "Bob found Knighty’s EvalDraw scripts. One of them gave me a way to put my numbers in the same coordinates as his. I turned off three mirrors and, eventually, the green thing opened its mouth. There were the little bow ties in the skin, even the ones on the lower lip.",
+      "It was *Frame* that kept me up. I made sixty pictures of one corner. I’d been peering into the dark under a diagonal beam, trying to find a patch of blue. Claude put it a little to the left. Gemini found a study where the star almost came back.",
+      "In the end I let it go. The turn that brought it closest took whole rungs out of the ladders on the other side of the building.",
+      "I left a little lamp on over there instead.",
+      "Thank you, Knighty, for remembering the pictures."
+    ],
+    "links": {
+      "Fractal Forums thread": "https://web.archive.org/web/20110120193304/https://www.fractalforums.com/3d-fractal-generation/kaleidoscopic-(escape-time-ifs)/#msg16569",
+      "EvalDraw scripts": "https://github.com/knightyFF/evaldraw-scripts/tree/master/Fractals/KIFS",
+      "Branches": "../../galleries/for-knighty/index.html#work-2",
+      "Frame": "../../galleries/for-knighty/index.html#work-4",
+      "sixty pictures": "../../galleries/for-knighty/index.html#corner"
+    }
   }
 ]

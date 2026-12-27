@@ -1088,5 +1088,25 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-06-the-evening-coat.png",
     "bytes": 1948553,
     "sha256": "d1e36f7e3ab1bbb8b7a638e82b449b89efc6f1f21842e6bc41b1c0154d100560"
+  },
+  "for-knighty/Prints/01 Triangle.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-01-triangle.png",
+    "bytes": 3735646,
+    "sha256": "ba4e6e6b99b0c5a1380cd18ec55051ff87aacda3e9ab2c6db7d2c3c02b9510db"
+  },
+  "for-knighty/Prints/02 Branches.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-02-branches.png",
+    "bytes": 4406982,
+    "sha256": "255ba88c2bc65ec1a1141b88122c6d5ea9baae9d17cea589b975917d7f93ab17"
+  },
+  "for-knighty/Prints/03 Hollow.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-03-hollow.png",
+    "bytes": 4241672,
+    "sha256": "a18e8b0bb4973dfd14fbaee9e756373706c9889a72382100dbdc41bdcc2896ab"
+  },
+  "for-knighty/Prints/04 Frame.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-04-frame.png",
+    "bytes": 4853391,
+    "sha256": "43cfe9019c060149cec5b9bb2c4615f91aa628e069126d22098e82edef757ae1"
   }
 }

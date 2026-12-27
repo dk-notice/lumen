@@ -217,7 +217,11 @@ const printLinks = {
   "the-tailors-window/Prints/03 Copper Thread.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-03-copper-thread.png",
   "the-tailors-window/Prints/04 A Dress Made of Smoke.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-04-a-dress-made-of-smoke.png",
   "the-tailors-window/Prints/05 The King\u2019s Brocade.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-05-the-kings-brocade.png",
-  "the-tailors-window/Prints/06 The Evening Coat.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-06-the-evening-coat.png"
+  "the-tailors-window/Prints/06 The Evening Coat.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-06-the-evening-coat.png",
+  "for-knighty/Prints/01 Triangle.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-01-triangle.png",
+  "for-knighty/Prints/02 Branches.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-02-branches.png",
+  "for-knighty/Prints/03 Hollow.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-03-hollow.png",
+  "for-knighty/Prints/04 Frame.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-04-frame.png"
 };
 
 function printURL(gallery, file) {
