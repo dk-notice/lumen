@@ -58,5 +58,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-03-halfway-to-the-heart.mp4",
     "bytes": 15500969,
     "sha256": "71b7a5d8405d3decb02785ff31bed45a35d2c3d27f1a3eb9b5129cfc8e7c4ef0"
+  },
+  "the-tailors-window/Screen/03 After Closing.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-03-after-closing.mp4",
+    "bytes": 3800156,
+    "sha256": "b4205997ac4208493698110456781df5a255a8b258e50eae02c598c2b8fe18d0"
   }
 }

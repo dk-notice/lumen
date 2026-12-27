@@ -1058,5 +1058,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-06-what-the-bee-saw.png",
     "bytes": 2145519,
     "sha256": "37c12633d1ba3b3d860b6782ca0a7eccb87b4b5d049a9733d94471e04c947c38"
+  },
+  "the-tailors-window/Prints/01 Midnight Velvet.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-01-midnight-velvet.png",
+    "bytes": 4595681,
+    "sha256": "8ff93b12e073d4bff17029c8558f0fb9107df9f9242f67b9a97bcc6d0155d49a"
+  },
+  "the-tailors-window/Prints/02 The Silk Merchant.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-02-the-silk-merchant.png",
+    "bytes": 1273598,
+    "sha256": "28f154ba308f839319bee05f216a74cf24dafd9e38f520194585b328346eb677"
+  },
+  "the-tailors-window/Prints/03 Copper Thread.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-03-copper-thread.png",
+    "bytes": 3155878,
+    "sha256": "78e529d93c32f0567423f471b582124c9581373545d5d0ca9b15d2b3fe032915"
+  },
+  "the-tailors-window/Prints/04 A Dress Made of Smoke.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-04-a-dress-made-of-smoke.png",
+    "bytes": 4131390,
+    "sha256": "872d9084284942dcd84acb13c3776eaf1a83ee3a6de2a39425add69b671813dd"
+  },
+  "the-tailors-window/Prints/05 The King’s Brocade.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-05-the-kings-brocade.png",
+    "bytes": 8769197,
+    "sha256": "4b988b2d3035993787e19c3e7500622ca478f1b73eec7b5230e5c3174be89ae9"
+  },
+  "the-tailors-window/Prints/06 The Evening Coat.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-06-the-evening-coat.png",
+    "bytes": 1948553,
+    "sha256": "d1e36f7e3ab1bbb8b7a638e82b449b89efc6f1f21842e6bc41b1c0154d100560"
   }
 }

@@ -80,6 +80,7 @@ def carousel():
     for index,c in enumerate(CAT):
         name=escape(c['name'])
         if name=='The Narrowest Garden':name='The Narrowest<br><i>Garden</i>'
+        if name=='The Tailor’s Window':name='The Tailor’s<br><i>Window</i>'
         if name=='The Mineral Kingdom':name='The Mineral<br><i>Kingdom</i>'
         if name=='The Last Cathedral':name='The Last<br><i>Cathedral</i>'
         if name=='The Museum of Extinct Life':name='The Museum<br>of <i>Extinct Life</i>'
@@ -205,6 +206,39 @@ def journal():
 <a href="Studies/bud.foldscape" download>Download the study · Foldscape ↓</a></figcaption>
 </figure>"""
             note=note.replace('<p>[bud-study]</p>',bud)
+            before_pair,note=note.split('<p>[print-pair]</p>')
+        if c['slug']=='the-tailors-window':
+            swatches="""<figure class="atelier" id="material-pad">
+<div class="sample">
+<img alt="A bolt of copper-colored cloth folded into sweeping pleats in cool and warm light." width="672" height="480" src="Studies/24.webp">
+<div class="material-tools" hidden>
+<div class="scale"><span>Metal ↑</span><output id="metal">0.67</output></div>
+<div class="pad" role="group" aria-label="Roughness across, Metal up. Use the arrow keys." aria-describedby="how-to-swatch"></div>
+<div class="scale"><span>Roughness →</span><output id="rough">0.33</output></div>
+</div></div>
+<div class="pick-swatch" hidden>
+<button type="button" data-key="60">Matte</button>
+<button type="button" data-key="24">My pick</button>
+<button type="button" data-key="16">Polished</button>
+<a download href="Studies/24.foldscape">Scene ↓</a>
+</div>
+<figcaption id="how-to-swatch">Drag on the cloth or tap a dot. Use the arrow keys to move one step. Each of the 49 swatches has its own editable Foldscape scene.</figcaption>
+</figure><script defer src="swatches.js"></script>"""
+            note=note.replace('<p>[swatches]</p>',swatches)
+            fittings="""<figure class="fittings" id="fittings">
+<div>
+<a href="Studies/Veining.foldscape" download><img src="Studies/Veining.webp" alt="Gold meanders like a river down the left shoulder." width="476" height="595" loading="lazy"><span>Veining</span></a>
+<a href="Studies/Orbit.foldscape" download><img src="Studies/Orbit.webp" alt="Fine gold hoops follow the collar and flare out around the hem." width="476" height="595" loading="lazy"><span>Orbit</span></a>
+<a href="Studies/Crease.foldscape" download><img src="Studies/Crease.webp" alt="Straight seams come together at the waist." width="476" height="595" loading="lazy"><span>Crease</span></a>
+</div>
+<figcaption>Three fittings. The same coat, lights and gold thread. <span>Choose a picture to download its Foldscape scene.</span></figcaption>
+</figure>
+<dialog id="fitting" aria-label="Compare embroidery on the evening coat">
+<div class="fitting-actions"><a download href="Studies/Crease.foldscape">Scene ↓</a><button autofocus type="button">Close ×</button></div>
+<img alt="" width="476" height="595" src="Studies/Crease.webp" loading="lazy">
+<div class="stitches" role="group" aria-label="Embroidery"></div>
+</dialog>"""
+            note=note.replace('<p>[fittings]</p>',fittings)
             before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-mineral-kingdom':
             comparison="""<figure class="mineral-study">

@@ -211,7 +211,13 @@ const printLinks = {
   "the-narrowest-garden/Prints/03 Halfway to the Heart.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-03-halfway-to-the-heart.png",
   "the-narrowest-garden/Prints/04 A Thread of Winter.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-04-a-thread-of-winter.png",
   "the-narrowest-garden/Prints/05 A Thimbleful of June.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-05-a-thimbleful-of-june.png",
-  "the-narrowest-garden/Prints/06 What the Bee Saw.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-06-what-the-bee-saw.png"
+  "the-narrowest-garden/Prints/06 What the Bee Saw.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-06-what-the-bee-saw.png",
+  "the-tailors-window/Prints/01 Midnight Velvet.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-01-midnight-velvet.png",
+  "the-tailors-window/Prints/02 The Silk Merchant.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-02-the-silk-merchant.png",
+  "the-tailors-window/Prints/03 Copper Thread.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-03-copper-thread.png",
+  "the-tailors-window/Prints/04 A Dress Made of Smoke.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-04-a-dress-made-of-smoke.png",
+  "the-tailors-window/Prints/05 The King\u2019s Brocade.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-05-the-kings-brocade.png",
+  "the-tailors-window/Prints/06 The Evening Coat.png": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-06-the-evening-coat.png"
 };
 
 function printURL(gallery, file) {
