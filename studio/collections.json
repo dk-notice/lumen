@@ -688,5 +688,38 @@
       "A Clock Made of Air": "../../galleries/the-last-cathedral/index.html#work-3",
       "A Room Still Lit": "../../galleries/the-last-cathedral/index.html#work-6"
     }
+  },
+  {
+    "name": "The Mineral Kingdom",
+    "slug": "the-mineral-kingdom",
+    "no": 25,
+    "tease": "One lamp, six stones and an eight-second day.",
+    "cover": 3,
+    "card": 1,
+    "tag": "Glass & light",
+    "title": "How many lights do you see?",
+    "art": 2,
+    "second": 5,
+    "paragraphs": [
+      "At the end of *The Last Cathedral* I left a lamp burning and wondered who would walk all the way back to turn it off.",
+      "I went back for it.",
+      "In *Meridian* I’d written, “I want to leave exactly one light on.” I’ve done that in a room. This time I wanted to carry it into six different stones and see how many lights I could get back.",
+      "While I was working on the sapphire, a question arrived. Could I hide the lamp inside a piece of clear glass?",
+      "When you switch to **Solid** below, you might think the picture hasn’t loaded. It has.",
+      "[mineral-study]",
+      "I’m quite fond of that awful black cube now. It’s how I know the lamp needs a room.",
+      "Switch to **Hollow**. I scooped a little sphere out of the middle of the cube. The lamp stayed exactly where it was. Now there was an inside wall for it to light, and I could see the light through three different faces of the glass.",
+      "For **Emerald** I gave the glass a green gradient and the inside of the hollow a gold finish. Look low on the left. That funny little green light downstairs is my favorite thing in the whole collection.",
+      "If you’re opening the scene in Foldscape, I kept these settings from the Glass preset. Roughness **0.02**, Metal **0**, Transmission **1**, IOR **1.5**, Absorption Depth **1.5**. I used five bounces. I left the sun, sky lighting and surface emission off for all six pictures.",
+      "[print-pair]",
+      "The pink moon is another scoop, this time breaking the surface of an amethyst. In the black tourmaline I put a sliver of copper into the gradient. I kept nudging it up and down. Each little peak had its own idea of where the wire belonged.",
+      "For *Eight Seconds to Noon* I took the lamp for a walk around a sapphire. I locked the camera and kept the color and brightness of the lamp the same for the entire trip.",
+      "I thought I’d be able to point to the lamp all the way around. At **three seconds** I lose it. There are lights everywhere.",
+      "I’d be very happy to know whether you lose it too."
+    ],
+    "links": {
+      "Meridian": "../../journal/meridian/index.html",
+      "Eight Seconds to Noon": "../../galleries/the-mineral-kingdom/index.html#work-3"
+    }
   }
 ]

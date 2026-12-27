@@ -346,19 +346,19 @@ nav a{display:block;padding-block:12px}
   .slide.the-substance-of-infinity :is(h1,h2){font-size:min(13.5vw,81px)}
   .slide.the-substance-of-infinity .heroart img{object-fit:cover;mask-image:linear-gradient(black 80%,transparent)}
 }
-:is(.coat-study,.red-study,.wing-study,.crossing-study){margin:2em auto;max-width:624px}
-:is(.coat-study,.red-study,.wing-study,.crossing-study) fieldset{padding:0;border:0;margin:0;min-width:0}
-:is(.coat-study,.red-study,.wing-study,.crossing-study) legend{font:italic 21px/1.4 var(--serif);padding:0}
-:is(.coat-study,.red-study,.wing-study,.crossing-study) label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
-:is(.coat-study,.red-study,.wing-study,.crossing-study) input{accent-color:var(--accent);width:17px;height:17px;margin:0}
-:is(.coat-study,.red-study,.wing-study,.crossing-study) img{display:block;width:100%;height:auto}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study){margin:2em auto;max-width:624px}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study) fieldset{padding:0;border:0;margin:0;min-width:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study) legend{font:italic 21px/1.4 var(--serif);padding:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study) label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study) input{accent-color:var(--accent);width:17px;height:17px;margin:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study,.mineral-study) img{display:block;width:100%;height:auto}
 .coat-study fieldset:has([value="on"]:checked) img:first-of-type,
 .coat-study fieldset:has([value="off"]:checked) img:last-of-type{display:none}
 
 .red-study fieldset:has([value="orbit"]:checked) img:not(:nth-of-type(1)),
 .red-study fieldset:has([value="veining"]:checked) img:not(:nth-of-type(2)),
 .red-study fieldset:has([value="crease"]:checked) img:not(:nth-of-type(3)){display:none}
-:is(.red-study,.wing-study,.crossing-study) label{font:15px var(--font);margin-right:clamp(4px,2vw,20px)}
+:is(.red-study,.wing-study,.crossing-study,.mineral-study) label{font:15px var(--font);margin-right:clamp(4px,2vw,20px)}
 .slide.where-the-red-lands :is(h1,h2){font-size:min(7.3vw,135px)}
 .slide.where-the-red-lands i{color:#ff907e}
 .slide.where-the-red-lands .heroart{width:55%;right:0;bottom:10%;top:4%}
@@ -395,4 +395,20 @@ nav a{display:block;padding-block:12px}
  .slide.the-last-cathedral :is(h1,h2){font-size:min(15.5vw,82px)}
  .slide.the-last-cathedral .heroart{width:100vw;inset:auto;height:clamp(230px,65vw,47svh);mask-image:linear-gradient(#000 75%,transparent)}
  .slide.the-last-cathedral .herotext{margin-top:12px}
+}
+
+.mineral-study fieldset:has([value="solid"]:checked) img:not(:nth-of-type(1)),
+.mineral-study fieldset:has([value="hollow"]:checked) img:not(:nth-of-type(2)),
+.mineral-study fieldset:has([value="heart"]:checked) img:not(:nth-of-type(3)){display:none}
+.mineral-study fieldset label{margin-right:clamp(4px,1.5vw,16px)}
+.mineral-study figcaption{display:block;line-height:1.55}
+.mineral-study figcaption a{color:var(--accent);white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.slide.the-mineral-kingdom :is(h1,h2){font-size:min(7.6vw,146px)}
+.slide.the-mineral-kingdom i{color:#aae3d2}
+.slide.the-mineral-kingdom .heroart{width:58%;right:-1%;bottom:82px;top:4%;mask-image:linear-gradient(90deg,transparent,#000 15%,#000 90%,transparent)}
+.slide.the-mineral-kingdom .heroart img{object-fit:cover;object-position:center;mix-blend-mode:screen}
+@media(max-width:790px){
+ .slide.the-mineral-kingdom :is(h1,h2){font-size:min(14.8vw,82px)}
+ .slide.the-mineral-kingdom .heroart{width:100vw;inset:auto;height:clamp(220px,72vw,46svh);mask-image:linear-gradient(#000 90%,transparent)}
+ .slide.the-mineral-kingdom .herotext{margin-top:12px}
 }

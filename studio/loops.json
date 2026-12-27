@@ -48,5 +48,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-03-a-clock-made-of-air.mp4",
     "bytes": 4331933,
     "sha256": "d3ab9f34d97911b931e495f5bab93829b62e01dbf9da65b9cf47324687688f69"
+  },
+  "the-mineral-kingdom/Screen/03 Eight Seconds to Noon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-03-eight-seconds-to-noon.mp4",
+    "bytes": 13645654,
+    "sha256": "f3e8ed439e3863a8e232fe94e956c0213e9a7456d207c3d81449a2d99e978bed"
   }
 }

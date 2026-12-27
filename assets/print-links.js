@@ -199,7 +199,13 @@ const printLinks = {
   "the-last-cathedral/Prints/03 A Clock Made of Air.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-03-a-clock-made-of-air.png",
   "the-last-cathedral/Prints/04 The Unrung Bell.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-04-the-unrung-bell.png",
   "the-last-cathedral/Prints/05 Organ of the Wind.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-05-organ-of-the-wind.png",
-  "the-last-cathedral/Prints/06 A Room Still Lit.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-06-a-room-still-lit.png"
+  "the-last-cathedral/Prints/06 A Room Still Lit.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-06-a-room-still-lit.png",
+  "the-mineral-kingdom/Prints/01 A House for One Light.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-01-a-house-for-one-light.png",
+  "the-mineral-kingdom/Prints/02 The Moon Has a Moon.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-02-the-moon-has-a-moon.png",
+  "the-mineral-kingdom/Prints/03 Eight Seconds to Noon.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-03-eight-seconds-to-noon.png",
+  "the-mineral-kingdom/Prints/04 The Years of a Stone.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-04-the-years-of-a-stone.png",
+  "the-mineral-kingdom/Prints/05 The Only Wire.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-05-the-only-wire.png",
+  "the-mineral-kingdom/Prints/06 Weather in a Stone.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-06-weather-in-a-stone.png"
 };
 
 function printURL(gallery, file) {

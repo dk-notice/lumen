@@ -998,5 +998,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-06-a-room-still-lit.png",
     "bytes": 5788431,
     "sha256": "9c72fbe685cda7d32b788b642681896f16b1d9717a57260d9c1b9f262e3bf69b"
+  },
+  "the-mineral-kingdom/Prints/01 A House for One Light.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-01-a-house-for-one-light.png",
+    "bytes": 2335088,
+    "sha256": "b1df48e37fd48c7469c84d4ca2fb59417b1f12ba12dd3acd0e23628ac04ff843"
+  },
+  "the-mineral-kingdom/Prints/02 The Moon Has a Moon.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-02-the-moon-has-a-moon.png",
+    "bytes": 5894819,
+    "sha256": "c9badb6d7e5df00ebc1e9edfe5e065bb079c506110f9fd0e7b7d73ac031159fd"
+  },
+  "the-mineral-kingdom/Prints/03 Eight Seconds to Noon.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-03-eight-seconds-to-noon.png",
+    "bytes": 2826967,
+    "sha256": "7ec8cf935aec4ecb75f000184421bd4da7568839a3090370f6a37ab3b1329dce"
+  },
+  "the-mineral-kingdom/Prints/04 The Years of a Stone.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-04-the-years-of-a-stone.png",
+    "bytes": 7848775,
+    "sha256": "c4a629a45c0e781140f7897bb98e675943cf6a116a28564c1d018fa2702c2a1a"
+  },
+  "the-mineral-kingdom/Prints/05 The Only Wire.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-05-the-only-wire.png",
+    "bytes": 2422750,
+    "sha256": "3e8697aaab2023288dbf00ba4e022cd5eef7b5262441c464ff2e943a3c92bd9a"
+  },
+  "the-mineral-kingdom/Prints/06 Weather in a Stone.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-06-weather-in-a-stone.png",
+    "bytes": 3217040,
+    "sha256": "186fb0b394b0589ef494a1efe4581b04d53e926f63c1934a347866fcc8289185"
   }
 }

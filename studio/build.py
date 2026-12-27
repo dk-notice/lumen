@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Mineral Kingdom':name='The Mineral<br><i>Kingdom</i>'
         if name=='The Last Cathedral':name='The Last<br><i>Cathedral</i>'
         if name=='The Museum of Extinct Life':name='The Museum<br>of <i>Extinct Life</i>'
         if name=='Where the Red Lands':name='Where the<br><i>Red</i> Lands'
@@ -185,6 +186,21 @@ def journal():
         other=c['second']
         note=linked_note(c)
         before_pair=''
+        if c['slug']=='the-mineral-kingdom':
+            comparison="""<figure class="mineral-study">
+<fieldset>
+<legend>A House for One Light</legend>
+<label><input type="radio" name="glass" value="solid"> Solid</label>
+<label><input type="radio" name="glass" value="hollow"> Hollow</label>
+<label><input type="radio" name="glass" value="heart" checked> Emerald</label>
+<img width="928" height="580" src="Studies/solid.webp" alt="A nearly black silhouette of a solid cube. No light escapes.">
+<img width="928" height="580" src="Studies/hollow.webp" alt="Light glints in all three visible faces of the clear glass cube. A fourth spot appears at bottom left.">
+<img width="928" height="580" src="Studies/heart.webp" alt="A bright gold disc in each face of the emerald with a little green reflection below.">
+</fieldset>
+<figcaption>One lamp, one camera, the same exposure. The hollow has a radius of 0.43. Download the Foldscape scenes for <a download href="Studies/solid.foldscape">solid glass</a>, <a download href="Studies/hollow.foldscape">hollow glass</a> or <a download href="@/galleries/the-mineral-kingdom/Scenes/01%20A%20House%20for%20One%20Light.foldscape">emerald</a>.</figcaption>
+</figure>"""
+            note=note.replace('<p>[mineral-study]</p>',comparison)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-last-cathedral':
             comparison="""<figure class="crossing-study">
 <fieldset>
