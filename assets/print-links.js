@@ -182,7 +182,12 @@ const printLinks = {
   "the-substance-of-infinity/Prints/07 A City Made of Glass.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-07-a-city-made-of-glass.png",
   "the-substance-of-infinity/Prints/08 The Salt Monastery.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-08-the-salt-monastery.png",
   "the-substance-of-infinity/Prints/09 The Obsidian Engine.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-09-the-obsidian-engine.png",
-  "the-substance-of-infinity/Prints/10 The Gilded Depths.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-10-the-gilded-depths.png"
+  "the-substance-of-infinity/Prints/10 The Gilded Depths.png": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-10-the-gilded-depths.png",
+  "where-the-red-lands/Prints/01 Porcelain.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-01-porcelain.png",
+  "where-the-red-lands/Prints/02 Capillary.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-02-capillary.png",
+  "where-the-red-lands/Prints/03 Patina.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-03-patina.png",
+  "where-the-red-lands/Prints/04 Kintsugi.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-04-kintsugi.png",
+  "where-the-red-lands/Prints/05 Afterglow.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.png"
 };
 
 function printURL(gallery, file) {

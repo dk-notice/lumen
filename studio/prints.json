@@ -913,5 +913,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-21-the-substance-of-infinity/21-the-substance-of-infinity-10-the-gilded-depths.png",
     "bytes": 1874679,
     "sha256": "8eca782acc92eea904515881a80f3791eb0793b6167c061a1280315066fab173"
+  },
+  "where-the-red-lands/Prints/01 Porcelain.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-01-porcelain.png",
+    "bytes": 9567230,
+    "sha256": "c70bda46572858332579e535d75035e56dd246689f28d4e6cbd2cf3e1cc9b93a"
+  },
+  "where-the-red-lands/Prints/02 Capillary.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-02-capillary.png",
+    "bytes": 6719980,
+    "sha256": "2be72a889517251926fd7bb8523992a928d9924042dfa1932099863f056bddde"
+  },
+  "where-the-red-lands/Prints/03 Patina.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-03-patina.png",
+    "bytes": 7461210,
+    "sha256": "88a03cf2f910b21d5f0ba3a5b2e430ac33ac04427f4f6a5718acd0387f57adb6"
+  },
+  "where-the-red-lands/Prints/04 Kintsugi.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-04-kintsugi.png",
+    "bytes": 7248854,
+    "sha256": "7b839e0dd9be44a53cd75b2acdf7a1a04854f92ff2516d86f11b72407c8b247f"
+  },
+  "where-the-red-lands/Prints/05 Afterglow.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.png",
+    "bytes": 2323561,
+    "sha256": "34fb5f171de4c96aeb5d2e1056b64eb5a7db817348068d4609559b2cde616b22"
   }
 }

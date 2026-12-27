@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='Where the Red Lands':name='Where the<br><i>Red</i> Lands'
         if name=='The Substance of Infinity':name='The Substance<br>of <i>Infinity</i>'
         if name=='The Days Between':name='The Days<br><i>Between</i>'
         if name=='Soft Voltage':name='<i>Soft</i><br>Voltage'
@@ -181,6 +182,22 @@ def journal():
         work=c['art']
         other=c['second']
         note=linked_note(c)
+        before_pair=''
+        if c['slug']=='where-the-red-lands':
+            comparison="""<figure class="red-study">
+<fieldset>
+<legend>Porcelain · Color source</legend>
+<label><input type="radio" name="source" value="orbit" checked> Orbit</label>
+<label><input type="radio" name="source" value="veining"> Veining</label>
+<label><input type="radio" name="source" value="crease"> Creases</label>
+<img width="920" height="920" src="@/galleries/where-the-red-lands/Studies/orbit.webp" alt="Orbit fills the rosette with broad bands of crimson.">
+<img width="920" height="920" src="@/galleries/where-the-red-lands/Studies/veining.webp" alt="Veining leaves the rosette ivory with a few red flecks.">
+<img width="920" height="920" src="@/galleries/where-the-red-lands/Studies/crease.webp" alt="Creases lays fine red threads across the flower in several directions.">
+</fieldset>
+<figcaption>One gradient, three sources. Same camera, lighting and 12 iterations, each rendered at 120 samples per pixel.</figcaption>
+</figure>"""
+            note=note.replace('<p>[red-study]</p>',comparison)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-substance-of-infinity':
             coat="""<figure class="coat-study">
 <fieldset>
@@ -226,7 +243,7 @@ def journal():
 <div class="writing">
 <a class="kicker" href="@/journal/index.html">Studio journal &nbsp; / &nbsp; {c['no']:02d}</a>
 <h1>{escape(c['title'])}</h1>
-<p class="opening">{rich(c['paragraphs'][0])}</p>
+<p class="opening">{rich(c['paragraphs'][0])}</p>{before_pair}
 </div>
 <div class="diptych">
 <a href="{gallery(c,work)}"><figure>{photo(c,work,lazy=False)}<figcaption>{escape(pic(c,work)[1])} {UP}</figcaption></figure></a>

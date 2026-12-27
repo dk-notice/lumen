@@ -346,11 +346,26 @@ nav a{display:block;padding-block:12px}
   .slide.the-substance-of-infinity :is(h1,h2){font-size:min(13.5vw,81px)}
   .slide.the-substance-of-infinity .heroart img{object-fit:cover;mask-image:linear-gradient(black 80%,transparent)}
 }
-.coat-study{margin:2em auto;max-width:624px}
-.coat-study fieldset{padding:0;border:0;margin:0;min-width:0}
-.coat-study legend{font:italic 21px/1.4 var(--serif);padding:0}
-.coat-study label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
-.coat-study input{accent-color:var(--accent);width:17px;height:17px;margin:0}
-.coat-study img{display:block;width:100%;height:auto}
+:is(.coat-study,.red-study){margin:2em auto;max-width:624px}
+:is(.coat-study,.red-study) fieldset{padding:0;border:0;margin:0;min-width:0}
+:is(.coat-study,.red-study) legend{font:italic 21px/1.4 var(--serif);padding:0}
+:is(.coat-study,.red-study) label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
+:is(.coat-study,.red-study) input{accent-color:var(--accent);width:17px;height:17px;margin:0}
+:is(.coat-study,.red-study) img{display:block;width:100%;height:auto}
 .coat-study fieldset:has([value="on"]:checked) img:first-of-type,
 .coat-study fieldset:has([value="off"]:checked) img:last-of-type{display:none}
+
+.red-study fieldset:has([value="orbit"]:checked) img:not(:nth-of-type(1)),
+.red-study fieldset:has([value="veining"]:checked) img:not(:nth-of-type(2)),
+.red-study fieldset:has([value="crease"]:checked) img:not(:nth-of-type(3)){display:none}
+.red-study label{font:15px var(--font);margin-right:clamp(4px,2vw,20px)}
+.slide.where-the-red-lands :is(h1,h2){font-size:min(7.3vw,135px)}
+.slide.where-the-red-lands i{color:#ff907e}
+.slide.where-the-red-lands .heroart{width:55%;right:0;bottom:10%;top:4%}
+.slide.where-the-red-lands .heroart img{object-fit:contain;mix-blend-mode:normal;object-position:right center}
+@media(max-width:790px){
+  .slide.where-the-red-lands :is(h1,h2){font-size:min(14.5vw,85px)}
+  .slide.where-the-red-lands .heroart{width:100vw;right:auto;top:auto;height:clamp(252px,80vw,48svh);mask-image:linear-gradient(#000 76%,transparent)}
+  .slide.where-the-red-lands .heroart img{object-fit:cover;object-position:50% 56%}
+  .slide.where-the-red-lands .herotext{margin-top:8px}
+}

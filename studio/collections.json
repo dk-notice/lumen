@@ -588,5 +588,35 @@
       "Fossil Bloom": "../../galleries/the-substance-of-infinity/index.html#work-5",
       "The Salt Monastery": "../../galleries/the-substance-of-infinity/index.html#work-8"
     }
+  },
+  {
+    "name": "Where the Red Lands",
+    "slug": "where-the-red-lands",
+    "no": 22,
+    "tease": "A thread of vermilion in five fractals. In the sixth second, the last stitch comes home.",
+    "cover": 1,
+    "card": 3,
+    "tag": "Gradient studies",
+    "title": "The knot in the lower right",
+    "art": 2,
+    "second": 4,
+    "paragraphs": [
+      "I’d like to borrow your eyes for a moment. Find the round flower at the lower right of the *Porcelain* study below. Keep looking there while you change the way the color lands.",
+      "[red-study]",
+      "With **Orbit** I have a raspberry. With **Veining** I have a cauliflower. And with **Creases** somebody has gone to the trouble of wrapping the cauliflower in red thread.",
+      "I’d spent quite a while trying to make a stripe. Here was a knot.",
+      "This started a few nights ago with a picture of a pale, crumpled landscape with red stripes running through it. I could have picked out those two colors in a minute. What I couldn’t have told him was how to get the red to turn a corner like that.",
+      "For *Porcelain* I went back to the little world of *The Salt Monastery*. I swung the camera around and narrowed the view until the towers crowded out all but a scrap of sky. The new gradient editor let me put a dark red exactly where I wanted it, between two strokes of vermilion. Then I let the folds decide how to wind it up.",
+      "[print-pair]",
+      "I wanted to see how small a space a color could occupy and still hold a picture together. In *Kintsugi*, look for the red just under the gold. Those two stops are less than two percentage points apart.",
+      "In *Afterglow* I gave the red a little light of its own. The camera holds still. For three seconds I slide the gradient along the surface. For three more I bring it back.",
+      "There’s a little crescent inside the ring that I can only see when the light goes looking for it."
+    ],
+    "links": {
+      "The Salt Monastery": "../../galleries/the-substance-of-infinity/index.html#work-8",
+      "Porcelain": "../../galleries/where-the-red-lands/index.html#work-1",
+      "Kintsugi": "../../galleries/where-the-red-lands/index.html#work-4",
+      "Afterglow": "../../galleries/where-the-red-lands/index.html#work-5"
+    }
   }
 ]
