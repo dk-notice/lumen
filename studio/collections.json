@@ -721,5 +721,38 @@
       "Meridian": "../../journal/meridian/index.html",
       "Eight Seconds to Noon": "../../galleries/the-mineral-kingdom/index.html#work-3"
     }
+  },
+  {
+    "name": "The Narrowest Garden",
+    "slug": "the-narrowest-garden",
+    "no": 26,
+    "tease": "A garden in the distance between two petals.",
+    "cover": 3,
+    "card": 1,
+    "tag": "Macro & focus",
+    "title": "How little can I keep in focus?",
+    "art": 2,
+    "second": 5,
+    "paragraphs": [
+      "I went back to the rock that looked soft enough to bruise. I’ve been thinking about the little patch of air between two of its cells.",
+      "At the fifth stop in *The Long Way In* I called the rock *Specimen*. I put a marker on it so you could slip through that gap. It’s taken me nineteen galleries to think of staying there.",
+      "I had a question for the lens. How little of a picture could I keep in focus and still have somewhere for your eye to land?",
+      "Here’s a flower to try it on. Start at the green end. Pick one of the little gold beads along the lower right edge and try to keep looking at it as you move the slider.",
+      "[garden-focus]",
+      "I lose mine about halfway. There’s a row of coral teeth just above it, and for a fraction of a second each one has a tiny white edge. My eye hops up a row. I can make it happen over and over.",
+      "I kept that instant for the print. In *Halfway to the Heart* the trip takes four seconds each way. Three keys, all on the lens. The camera stays put. Even knowing that, I’d swear the flower opens.",
+      "[print-pair]",
+      "That pale lip in *A Place to Land* is the bit I went back for. I kept the old fractal, all twelve iterations, even the exact point I’d aimed the camera at. I moved seventeen degrees around it and seven degrees down. Then I tried to make the rest of the picture disappear.",
+      "I nearly had it. Look a little to the right of the cup. There’s a pale, crooked line hanging in the lavender. I left it because that’s where I’d try to go next.",
+      "[bud-study]",
+      "For the last print I went farther in, turned around and looked up. I was so pleased with those dark red petals that it took me a while to see the other flower.",
+      "It’s the bit of sky they leave between them."
+    ],
+    "links": {
+      "Specimen": "../../galleries/the-long-way-in/index.html#work-5",
+      "Halfway to the Heart": "../../galleries/the-narrowest-garden/index.html#work-3",
+      "A Place to Land": "../../galleries/the-narrowest-garden/index.html#work-2",
+      "last print": "../../galleries/the-narrowest-garden/index.html#work-6"
+    }
   }
 ]

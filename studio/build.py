@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Narrowest Garden':name='The Narrowest<br><i>Garden</i>'
         if name=='The Mineral Kingdom':name='The Mineral<br><i>Kingdom</i>'
         if name=='The Last Cathedral':name='The Last<br><i>Cathedral</i>'
         if name=='The Museum of Extinct Life':name='The Museum<br>of <i>Extinct Life</i>'
@@ -186,6 +187,25 @@ def journal():
         other=c['second']
         note=linked_note(c)
         before_pair=''
+        if c['slug']=='the-narrowest-garden':
+            focus="""<figure class="garden-study" id="focus-ring">
+<img src="Studies/16.webp" alt="A line of crisp coral petals runs across a green flower with a gold center." width="960" height="600">
+<div class="lens-controls" hidden>
+<div><label for="lens">Turn the focus ring</label><output for="lens">Focus 0.798</output></div>
+<input id="lens" type="range" min="0" max="32" step="1" value="16" aria-describedby="lens-caption">
+<div class="ends"><span>Near · Green tips</span><span>Far · Gold ring</span></div>
+<button type="button" aria-pressed="false">Compare pinhole</button>
+</div>
+<figcaption id="lens-caption">Halfway to the Heart. The first four seconds in 33 steps. The pinhole view shows the flower with the aperture set to zero.</figcaption>
+</figure><script defer src="focus.js"></script>"""
+            note=note.replace('<p>[garden-focus]</p>',focus)
+            bud="""<figure class="garden-bud">
+<img loading="lazy" width="864" height="1080" src="Studies/bud.webp" alt="A crimson flower seen from farther away, suspended in a bank of lavender fog.">
+<figcaption>I nearly stopped here with <em>A Thimbleful of June</em>. Then I saw the little folded corners. I went closer and a little higher until two of them looked like open mouths waiting for breakfast.
+<a href="Studies/bud.foldscape" download>Download the study · Foldscape ↓</a></figcaption>
+</figure>"""
+            note=note.replace('<p>[bud-study]</p>',bud)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-mineral-kingdom':
             comparison="""<figure class="mineral-study">
 <fieldset>

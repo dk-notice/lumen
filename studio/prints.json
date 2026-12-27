@@ -1028,5 +1028,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-06-weather-in-a-stone.png",
     "bytes": 3217040,
     "sha256": "186fb0b394b0589ef494a1efe4581b04d53e926f63c1934a347866fcc8289185"
+  },
+  "the-narrowest-garden/Prints/01 The Eye of the Fern.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-01-the-eye-of-the-fern.png",
+    "bytes": 3821908,
+    "sha256": "49b4213aec69e637ffbeba16fb78e6e43acb483045ce76d04341dc98c1a3644a"
+  },
+  "the-narrowest-garden/Prints/02 A Place to Land.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-02-a-place-to-land.png",
+    "bytes": 3990957,
+    "sha256": "5a585fdea4076f89c31cff4da2cbf8ffd33a58bc6992cf70b33ee52087bc0465"
+  },
+  "the-narrowest-garden/Prints/03 Halfway to the Heart.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-03-halfway-to-the-heart.png",
+    "bytes": 3678398,
+    "sha256": "e7ed89bf1ff41ff0d1a4c91f886ae258a20c92151d148f9bcb4395817e8970e0"
+  },
+  "the-narrowest-garden/Prints/04 A Thread of Winter.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-04-a-thread-of-winter.png",
+    "bytes": 2729156,
+    "sha256": "493bb12ef93b9497f97885368496d193c5ca82965163cbb576ada2abe4aa66ba"
+  },
+  "the-narrowest-garden/Prints/05 A Thimbleful of June.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-05-a-thimbleful-of-june.png",
+    "bytes": 4129547,
+    "sha256": "c71591a9850d20977e6ebcff7606824e4b3758aff471ad086e6766ba38f41a04"
+  },
+  "the-narrowest-garden/Prints/06 What the Bee Saw.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-06-what-the-bee-saw.png",
+    "bytes": 2145519,
+    "sha256": "37c12633d1ba3b3d860b6782ca0a7eccb87b4b5d049a9733d94471e04c947c38"
   }
 }

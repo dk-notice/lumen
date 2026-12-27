@@ -412,3 +412,30 @@ nav a{display:block;padding-block:12px}
  .slide.the-mineral-kingdom .heroart{width:100vw;inset:auto;height:clamp(220px,72vw,46svh);mask-image:linear-gradient(#000 90%,transparent)}
  .slide.the-mineral-kingdom .herotext{margin-top:12px}
 }
+
+.slide.the-narrowest-garden :is(h1,h2){font-size:min(6.45vw,125px)}
+.slide.the-narrowest-garden i{color:#ffaba2}
+.slide.the-narrowest-garden .heroart{width:62%;right:0;bottom:76px;top:3%;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 98%,transparent)}
+.slide.the-narrowest-garden .heroart img{object-fit:cover;object-position:67% center;mix-blend-mode:screen}
+@media(max-width:790px){
+ .slide.the-narrowest-garden :is(h1,h2){font-size:min(13.2vw,86px)}
+ .slide.the-narrowest-garden .heroart{width:100vw;inset:auto;height:clamp(220px,73vw,46svh);mask-image:linear-gradient(#000 90%,transparent)}
+ .slide.the-narrowest-garden .herotext{margin-top:12px}
+}
+.garden-study{margin:2em auto;max-width:680px;scroll-margin-top:5rem}
+.garden-study img{display:block;width:100%;height:auto}
+.garden-study figcaption{line-height:1.55;display:block;text-wrap:pretty}
+.lens-controls{padding:18px clamp(11px,4vw,26px) 12px;background:#1b1d1b}
+.lens-controls div{display:flex;justify-content:space-between;align-items:center}
+.lens-controls label{font:italic clamp(16px,3.9vw,22px) var(--serif)}
+.lens-controls output{font:13px var(--mono);color:#ffb7a6}
+.lens-controls .ends{font-size:13px;color:#e9d9b3}
+.lens-controls input{display:block;width:100%;height:42px;cursor:ew-resize;margin:0;accent-color:#ffab95}
+.lens-controls button{display:block;border:1px solid #ffffff45;color:var(--ivory);border-radius:22px;min-height:44px;padding:0 1em;margin:14px auto 3px;font:14px var(--font);background:transparent;cursor:pointer}
+.lens-controls button:is(:hover,[aria-pressed="true"]){color:#181415;background:#ffc4ad}
+.lens-controls :focus-visible{outline:2px solid #ffb7a6;outline-offset:2px}
+.garden-bud{display:flex;align-items:center;gap:clamp(20px,5vw,44px);margin:2.1rem auto;border-block:1px solid var(--line);padding:1.5rem 0}
+.garden-bud img{width:40%;height:auto}
+.garden-bud figcaption{display:block;font:19px/1.53 var(--serif);padding:0;color:#dbd9d2}
+.garden-bud a{display:block;width:fit-content;color:var(--accent);font:14px var(--font);text-decoration:underline;text-underline-offset:4px;padding:14px 0 8px}
+@media(max-width:550px){.garden-bud{display:block}.garden-bud img{width:min(100%,265px);margin:0 auto 1em}}

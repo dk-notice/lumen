@@ -205,7 +205,13 @@ const printLinks = {
   "the-mineral-kingdom/Prints/03 Eight Seconds to Noon.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-03-eight-seconds-to-noon.png",
   "the-mineral-kingdom/Prints/04 The Years of a Stone.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-04-the-years-of-a-stone.png",
   "the-mineral-kingdom/Prints/05 The Only Wire.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-05-the-only-wire.png",
-  "the-mineral-kingdom/Prints/06 Weather in a Stone.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-06-weather-in-a-stone.png"
+  "the-mineral-kingdom/Prints/06 Weather in a Stone.png": "https://github.com/dk-notice/lumen/releases/download/prints-25-the-mineral-kingdom/25-the-mineral-kingdom-06-weather-in-a-stone.png",
+  "the-narrowest-garden/Prints/01 The Eye of the Fern.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-01-the-eye-of-the-fern.png",
+  "the-narrowest-garden/Prints/02 A Place to Land.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-02-a-place-to-land.png",
+  "the-narrowest-garden/Prints/03 Halfway to the Heart.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-03-halfway-to-the-heart.png",
+  "the-narrowest-garden/Prints/04 A Thread of Winter.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-04-a-thread-of-winter.png",
+  "the-narrowest-garden/Prints/05 A Thimbleful of June.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-05-a-thimbleful-of-june.png",
+  "the-narrowest-garden/Prints/06 What the Bee Saw.png": "https://github.com/dk-notice/lumen/releases/download/prints-26-the-narrowest-garden/26-the-narrowest-garden-06-what-the-bee-saw.png"
 };
 
 function printURL(gallery, file) {
