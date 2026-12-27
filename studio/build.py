@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Last Cathedral':name='The Last<br><i>Cathedral</i>'
         if name=='The Museum of Extinct Life':name='The Museum<br>of <i>Extinct Life</i>'
         if name=='Where the Red Lands':name='Where the<br><i>Red</i> Lands'
         if name=='The Substance of Infinity':name='The Substance<br>of <i>Infinity</i>'
@@ -184,6 +185,21 @@ def journal():
         other=c['second']
         note=linked_note(c)
         before_pair=''
+        if c['slug']=='the-last-cathedral':
+            comparison="""<figure class="crossing-study">
+<fieldset>
+<legend>The crossing · Light in the air</legend>
+<label><input type="radio" name="atmosphere" value="air" checked> Clear</label>
+<label><input type="radio" name="atmosphere" value="fog"> Fog</label>
+<label><input type="radio" name="atmosphere" value="sun"> Light shafts</label>
+<img width="928" height="580" src="@/galleries/the-last-cathedral/Studies/air.webp" alt="Light strikes the high window and a few pieces of stone in a nearly black room.">
+<img width="928" height="580" src="@/galleries/the-last-cathedral/Studies/fog.webp" alt="Blue fog separates the silhouette of the narrow bridge from the distant arches.">
+<img width="928" height="580" src="@/galleries/the-last-cathedral/Studies/sun.webp" alt="Sunlight falling through the haze in golden bands reaches the lower edge of the bridge.">
+</fieldset>
+<figcaption>Three Foldscape renders at the three-second mark. Fog distance 2.3. Light shafts 0.91. The camera and sun stay put.</figcaption>
+</figure>"""
+            note=note.replace('<p>[crossing-study]</p>',comparison)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-museum-of-extinct-life':
             comparison="""<figure class="wing-study">
 <fieldset>

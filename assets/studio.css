@@ -346,19 +346,19 @@ nav a{display:block;padding-block:12px}
   .slide.the-substance-of-infinity :is(h1,h2){font-size:min(13.5vw,81px)}
   .slide.the-substance-of-infinity .heroart img{object-fit:cover;mask-image:linear-gradient(black 80%,transparent)}
 }
-:is(.coat-study,.red-study,.wing-study){margin:2em auto;max-width:624px}
-:is(.coat-study,.red-study,.wing-study) fieldset{padding:0;border:0;margin:0;min-width:0}
-:is(.coat-study,.red-study,.wing-study) legend{font:italic 21px/1.4 var(--serif);padding:0}
-:is(.coat-study,.red-study,.wing-study) label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
-:is(.coat-study,.red-study,.wing-study) input{accent-color:var(--accent);width:17px;height:17px;margin:0}
-:is(.coat-study,.red-study,.wing-study) img{display:block;width:100%;height:auto}
+:is(.coat-study,.red-study,.wing-study,.crossing-study){margin:2em auto;max-width:624px}
+:is(.coat-study,.red-study,.wing-study,.crossing-study) fieldset{padding:0;border:0;margin:0;min-width:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study) legend{font:italic 21px/1.4 var(--serif);padding:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study) label{display:inline-flex;align-items:center;min-height:46px;gap:7px;cursor:pointer;margin-right:22px}
+:is(.coat-study,.red-study,.wing-study,.crossing-study) input{accent-color:var(--accent);width:17px;height:17px;margin:0}
+:is(.coat-study,.red-study,.wing-study,.crossing-study) img{display:block;width:100%;height:auto}
 .coat-study fieldset:has([value="on"]:checked) img:first-of-type,
 .coat-study fieldset:has([value="off"]:checked) img:last-of-type{display:none}
 
 .red-study fieldset:has([value="orbit"]:checked) img:not(:nth-of-type(1)),
 .red-study fieldset:has([value="veining"]:checked) img:not(:nth-of-type(2)),
 .red-study fieldset:has([value="crease"]:checked) img:not(:nth-of-type(3)){display:none}
-:is(.red-study,.wing-study) label{font:15px var(--font);margin-right:clamp(4px,2vw,20px)}
+:is(.red-study,.wing-study,.crossing-study) label{font:15px var(--font);margin-right:clamp(4px,2vw,20px)}
 .slide.where-the-red-lands :is(h1,h2){font-size:min(7.3vw,135px)}
 .slide.where-the-red-lands i{color:#ff907e}
 .slide.where-the-red-lands .heroart{width:55%;right:0;bottom:10%;top:4%}
@@ -381,4 +381,18 @@ nav a{display:block;padding-block:12px}
   .slide.the-museum-of-extinct-life .heroart{width:100%;right:auto;top:auto;height:clamp(228px,77vw,45svh)}
   .slide.the-museum-of-extinct-life .heroart img{object-position:center}
   .slide.the-museum-of-extinct-life .herotext{margin-top:5px}
+}
+
+.crossing-study fieldset:has([value="air"]:checked) img:not(:nth-of-type(1)),
+.crossing-study fieldset:has([value="fog"]:checked) img:not(:nth-of-type(2)),
+.crossing-study fieldset:has([value="sun"]:checked) img:not(:nth-of-type(3)){display:none}
+.crossing-study fieldset label{margin-right:clamp(4px,1.5vw,16px)}
+.slide.the-last-cathedral :is(h1,h2){font-size:min(8vw,146px)}
+.slide.the-last-cathedral i{color:#ecd1ac}
+.slide.the-last-cathedral .heroart{width:62%;right:-3%;bottom:78px;top:4%;mask-image:linear-gradient(90deg,transparent,#000 26%)}
+.slide.the-last-cathedral .heroart img{object-fit:cover;object-position:39% 50%;mix-blend-mode:normal}
+@media(max-width:790px){
+ .slide.the-last-cathedral :is(h1,h2){font-size:min(15.5vw,82px)}
+ .slide.the-last-cathedral .heroart{width:100vw;inset:auto;height:clamp(230px,65vw,47svh);mask-image:linear-gradient(#000 75%,transparent)}
+ .slide.the-last-cathedral .herotext{margin-top:12px}
 }

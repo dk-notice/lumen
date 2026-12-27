@@ -968,5 +968,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.png",
     "bytes": 3080969,
     "sha256": "e6dd6599ae8c2bb3963e4b799940dccd4be3c9635d172162c0cdda5f1e79424d"
+  },
+  "the-last-cathedral/Prints/01 The Water Steps.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-01-the-water-steps.png",
+    "bytes": 4967341,
+    "sha256": "aeb24bb61a53e3bff5e777cea224b335dc133afee32aaeef60bffd195920c65a"
+  },
+  "the-last-cathedral/Prints/02 A Choir of Bridges.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-02-a-choir-of-bridges.png",
+    "bytes": 4567456,
+    "sha256": "bcbc4f27abbea5184447991c6501fad88abffefb166403a24d90136225512bc7"
+  },
+  "the-last-cathedral/Prints/03 A Clock Made of Air.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-03-a-clock-made-of-air.png",
+    "bytes": 3394299,
+    "sha256": "597017e41d5eb52fb090a5850068853d1dc5c72272a51d900af11da6c6a5a52b"
+  },
+  "the-last-cathedral/Prints/04 The Unrung Bell.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-04-the-unrung-bell.png",
+    "bytes": 7109215,
+    "sha256": "66220708d6abd9a60950d29d8925bb0875c4fea3066527b4044b359bc69a42e7"
+  },
+  "the-last-cathedral/Prints/05 Organ of the Wind.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-05-organ-of-the-wind.png",
+    "bytes": 5579090,
+    "sha256": "5740c76f033b83a68a428ef08f9578b8f0826f3d8d142e5e0d8eadd60f46f0fc"
+  },
+  "the-last-cathedral/Prints/06 A Room Still Lit.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-06-a-room-still-lit.png",
+    "bytes": 5788431,
+    "sha256": "9c72fbe685cda7d32b788b642681896f16b1d9717a57260d9c1b9f262e3bf69b"
   }
 }

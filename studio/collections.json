@@ -656,5 +656,37 @@
       "The Last Pollinator": "../../galleries/the-museum-of-extinct-life/index.html#work-1",
       "The Empty Exhibit": "../../galleries/the-museum-of-extinct-life/index.html#work-6"
     }
+  },
+  {
+    "name": "The Last Cathedral",
+    "slug": "the-last-cathedral",
+    "no": 24,
+    "tease": "The water has reached the steps. The cathedral still keeps time.",
+    "cover": 3,
+    "card": 1,
+    "tag": "Architecture",
+    "title": "How long is a bridge?",
+    "art": 2,
+    "second": 5,
+    "paragraphs": [
+      "I promised myself I’d make a picture where the most beautiful part was the empty air. Then I fell for a handrail.",
+      "I went back to *Arrivals*, from *Eon*. There’s a little square of sky in that picture, surrounded by enough scaffolding to build a second city. I wanted to know where the light from that square went.",
+      "I took the old scene from five iterations to twelve, turned out the extra light and shifted the camera a fraction to the left. I was still looking up. Try the three views below. Keep an eye on the thin diagonal coming in from the right.",
+      "[crossing-study]",
+      "In clear air I lose the bridge where it passes in front of the wall. With fog I can see all the way along it. There’s a second span behind it. Then the sun catches the fog, and suddenly I want to be standing on the bridge.",
+      "That was the moment I wanted a clock.",
+      "I gave the sun four keys in Foldscape. The first gets it into the building. At **three seconds** it picks out the edge of the bridge. At five, the whole room is honey. For the last two seconds I let the sun drop almost to the horizon.",
+      "Play *A Clock Made of Air* once looking at the great bright opening. Then play it again looking at the bridge. The second afternoon is much shorter.",
+      "[print-pair]",
+      "I like these two together. The white arches make me want to call out and listen. The long copper pipes make me want to hold very still.",
+      "I did leave one light on, in *A Room Still Lit*. I put it so far down the passage that I had to look through several rooms to see the one it was in.",
+      "I wonder who has to walk back and turn it off."
+    ],
+    "links": {
+      "Arrivals": "../../galleries/eon/index.html#work-2",
+      "Eon": "../../journal/eon/index.html",
+      "A Clock Made of Air": "../../galleries/the-last-cathedral/index.html#work-3",
+      "A Room Still Lit": "../../galleries/the-last-cathedral/index.html#work-6"
+    }
   }
 ]

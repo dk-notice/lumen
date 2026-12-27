@@ -43,5 +43,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.mp4",
     "bytes": 11140851,
     "sha256": "b0fb6670d66d272b09ff1b560e504cdff8fe8a6c71d04a4f44fc3c324f9bbdc3"
+  },
+  "the-last-cathedral/Screen/03 A Clock Made of Air.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-03-a-clock-made-of-air.mp4",
+    "bytes": 4331933,
+    "sha256": "d3ab9f34d97911b931e495f5bab93829b62e01dbf9da65b9cf47324687688f69"
   }
 }

@@ -193,7 +193,13 @@ const printLinks = {
   "the-museum-of-extinct-life/Prints/03 The Glass Fern.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-03-the-glass-fern.png",
   "the-museum-of-extinct-life/Prints/04 A Creature That Remembered the Sea.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-04-a-creature-that-remembered-the-sea.png",
   "the-museum-of-extinct-life/Prints/05 Preserved in Honey.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-05-preserved-in-honey.png",
-  "the-museum-of-extinct-life/Prints/06 The Empty Exhibit.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.png"
+  "the-museum-of-extinct-life/Prints/06 The Empty Exhibit.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.png",
+  "the-last-cathedral/Prints/01 The Water Steps.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-01-the-water-steps.png",
+  "the-last-cathedral/Prints/02 A Choir of Bridges.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-02-a-choir-of-bridges.png",
+  "the-last-cathedral/Prints/03 A Clock Made of Air.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-03-a-clock-made-of-air.png",
+  "the-last-cathedral/Prints/04 The Unrung Bell.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-04-the-unrung-bell.png",
+  "the-last-cathedral/Prints/05 Organ of the Wind.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-05-organ-of-the-wind.png",
+  "the-last-cathedral/Prints/06 A Room Still Lit.png": "https://github.com/dk-notice/lumen/releases/download/prints-24-the-last-cathedral/24-the-last-cathedral-06-a-room-still-lit.png"
 };
 
 function printURL(gallery, file) {
