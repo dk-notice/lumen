@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Museum of Extinct Life':name='The Museum<br>of <i>Extinct Life</i>'
         if name=='Where the Red Lands':name='Where the<br><i>Red</i> Lands'
         if name=='The Substance of Infinity':name='The Substance<br>of <i>Infinity</i>'
         if name=='The Days Between':name='The Days<br><i>Between</i>'
@@ -183,6 +184,21 @@ def journal():
         other=c['second']
         note=linked_note(c)
         before_pair=''
+        if c['slug']=='the-museum-of-extinct-life':
+            comparison="""<figure class="wing-study">
+<fieldset>
+<legend>The Last Pollinator · Color source</legend>
+<label><input type="radio" name="source" value="radial" checked> Radial</label>
+<label><input type="radio" name="source" value="crease"> Creases</label>
+<label><input type="radio" name="source" value="cavity"> Cavity</label>
+<img width="840" height="840" src="@/galleries/the-museum-of-extinct-life/Studies/radial.webp" alt="Broad blue and gold stripes at the tips of the wings.">
+<img width="840" height="840" src="@/galleries/the-museum-of-extinct-life/Studies/crease.webp" alt="Thin blue lines frame panes of amber along the insect’s wings.">
+<img width="840" height="840" src="@/galleries/the-museum-of-extinct-life/Studies/cavity.webp" alt="An oval gold eyespot edged in blue appears on each wing.">
+</fieldset>
+<figcaption>One eight-stop gradient, mapped three ways. Four iterations and 96 samples per pixel in each study.</figcaption>
+</figure>"""
+            note=note.replace('<p>[wing-study]</p>',comparison)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='where-the-red-lands':
             comparison="""<figure class="red-study">
 <fieldset>

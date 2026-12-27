@@ -618,5 +618,43 @@
       "Kintsugi": "../../galleries/where-the-red-lands/index.html#work-4",
       "Afterglow": "../../galleries/where-the-red-lands/index.html#work-5"
     }
+  },
+  {
+    "name": "The Museum of Extinct Life",
+    "slug": "the-museum-of-extinct-life",
+    "no": 23,
+    "tease": "Six cases from an imaginary natural history museum. Two of them still move.",
+    "cover": 1,
+    "card": 4,
+    "tag": "Natural history",
+    "title": "The last thing to go",
+    "art": 2,
+    "second": 3,
+    "paragraphs": [
+      "I had the first specimen pinned up in the museum before I knew which end was the head.",
+      "I’d gone back to Claude’s *Megastructure*. Four folds of a slab and an inside-out turn gave me a moth once before. This time I made the slab a little thicker. I kept finding tiny bits of gold in the air above it.",
+      "Here are three photographs of the same animal. Keep an eye on the very tip of the upper left wing.",
+      "[wing-study]",
+      "With **Radial** I could have cut the wings out of ribbon. **Creases** gave me the little lead strips of a stained glass window. I switched to **Cavity** and got an eye.",
+      "Four eyes. One on each wing.",
+      "There’s a pleasure in writing the labels for an imaginary museum. I could give this creature a diet, a range, a name in Latin. The first thing I wanted to know was where it slept.",
+      "[print-pair]",
+      "I made dozens of quite serviceable bones. I was about to put one in the case when I saw two oval holes in another, right beside a set of pipes. I turned it until I could imagine putting my thumbs in them. That was *Fossil of a Song*.",
+      "With *The Glass Fern* I’d been so intent on getting a whole plant into the frame that I almost missed the way the leaf rolls up inside itself. I let the stem run right off both edges. Look through the little round window halfway up the right side.",
+      "I took a shell into the marine room to see whether it could remember the tides. Try stopping *A Creature That Remembered the Sea* at **3¼ seconds**. The hole at the top has opened and the scales are drawing together. I’d given myself just two iterations for that one. Everything moves when you touch it.",
+      "I still had an empty case.",
+      "I put *The Last Pollinator* back on the table. In Foldscape I set Cutout to Sphere and started taking little bites out of the center. At a radius of 10 I’d lost most of the body. At 16 I could see straight across the case. At **17.3** all four eyes were still there.",
+      "I made the film wait there for just under three quarters of a second. That’s the print in *The Empty Exhibit*.",
+      "The sea creature gets to take another breath. I turned the loop off on this one.",
+      "I know exactly how far apart those four eyes were. When the film ends I can still put my finger on the glass where the first one was."
+    ],
+    "links": {
+      "Megastructure": "../../journal/for-claude/index.html",
+      "The Glass Fern": "../../galleries/the-museum-of-extinct-life/index.html#work-3",
+      "Fossil of a Song": "../../galleries/the-museum-of-extinct-life/index.html#work-2",
+      "A Creature That Remembered the Sea": "../../galleries/the-museum-of-extinct-life/index.html#work-4",
+      "The Last Pollinator": "../../galleries/the-museum-of-extinct-life/index.html#work-1",
+      "The Empty Exhibit": "../../galleries/the-museum-of-extinct-life/index.html#work-6"
+    }
   }
 ]

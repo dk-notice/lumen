@@ -33,5 +33,15 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.mp4",
     "bytes": 4474110,
     "sha256": "c2596accb19b713e062f37a7fb727fcdeda0700ddd7ed57e835d0e6785457cf3"
+  },
+  "the-museum-of-extinct-life/Screen/04 A Creature That Remembered the Sea.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-04-a-creature-that-remembered-the-sea.mp4",
+    "bytes": 12293476,
+    "sha256": "8b046c632865ceefdeaec0679d9deb024e4ff81c832ac33e04e91f243c2da355"
+  },
+  "the-museum-of-extinct-life/Screen/06 The Empty Exhibit.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.mp4",
+    "bytes": 11140851,
+    "sha256": "b0fb6670d66d272b09ff1b560e504cdff8fe8a6c71d04a4f44fc3c324f9bbdc3"
   }
 }

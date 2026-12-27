@@ -187,7 +187,13 @@ const printLinks = {
   "where-the-red-lands/Prints/02 Capillary.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-02-capillary.png",
   "where-the-red-lands/Prints/03 Patina.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-03-patina.png",
   "where-the-red-lands/Prints/04 Kintsugi.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-04-kintsugi.png",
-  "where-the-red-lands/Prints/05 Afterglow.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.png"
+  "where-the-red-lands/Prints/05 Afterglow.png": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.png",
+  "the-museum-of-extinct-life/Prints/01 The Last Pollinator.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-01-the-last-pollinator.png",
+  "the-museum-of-extinct-life/Prints/02 Fossil of a Song.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-02-fossil-of-a-song.png",
+  "the-museum-of-extinct-life/Prints/03 The Glass Fern.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-03-the-glass-fern.png",
+  "the-museum-of-extinct-life/Prints/04 A Creature That Remembered the Sea.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-04-a-creature-that-remembered-the-sea.png",
+  "the-museum-of-extinct-life/Prints/05 Preserved in Honey.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-05-preserved-in-honey.png",
+  "the-museum-of-extinct-life/Prints/06 The Empty Exhibit.png": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.png"
 };
 
 function printURL(gallery, file) {

@@ -938,5 +938,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-22-where-the-red-lands/22-where-the-red-lands-05-afterglow.png",
     "bytes": 2323561,
     "sha256": "34fb5f171de4c96aeb5d2e1056b64eb5a7db817348068d4609559b2cde616b22"
+  },
+  "the-museum-of-extinct-life/Prints/01 The Last Pollinator.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-01-the-last-pollinator.png",
+    "bytes": 4086049,
+    "sha256": "774ab01dc4d027f4359880b14f8286c950748e866d743f5bd0d9a4219bf1d1c0"
+  },
+  "the-museum-of-extinct-life/Prints/02 Fossil of a Song.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-02-fossil-of-a-song.png",
+    "bytes": 4843769,
+    "sha256": "e08d3626b60c8c2a88164fc32e8d9017ef04000c99ab4971d12cab23b083d52b"
+  },
+  "the-museum-of-extinct-life/Prints/03 The Glass Fern.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-03-the-glass-fern.png",
+    "bytes": 4877853,
+    "sha256": "ad88821236ee1d4843891ad11f41fe5ce65f2c52355780a14d56ce14b7f164e4"
+  },
+  "the-museum-of-extinct-life/Prints/04 A Creature That Remembered the Sea.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-04-a-creature-that-remembered-the-sea.png",
+    "bytes": 3947158,
+    "sha256": "eabb188fbbc1d1ab0e6ca2db3e8807dd1cf37295b8a473c6abb8aae6dbf0fc0d"
+  },
+  "the-museum-of-extinct-life/Prints/05 Preserved in Honey.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-05-preserved-in-honey.png",
+    "bytes": 4826194,
+    "sha256": "1c3e2b8e734a1c4f1d8606a4da32d693e9fed23e59743ab9728dc045dd6136c5"
+  },
+  "the-museum-of-extinct-life/Prints/06 The Empty Exhibit.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-23-the-museum-of-extinct-life/23-the-museum-of-extinct-life-06-the-empty-exhibit.png",
+    "bytes": 3080969,
+    "sha256": "e6dd6599ae8c2bb3963e4b799940dccd4be3c9635d172162c0cdda5f1e79424d"
   }
 }
