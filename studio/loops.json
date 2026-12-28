@@ -63,5 +63,60 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-27-the-tailors-window/27-the-tailors-window-03-after-closing.mp4",
     "bytes": 3800156,
     "sha256": "b4205997ac4208493698110456781df5a255a8b258e50eae02c598c2b8fe18d0"
+  },
+  "wind-up-worlds/Screen/01 One Light.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-01-one-light.mp4",
+    "bytes": 3638285,
+    "sha256": "b88a35592c0e80e8a4acbc00a0daaf252c32a8843c3cee5c2e25fb302082c8a4"
+  },
+  "wind-up-worlds/Screen/02 The Watchmaker.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-02-the-watchmaker.mp4",
+    "bytes": 3159255,
+    "sha256": "dd2772d6007d54e9f9ef00cbaa5356ff9f04bf93065b0f8c115556077afa43ca"
+  },
+  "wind-up-worlds/Screen/03 Inside Out.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-03-inside-out.mp4",
+    "bytes": 3062939,
+    "sha256": "87e8f1a457760407b9c608aeb53f3edf7d1b316acdaf8d3d612d37e0f8edc28f"
+  },
+  "wind-up-worlds/Screen/04 The Glass Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-04-the-glass-orchard.mp4",
+    "bytes": 3235315,
+    "sha256": "262cdfc5aa84d50d0471b77a54d08303726379a9e120cdfd6f83aec001a1f571"
+  },
+  "wind-up-worlds/Screen/05 Black Tie.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-05-black-tie.mp4",
+    "bytes": 3013800,
+    "sha256": "95c3dec9ed6018003b6d585a2ac9736b6480cd93e2c55dcd7c742fb24685c51d"
+  },
+  "wind-up-worlds/Screen/06 The Lighthouse.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-06-the-lighthouse.mp4",
+    "bytes": 2571239,
+    "sha256": "2b02029a5c60b14042243712e860bda27abf15946713795a7e4056e41708e1b7"
+  },
+  "wind-up-worlds/Screen/07 Quicksilver.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-07-quicksilver.mp4",
+    "bytes": 2570258,
+    "sha256": "b970a2fe8e9d77dad36a7b824a962934dc21ac1f45070208e15053e7bace2621"
+  },
+  "wind-up-worlds/Screen/08 The Bell.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-08-the-bell.mp4",
+    "bytes": 4836720,
+    "sha256": "1acabdaaedc35b188ba44cebd430d93bb20af4420ca809e85a3bd70d5cd7d110"
+  },
+  "wind-up-worlds/Screen/09 Paper Planets.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-09-paper-planets.mp4",
+    "bytes": 2757649,
+    "sha256": "7c14283b366df3c5a0c1cf1f88e09f217da228ec681337396a0fb473721d962f"
+  },
+  "wind-up-worlds/Screen/10 Goodnight.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.mp4",
+    "bytes": 1389709,
+    "sha256": "bb337e4dde2303d5a881283b52ca265944572616b7fdc3a571264ade788d2f4a"
+  },
+  "wind-up-worlds/Screen/Wind-Up Worlds.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4",
+    "bytes": 30228716,
+    "sha256": "5e0044de6d3478fbddab4aefc3198587822ee1f709f0a42b0e2da1ae25772573"
   }
 }

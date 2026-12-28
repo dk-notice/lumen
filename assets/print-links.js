@@ -221,7 +221,17 @@ const printLinks = {
   "for-knighty/Prints/01 Triangle.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-01-triangle.png",
   "for-knighty/Prints/02 Branches.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-02-branches.png",
   "for-knighty/Prints/03 Hollow.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-03-hollow.png",
-  "for-knighty/Prints/04 Frame.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-04-frame.png"
+  "for-knighty/Prints/04 Frame.png": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-04-frame.png",
+  "wind-up-worlds/Prints/01 One Light.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-01-one-light.png",
+  "wind-up-worlds/Prints/02 The Watchmaker.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-02-the-watchmaker.png",
+  "wind-up-worlds/Prints/03 Inside Out.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-03-inside-out.png",
+  "wind-up-worlds/Prints/04 The Glass Orchard.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-04-the-glass-orchard.png",
+  "wind-up-worlds/Prints/05 Black Tie.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-05-black-tie.png",
+  "wind-up-worlds/Prints/06 The Lighthouse.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-06-the-lighthouse.png",
+  "wind-up-worlds/Prints/07 Quicksilver.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-07-quicksilver.png",
+  "wind-up-worlds/Prints/08 The Bell.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-08-the-bell.png",
+  "wind-up-worlds/Prints/09 Paper Planets.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-09-paper-planets.png",
+  "wind-up-worlds/Prints/10 Goodnight.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.png"
 };
 
 function printURL(gallery, file) {

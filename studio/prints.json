@@ -1108,5 +1108,55 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-28-for-knighty/for-knighty-04-frame.png",
     "bytes": 4853391,
     "sha256": "43cfe9019c060149cec5b9bb2c4615f91aa628e069126d22098e82edef757ae1"
+  },
+  "wind-up-worlds/Prints/01 One Light.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-01-one-light.png",
+    "bytes": 1838075,
+    "sha256": "1a0cadeaa482169b007767c80b8d76db098a1d0ea9ba4b70fb89bdb9b973b687"
+  },
+  "wind-up-worlds/Prints/02 The Watchmaker.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-02-the-watchmaker.png",
+    "bytes": 687944,
+    "sha256": "dc67298dcd634e9134783cc6bb83bf05afd168981136ed729ab0bc9abd757fe4"
+  },
+  "wind-up-worlds/Prints/03 Inside Out.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-03-inside-out.png",
+    "bytes": 700715,
+    "sha256": "f182e108caff4b22fcff72e32181f89685a6aa70ff53353b42658175f6c41b32"
+  },
+  "wind-up-worlds/Prints/04 The Glass Orchard.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-04-the-glass-orchard.png",
+    "bytes": 895618,
+    "sha256": "8fe468bf9230cd93967d15a795bde0befcfe4ec39285a30f54807b035a7c7f05"
+  },
+  "wind-up-worlds/Prints/05 Black Tie.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-05-black-tie.png",
+    "bytes": 713939,
+    "sha256": "2b9877209f86e7a535291eb16b924f9a6fe7f709b863b11f4120e5cdf4eae7c0"
+  },
+  "wind-up-worlds/Prints/06 The Lighthouse.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-06-the-lighthouse.png",
+    "bytes": 1629591,
+    "sha256": "bf87d6fb5e8ae75f24be2fb6e2e7d658d544a9cea7de5e2cc01349e96e9e941f"
+  },
+  "wind-up-worlds/Prints/07 Quicksilver.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-07-quicksilver.png",
+    "bytes": 646194,
+    "sha256": "93c89ed7c4ed14510fdb6f9fbeb3bb3a2a98cf640379f0244a7cbde6ca2b5884"
+  },
+  "wind-up-worlds/Prints/08 The Bell.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-08-the-bell.png",
+    "bytes": 1951433,
+    "sha256": "95b35ab16766c2967dac55ea8dbe1271d337b4b9be5cf4baabe81f7ed986dbfc"
+  },
+  "wind-up-worlds/Prints/09 Paper Planets.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-09-paper-planets.png",
+    "bytes": 257626,
+    "sha256": "9d9a0c7981ce5dacdb71afbc3588fa5bc8af8cb09a92adae1d621d914492615f"
+  },
+  "wind-up-worlds/Prints/10 Goodnight.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.png",
+    "bytes": 647740,
+    "sha256": "0293a3669c614d8e04cb0407f4042549bfb727c16d9d40a1da36aabfb688e00d"
   }
 }

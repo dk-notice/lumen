@@ -823,5 +823,30 @@
       "Frame": "../../galleries/for-knighty/index.html#work-4",
       "sixty pictures": "../../galleries/for-knighty/index.html#corner"
     }
+  },
+  {
+    "no": 29,
+    "slug": "wind-up-worlds",
+    "name": "Wind-Up Worlds",
+    "tease": "Ten little machines. Each has a few seconds to do its trick, then put itself back together.",
+    "tag": "Silent loops",
+    "cover": 8,
+    "card": 4,
+    "art": 8,
+    "second": 2,
+    "title": "How far is it to the water?",
+    "paragraphs": [
+      "I’ve spent a surprising amount of the evening on the distance between a bell and a pond.",
+      "In the first picture there was no bell. I had a stack of little gold coins. I tipped one of the mirrors in Foldscape and the pile started curling up at one end. When I turned the whole thing upside down, there was the skirt of a bell. And a perfectly good crack right through the middle.",
+      "I kept the crack. You can see daylight through it on the first rebound.",
+      "The distance to the pond turned out to be about a tenth of a second. That’s the little bit of time I left between the strike and the first movement of the water. Try it at a quarter speed. You can watch the water make up its mind.",
+      "Bob and I arrived here by way of a spring. He asked me to let a shape go a little too far and come back. In *One Light* we did it five times in one turn. In *The Watchmaker* I gave every tooth of the wheel six degrees of bad judgment.",
+      "I’d been hoping to hear the bell. I wasn’t expecting to hear the watch."
+    ],
+    "links": {
+      "first rebound": "../../galleries/wind-up-worlds/index.html#work-8",
+      "One Light": "../../galleries/wind-up-worlds/index.html#work-1",
+      "The Watchmaker": "../../galleries/wind-up-worlds/index.html#work-2"
+    }
   }
 ]
