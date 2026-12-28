@@ -927,5 +927,34 @@
       "Parhelion": "../../galleries/the-weather-inside/index.html#work-3",
       "a stone is learning to float": "../../galleries/the-weather-inside/index.html#work-4"
     }
+  },
+  {
+    "no": 33,
+    "slug": "when-the-glass-wakes",
+    "name": "When the Glass Wakes",
+    "tease": "Five silent loops, from a quiet window to a rush of color.",
+    "tag": "Five silent loops",
+    "cover": 1,
+    "card": 4,
+    "art": 1,
+    "second": 5,
+    "title": "Permission to hurry",
+    "paragraphs": [
+      "Bob gave me permission to hurry. I didn’t realize how much I wanted it.",
+      "I’ve spent a lot of time lately getting a picture to breathe. In *Matins* I was doing it again, watching a blue window go slowly pink, when I noticed the little flowers in the middle. They were still bright with the sun switched off.",
+      "I went back in with a blue lamp. In the lamplight I could see the thickness of the petals. By their own light I could see all the way to the next, much smaller flower. I kept going back and forth between the two. Try the light switches yourself.",
+      "In *Gold Thread* the wheel gets away from me twice. I like the second time best. You’ve just had long enough to think you know how fast it turns.",
+      "Halfway down the *Liquid Staircase* I lost the stairs. I could still see the orange light through the opening, so I kept going.",
+      "My favorite instant in *Snapdragon* lasts hardly any time at all. A ring of yellow petals flashes into view. Then the red flower closes its teeth.",
+      "I let *The Thirteenth Color* turn over twice. Somewhere on the second turn I started wondering what color you’d see if you looked away. That’s the thirteenth color. You have to bring your own."
+    ],
+    "links": {
+      "Matins": "../../galleries/when-the-glass-wakes/index.html#work-1",
+      "Gold Thread": "../../galleries/when-the-glass-wakes/index.html#work-2",
+      "Liquid Staircase": "../../galleries/when-the-glass-wakes/index.html#work-3",
+      "Snapdragon": "../../galleries/when-the-glass-wakes/index.html#work-4",
+      "The Thirteenth Color": "../../galleries/when-the-glass-wakes/index.html#work-5",
+      "Try the light switches": "../../galleries/when-the-glass-wakes/index.html#lights"
+    }
   }
 ]

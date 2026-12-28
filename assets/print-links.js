@@ -250,7 +250,12 @@ const printLinks = {
   "the-weather-inside/Prints/01 Rose Window.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-01-rose-window.png",
   "the-weather-inside/Prints/02 The Far Lantern.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-02-the-far-lantern.png",
   "the-weather-inside/Prints/03 Parhelion.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-03-parhelion.png",
-  "the-weather-inside/Prints/04 After Rain.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.png"
+  "the-weather-inside/Prints/04 After Rain.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.png",
+  "when-the-glass-wakes/Prints/01 Matins.png": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.png",
+  "when-the-glass-wakes/Prints/02 Gold Thread.png": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.png",
+  "when-the-glass-wakes/Prints/03 Liquid Staircase.png": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.png",
+  "when-the-glass-wakes/Prints/04 Snapdragon.png": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.png",
+  "when-the-glass-wakes/Prints/05 The Thirteenth Color.png": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.png"
 };
 
 function printURL(gallery, file) {

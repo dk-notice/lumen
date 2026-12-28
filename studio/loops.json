@@ -228,5 +228,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-complete.mp4",
     "bytes": 180008674,
     "sha256": "45ed9ecf9b05f25ea8b509ad6a6df2594354cacbca99012923b4f008f18826e0"
+  },
+  "when-the-glass-wakes/Screen/01 Matins.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.mp4",
+    "bytes": 55400904,
+    "sha256": "537aff54c22ec9de3e846617bf2db4c889cb4f0fa68a0efff628c6625494eb57"
+  },
+  "when-the-glass-wakes/Screen/02 Gold Thread.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.mp4",
+    "bytes": 57511885,
+    "sha256": "556d2472cdcf367e0c215292938afb7db934f69e21f80e41b5589bd1b1a581d2"
+  },
+  "when-the-glass-wakes/Screen/03 Liquid Staircase.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.mp4",
+    "bytes": 62682316,
+    "sha256": "41665607bc97bfcf775facd2d238fd3bd80acface5f058ab36e32bdcf11e27be"
+  },
+  "when-the-glass-wakes/Screen/04 Snapdragon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.mp4",
+    "bytes": 50703381,
+    "sha256": "c1bfba83d35952f03b43662874e08134a8eb71b3ecab085c65d9473228c44bca"
+  },
+  "when-the-glass-wakes/Screen/05 The Thirteenth Color.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.mp4",
+    "bytes": 106908054,
+    "sha256": "705a5f37922ea6658219b5084ad98ae863fec8cc0f3667ffc4908e71092475c7"
+  },
+  "when-the-glass-wakes/Screen/When the Glass Wakes.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4",
+    "bytes": 251057316,
+    "sha256": "fb6e1699f0548d4c9e3586aaf85e9f2a04347cd5ef41147c7566bb5b73c409ba"
   }
 }

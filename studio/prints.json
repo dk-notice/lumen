@@ -1253,5 +1253,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.png",
     "bytes": 1515050,
     "sha256": "f6537ab04df1ff29fb87cfed54eb5ec9bde79b1969166d49bd00180d13e56ebe"
+  },
+  "when-the-glass-wakes/Prints/01 Matins.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.png",
+    "bytes": 3326842,
+    "sha256": "b7c213e022b357ecc5a49f220d1f4c37f0aad0b92808a26e986b8c4d6c5c5ee4"
+  },
+  "when-the-glass-wakes/Prints/02 Gold Thread.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.png",
+    "bytes": 4102359,
+    "sha256": "f45647a4f2753c82b265302fb97f3de1ac76dd8af9ce19fa9c53f8c1828e6239"
+  },
+  "when-the-glass-wakes/Prints/03 Liquid Staircase.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.png",
+    "bytes": 2696805,
+    "sha256": "94934d72aa42a78ad5b4340a60c0f638304bf3c21bd0c04bf75721b26615b4b4"
+  },
+  "when-the-glass-wakes/Prints/04 Snapdragon.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.png",
+    "bytes": 3488102,
+    "sha256": "4c36b33aac106c281fbb3bc1584595f27b35a4f50e3955f6236c32e218a273d1"
+  },
+  "when-the-glass-wakes/Prints/05 The Thirteenth Color.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.png",
+    "bytes": 3809942,
+    "sha256": "7f65587e5cd7eb114e5b79be2f224935c452af62226ccef24ec11d99ffe2fcc3"
   }
 }

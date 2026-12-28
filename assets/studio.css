@@ -517,7 +517,7 @@ body:has(#fitting[open]){overflow:hidden}
 }
 
 @media(min-width:791px){
- .slide.the-weather-inside :is(h1,h2){font-size:min(6.35vw,117px)}
- .slide.the-weather-inside .herotext p{max-width:min(77%,25em)}
- .slide.the-weather-inside .heroart{top:3%;bottom:66px;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 95%,transparent)}
+ .slide:is(.the-weather-inside,.when-the-glass-wakes) :is(h1,h2){font-size:min(6.35vw,117px)}
+ .slide:is(.the-weather-inside,.when-the-glass-wakes) .herotext p{max-width:min(77%,25em)}
+ .slide:is(.the-weather-inside,.when-the-glass-wakes) .heroart{top:3%;bottom:66px;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 95%,transparent)}
 }

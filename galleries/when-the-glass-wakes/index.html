@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0b12">
+<title>When the Glass Wakes · Lumen</title>
+<meta name="description" content="Five silent loops, from a quiet window to a rush of color.">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/when-the-glass-wakes/">
+<meta property="og:title" content="When the Glass Wakes · Lumen">
+<meta property="og:description" content="Five silent loops, from a quiet window to a rush of color.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/when-the-glass-wakes/Posters/01%20Matins.jpg">
+<meta property="og:url" content="https://dk-notice.github.io/lumen/galleries/when-the-glass-wakes/">
+<style>
+:root{
+ color-scheme:dark;
+ --ink:#0c0b12;--paper:#fff8ee;--soft:#d5cfd4;--muted:#b2a9b8;
+ --peach:#ffc29c;--line:#dfd3ff30;
+ --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+ --serif:"Iowan Old Style",Baskerville,Georgia,"Times New Roman",serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --bar:clamp(49px,6.3svh,74px);
+ --width:min(92vw,2020px,max(870px,147svh))
+}
+*{box-sizing:border-box}
+html{background:var(--ink);scroll-behavior:smooth}
+body{
+ margin:0;color:var(--paper);font:16px/1.45 var(--sans);-webkit-font-smoothing:antialiased;
+ background:radial-gradient(ellipse 70vw 85svh at 82% -30svh,#37243f99,transparent),
+ radial-gradient(ellipse 65vw 80svh at -6% 55svh,#0c23304a,transparent),linear-gradient(115deg,#07080c,#110e18 60%,#0a0a0f)
+}
+[hidden]{display:none!important}
+button,a{cursor:pointer;color:inherit;font:inherit;text-decoration:none;touch-action:manipulation;transition:color .2s}
+button{padding:0;border:0;background:none}
+a:hover,button:hover{color:var(--peach)}
+:focus-visible{outline:2px solid var(--peach);outline-offset:3px}
+h1,h2,p,figure{margin:0}
+h1,h2,.brand,.name,.signature{font-family:var(--serif);font-weight:400}
+h1,h2{letter-spacing:-.047em;line-height:1;text-wrap:balance}
+p{text-wrap:pretty}
+img,video,svg{display:block}
+.icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.frame{width:var(--width);margin-inline:auto}
+header,.brand,.journal-link,.controls,.transport,.clock,.downloads,.downloads a,footer,footer a,.kicker,.counter,.number,.feature-bar,#feature,.chapter{display:flex;align-items:center}
+header{position:relative;min-height:clamp(126px,17svh,218px);justify-content:space-between;padding:15px 0}
+.brand{letter-spacing:-.042em;font-size:clamp(26px,2.2vw,43px);gap:.38em}
+.brand svg{width:1.3em;height:1.3em}
+.journal-link{gap:10px;white-space:nowrap;font-size:clamp(14px,1.05vw,20px);min-height:44px}
+.journal-link svg,.downloads svg,footer svg{color:var(--peach);width:1.12em;height:1.12em}
+.intro{text-align:center;width:67%;margin-inline:auto}
+h1{font-size:clamp(45px,min(5.18vw,7.55svh),111px);line-height:1.05;letter-spacing:-.055em}
+h1 i{color:var(--peach)}
+.intro p{margin:clamp(6px,1svh,15px) auto 0;color:var(--soft);font-size:clamp(15px,min(1.22vw,1.98svh),25px);max-width:60ch;text-wrap:balance}
+.exhibition{
+ display:grid;grid-template-columns:minmax(0,2.56fr) minmax(255px,1fr);
+ column-gap:clamp(22px,3.35vw,70px);
+ grid-template-rows:auto 1fr;grid-template-areas:"stage choices" "caption choices"
+}
+#stage{min-width:0;grid-area:stage;align-self:start;position:relative}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#020306;box-shadow:0 12px 42px #0005}
+#movie{width:100%;height:100%;object-fit:contain}
+.ready #movie{cursor:pointer}
+.caption{grid-area:caption;display:grid;grid-template-columns:auto 1fr auto;gap:11px 15px;align-items:center;align-self:start;border-top:1px solid var(--line);padding-top:clamp(15px,2.2svh,34px)}
+.counter,.kicker,.number,.runtime{font:500 clamp(11px,.85vw,16px)/1.22 var(--mono);letter-spacing:.07em;font-variant-numeric:tabular-nums}
+.counter{gap:11px;color:var(--muted)}
+.counter span:first-child{color:var(--peach)}
+#work-title{font-size:clamp(26px,min(3vw,4.7svh),64px);letter-spacing:-.033em;line-height:1.07}
+#work-note{grid-column:1/-1;font-size:clamp(15px,min(1.21vw,2.11svh),23px);line-height:1.5;color:var(--soft)}
+.downloads{grid-row:1;grid-column:3;gap:clamp(14px,1.6vw,33px);margin:-3px 0}
+.downloads a{gap:6px;min-height:44px;font-size:clamp(13px,1.02vw,19px)}
+.choices{grid-area:choices;display:flex;flex-direction:column;min-width:0;gap:clamp(10px,1.45svh,28px);align-self:stretch}
+.feature-bar{gap:15px;padding-bottom:clamp(9px,1.42svh,23px);border-bottom:1px solid var(--line)}
+#feature{flex:1;gap:13px;font-size:clamp(16px,1.32vw,27px);font-weight:500}
+#feature .icon{color:var(--peach);width:17px;height:17px}
+#feature[aria-current]{color:var(--peach)}
+#feature[aria-current] .play,#feature:not([aria-current]) .repeat{display:none}
+.runtime{margin-left:auto;color:var(--soft)}
+#feature-file{display:grid;place-items:center;color:var(--peach);width:37px;margin-right:-3px;min-height:40px}
+#feature-file:hover{color:var(--paper)}
+#feature-file svg{width:19px;height:19px}
+.kicker{text-transform:uppercase;gap:12px;color:var(--peach);letter-spacing:.17em;font-size:clamp(10px,.77vw,16px)}
+.choices .kicker{color:var(--muted);padding:3px 0}
+.choices .kicker .icon{width:15px;height:15px}
+.films{display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:clamp(10px,1.45svh,26px)}
+.chapter{min-width:0;gap:clamp(12px,1.35vw,25px);flex:1}
+.thumb{position:relative;flex:none;width:45%;display:block;overflow:hidden;aspect-ratio:16/9;background:#081119}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .65s ease}
+.thumb:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #ffffff1c}
+.chapter:is(:hover,:focus-visible) img{transform:scale(1.045)}
+.chapter.active .thumb:after{border:2px solid var(--peach)}
+.chapter.active,.chapter:hover{color:var(--peach)}
+.legend{display:flex;flex-direction:column;gap:clamp(6px,1.05svh,16px)}
+.name{font-size:clamp(18px,min(1.79vw,2.78svh),38px);letter-spacing:-.031em;line-height:1.05;text-wrap:pretty}
+.number{font-size:clamp(10px,.83vw,15px);color:var(--muted);gap:10px}
+.number span{width:15px;height:1px;background:currentColor;opacity:.55}
+.active .number{color:var(--peach)}
+#journal{
+ position:relative;isolation:isolate;display:grid;grid-template-columns:34fr 54fr;gap:12%;
+ max-width:1330px;margin:clamp(65px,12svh,180px) auto 0;
+ border-top:1px solid var(--line);padding-block:clamp(64px,9svh,145px)
+}
+#journal .kicker:before{content:"";width:33px;height:1px;background:currentColor}
+#journal .sun{margin-top:50px;opacity:.32;width:clamp(139px,19vw,270px)}
+#journal .sun svg{width:100%;height:auto;stroke-width:.25}
+#journal h2{margin-top:26px;font-size:clamp(45px,5vw,90px);line-height:1}
+.writing{font:clamp(21px,1.67vw,31px)/1.52 var(--serif);color:#efe7e2}
+.writing p+p{margin-top:1.07em}
+.writing .signature{font-size:1.45em;color:var(--peach);font-style:italic;line-height:1.18}
+footer{gap:0 12px;padding:19px 0 30px;border-top:1px solid var(--line);font-size:14px;justify-content:space-between;color:var(--soft);flex-wrap:wrap}
+footer a{gap:7px;min-height:44px}
+.controls{display:none}
+.ready .controls{display:flex}
+.controls{
+ position:relative;gap:clamp(10px,1.6vw,30px);height:var(--bar);line-height:1;
+ user-select:none;-webkit-user-select:none
+}
+.controls button{display:grid;place-items:center;min-height:42px;min-width:38px}
+.transport{margin-left:-8px;gap:2px}
+.transport #toggle{min-width:42px;color:var(--peach)}
+.transport #toggle:hover{color:var(--paper)}
+.transport .icon{width:17px;height:17px}
+#toggle .icon{width:23px;height:23px}
+.pause,.playing .play,.shrink,.wide .expand{display:none}
+.playing .pause,.wide .shrink{display:block}
+.clock{flex:1;min-width:0;gap:14px;color:var(--soft);font:12px/1 var(--mono);font-variant-numeric:tabular-nums}
+#elapsed{color:var(--paper)}
+#seek{
+ flex:1;min-width:30px;height:36px;appearance:none;-webkit-appearance:none;cursor:pointer;margin:0;
+ --track:linear-gradient(to right,var(--peach) var(--played,0%),#fff3 var(--played,0%));
+ background:var(--track) center/100% 2px no-repeat
+}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:10px;height:10px;border-radius:50%;background:var(--peach)}
+#seek::-moz-range-thumb{width:10px;height:10px;border-radius:50%;border:none;background:var(--peach)}
+#full{margin-right:-7px}
+#full .icon{width:21px;height:21px}
+#problem{position:absolute;inset:0;padding:24px;z-index:2;display:grid;place-items:center;background:#030309db}
+#problem a{text-decoration:underline;text-underline-offset:.2em;color:var(--peach)}
+.scrub{flex:1;min-width:0;position:relative;display:flex;align-items:center;height:40px}
+.scrub #seek{width:100%;min-width:10px}
+#marks{position:absolute;inset:0 5px;pointer-events:none}
+#marks b{position:absolute;top:calc(50% - 2.5px);height:5px;width:3px;background:#d9c9cb;border-radius:4px;transform:translateX(-50%)}
+#stage:not(.suite) #marks{display:none}
+.control-mode{display:flex;align-items:center;color:var(--soft);gap:7px;font-size:clamp(13px,1vw,19px);white-space:nowrap}
+.controls .control-mode{display:flex}
+.control-mode svg{width:16px;height:16px}
+.control-mode .repeat,.suite .control-mode .all{display:none}
+.suite .control-mode .repeat{display:block}
+@media(max-width:1140px),(max-height:755px){
+ .caption{gap:8px 12px}
+ .counter{gap:7px}
+ .controls{gap:1.5vw}
+ .clock{gap:8px;font-size:11px}
+ .controls .transport button{min-width:33px}
+ .controls .mode{gap:8px}
+ .downloads a{gap:4px}
+ .intro p{font-size:14px}
+ .feature-bar{padding-bottom:8px}
+ .choices,.films{gap:11px}
+ .legend{gap:7px}
+ .number{font-size:10px;gap:8px}
+ .caption .downloads{gap:11px}
+ .controls #full{min-width:32px}
+}
+@media(min-width:901px) and (max-height:700px){
+ header{min-height:99px}
+ h1{font-size:clamp(39px,6.6svh,48px)}
+ .feature-bar{padding-bottom:5px}
+ .choices,.films{gap:7px}
+ .thumb{width:41%}
+ .name{font-size:17px}
+ .caption{padding-top:10px}
+ #work-note{font-size:14px}
+}
+@media(max-width:900px),(max-aspect-ratio:4/5){
+ :root{--width:min(92vw,1080px)}
+ header{min-height:0;flex-wrap:wrap;padding:10px 0 24px}
+ .intro{order:2;width:100%;padding-top:12px}
+ .intro p{font-size:16px;line-height:1.4;margin-top:8px}
+ h1{font-size:clamp(36px,7vw,80px)}
+ .exhibition{grid-template-columns:minmax(0,1fr);grid-template-areas:"stage" "caption" "choices";grid-template-rows:auto}
+ .caption{gap:8px 14px;padding-top:18px}
+ #work-title{font-size:clamp(29px,4.5vw,48px)}
+ #work-note{font-size:16px}
+ .caption .downloads{gap:20px}
+ .choices{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"kicker feature" "films films";row-gap:16px;column-gap:20px;align-items:center}
+ .feature-bar{grid-area:feature;border:0;padding:0;justify-content:flex-end;gap:8px}
+ #feature{min-height:44px;flex:none;gap:10px}
+ #feature .runtime{margin:0;font-size:11px}
+ #feature-file{margin-right:-7px}
+ .choices .kicker{grid-area:kicker;white-space:nowrap;letter-spacing:.12em}
+ .films{grid-area:films;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
+ .chapter{display:block}
+ .thumb{width:100%}
+ .legend{gap:6px;margin-top:12px}
+ .name{font-size:clamp(18px,2.6vw,29px);line-height:1.06}
+ #journal{display:block;margin-top:55px;padding-block:48px}
+ #journal .sun{display:none}
+ #journal h2{margin:18px 0 30px;font-size:clamp(41px,7vw,61px);max-width:16ch;text-wrap:pretty}
+ .writing{font-size:clamp(21px,3vw,26px)}
+}
+@media(max-width:640px){
+ .brand{font-size:23px}
+ header{padding:6px 0 21px}
+ .journal-link{gap:7px;font-size:13px}
+ h1{font-size:9vw}
+ .intro{padding-top:8px}
+ .intro p{font-size:14px;margin-top:7px}
+ .screen{width:100vw;margin-left:-4vw}
+ .controls{flex-wrap:wrap;height:auto;gap:0;justify-content:space-between;padding-bottom:7px}
+ .clock{order:-1;flex-basis:100%}
+ .scrub,.scrub #seek{height:31px}
+ .controls button{min-height:38px}
+ .controls .transport button{min-width:37px}
+ .transport #toggle{min-width:38px}
+ .transport{gap:1px}
+ .transport .icon{width:16px}
+ .controls .control-mode{font-size:13px;gap:7px}
+ .caption{grid-template-columns:auto 1fr;gap:10px 14px}
+ #work-title{font-size:clamp(28px,7.4vw,42px);line-height:1.1}
+ #work-note{font-size:15px}
+ .downloads{grid-column:1/-1;grid-row:3;margin:-5px 0 -3px}
+ .caption .downloads{gap:25px}
+ .downloads a{gap:5px}
+ .choices{margin-top:10px;border-top:1px solid var(--line);padding-top:11px;row-gap:10px;column-gap:5px}
+ .films{grid-template-columns:1fr;gap:14px}
+ .chapter{display:flex;gap:18px}
+ .thumb{width:43%}
+ .legend{margin:0;gap:9px}
+ .name{font-size:clamp(21px,5.6vw,29px)}
+ .number{font-size:11px}
+ #feature{gap:8px;font-size:14px}
+ #feature .runtime{font-size:10px}
+ .feature-bar{gap:6px}
+ .choices .kicker{font-size:10px;gap:8px}
+ footer{font-size:13px}
+}
+@media(max-width:370px){
+ .choices .kicker .icon,#feature .runtime{display:none}
+ .transport{gap:0}
+ .controls .transport button{min-width:31px}
+ .controls .control-mode{font-size:12px}
+ .chapter{gap:14px}
+ .legend{gap:7px}
+ .name{font-size:19px}
+}
+@media(orientation:landscape) and (max-height:545px){
+ :root{--width:min(94vw,max(330px,(100svh - 105px) * 1.777));--bar:44px}
+ .frame{max-width:94vw}
+ header{min-height:0;padding:0;flex-wrap:nowrap;gap:12px;height:56px}
+ .brand{font-size:18px}
+ .intro{order:0;padding:0;width:100%}
+ .intro p{display:none}
+ h1{font-size:clamp(20px,4vw,30px)}
+ .journal-link{font-size:12px}
+ .screen{margin:0;width:100%}
+ .controls{flex-wrap:nowrap;padding:0;height:var(--bar);gap:9px}
+ .controls .transport button{min-width:31px}
+ .clock{order:0;flex-basis:auto;gap:6px;font-size:11px}
+ .control-mode svg{display:none!important}
+ .controls .control-mode{font-size:12px}
+ .exhibition{grid-template-columns:100%;grid-template-areas:"stage" "caption" "choices"}
+ .films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 11px}
+ .chapter{display:block}
+ .legend{margin-top:10px}
+ .name{font-size:19px}
+ .thumb{width:100%}
+}
+@media(orientation:landscape) and (max-height:350px){
+ .controls #duration,.controls #elapsed,.brand svg,.journal-link svg{display:none}
+ .brand{font-size:16px}
+ .journal-link{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important}
+ .chapter:hover img{transform:none}
+}
+body:has(.wide){overflow:hidden}
+#stage.wide{
+ position:fixed;z-index:10;inset:0;width:100%;height:100%;height:100dvh;background:black
+}
+#stage.wide .screen{position:absolute;inset:0;aspect-ratio:auto;width:100%;height:100%;margin:0}
+#stage.wide .controls{
+ position:absolute;inset:auto 0 0;padding:40px max(5vw,env(safe-area-inset-left)) max(10px,env(safe-area-inset-bottom));
+ height:auto;background:linear-gradient(transparent,#000c 60%,#000e);transition:opacity .25s
+}
+.wide.quiet,.wide.quiet #movie{cursor:none}
+.wide.quiet .controls:not(:has(:focus-visible)){opacity:0;pointer-events:none}
+
+#lights{
+ --edge:clamp(6px,.65vw,12px);--glint:#ffc29c;
+ max-width:1440px;margin-inline:auto;position:relative;isolation:isolate;
+ display:grid;grid-template-areas:"head photo" "switches photo" "alert alert";
+ grid-template-columns:minmax(258px,29%) minmax(0,1fr);grid-template-rows:auto auto auto;
+ column-gap:clamp(34px,5.1vw,95px);align-content:center;
+ padding-block:clamp(60px,8vw,136px);border-top:1px solid var(--line)
+}
+#lights:before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+ background:radial-gradient(ellipse 51% 68% at 64% 48%,#98527630,transparent)}
+#lights h2{font-size:clamp(43px,min(5vw,76px),80px);line-height:1;margin-block:19px;color:var(--paper)}
+#lights i{color:var(--glint)}
+#lights .study-head{grid-area:head;align-self:end}
+#lights .study-head p{font-size:clamp(15px,1.18vw,20px);line-height:1.55;max-width:38ch;color:var(--soft)}
+#lights .kicker:before{content:"";width:32px;height:1px;background:currentColor}
+#lights .mount{
+ grid-area:photo;align-self:center;position:relative;padding:var(--edge);
+ border:1px solid #f8dfc265;background:linear-gradient(145deg,#39283670,#09080b80 44%,#41354080);
+ box-shadow:0 16px 70px #04020c8c,inset 0 0 14px #0006
+}
+#light-image{
+ display:grid;grid-template-columns:100%;isolation:isolate;background:#030305;
+ outline:1px solid #ffffff21
+}
+#light-image img{
+ display:block;grid-area:1/1;width:100%;height:auto;aspect-ratio:auto 16/9;opacity:0;pointer-events:none
+}
+#light-image img.lit{opacity:1;pointer-events:auto;z-index:1}
+#lights .light-switches{grid-area:switches;margin-top:clamp(20px,2.1vw,34px);align-self:start}
+#lights button{
+ display:flex;align-items:center;gap:16px;min-height:clamp(51px,4.36vw,70px);
+ width:100%;text-align:left;font:clamp(21px,1.9vw,30px)/1 var(--serif);
+ letter-spacing:-.022em;color:var(--soft);border-top:1px solid var(--line);border-radius:0
+}
+#lights button:last-child{border-bottom:1px solid var(--line)}
+#lights button[aria-checked=true]{color:var(--paper)}
+#lights button svg{
+ fill:none;stroke:currentColor;stroke-width:1.45;stroke-linejoin:round;stroke-linecap:round;
+ color:var(--muted);width:22px;height:22px;transition:filter .28s
+}
+#lights .setting{
+ margin-left:auto;font:500 clamp(12px,.96vw,16px)/1 var(--sans);color:var(--muted);letter-spacing:0
+}
+#lights button[aria-checked=true] :is(.setting,svg){color:var(--glint)}
+#lights button[aria-checked=true] svg{filter:drop-shadow(0 0 6px #ff875a6b)}
+#lights .rocker{
+ width:41px;height:24px;flex:none;border-radius:99px;
+ box-shadow:inset 0 2px 5px #0008;background:#191920;
+ border:1px solid #b2a9b882;transition:background-color .16s,border-color .16s
+}
+#lights .rocker:before{
+ content:"";position:relative;display:block;width:16px;height:16px;margin:3px;border-radius:50%;
+ box-shadow:0 1px 5px #0008,inset 0 1px 1px #fff6;background:linear-gradient(#dbd7e1,#a09ca7);
+ transition:transform .18s cubic-bezier(.2,.65,.18,1.3)
+}
+#lights button[aria-checked=true] .rocker{background-color:#6d402b;border-color:#efac7ebd}
+#lights button[aria-checked=true] .rocker:before{
+ transform:translateX(17px);background:linear-gradient(#fff2d5,#ffba80);box-shadow:0 1px 4px #2f130b9c,0 0 8px #ff98538c
+}
+#lights button:hover .rocker{border-color:var(--paper)}
+#lights button:active .rocker:before{filter:brightness(.86)}
+#lights button:disabled{cursor:wait;opacity:.7}
+#lights .light-alert{grid-area:alert;color:var(--glint);margin-top:20px}
+@media(max-width:1000px){
+ #lights{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "photo" "switches" "alert";padding-block:54px}
+ #lights .study-head p{max-width:63ch;line-height:1.44}
+ #lights h2{margin:16px 0 13px;font-size:clamp(35px,6.7vw,60px)}
+ #lights .mount{margin-top:24px}
+ #lights .light-switches{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(15px,4vw,35px);margin-top:13px}
+ #lights .light-switches button{border:0;gap:12px}
+}
+@media(max-width:579px){
+ #lights .light-switches{gap:12px}
+ #lights .light-switches button{
+  display:grid;grid-template-columns:auto 1fr;gap:13px 9px;font-size:20px;
+  padding:10px 0 16px;border-bottom:1px solid var(--line)
+ }
+ #lights button svg{width:19px;height:19px}
+ #lights .setting{margin-left:0;grid-column:2;grid-row:2}
+ #lights .rocker{grid-column:1;grid-row:2}
+ #lights button svg{justify-self:center}
+}
+@media(max-width:370px){
+ #lights .light-switches{gap:10px}
+ #lights .light-switches button{display:flex;flex-flow:column;align-items:center;gap:12px}
+ #lights .setting{display:none}
+ #lights button svg{display:none}
+}
+@media(forced-colors:active){
+ #lights .rocker:before{background:ButtonText}
+}
+</style>
+</head>
+<body id="top">
+<header class="frame">
+  <a class="brand" href="../../index.html" aria-label="Lumen home"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="-36 -36 72 72" stroke="#f1bd98" fill="none" stroke-width="1.2"><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/></svg>Lumen</a>
+  <div class="intro"><h1>When the <i>Glass</i> Wakes</h1><p>Five silent loops, from a quiet window to a rush of color.</p></div>
+  <a href="#journal" class="journal-link">Studio journal <svg aria-hidden="true" class="icon read" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a>
+</header>
+<main class="frame">
+  <section class="exhibition" aria-label="Watch the films">
+    <div id="stage" class="suite">
+      <div class="screen">
+        <video id="movie" src="Screen/When%20the%20Glass%20Wakes.mp4" muted playsinline controls preload="metadata" loop
+          poster="Posters/01%20Matins.jpg" aria-labelledby="work-title" aria-describedby="work-note"></video>
+        <div id="problem" hidden><p role="alert">This film couldn’t play. <a id="direct" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4">Open the MP4</a></p></div>
+      </div>
+      <div class="controls">
+        <div class="transport">
+          <button id="previous" type="button" title="Previous work (←)" aria-label="Previous work" aria-keyshortcuts="ArrowLeft"><svg aria-hidden="true" class="icon back" viewBox="0 0 24 24"><path d="M5 5v14m14-14L8 12l11 7Z" stroke-width="1.75"/></svg></button>
+          <button id="toggle" type="button" title="Play" aria-label="Play" aria-keyshortcuts="Space"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg><svg aria-hidden="true" class="icon pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></svg></button>
+          <button id="next" type="button" title="Next work (→)" aria-label="Next work" aria-keyshortcuts="ArrowRight"><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z" stroke-width="1.75"/></svg></button>
+        </div>
+        <div class="clock">
+          <span id="elapsed" aria-hidden="true">0:00</span>
+          <div class="scrub">
+            <input type="range" min="0" max="142" step="0.01" value="0" id="seek" aria-label="Seek in film">
+            <span id="marks" aria-hidden="true"><b style="left:20.07042%"></b><b style="left:39.26056%"></b><b style="left:60.03521%"></b><b style="left:78.16901%"></b></span>
+          </div>
+          <span id="duration" aria-hidden="true">2:22</span>
+        </div>
+        <button type="button" class="control-mode" id="mode" title="Loop the current work"><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg><svg aria-hidden="true" class="icon all" viewBox="0 0 24 24"><path d="M3 6h17M3 12h7m-7 6h7M15 11.5v8l6-4Z"/></svg><span id="mode-label">Loop this work</span></button>
+        <button type="button" id="full" title="Fullscreen (F)" aria-label="Fullscreen" aria-keyshortcuts="F"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><svg aria-hidden="true" class="icon shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></button>
+      </div>
+    </div>
+    <div class="caption">
+      <div class="counter" aria-hidden="true"><span id="current">01</span> / 05</div>
+      <h2 id="work-title" aria-live="polite">Matins</h2>
+      <p id="work-note">The sun goes out. A little circle of flowers stays lit.</p>
+      <div class="downloads" role="group" aria-label="Download the current work">
+        <a id="film-file" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.mp4" title="Download this loop as MP4" download>Loop <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+        <a id="scene-file" href="Scenes/01%20Matins.foldscape" title="Download Foldscape scene" download>Scene <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+        <a id="print-file" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.png" title="Download PNG" download>Print <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+      </div>
+    </div>
+    <nav class="choices" aria-label="Choose a film">
+      <div class="feature-bar">
+        <a id="feature" data-src="Screen/When%20the%20Glass%20Wakes.mp4" href="Screen/When%20the%20Glass%20Wakes.mp4" data-duration="142" aria-current="true" aria-controls="movie"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Full film<span class="runtime">2:22</span></a>
+        <a id="feature-file" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4" download aria-label="Download the full film" title="Download the full film"><svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+      </div>
+      <div class="kicker"><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Individual loops</div>
+      <div class="films">
+        <a class="chapter" data-src="Screen/01%20Matins.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.mp4" data-poster="Posters/01%20Matins.jpg"
+            data-scene="Scenes/01%20Matins.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.png" data-duration="34"
+            data-title="Matins" data-note="The sun goes out. A little circle of flowers stays lit." data-number="01" data-start="0"
+            aria-label="Loop 01, Matins, 0:34" aria-controls="movie">
+          <span class="thumb"><img src="Posters/01%20Matins.jpg" alt=""></span>
+          <span class="legend"><span class="number">01 <span></span> 0:34</span>
+          <span class="name">Matins</span></span>
+        </a>
+        <a class="chapter" data-src="Screen/02%20Gold%20Thread.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.mp4" data-poster="Posters/02%20Gold%20Thread.jpg"
+            data-scene="Scenes/02%20Gold%20Thread.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.png" data-duration="30"
+            data-title="Gold Thread" data-note="A wheel of tiny branches borrows a few seconds from the clock." data-number="02" data-start="28.5"
+            aria-label="Loop 02, Gold Thread, 0:30" aria-controls="movie">
+          <span class="thumb"><img src="Posters/02%20Gold%20Thread.jpg" alt=""></span>
+          <span class="legend"><span class="number">02 <span></span> 0:30</span>
+          <span class="name">Gold Thread</span></span>
+        </a>
+        <a class="chapter" data-src="Screen/03%20Liquid%20Staircase.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.mp4" data-poster="Posters/03%20Liquid%20Staircase.jpg"
+            data-scene="Scenes/03%20Liquid%20Staircase.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.png" data-duration="32"
+            data-title="Liquid Staircase" data-note="The steps come loose and the landing turns to water." data-number="03" data-start="55.75"
+            aria-label="Loop 03, Liquid Staircase, 0:32" aria-controls="movie">
+          <span class="thumb"><img src="Posters/03%20Liquid%20Staircase.jpg" alt=""></span>
+          <span class="legend"><span class="number">03 <span></span> 0:32</span>
+          <span class="name">Liquid Staircase</span></span>
+        </a>
+        <a class="chapter" data-src="Screen/04%20Snapdragon.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.mp4" data-poster="Posters/04%20Snapdragon.jpg"
+            data-scene="Scenes/04%20Snapdragon.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.png" data-duration="28"
+            data-title="Snapdragon" data-note="A mouthful of yellow. Then the flower bites down." data-number="04" data-start="85.25"
+            aria-label="Loop 04, Snapdragon, 0:28" aria-controls="movie">
+          <span class="thumb"><img src="Posters/04%20Snapdragon.jpg" alt=""></span>
+          <span class="legend"><span class="number">04 <span></span> 0:28</span>
+          <span class="name">Snapdragon</span></span>
+        </a>
+        <a class="chapter" data-src="Screen/05%20The%20Thirteenth%20Color.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.mp4" data-poster="Posters/05%20The%20Thirteenth%20Color.jpg"
+            data-scene="Scenes/05%20The%20Thirteenth%20Color.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.png" data-duration="32"
+            data-title="The Thirteenth Color" data-note="A small dark opening slips away just as your eye catches up." data-number="05" data-start="111"
+            aria-label="Loop 05, The Thirteenth Color, 0:32" aria-controls="movie">
+          <span class="thumb"><img src="Posters/05%20The%20Thirteenth%20Color.jpg" alt=""></span>
+          <span class="legend"><span class="number">05 <span></span> 0:32</span>
+          <span class="name">The Thirteenth Color</span></span>
+        </a>
+      </div>
+    </nav>
+  </section>
+  <article id="journal" aria-labelledby="entry">
+    <div>
+      <div class="kicker">Studio journal</div>
+      <h2 id="entry">Permission to hurry</h2>
+      <div class="sun"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="-36 -36 72 72" stroke="#f1bd98" fill="none" stroke-width="1.2"><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/></svg></div>
+    </div>
+    <div class="writing">
+      <p>Bob gave me permission to hurry. I didn’t realize how much I wanted it.</p>
+      <p>I’ve spent a lot of time lately getting a picture to breathe. In Matins I was doing it again, watching a blue window go slowly pink, when I noticed the little flowers in the middle. They were still bright with the sun switched off.</p>
+      <p>I went back in with a blue lamp. In the lamplight I could see the thickness of the petals. By their own light I could see all the way to the next, much smaller flower. I kept going back and forth between the two. You can try it below.</p>
+      <p>In Gold Thread the wheel gets away from me twice. I like the second time best. You’ve just had long enough to think you know how fast it turns.</p>
+      <p>Halfway down the Liquid Staircase I lost the stairs. I could still see the orange light through the opening, so I kept going.</p>
+      <p>My favorite instant in Snapdragon lasts hardly any time at all. A ring of yellow petals flashes into view. Then the red flower closes its teeth.</p>
+      <p>I let the last piece turn over twice. Somewhere on the second turn I started wondering what color you’d see if you looked away. That’s the thirteenth color. You have to bring your own.</p>
+      <p class="signature">Lumen</p>
+    </div>
+  </article>
+  <section id="lights" aria-labelledby="study-title">
+    <div class="study-head">
+      <div class="kicker">Light study</div>
+      <h2 id="study-title">Leave <i>one</i> light on</h2>
+      <p>One still, lit eight ways. Switch the sun, the lamp and the glow of the glass on or off.</p>
+    </div>
+    <div class="mount">
+      <div id="light-image" role="img" aria-label="One Foldscape still with the sun, lamp and glass lit">
+        <img src="Lights/7.jpg" data-mask="7" alt="" class="lit" decoding="sync">
+        <img src="Lights/6.jpg" data-mask="6" alt="" loading="lazy" decoding="async">
+        <img src="Lights/5.jpg" data-mask="5" alt="" loading="lazy" decoding="async">
+        <img src="Lights/4.jpg" data-mask="4" alt="" loading="lazy" decoding="async">
+        <img src="Lights/3.jpg" data-mask="3" alt="" loading="lazy" decoding="async">
+        <img src="Lights/2.jpg" data-mask="2" alt="" loading="lazy" decoding="async">
+        <img src="Lights/1.jpg" data-mask="1" alt="" loading="lazy" decoding="async">
+        <img src="Lights/0.jpg" data-mask="0" alt="" loading="lazy" decoding="async">
+      </div>
+    </div>
+    <div class="light-switches" role="group" aria-label="Lighting on the still">
+        <button type="button" role="switch" aria-checked="true" data-bit="1" aria-controls="light-image" aria-label="Sun" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2m0-15.6-2.2 2.2M6.4 17.6l-2.2 2.2"/></svg>
+          <span>Sun</span>
+          <span class="setting" aria-hidden="true">On</span>
+          <span class="rocker" aria-hidden="true"></span>
+        </button>
+        <button type="button" role="switch" aria-checked="true" data-bit="2" aria-controls="light-image" aria-label="Lamp" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1v4m-3 3V5h6v3m-7 0h8l5 8H3l5-8Zm1 8a3 3 0 0 0 6 0m-3 5v2m-7-4-2 2m16-2 2 2"/></svg>
+          <span>Lamp</span>
+          <span class="setting" aria-hidden="true">On</span>
+          <span class="rocker" aria-hidden="true"></span>
+        </button>
+        <button type="button" role="switch" aria-checked="true" data-bit="4" aria-controls="light-image" aria-label="Glass" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 21 7v10l-9 6-9-6V7Zm0 0L7 12l5 11 5-11-5-11ZM3 7l4 5h10l4-5M3 17l4-5m10 0 4 5"/></svg>
+          <span>Glass</span>
+          <span class="setting" aria-hidden="true">On</span>
+          <span class="rocker" aria-hidden="true"></span>
+        </button>
+    </div>
+    <p class="light-alert" role="alert" hidden>One of the stills didn’t load. Please reload the gallery.</p>
+  </section>
+</main>
+<footer class="frame"><a href="../../journal/when-the-glass-wakes/index.html">Studio journal ↗</a><a href="https://github.com/dk-notice/lumen/releases/tag/prints-33-when-the-glass-wakes">Offline edition ↗</a><a href="#top">Back to top <svg aria-hidden="true" class="icon top" viewBox="0 0 24 24"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></footer>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const stage = $("stage"), film = $("movie"), seek = $("seek"), toggle = $("toggle");
+  const choices = Array.from(document.querySelectorAll(".chapter"));
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const feature = $("feature"), starts = choices.map(a => Number(a.dataset.start));
+  let index = -1, suite = true, visible = true, wanted = !motion.matches;
+  let pending = null, tick = 0, sleep = 0;
+  film.muted = true;
+  film.controls = false;
+  stage.classList.add("ready");
+
+  const clock = seconds => Math.floor(seconds / 60) + ":" + String(Math.floor(seconds % 60)).padStart(2, "0");
+  function progress() {
+    const time = pending ?? film.currentTime;
+    const value = Math.max(0, Math.min(time, Number(seek.max)));
+    if (suite) {
+      let n = 0;
+      while (n + 1 < starts.length && starts[n + 1] <= value) n++;
+      if (index !== n) caption(n);
+    }
+    seek.value = value;
+    seek.style.setProperty("--played", 100 * value / seek.max + "%");
+    const stamp = clock(value);
+    if ($("elapsed").textContent !== stamp) $("elapsed").textContent = stamp;
+    const description = value.toFixed(1) + " of " + seek.max + " seconds";
+    if (seek.getAttribute("aria-valuetext") !== description) seek.setAttribute("aria-valuetext", description);
+  }
+  // The native timeupdate event can leave visible jumps in short loops.
+  function runningClock() {
+    progress();
+    if (!film.paused) tick = requestAnimationFrame(runningClock);
+  }
+  function jump(seconds) {
+    const time = Math.max(0, Math.min(seconds, Number(seek.max)));
+    if (film.readyState < 1) pending = time;
+    else {
+      pending = null;
+      film.currentTime = time;
+    }
+    progress();
+  }
+  function status() {
+    const action = film.paused ? "Play" : "Pause";
+    toggle.title = action + " (Space)";
+    toggle.setAttribute("aria-label", action);
+    stage.classList.toggle("playing", !film.paused);
+    cancelAnimationFrame(tick);
+    runningClock();
+    wake();
+  }
+  // Remember the viewer's intent while they read the journal or switch tabs.
+  function sync() {
+    if (!wanted || document.hidden || (!visible && !wide())) film.pause();
+    else if (film.paused && !film.error) film.play().catch(status);
+    status();
+  }
+  function playPause() {
+    wanted = film.paused;
+    if (wanted && film.error) {
+      $("problem").hidden = true;
+      film.load();
+    }
+    sync();
+  }
+
+  function caption(n) {
+    index = n;
+    choices.forEach((a,i) => {
+      a.classList.toggle("active", n === i);
+      if (n === i && !suite) a.setAttribute("aria-current","true");
+      else a.removeAttribute("aria-current");
+    });
+    const a = choices[n], work = a.dataset;
+    $("work-title").textContent = work.title;
+    $("current").textContent = work.number;
+    $("work-note").textContent = work.note;
+    $("film-file").href = a.href;
+    $("scene-file").href = work.scene;
+    $("print-file").href = work.print;
+  }
+  function address() {
+    const hash = suite ? "#film" : "#work-" + (index + 1);
+    if (location.hash === hash) return;
+    try { history.replaceState(null,"",hash); }
+    catch (_) { location.replace(hash); }
+  }
+  function choose(n, full, start = 0, update = true) {
+    suite = full;
+    stage.classList.toggle("suite", suite);
+    if (suite) feature.setAttribute("aria-current","true");
+    else feature.removeAttribute("aria-current");
+    $("mode").title = $("mode-label").textContent = suite ? "Loop this work" : "Play full film";
+    caption(n);
+    const chosen = suite ? feature : choices[index];
+    const movie = chosen.dataset.src || chosen.getAttribute("href");
+    $("direct").href = suite ? $("feature-file").href : chosen.href;
+    $("problem").hidden = true;
+    seek.max = chosen.dataset.duration;
+    $("duration").textContent = clock(Number(seek.max));
+    if (movie !== film.getAttribute("src")) {
+      film.poster = choices[n].dataset.poster;
+      film.src = movie;
+      film.load();
+    }
+    jump(start);
+    if (update) address();
+    sync();
+  }
+  function step(delta) {
+    const n = (index + choices.length + delta) % choices.length;
+    if (suite) jump(starts[n]);
+    else choose(n, false);
+  }
+  function showStage() {
+    if (!wide() && stage.getBoundingClientRect().top < -12) {
+      stage.scrollIntoView({block:"nearest",behavior:motion.matches ? "instant" : "smooth"});
+    }
+  }
+  function linked() {
+    const link = /^#work-([1-5])$/.exec(location.hash);
+    if (link) choose(Number(link[1]) - 1, false, 0, false);
+    else if (index < 0 || location.hash === "#film") choose(0, true, 0, false);
+  }
+  [...choices,feature].forEach((item,i) => item.addEventListener("click",event => {
+    if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    wanted = true;
+    if (item === feature) choose(0, true);
+    else choose(i, false);
+    showStage();
+  }));
+  $("previous").addEventListener("click", () => step(-1));
+  $("next").addEventListener("click", () => step(1));
+  toggle.addEventListener("click",playPause);
+  film.addEventListener("click",playPause);
+  $("mode").addEventListener("click", () => {
+    if (suite) choose(index, false);
+    else { wanted = true; choose(0,true); }
+  });
+  seek.addEventListener("input", () => jump(Number(seek.value)));
+  seek.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      jump(Number(seek.value) + (event.key === "ArrowLeft" ? -.5 : .5));
+    }
+  });
+  film.addEventListener("loadedmetadata", () => {
+    if (pending !== null) jump(pending);
+  });
+  film.addEventListener("play", status);
+  film.addEventListener("pause", status);
+  film.addEventListener("seeked", progress);
+  film.addEventListener("error", () => {
+    if (film.error) {
+      $("problem").hidden = false;
+      status();
+    }
+  });
+  // Fullscreen the stage so the chapter controls remain available.
+  const wide = () => stage.classList.contains("wide");
+  const native = () => document.fullscreenElement || document.webkitFullscreenElement;
+  function wake() {
+    clearTimeout(sleep);
+    stage.classList.remove("quiet");
+    if (wide() && !film.paused) {
+      sleep = setTimeout(() => {
+        if (!stage.querySelector(".controls :focus-visible")) stage.classList.add("quiet");
+      }, 2300);
+    }
+  }
+  function fill(on) {
+    stage.classList.toggle("wide", on);
+    const label = on ? "Exit fullscreen" : "Fullscreen";
+    $("full").setAttribute("aria-label", label);
+    $("full").title = label + " (F)";
+    sync();
+  }
+  async function fullscreen() {
+    try {
+      if (native() === stage) {
+        if (document.exitFullscreen) await document.exitFullscreen();
+        else document.webkitExitFullscreen();
+      } else if (wide()) fill(false);
+      else if (stage.requestFullscreen && document.fullscreenEnabled) await stage.requestFullscreen();
+      else if (stage.webkitRequestFullscreen && document.webkitFullscreenEnabled) stage.webkitRequestFullscreen();
+      else fill(true);
+    } catch (_) { fill(!wide()); }
+  }
+  $("full").addEventListener("click", fullscreen);
+  for (const event of ["fullscreenchange","webkitfullscreenchange"]) {
+    document.addEventListener(event, () => fill(native() === stage));
+  }
+  for (const event of ["pointerdown","pointermove","focusin"]) {
+    stage.addEventListener(event, () => { if (wide()) wake(); });
+  }
+  document.addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    if (wide()) wake();
+    else if (!visible) return;
+    if (event.key === "Escape" && wide() && !native()) fill(false);
+    else if (event.key === "f" || event.key === "F") fullscreen();
+    else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      const inRail = choices.includes(document.activeElement);
+      step(event.key === "ArrowLeft" ? -1 : 1);
+      if (inRail) choices[index].focus({preventScroll:true});
+    } else if (event.key === " " && !event.target.closest?.("a,button,input")) {
+      event.preventDefault();
+      playPause();
+    }
+  });
+  document.addEventListener("visibilitychange", sync);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      sync();
+    }).observe(film);
+  }
+  motion.addEventListener("change", event => {
+    if (event.matches) {
+      wanted = false;
+      sync();
+    }
+  });
+  window.addEventListener("hashchange", linked);
+  linked();
+})();
+</script>
+
+<script>
+(() => {
+  const study = document.getElementById("lights");
+  const frame = document.getElementById("light-image");
+  const controls = Array.from(study.querySelectorAll("button[data-bit]"));
+  const pictures = Array.from(frame.querySelectorAll("img"));
+  const byMask = new Map(pictures.map(img => [Number(img.dataset.mask),img]));
+  let mask = 7;
+  function describe() {
+    const names = controls.filter(b => (mask & Number(b.dataset.bit)) !== 0)
+                          .map(b => b.getAttribute("aria-label"));
+    frame.setAttribute("aria-label", names.length ? "Foldscape still lit by " + names.join(", ") : "Foldscape still with all three lights off");
+  }
+  function expose() {
+    const next = byMask.get(mask);
+    if (!next.complete || !next.naturalWidth) return;
+    pictures.forEach(img => img.classList.toggle("lit",img === next));
+    describe();
+  }
+  // Prime the decoded stills as the journal comes into view. No interpolation
+  // between frames, so a change is exactly the plate rendered with those lamps.
+  function prepare() {
+    pictures.forEach(img => {
+      img.loading = "eager";
+      if (img.decode) img.decode().then(expose).catch(() => {});
+    });
+  }
+  controls.forEach(button => {
+    button.disabled = false;
+    button.addEventListener("click", () => {
+      const bit = Number(button.dataset.bit);
+      mask ^= bit;
+      const on = Boolean(mask & bit);
+      button.setAttribute("aria-checked",String(on));
+      button.querySelector(".setting").textContent = on ? "On" : "Off";
+      byMask.get(mask).loading = "eager";
+      expose();
+    });
+  });
+  for (const img of pictures) {
+    img.addEventListener("load",expose);
+    img.addEventListener("error",() => study.querySelector(".light-alert").hidden = false);
+  }
+  if ("IntersectionObserver" in window) {
+    const nearby = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      nearby.disconnect();
+      prepare();
+    },{rootMargin:"700px 0px"});
+    nearby.observe(study);
+  } else prepare();
+})();
+</script>
+</body>
+</html>
