@@ -240,7 +240,13 @@ const printLinks = {
   "the-breathing-reef/Prints/06 Bioluminescence.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-06-bioluminescence.png",
   "the-breathing-reef/Prints/07 The Fiddler.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-07-the-fiddler.png",
   "the-breathing-reef/Prints/08 Undertow.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-08-undertow.png",
-  "the-breathing-reef/Prints/09 Roe.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.png"
+  "the-breathing-reef/Prints/09 Roe.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.png",
+  "the-inward-sea/Prints/01 First Breath.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.png",
+  "the-inward-sea/Prints/02 Chromatic Current.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.png",
+  "the-inward-sea/Prints/03 The Cathedral of Sleep.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.png",
+  "the-inward-sea/Prints/04 Synesthesia.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.png",
+  "the-inward-sea/Prints/05 Ego Dissolution.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.png",
+  "the-inward-sea/Prints/06 Coming Home.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png"
 };
 
 function printURL(gallery, file) {

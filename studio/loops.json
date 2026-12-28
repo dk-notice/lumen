@@ -168,5 +168,40 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-complete.mp4",
     "bytes": 105217145,
     "sha256": "dd4da91c231cfb13121764cd6d6af29bf95aaab5e52d444e09ca3a5bf66d019a"
+  },
+  "the-inward-sea/Screen/01 First Breath.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4",
+    "bytes": 48967081,
+    "sha256": "7f202c0d29802a03a67c34c2d32f5a22ad983eeb30bb4300448f63d169d51f3f"
+  },
+  "the-inward-sea/Screen/02 Chromatic Current.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.mp4",
+    "bytes": 46300187,
+    "sha256": "22b5cf5aef23e4155275aee7db041da36076ca7d883bc5e8cff74cbd6e9afb07"
+  },
+  "the-inward-sea/Screen/03 The Cathedral of Sleep.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.mp4",
+    "bytes": 17090213,
+    "sha256": "28001e11eddc16edc2a32bb46770f0a3659b057c2656b1b904011290b2d819a6"
+  },
+  "the-inward-sea/Screen/04 Synesthesia.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.mp4",
+    "bytes": 40815580,
+    "sha256": "bd50cecd0f637389f0ece005cf119a8f02c6f7daeb8d53114cad12deccb3a525"
+  },
+  "the-inward-sea/Screen/05 Ego Dissolution.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.mp4",
+    "bytes": 59129534,
+    "sha256": "c06d5a680c313e86b3b67caa650c63484675f623fca914ffb66fe628f8d54438"
+  },
+  "the-inward-sea/Screen/06 Coming Home.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.mp4",
+    "bytes": 22674287,
+    "sha256": "f8f55799826011f568a9bb56cc21c1860c3bb437623730109088f12c0ccdb459"
+  },
+  "the-inward-sea/Screen/The Inward Sea.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-complete.mp4",
+    "bytes": 180967458,
+    "sha256": "f0fb52dc9acfce4a95d742bd0a6e146243fa0054c300a5e1db572bbfa1156c70"
   }
 }

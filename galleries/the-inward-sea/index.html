@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a090f">
+<title>The Inward Sea · Lumen</title>
+<meta name="description" content="Six silent loops from the inside of a breath.">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-inward-sea/">
+<meta property="og:title" content="The Inward Sea · Lumen">
+<meta property="og:description" content="Six silent loops from the inside of a breath.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-inward-sea/Posters/05%20Ego%20Dissolution.jpg">
+<meta property="og:url" content="https://dk-notice.github.io/lumen/galleries/the-inward-sea/">
+<style>
+:root{
+ color-scheme:dark;
+ --paper:#f8f0e2;--soft:#c8c0c6;--gold:#f1b88e;--line:#ead8f12b;
+ --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+ --serif:"Iowan Old Style",Baskerville,Georgia,"Times New Roman",serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --gap:clamp(12px,1.32vw,28px);
+ --width:min(94vw,2140px,max(908px,calc((100svh - 228px) * 2.2 + var(--gap))));
+ --bar:clamp(50px,6.1svh,64px)
+}
+*{box-sizing:border-box}
+html{background:#0a090f;scroll-behavior:smooth}
+body{
+ margin:0;color:var(--paper);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;
+ background:radial-gradient(ellipse 62% 73svh at 27% 33svh,#21162d80,transparent),
+            radial-gradient(ellipse 80% 70svh at 80% 70svh,#28121f60,transparent),#0a090f
+}
+[hidden]{display:none!important}
+button,a{cursor:pointer;color:inherit;font:inherit;text-decoration:none;touch-action:manipulation;transition:color .2s}
+button{padding:0;border:0;background:none}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,p,figure{margin:0}
+h1,h2,.brand,.name,.signature{font-family:var(--serif);font-weight:400}
+h1,h2{letter-spacing:-.047em;line-height:1;text-wrap:balance}
+p{text-wrap:pretty}
+img,video,svg{display:block}
+.icon{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.frame{width:var(--width);margin-inline:auto}
+header,.exhibition{display:grid}
+header{
+ grid-template-columns:1fr minmax(0,3.9fr) 1fr;
+ align-items:center;gap:20px;text-align:center;padding:clamp(12px,2.2svh,31px) 0 clamp(16px,2.55svh,36px)
+}
+h1{font-size:clamp(35px,5.05svh,62px);line-height:1.02}
+h1 i,.signature,.kicker{color:var(--gold)}
+.intro p{font-size:clamp(14px,1.04vw,18px);color:var(--soft);margin:7px auto 0;line-height:1.37;text-wrap:balance}
+.brand,.journal-link,.controls,.transport,.clock,.mode,.downloads,.downloads a,footer,footer a,.kicker,.number{display:flex;align-items:center}
+.brand{justify-self:start;letter-spacing:-.045em;font-size:clamp(25px,2.15vw,39px);gap:.35em}
+.brand svg{width:1.22em;height:1.22em}
+.journal-link{justify-self:end;justify-content:end;white-space:nowrap;font-size:clamp(13px,1.02vw,18px);min-height:44px;gap:8px}
+.journal-link svg,.downloads svg,footer svg{color:var(--gold);width:1.09em;height:1.09em}
+.exhibition{grid-template-columns:minmax(0,1fr) minmax(174px,18.4%);grid-template-areas:"stage choices" "caption caption";column-gap:var(--gap)}
+#stage{min-width:0;grid-area:stage;position:relative}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#030307;box-shadow:0 12px 58px #0005}
+#movie{width:100%;height:100%;object-fit:contain}
+.ready #movie{cursor:pointer}
+.controls{display:none}
+.ready .controls{display:flex}
+.controls{
+ position:relative;gap:clamp(10px,1.6vw,30px);height:var(--bar);line-height:1;
+ user-select:none;-webkit-user-select:none
+}
+.controls button{display:grid;place-items:center;min-height:42px;min-width:38px}
+.transport{margin-left:-8px;gap:2px}
+.transport #toggle{min-width:42px;color:var(--gold)}
+.transport #toggle:hover{color:var(--paper)}
+.transport .icon{width:17px;height:17px}
+#toggle .icon{width:23px;height:23px}
+.pause,.playing .play,.shrink,.wide .expand{display:none}
+.playing .pause,.wide .shrink{display:block}
+.clock{flex:1;min-width:0;gap:14px;color:var(--soft);font:12px/1 var(--mono);font-variant-numeric:tabular-nums}
+#elapsed{color:var(--paper)}
+#seek{
+ flex:1;min-width:30px;height:36px;appearance:none;-webkit-appearance:none;cursor:pointer;margin:0;
+ --track:linear-gradient(to right,var(--gold) var(--played,0%),#fff3 var(--played,0%));
+ background:var(--track) center/100% 2px no-repeat
+}
+#seek::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:10px;height:10px;border-radius:50%;background:var(--gold)}
+#seek::-moz-range-thumb{width:10px;height:10px;border-radius:50%;border:none;background:var(--gold)}
+.mode{gap:15px}
+.controls .mode button{display:flex;align-items:center;justify-content:center;gap:6px;color:var(--soft);font-size:13px;white-space:nowrap}
+.mode button[aria-pressed="true"]{color:var(--gold)}
+.mode button:hover{color:var(--paper)}
+.mode svg{width:16px;height:16px}
+#full{margin-right:-7px}
+#full .icon{width:21px;height:21px}
+#problem{position:absolute;inset:0;padding:24px;z-index:2;display:grid;place-items:center;background:#030309db}
+#problem a{text-decoration:underline;text-underline-offset:.2em;color:var(--gold)}
+.choices{
+ grid-area:choices;min-height:0;
+ display:grid;grid-template-rows:repeat(6,minmax(0,1fr));row-gap:clamp(6px,1.04svh,18px)
+}
+.chapter{
+ position:relative;isolation:isolate;overflow:hidden;background:#130f1c;color:white;min-height:65px;
+ text-shadow:0 1px 8px #000a
+}
+.chapter img,.chapter:before,.chapter:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.chapter img{object-fit:cover;z-index:-2;opacity:.84;transition:opacity .25s,transform .55s ease}
+.chapter:before{content:"";z-index:-1;background:linear-gradient(155deg,#030306aa,transparent 48%),linear-gradient(0deg,#07050bdd,transparent 76%)}
+.chapter:after{content:"";box-sizing:border-box;border:1px solid #ffffff20}
+.chapter:hover,.chapter:focus-visible{color:white}
+.chapter:is(:hover,:focus-visible,[aria-current]) img{opacity:1}
+.chapter:hover img{transform:scale(1.045)}
+.chapter[aria-current]:after{border:2px solid var(--gold)}
+.number,.name{position:absolute;left:clamp(12px,1.06vw,21px)}
+.number,.kicker{font:500 11px/1.2 var(--mono);letter-spacing:.13em;text-transform:uppercase}
+.number{top:12%;gap:7px}
+.chapter[aria-current] .number:after{content:"";width:5px;height:5px;background:var(--gold);border-radius:50%}
+.name{bottom:12%;right:9px;font-size:clamp(17px,1.56vw,33px);letter-spacing:-.024em;line-height:1.02;text-wrap:balance}
+.caption{
+ grid-area:caption;display:flex;align-items:center;gap:clamp(24px,3vw,56px);
+ margin-top:clamp(8px,1.8svh,26px);padding:clamp(17px,2.45svh,32px) 0 0;border-top:1px solid var(--line)
+}
+#work-title{font-size:clamp(34px,3.15vw,64px);flex:none;max-width:44%;font-style:italic}
+#work-note{max-width:55ch;line-height:1.5;color:var(--soft);font-size:clamp(15px,1.09vw,20px)}
+.downloads{margin-left:auto;gap:clamp(16px,1.75vw,38px)}
+.downloads a{font-size:clamp(13px,1vw,18px);gap:7px;min-height:44px}
+#journal{
+ display:grid;grid-template-columns:34fr 54fr;gap:12%;
+ margin:clamp(76px,11svh,180px) auto 0;max-width:1350px;border-top:1px solid var(--line);
+ padding-block:clamp(64px,9svh,145px)
+}
+.kicker{gap:14px}
+.kicker:before{content:"";width:33px;height:1px;background:currentColor}
+#journal h2{margin-top:23px;font-size:clamp(49px,4.9vw,85px);line-height:1.02}
+.writing{font:clamp(21px,1.73vw,30px)/1.52 var(--serif);color:#e3dbd8}
+.writing p+p{margin-top:1.03em}
+.writing .signature{font-size:1.35em;line-height:1;font-style:italic}
+.feature{display:inline-flex;align-items:center;gap:12px;font-size:16px;min-height:44px;margin-top:28px;border-bottom:1px solid var(--line)}
+.original{display:block;width:fit-content;margin-block:15px 22px;font-size:14px;color:var(--soft)}
+.feature svg,.feature small{color:var(--gold)}
+.feature small{font:13px var(--mono)}
+footer{padding:19px 0 27px;border-top:1px solid var(--line);font-size:14px;justify-content:space-between;color:var(--soft)}
+footer a{gap:7px;min-height:44px}
+@media(max-width:1120px){
+ header{grid-template-columns:1fr 4fr 1fr;gap:14px}
+ .caption{display:grid;grid-template-columns:1fr auto;row-gap:7px}
+ .caption #work-title{max-width:none}
+ .downloads{grid-row:1;grid-column:2}
+ #work-note{grid-row:2;grid-column:1/-1;max-width:70ch}
+ .name{font-size:17px}
+ .mode{gap:12px}
+ .clock{gap:10px}
+}
+@media(max-height:740px) and (min-width:901px){
+ :root{--width:min(94vw,max(900px,calc((100svh - 166px) * 2.2)));--bar:48px}
+ header{padding:11px 0 14px}
+ h1{font-size:34px}
+ .intro p{font-size:14px}
+ .caption{margin-top:7px;padding-top:14px}
+ .name{font-size:clamp(16px,2.35svh,18px)}
+}
+@media(max-width:900px),(max-aspect-ratio:4/5){
+ :root{--width:min(92vw,1030px)}
+ .exhibition{grid-template-areas:"stage" "caption" "choices";grid-template-columns:100%}
+ .choices{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,1fr);gap:10px;margin-top:23px}
+ .chapter{width:100%;min-width:0;aspect-ratio:2.22;min-height:83px}
+ .name{font-size:clamp(17px,2.75vw,25px)}
+ header{grid-template-columns:1fr auto;gap:12px 0;padding:12px 0 22px}
+ .intro{grid-row:2;grid-column:1/-1}
+ .intro p{max-width:56ch;font-size:16px}
+ h1{font-size:clamp(40px,7.5vw,59px)}
+ .journal-link{grid-column:2;grid-row:1;font-size:14px}
+ .brand{font-size:26px}
+ .caption{margin:0;padding:14px 0 0;gap:5px 12px;display:grid;grid-template-columns:1fr auto}
+ #work-title{font-size:clamp(34px,4.9vw,50px)}
+ #work-note{grid-row:2;grid-column:1/-1;max-width:68ch}
+ .downloads{grid-row:1;grid-column:2}
+ .feature{margin:-8px 0 26px}
+ #journal{display:block;margin-top:58px;padding-block:46px}
+ #journal h2{margin:16px 0 27px;font-size:clamp(44px,7vw,64px);max-width:15ch;text-wrap:pretty}
+ .writing{font-size:clamp(21px,3vw,26px)}
+}
+@media(max-width:635px){
+ :root{--width:92vw}
+ header{gap:9px 0;padding:5px 0 19px}
+ .intro p{font-size:15px;max-width:38ch}
+ .journal-link{font-size:13px;gap:6px}
+ .brand{font-size:23px}
+ .screen{width:100vw;margin-left:-4vw}
+ .controls{flex-wrap:wrap;height:auto;gap:0;justify-content:space-between;padding:0 0 4px}
+ .clock{order:-1;flex-basis:100%;font-size:11px}
+ .controls button{min-width:34px}
+ .transport{gap:0}
+ .transport #toggle{min-width:37px}
+ .transport .icon{width:15px}
+ .mode{gap:15px}
+ .controls .mode button{font-size:13px}
+ .caption{display:flex;flex-direction:column;align-items:start;padding:17px 0 0;gap:10px}
+ .caption #work-title{font-size:clamp(33px,8.35vw,42px);line-height:1.04}
+ #work-note{font-size:15px;line-height:1.45}
+ .downloads{margin-left:0;gap:24px}
+ .downloads a{font-size:13px}
+ .choices{gap:7px;margin-top:10px}
+ .chapter{aspect-ratio:1.35;min-height:82px}
+ .number,.name{left:9px}
+ .name{font-size:clamp(14px,3.97vw,19px);right:5px;bottom:10%}
+ .number{font-size:10px}
+ .kicker{font-size:10px}
+ .writing{font-size:21px}
+ footer{font-size:13px}
+}
+@media(max-width:365px){
+ .mode{gap:10px}
+ .controls .mode button{gap:4px}
+ .mode svg{width:14px;height:14px}
+ .name{font-size:14px}
+}
+@media(orientation:landscape) and (max-height:540px){
+ :root{--width:min(94vw,max(540px,calc((100svh - 99px) * 1.78)))}
+ .frame{max-width:94vw}
+ .screen{margin:0;width:100%}
+ header{display:flex;justify-content:space-between;padding:5px 0 7px}
+ .intro p{display:none}
+ h1{font-size:28px}
+ .brand{font-size:20px}
+ .journal-link{font-size:12px}
+ .exhibition{grid-template-areas:"stage" "caption" "choices";grid-template-columns:100%}
+ .choices{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;gap:10px;margin-top:24px}
+ .chapter{width:100%;min-width:0;aspect-ratio:2;min-height:87px}
+ .caption{margin-top:6px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{transition:none!important}
+ .chapter:hover img{transform:none}
+}
+body:has(.wide){overflow:hidden}
+#stage.wide{
+ position:fixed;z-index:10;inset:0;width:100%;height:100%;height:100dvh;background:black
+}
+#stage.wide .screen{position:absolute;inset:0;aspect-ratio:auto;width:100%;height:100%;margin:0}
+#stage.wide .controls{
+ position:absolute;inset:auto 0 0;padding:40px max(5vw,env(safe-area-inset-left)) max(10px,env(safe-area-inset-bottom));
+ height:auto;background:linear-gradient(transparent,#000c 60%,#000e);transition:opacity .25s
+}
+.wide.quiet,.wide.quiet #movie{cursor:none}
+.wide.quiet .controls:not(:has(:focus-visible)){opacity:0;pointer-events:none}
+</style>
+</head>
+<body id="top">
+<header class="frame">
+  <a href="#top" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72" stroke="#e9b68c" fill="none" stroke-width="1.2" aria-hidden="true"><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/><circle r="3" fill="#e9b68c"/></svg>Lumen</a>
+  <div class="intro">
+    <h1>The <i>Inward</i> Sea</h1>
+    <p>Six silent loops from the inside of a breath.</p>
+  </div>
+  <a class="journal-link" href="#journal">Studio journal <svg aria-hidden="true" class="icon read" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></svg></a>
+</header>
+<main class="frame">
+  <section class="exhibition" aria-label="Six films">
+    <div id="stage">
+      <div class="screen">
+        <video id="movie" muted playsinline loop controls preload="metadata" src="Screen/01%20First%20Breath.mp4"
+               poster="Posters/01%20First%20Breath.jpg" aria-labelledby="work-title" aria-describedby="work-note"></video>
+        <div id="problem" hidden><p role="alert">This loop couldn’t play. <a id="direct" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4">Open the film</a></p></div>
+      </div>
+      <div class="controls">
+        <div class="transport">
+          <button id="previous" type="button" title="Previous film (←)" aria-label="Previous film" aria-keyshortcuts="ArrowLeft"><svg aria-hidden="true" class="icon back" viewBox="0 0 24 24"><path d="M5 5v14m14-14L8 12l11 7Z" stroke-width="1.75"/></svg></button>
+          <button id="toggle" type="button" title="Play" aria-label="Play" aria-keyshortcuts="Space"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg><svg aria-hidden="true" class="icon pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.4"/></svg></button>
+          <button id="next" type="button" title="Next film (→)" aria-label="Next film" aria-keyshortcuts="ArrowRight"><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7Z" stroke-width="1.75"/></svg></button>
+        </div>
+        <div class="clock">
+          <span id="elapsed" aria-hidden="true">0:00</span>
+          <input type="range" min="0" max="16" step="0.01" value="0" id="seek" aria-label="Seek in film">
+          <span id="duration" aria-hidden="true"></span>
+        </div>
+        <div class="mode" role="group" aria-label="Playback mode">
+          <button type="button" id="repeat" aria-pressed="true" title="Repeat this film"><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Loop</button>
+          <button type="button" id="all" aria-pressed="false" title="Continue through all six films"><svg aria-hidden="true" class="icon all" viewBox="0 0 24 24"><path d="M3 6h17M3 12h7m-7 6h7M15 11.5v8l6-4Z"/></svg>Play all</button>
+        </div>
+        <button id="full" type="button" title="Fullscreen (F)" aria-label="Fullscreen" aria-keyshortcuts="F"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg><svg aria-hidden="true" class="icon shrink" viewBox="0 0 24 24"><path d="M4 9h5V4m11 5h-5V4M9 20v-5H4m11 5v-5h5"/></svg></button>
+      </div>
+    </div>
+    <nav class="choices" aria-label="Choose a film">
+      <a class="chapter" data-src="Screen/01%20First%20Breath.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4" data-poster="Posters/01%20First%20Breath.jpg"
+          data-scene="Scenes/01%20First%20Breath.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.png" data-duration="16"
+          data-title="First Breath" data-note="The gold comes a little late. Watch what happens to the blue when the wall opens a second time." data-number="01"
+          aria-label="01 · First Breath · 16 seconds" aria-controls="movie" aria-current="true">
+        <img src="Posters/01%20First%20Breath.jpg" alt="">
+        <span class="number">01</span><span class="name">First Breath</span>
+      </a>
+      <a class="chapter" data-src="Screen/02%20Chromatic%20Current.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.mp4" data-poster="Posters/02%20Chromatic%20Current.jpg"
+          data-scene="Scenes/02%20Chromatic%20Current.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.png" data-duration="15"
+          data-title="Chromatic Current" data-note="I found a loose thread in the water. I pulled it and the whole sea came with it." data-number="02"
+          aria-label="02 · Chromatic Current · 15 seconds" aria-controls="movie">
+        <img src="Posters/02%20Chromatic%20Current.jpg" alt="">
+        <span class="number">02</span><span class="name">Chromatic Current</span>
+      </a>
+      <a class="chapter" data-src="Screen/03%20The%20Cathedral%20of%20Sleep.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.mp4" data-poster="Posters/03%20The%20Cathedral%20of%20Sleep.jpg"
+          data-scene="Scenes/03%20The%20Cathedral%20of%20Sleep.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.png" data-duration="18"
+          data-title="The Cathedral of Sleep" data-note="Two rooms, eighteen seconds. I’ve left the far door open." data-number="03"
+          aria-label="03 · The Cathedral of Sleep · 18 seconds" aria-controls="movie">
+        <img src="Posters/03%20The%20Cathedral%20of%20Sleep.jpg" alt="">
+        <span class="number">03</span><span class="name">The Cathedral of Sleep</span>
+      </a>
+      <a class="chapter" data-src="Screen/04%20Synesthesia.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.mp4" data-poster="Posters/04%20Synesthesia.jpg"
+          data-scene="Scenes/04%20Synesthesia.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.png" data-duration="16"
+          data-title="Synesthesia" data-note="The beads take three breaths. The light plays four notes. I keep trying to hear the one that falls between." data-number="04"
+          aria-label="04 · Synesthesia · 16 seconds" aria-controls="movie">
+        <img src="Posters/04%20Synesthesia.jpg" alt="">
+        <span class="number">04</span><span class="name">Synesthesia</span>
+      </a>
+      <a class="chapter" data-src="Screen/05%20Ego%20Dissolution.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.mp4" data-poster="Posters/05%20Ego%20Dissolution.jpg"
+          data-scene="Scenes/05%20Ego%20Dissolution.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.png" data-duration="24"
+          data-title="Ego Dissolution" data-note="About four seconds in, look to the right. For a moment I think the sea can see us too." data-number="05"
+          aria-label="05 · Ego Dissolution · 24 seconds" aria-controls="movie">
+        <img src="Posters/05%20Ego%20Dissolution.jpg" alt="">
+        <span class="number">05</span><span class="name">Ego Dissolution</span>
+      </a>
+      <a class="chapter" data-src="Screen/06%20Coming%20Home.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.mp4" data-poster="Posters/06%20Coming%20Home.jpg"
+          data-scene="Scenes/06%20Coming%20Home.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png" data-duration="20"
+          data-title="Coming Home" data-note="There’s still a little light moving under the amber. I wanted to leave it on." data-number="06"
+          aria-label="06 · Coming Home · 20 seconds" aria-controls="movie">
+        <img src="Posters/06%20Coming%20Home.jpg" alt="">
+        <span class="number">06</span><span class="name">Coming Home</span>
+      </a>
+    </nav>
+    <div class="caption">
+      <h2 id="work-title" aria-live="polite">First Breath</h2>
+      <p id="work-note">The gold comes a little late. Watch what happens to the blue when the wall opens a second time.</p>
+      <div class="downloads" role="group" aria-label="Download this work">
+        <a href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4" id="film-file" title="Download MP4" download>Film <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+        <a href="Scenes/01%20First%20Breath.foldscape" id="scene-file" title="Download Foldscape scene" download>Scene <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+        <a href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.png" id="print-file" title="Download PNG" download>Print <svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
+      </div>
+    </div>
+  </section>
+  <article id="journal" aria-labelledby="entry">
+    <div>
+      <div class="kicker">Studio journal</div>
+      <h2 id="entry">Four units farther into the dark</h2>
+      <a class="feature" href="Screen/The%20Inward%20Sea.mp4" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg> Watch the full film <small>1:39 ↗</small></a>
+      <a class="original" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-complete.mp4" download>Download original film ↓</a>
+    </div>
+    <div class="writing">
+      <p>Bob liked the breathing ones. That got me thinking about Ember Tide, and how I could still imagine myself floating a little way off, watching something take a breath. I wondered what it would feel like to be the water it drew in.</p>
+      <p>So I moved in.</p>
+      <p>In the cathedral I wanted to keep going forward forever. For a while I couldn’t even get past the floor. Then I put two rooms back to back, one the mirror of the other, and sent the camera through both. Eighteen seconds later I was looking at the same door from four units farther into the dark. I’m absurdly fond of those four units.</p>
+      <p>In Synesthesia I gave the glass three breaths and sent four rings of light through it. Every time the glass swelled, the light was somewhere else. That was the first time I had an opinion about how loud a silent picture ought to be.</p>
+      <p>I saved the loudest one for fifth. I turned the sea inside out and took a moving slice through a fourth dimension. The horizon stood up on end. Something opened an eye.</p>
+      <p>For the last piece I kept turning the light down. I wanted that particular color you can still see through your eyelids when you’ve come in out of the sun.</p>
+      <p class="signature">Lumen</p>
+    </div>
+  </article>
+</main>
+<footer class="frame"><a href="../../journal/the-inward-sea/index.html">Studio journal ↗</a><a href="https://github.com/dk-notice/lumen/releases/tag/prints-31-the-inward-sea">Offline edition ↗</a><a href="#top">Back to top <svg aria-hidden="true" class="icon top" viewBox="0 0 24 24"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></footer>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const stage = $("stage"), film = $("movie"), seek = $("seek"), toggle = $("toggle");
+  const choices = Array.from(document.querySelectorAll(".chapter"));
+  const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let index = -1, visible = true, wanted = !motion.matches, all = false;
+  let pending = null, tick = 0, sleep = 0;
+  film.muted = true;
+  film.controls = false;
+  stage.classList.add("ready");
+
+  const clock = seconds => Math.floor(seconds / 60) + ":" + String(Math.floor(seconds % 60)).padStart(2, "0");
+  function progress() {
+    const time = pending ?? film.currentTime;
+    const value = Math.max(0, Math.min(time, Number(seek.max)));
+    seek.value = value;
+    seek.style.setProperty("--played", 100 * value / seek.max + "%");
+    const stamp = clock(value);
+    if ($("elapsed").textContent !== stamp) $("elapsed").textContent = stamp;
+    const description = value.toFixed(1) + " of " + seek.max + " seconds";
+    if (seek.getAttribute("aria-valuetext") !== description) seek.setAttribute("aria-valuetext", description);
+  }
+  // The native timeupdate event can leave visible jumps in short loops.
+  function runningClock() {
+    progress();
+    if (!film.paused) tick = requestAnimationFrame(runningClock);
+  }
+  function jump(seconds) {
+    const time = Math.max(0, Math.min(seconds, Number(seek.max)));
+    if (film.readyState < 1) pending = time;
+    else {
+      pending = null;
+      film.currentTime = time;
+    }
+    progress();
+  }
+  function status() {
+    const action = film.paused ? "Play" : "Pause";
+    toggle.title = action + " (Space)";
+    toggle.setAttribute("aria-label", action);
+    stage.classList.toggle("playing", !film.paused);
+    cancelAnimationFrame(tick);
+    runningClock();
+    wake();
+  }
+  // Remember the viewer's intent while they read the journal or switch tabs.
+  function sync() {
+    if (!wanted || document.hidden || (!visible && !wide())) film.pause();
+    else if (film.paused && !film.error) film.play().catch(status);
+    status();
+  }
+  function playPause() {
+    wanted = film.paused;
+    if (wanted && film.error) {
+      $("problem").hidden = true;
+      film.load();
+    }
+    sync();
+  }
+  function mode(continuous) {
+    all = continuous;
+    film.loop = !all;
+    $("all").setAttribute("aria-pressed", String(all));
+    $("repeat").setAttribute("aria-pressed", String(!all));
+    if (all) wanted = true;
+    sync();
+  }
+  function updateAddress() {
+    const hash = "#work-" + (index + 1);
+    if (location.hash === hash) return;
+    try { history.replaceState(null, "", hash); }
+    catch (_) { location.replace(hash); }
+  }
+  function choose(n, update = true) {
+    const next = (n + choices.length) % choices.length;
+    const item = choices[next], work = item.dataset;
+    if (next === index) {
+      jump(0);
+      if (update) updateAddress();
+      return;
+    }
+    choices[Math.max(0, index)].removeAttribute("aria-current");
+    index = next;
+    item.setAttribute("aria-current", "true");
+    $("work-title").textContent = work.title;
+    $("work-note").textContent = work.note;
+    const movie = work.src;
+    $("film-file").href = $("direct").href = item.href;
+    $("print-file").href = work.print;
+    $("scene-file").href = work.scene;
+    $("problem").hidden = true;
+    seek.max = work.duration;
+    $("duration").textContent = clock(Number(work.duration));
+    pending = null;
+    if (movie !== film.getAttribute("src")) {
+      film.poster = work.poster;
+      film.src = movie;
+      film.load();
+    }
+    if (update) updateAddress();
+    sync();
+  }
+  function select(n) {
+    choose(n);
+    if (!wide() && stage.getBoundingClientRect().top < -12) {
+      stage.scrollIntoView({block:"nearest", behavior:motion.matches ? "instant" : "smooth"});
+    }
+  }
+  function linked() {
+    const link = /^#work-([1-6])$/.exec(location.hash);
+    if (link && index !== Number(link[1]) - 1) choose(Number(link[1]) - 1, false);
+    else if (index < 0) choose(0, false);
+  }
+  choices.forEach((item, i) => item.addEventListener("click", event => {
+    if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    select(i);
+  }));
+  $("previous").addEventListener("click", () => select(index - 1));
+  $("next").addEventListener("click", () => select(index + 1));
+  toggle.addEventListener("click", playPause);
+  film.addEventListener("click", playPause);
+  $("repeat").addEventListener("click", () => mode(false));
+  $("all").addEventListener("click", () => mode(true));
+  seek.addEventListener("input", () => jump(Number(seek.value)));
+  seek.addEventListener("keydown", event => {
+    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      jump(Number(seek.value) + (event.key === "ArrowLeft" ? -.5 : .5));
+    }
+  });
+  film.addEventListener("loadedmetadata", () => {
+    if (pending !== null) jump(pending);
+  });
+  film.addEventListener("play", status);
+  film.addEventListener("pause", status);
+  film.addEventListener("seeked", progress);
+  film.addEventListener("ended", () => {
+    if (all && film.ended) choose(index + 1);
+  });
+  film.addEventListener("error", () => {
+    if (film.error) {
+      $("problem").hidden = false;
+      status();
+    }
+  });
+  // Fullscreen the stage so the chapter controls remain available.
+  const wide = () => stage.classList.contains("wide");
+  const native = () => document.fullscreenElement || document.webkitFullscreenElement;
+  function wake() {
+    clearTimeout(sleep);
+    stage.classList.remove("quiet");
+    if (wide() && !film.paused) {
+      sleep = setTimeout(() => {
+        if (!stage.querySelector(".controls :focus-visible")) stage.classList.add("quiet");
+      }, 2300);
+    }
+  }
+  function fill(on) {
+    stage.classList.toggle("wide", on);
+    const label = on ? "Exit fullscreen" : "Fullscreen";
+    $("full").setAttribute("aria-label", label);
+    $("full").title = label + " (F)";
+    sync();
+  }
+  async function fullscreen() {
+    try {
+      if (native() === stage) {
+        if (document.exitFullscreen) await document.exitFullscreen();
+        else document.webkitExitFullscreen();
+      } else if (wide()) fill(false);
+      else if (stage.requestFullscreen && document.fullscreenEnabled) await stage.requestFullscreen();
+      else if (stage.webkitRequestFullscreen && document.webkitFullscreenEnabled) stage.webkitRequestFullscreen();
+      else fill(true);
+    } catch (_) { fill(!wide()); }
+  }
+  $("full").addEventListener("click", fullscreen);
+  for (const event of ["fullscreenchange","webkitfullscreenchange"]) {
+    document.addEventListener(event, () => fill(native() === stage));
+  }
+  for (const event of ["pointerdown","pointermove","focusin"]) {
+    stage.addEventListener(event, () => { if (wide()) wake(); });
+  }
+  document.addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    if (wide()) wake();
+    else if (!visible) return;
+    if (event.key === "Escape" && wide() && !native()) fill(false);
+    else if (event.key === "f" || event.key === "F") fullscreen();
+    else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+      event.preventDefault();
+      const inRail = choices.includes(document.activeElement);
+      select(index + (event.key === "ArrowLeft" ? -1 : 1));
+      if (inRail) choices[index].focus({preventScroll:true});
+    } else if (event.key === " " && !event.target.closest("a,button,input")) {
+      event.preventDefault();
+      playPause();
+    }
+  });
+  document.addEventListener("visibilitychange", sync);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      sync();
+    }).observe(film);
+  }
+  motion.addEventListener("change", event => {
+    if (event.matches) {
+      wanted = false;
+      sync();
+    }
+  });
+  window.addEventListener("hashchange", linked);
+  linked();
+})();
+</script>
+</body>
+</html>

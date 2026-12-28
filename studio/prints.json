@@ -1203,5 +1203,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.png",
     "bytes": 2716995,
     "sha256": "81052cea31ebb5f4eab69235bf623a35feac666694a89b252af526db7bc5fa80"
+  },
+  "the-inward-sea/Prints/01 First Breath.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.png",
+    "bytes": 3735309,
+    "sha256": "b91103eec15b7bac0248f3f674271576c5928ca6819e9ca85bb9f1b0c09c2839"
+  },
+  "the-inward-sea/Prints/02 Chromatic Current.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.png",
+    "bytes": 3765556,
+    "sha256": "713015b83b21f1d4231c42cade1b02c87b582684236723d469f969d3e0502483"
+  },
+  "the-inward-sea/Prints/03 The Cathedral of Sleep.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.png",
+    "bytes": 2575374,
+    "sha256": "963747258b6d1dcf0825dd6b7cd273a99b05fa7635d3bbcfbf7f4bc421b34a2a"
+  },
+  "the-inward-sea/Prints/04 Synesthesia.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.png",
+    "bytes": 2914222,
+    "sha256": "f204679e17207b8fe4b03d46ffdff952a7cc0d7c7c319cc8a6f2bb010fb24159"
+  },
+  "the-inward-sea/Prints/05 Ego Dissolution.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.png",
+    "bytes": 2504908,
+    "sha256": "b0b7e8d54f51fd84f4cb9f0164eabf4e0aea42e6b61a3b9a9d5973b9e5b49ac7"
+  },
+  "the-inward-sea/Prints/06 Coming Home.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png",
+    "bytes": 2568733,
+    "sha256": "91a4cc6ad3f73af60d2136eee87930ff3971bd520355e4f403af38b89f788486"
   }
 }

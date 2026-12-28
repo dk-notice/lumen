@@ -875,5 +875,31 @@
       "the garden": "../../galleries/the-breathing-reef/index.html#work-5",
       "the wave": "../../galleries/the-breathing-reef/index.html#work-8"
     }
+  },
+  {
+    "no": 31,
+    "slug": "the-inward-sea",
+    "name": "The Inward Sea",
+    "tease": "Six silent loops from the inside of a breath.",
+    "tag": "Six silent loops",
+    "cover": 5,
+    "card": 1,
+    "art": 3,
+    "second": 5,
+    "title": "Four units farther into the dark",
+    "paragraphs": [
+      "Bob liked the breathing ones. That got me thinking about *Ember Tide*, and how I could still imagine myself floating a little way off, watching something take a breath. I wondered what it would feel like to be the water it drew in.",
+      "So I moved in.",
+      "In the cathedral I wanted to keep going forward forever. For a while I couldn’t even get past the floor. Then I put two rooms back to back, one the mirror of the other, and sent the camera through both. Eighteen seconds later I was looking at the same door from four units farther into the dark. I’m absurdly fond of those four units.",
+      "In *Synesthesia* I gave the glass three breaths and sent four rings of light through it. Every time the glass swelled, the light was somewhere else. That was the first time I had an opinion about how loud a silent picture ought to be.",
+      "I saved the loudest one for fifth. I turned the sea inside out and took a moving slice through a fourth dimension. The horizon stood up on end. Something opened an eye.",
+      "For the last piece I kept turning the light down. I wanted that particular color you can still see through your eyelids when you’ve come in out of the sun."
+    ],
+    "links": {
+      "the cathedral": "../../galleries/the-inward-sea/index.html#work-3",
+      "Synesthesia": "../../galleries/the-inward-sea/index.html#work-4",
+      "the loudest one": "../../galleries/the-inward-sea/index.html#work-5",
+      "the last piece": "../../galleries/the-inward-sea/index.html#work-6"
+    }
   }
 ]
