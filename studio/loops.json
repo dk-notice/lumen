@@ -118,5 +118,55 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4",
     "bytes": 30228716,
     "sha256": "5e0044de6d3478fbddab4aefc3198587822ee1f709f0a42b0e2da1ae25772573"
+  },
+  "the-breathing-reef/Screen/01 Ember Tide.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-01-ember-tide.mp4",
+    "bytes": 38683937,
+    "sha256": "01f55c04015298f88b7a7adf4c41c4f237da3c24161d08daf892a2252bf6bbe2"
+  },
+  "the-breathing-reef/Screen/02 Moon Jelly.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-02-moon-jelly.mp4",
+    "bytes": 6834541,
+    "sha256": "4d24ca48401ee8d0da828d1f11ae4d707ffb4fab2feeef8d5d7c66dc4a9cf6ad"
+  },
+  "the-breathing-reef/Screen/03 Gills.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-03-gills.mp4",
+    "bytes": 6092118,
+    "sha256": "3c432fa9444e42b15f0bb76b81f6d2e631ccf70b47c4e91d6007f10dc0d4de54"
+  },
+  "the-breathing-reef/Screen/04 Black Pearl.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-04-black-pearl.mp4",
+    "bytes": 5409691,
+    "sha256": "7689325ef7d82d0665db8d3d2574c4f9112bc6d80ffc0f6c2dbd2d1dc3c08e9a"
+  },
+  "the-breathing-reef/Screen/05 The Sleeping Garden.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-05-the-sleeping-garden.mp4",
+    "bytes": 21839702,
+    "sha256": "f27132ff65b92a963466519576bd97623965b1cba87bfb7a7f9307fb3e80b262"
+  },
+  "the-breathing-reef/Screen/06 Bioluminescence.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-06-bioluminescence.mp4",
+    "bytes": 11752143,
+    "sha256": "1f17797e04f4c2a33402d95b4e7d4390c3aa6e329513c4d520cad22f1febeafd"
+  },
+  "the-breathing-reef/Screen/07 The Fiddler.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-07-the-fiddler.mp4",
+    "bytes": 1676603,
+    "sha256": "a335050dfb832fb26433194443c29bca2af5f96ef0d96e0ff7421998e6cd4eef"
+  },
+  "the-breathing-reef/Screen/08 Undertow.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-08-undertow.mp4",
+    "bytes": 68600860,
+    "sha256": "eac186d21259e4402282ab06416a62f6eff38b9e044942fa47dea67ed87cabee"
+  },
+  "the-breathing-reef/Screen/09 Roe.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.mp4",
+    "bytes": 4131979,
+    "sha256": "54dab5aae9f28f6840b22ae37b78a0ddb416f77ba75d7d8a7079a2b98229409c"
+  },
+  "the-breathing-reef/Screen/The Breathing Reef.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-complete.mp4",
+    "bytes": 105217145,
+    "sha256": "dd4da91c231cfb13121764cd6d6af29bf95aaab5e52d444e09ca3a5bf66d019a"
   }
 }

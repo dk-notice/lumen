@@ -231,7 +231,16 @@ const printLinks = {
   "wind-up-worlds/Prints/07 Quicksilver.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-07-quicksilver.png",
   "wind-up-worlds/Prints/08 The Bell.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-08-the-bell.png",
   "wind-up-worlds/Prints/09 Paper Planets.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-09-paper-planets.png",
-  "wind-up-worlds/Prints/10 Goodnight.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.png"
+  "wind-up-worlds/Prints/10 Goodnight.png": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.png",
+  "the-breathing-reef/Prints/01 Ember Tide.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-01-ember-tide.png",
+  "the-breathing-reef/Prints/02 Moon Jelly.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-02-moon-jelly.png",
+  "the-breathing-reef/Prints/03 Gills.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-03-gills.png",
+  "the-breathing-reef/Prints/04 Black Pearl.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-04-black-pearl.png",
+  "the-breathing-reef/Prints/05 The Sleeping Garden.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-05-the-sleeping-garden.png",
+  "the-breathing-reef/Prints/06 Bioluminescence.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-06-bioluminescence.png",
+  "the-breathing-reef/Prints/07 The Fiddler.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-07-the-fiddler.png",
+  "the-breathing-reef/Prints/08 Undertow.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-08-undertow.png",
+  "the-breathing-reef/Prints/09 Roe.png": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.png"
 };
 
 function printURL(gallery, file) {

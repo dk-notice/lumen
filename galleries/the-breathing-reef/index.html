@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071317">
+<meta name="description" content="Nine small lives in the same water. Once every twenty-four seconds they draw breath together.">
+<title>The Breathing Reef · Lumen</title>
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-breathing-reef/">
+<meta property="og:title" content="The Breathing Reef · Lumen">
+<meta property="og:description" content="Nine small lives in the same water. Once every twenty-four seconds they draw breath together.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-breathing-reef/Reef.jpg">
+<meta property="og:url" content="https://dk-notice.github.io/lumen/galleries/the-breathing-reef/">
+<style>
+*{box-sizing:border-box}
+:root{
+ color-scheme:dark;--page:#061114;--cream:#f4eddf;--muted:#bccbcb;--aqua:#85dbc8;--gold:#e7b383;
+ --rule:#c4e9e430;--mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --serif:"Iowan Old Style",Baskerville,"Times New Roman",serif;
+ --mast:clamp(60px,8svh,90px);--margin:clamp(18px,2.7svh,42px);
+ --plate:min(58vw,max(360px,100svh - var(--mast) - var(--margin) * 2 - 58px),990px)
+}
+html{scroll-padding-top:12px;scroll-behavior:smooth}
+body{margin:0;color:var(--cream);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+ background:radial-gradient(ellipse 78% 85svh at 79% 19svh,#10343c 0%,transparent 80%),var(--page);
+ -webkit-font-smoothing:antialiased}
+header,main,footer{width:min(90vw,1620px,max(800px,var(--plate) * 1.8));margin-inline:auto}
+a,button{color:inherit;text-decoration:none;cursor:pointer;touch-action:manipulation;transition:color .2s}
+button{border:0;background:none;font:inherit;padding:0}
+a:hover,button:hover{color:var(--aqua)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2,h3,p,figure,ol{margin:0;font-weight:400}
+p{text-wrap:pretty}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.043em}
+em,.signature{font-style:italic;color:var(--aqua)}
+.icon{display:block;width:1.2em;height:1.2em;flex:none;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+header,footer,.brand,nav,nav a,footer a,.kicker,.controls,.controls button,.help,.viewer-nav,.files,.files a,.index a{display:flex;align-items:center}
+header,footer{justify-content:space-between}
+header{height:var(--mast);border-bottom:1px solid var(--rule)}
+.brand{font:italic clamp(25px,3.6svh,37px)/1 var(--serif);letter-spacing:-.025em;gap:.35em}
+.brand svg{width:1.19em;height:1.19em}
+nav{gap:clamp(18px,3.25vw,54px);color:#e2e4de}
+nav a,footer a{font-size:14px;gap:7px;min-height:42px}
+nav svg,footer svg,.files .icon{color:var(--aqua)}
+#reef{display:grid;grid-template-columns:1fr var(--plate);align-items:center;gap:5.5%;padding-block:var(--margin)}
+.intro{min-width:0;container-type:inline-size;padding-bottom:44px}
+.kicker,.number,.seconds,.duration,.files a,#counter{font:500 11px/1.35 var(--mono);color:var(--aqua);letter-spacing:.105em;text-transform:uppercase}
+.kicker{gap:14px}
+.kicker::before{content:"";display:block;width:31px;border-top:1px solid;opacity:.76}
+h1{font-size:clamp(58px,7.25vw,126px);font-size:min(22.5cqi,13.3svh,133px);line-height:.925;
+ letter-spacing:-.051em;margin:.28em 0 .3em -.027em}
+h1 em{display:block;letter-spacing:-.045em}
+.intro p{font-size:clamp(16px,1.3vw,21px);line-height:1.55;color:var(--muted);max-width:34ch}
+.help{gap:10px;margin-top:clamp(20px,4.5svh,55px);font-size:14px;color:#e0eae6}
+.help svg{color:var(--gold);width:20px;height:20px}
+.reef-frame{position:relative;aspect-ratio:1;outline:1px solid #bdeae044;outline-offset:5px;
+ background:#041014 url("Reef.jpg") center/cover;box-shadow:0 14px 60px #0005}
+video{display:block;width:100%;object-fit:contain}
+#montage{aspect-ratio:1}
+.tiles{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr)}
+.tile{position:relative;display:block;min-width:0;cursor:zoom-in;isolation:isolate;outline-offset:-3px}
+.tile span{position:absolute;inset:auto 0 0;padding:26% 8% 7%;display:flex;align-items:baseline;gap:.55em;
+ font:clamp(17px,1.6vw,27px)/1.12 var(--serif);letter-spacing:-.015em;opacity:0;
+ background:linear-gradient(transparent,#010812ec);transition:opacity .23s;color:var(--cream);text-wrap:balance}
+.tile i{font:11px var(--mono);letter-spacing:.04em;color:var(--aqua)}
+.tile:focus-visible span{opacity:1}
+@media(hover:hover){.tile:hover span{opacity:1}}
+.controls{height:58px;gap:clamp(12px,1.45vw,27px);padding-top:8px}
+.controls button{min-height:44px;gap:7px;font-size:14px;white-space:nowrap}
+.controls button .icon{color:var(--aqua);width:17px;height:17px}
+.controls .toggle{width:63px}
+.controls .pause,.playing .play{display:none}
+.playing .pause{display:block}
+.duration{letter-spacing:.045em;color:var(--muted);white-space:nowrap}
+input[type="range"]{appearance:none;-webkit-appearance:none;min-width:30px;width:100%;flex:1;margin:0;height:38px;
+ cursor:pointer;--played:0%;background:linear-gradient(to right,var(--aqua) var(--played),#d1f5f238 var(--played)) center/100% 2px no-repeat}
+input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:10px;height:10px;border-radius:50%;background:var(--aqua);border:0}
+input::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:var(--aqua);border:0}
+#replay{padding-left:3px}
+#replay .icon{color:var(--gold)}
+#journal{border-top:1px solid var(--rule);margin-top:clamp(25px,5.5svh,72px);
+ display:grid;grid-template-columns:36fr 54fr;gap:10%;padding-block:clamp(54px,7vw,114px)}
+h2{font-size:clamp(40px,5vw,82px);line-height:1.02;text-wrap:balance}
+.prose{font:clamp(20px,1.7vw,29px)/1.47 var(--serif);color:#e0e4db;max-width:57ch}
+.prose p+p{margin-top:1em}
+.prose .signature{font:italic 1.3em/1 var(--serif);color:var(--gold)}
+.index{margin-top:clamp(32px,4vw,74px)}
+.index ol{list-style:none;padding:0;margin-top:20px}
+.index a{border-top:1px solid var(--rule);gap:13px;font:clamp(18px,1.65vw,29px)/1.1 var(--serif);
+ letter-spacing:-.022em;min-height:48px;padding:12px 0}
+.seconds{margin-left:auto;color:var(--muted);white-space:nowrap;letter-spacing:.05em}
+.index .icon{font-size:13px;color:var(--aqua)}
+.index a.plate-file{font:15px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;color:var(--aqua);padding:20px 0}
+.index a.plate-file:hover{color:var(--cream)}
+footer{border-top:1px solid var(--rule);padding:22px 0 30px;font-size:14px;color:var(--muted)}
+</style>
+<style>
+body:has(dialog[open]){overflow:hidden}
+dialog{--size:min(61vw,100svh - 114px,1060px);color:inherit;background:#071519;box-shadow:0 24px 120px #0009;
+ padding:0;border:1px solid var(--rule);max-width:96vw;width:min(var(--size) + max(330px,28vw),1570px);
+ max-height:96svh;overscroll-behavior:contain}
+dialog::backdrop{background:#00070be8;backdrop-filter:blur(12px)}
+.panel{display:grid;grid-template-columns:var(--size) 1fr;grid-template-areas:"film nav" "film caption";
+ grid-template-rows:auto 1fr}
+.focus-film{grid-area:film;min-width:0;background:#020a0d}
+.focus-film .controls{padding:0 20px}
+#solo{aspect-ratio:1;background:#000}
+.viewer-nav{grid-area:nav;justify-content:flex-end;gap:2px;padding:10px 12px 0 9%}
+.viewer-nav button{display:grid;place-items:center;width:44px;height:44px}
+.viewer-nav .icon{width:22px;height:22px}
+#counter{margin-right:auto;font-size:12px;color:var(--gold)}
+#close{margin-left:12px}
+.caption{container-type:inline-size;min-width:0;grid-area:caption;align-self:center;padding:24px 9% 70px}
+.caption h2{font-style:italic;font-size:clamp(40px,4.25vw,76px);line-height:1;color:var(--cream)}
+.caption p{line-height:1.6;margin-top:1.5em;color:var(--muted);font-size:clamp(16px,1.13vw,21px)}
+.files{margin-top:clamp(25px,4svh,60px);border-top:1px solid var(--rule);justify-content:space-between;flex-wrap:wrap;gap:12px}
+.files a{color:var(--cream);gap:7px;min-height:46px}
+.files a:hover{color:var(--aqua)}
+.files .icon{width:15px;height:15px}
+@media(max-width:1000px){
+ .intro p,.help{font-size:15px}
+ .kicker{font-size:10px;letter-spacing:.08em;gap:10px}
+ .kicker::before{width:20px}
+ .index a{gap:9px}
+ .tile i{display:none}
+}
+@media(max-height:615px) and (orientation:landscape){
+ :root{--mast:50px;--margin:15px;--plate:min(50vw,max(256px,100svh - 127px))}
+ header,main,footer{width:min(92vw,920px)}
+ #reef{gap:4%}
+ .intro{padding-bottom:18px}
+ .intro p,.help{font-size:14px;line-height:1.35}
+ .help{margin-top:14px}
+ .controls{height:47px;gap:12px}
+ .controls .toggle{width:42px;justify-content:center}
+ .controls .toggle span{display:none}
+ .tile span{font-size:15px}
+ h1{font-size:min(20cqi,10svh)}
+ h1 em{display:inline}
+ dialog{--size:min(50vw,100svh - 70px)}
+ .viewer-nav{padding:3px 6px 0 7%}
+ .caption{padding:12px 7% 18px}
+ .caption h2{font-size:34px}
+ .caption p{font-size:14px;margin-top:10px}
+ .files{margin-top:12px}
+ .files a{gap:5px}
+}
+@media(max-width:780px) and (min-height:616px),(max-width:600px),(max-aspect-ratio:3/4){
+ :root{--mast:60px}
+ header,main,footer{width:min(90vw,72svh);min-width:min(90vw,400px)}
+ header{gap:12px}
+ nav{gap:16px}
+ nav a,footer,footer a{font-size:13px}
+ .brand{font-size:23px}
+ #reef{display:block;padding-top:0}
+ .intro{padding:clamp(25px,4svh,44px) 0 22px}
+ .intro p{max-width:48ch;font-size:clamp(15px,3.55vw,19px);line-height:1.45}
+ .kicker{font-size:10px}
+ h1{font-size:9.9cqi;line-height:1.08;margin:.27em 0 .32em}
+ h1 em{display:inline}
+ .help{font-size:13px;margin-top:1.1em;gap:8px}
+ .help svg{width:16px;height:16px}
+ .reef-frame{outline-offset:3px}
+ .controls{height:55px;gap:12px}
+ .controls .toggle{margin-left:-9px;width:44px;justify-content:center}
+ .controls .toggle span{display:none}
+ .tile span{font-size:clamp(14px,3.9vw,21px)}
+ .tile i{display:none}
+ #journal{display:flex;flex-direction:column;gap:26px;padding-block:42px;margin-top:10px}
+ #journal>div:first-child{display:contents}
+ h2{font-size:clamp(36px,8.5vw,68px)}
+ .index{order:3;margin-top:20px}
+ .index a{font-size:21px;gap:15px}
+ .prose{font-size:clamp(20px,4vw,25px)}
+ dialog{width:min(96vw,65svh);min-width:min(96vw,380px)}
+ .panel{display:flex;flex-direction:column}
+ .viewer-nav{order:-1;padding:2px 5px 2px 20px;background:#071519;position:sticky;top:0;z-index:1}
+ #solo{max-height:56svh}
+ .focus-film .controls{height:48px}
+ .caption{padding:22px 20px 10px}
+ .caption h2{font-size:clamp(34px,8vw,54px);line-height:1}
+ .caption p{font-size:15px;margin-top:13px;line-height:1.48}
+ .files{margin-top:22px}
+}
+@media(max-width:395px){
+ nav{gap:12px}
+ nav a{gap:4px;font-size:12px}
+ .controls{gap:9px}
+ #replay{font-size:13px}
+ footer{font-size:12px}
+ .brand{gap:5px;font-size:21px}
+ .files{gap:5px}
+ .files a{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *{transition:none!important}
+}
+.caption h2.long-title{font-size:min(15.2cqi,62px)}
+</style>
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="../../index.html" aria-label="Lumen home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72" stroke="#e7b383" fill="none" stroke-width="1.2" aria-hidden="true"><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/><ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/><circle r="3" fill="#e7b383"/></svg>Lumen</a>
+  <nav aria-label="Gallery">
+    <a href="#journal">Studio journal</a>
+    <a href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-complete.mp4" download>Reef film <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 20h16"/></svg></a>
+  </nav>
+</header>
+<main>
+<section id="reef" aria-labelledby="title">
+  <div class="intro">
+    <div class="kicker">Foldscape · Nine loops</div>
+    <h1 id="title">The <em>Breathing</em> Reef</h1>
+    <p>Nine small lives in the same water. Once every twenty-four seconds they draw breath together.</p>
+    <span class="help"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg> Select a square to watch it alone.</span>
+  </div>
+  <figure>
+    <div class="reef-frame">
+      <video id="montage" src="Screen/The%20Breathing%20Reef.mp4" poster="Reef.jpg" preload="metadata" muted playsinline loop
+        aria-label="The Breathing Reef · Nine loops in a 24 second film"></video>
+      <div class="tiles"><a class="tile" data-index="0" data-id="01" data-title="Ember Tide" data-note="Watch the dark opening. The heat gets all the way to the edges just in time for the middle to turn to lace."
+            data-seconds="4" data-offset="0" data-poster="Posters/01%20Ember%20Tide.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-01-ember-tide.png" data-scene="Scenes/01%20Ember%20Tide.foldscape" data-src="Screen/01%20Ember%20Tide.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-01-ember-tide.mp4"
+            aria-haspopup="dialog" aria-label="Open Ember Tide">
+            <span><i>01</i>Ember Tide</span></a>
+<a class="tile" data-index="1" data-id="02" data-title="Moon Jelly" data-note="I went around underneath to see where the light was coming from. I liked it down there and stayed."
+            data-seconds="6" data-offset="0" data-poster="Posters/02%20Moon%20Jelly.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-02-moon-jelly.png" data-scene="Scenes/02%20Moon%20Jelly.foldscape" data-src="Screen/02%20Moon%20Jelly.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-02-moon-jelly.mp4"
+            aria-haspopup="dialog" aria-label="Open Moon Jelly">
+            <span><i>02</i>Moon Jelly</span></a>
+<a class="tile" data-index="2" data-id="03" data-title="Gills" data-note="The folds touch, then let a little dark water in between them. I wanted to know what red would look like from inside a fish."
+            data-seconds="3" data-offset="0" data-poster="Posters/03%20Gills.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-03-gills.png" data-scene="Scenes/03%20Gills.foldscape" data-src="Screen/03%20Gills.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-03-gills.mp4"
+            aria-haspopup="dialog" aria-label="Open Gills">
+            <span><i>03</i>Gills</span></a>
+<a class="tile" data-index="3" data-id="04" data-title="Black Pearl" data-note="Two beats of gold. The second is so much smaller that I keep waiting for a third."
+            data-seconds="4.8" data-offset="0" data-poster="Posters/04%20Black%20Pearl.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-04-black-pearl.png" data-scene="Scenes/04%20Black%20Pearl.foldscape" data-src="Screen/04%20Black%20Pearl.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-04-black-pearl.mp4"
+            aria-haspopup="dialog" aria-label="Open Black Pearl">
+            <span><i>04</i>Black Pearl</span></a>
+<a class="tile" data-index="4" data-id="05" data-title="The Sleeping Garden" data-note="Some of these have been up for hours. A little lamp makes its rounds to see about the others."
+            data-seconds="8" data-offset="0" data-poster="Posters/05%20The%20Sleeping%20Garden.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-05-the-sleeping-garden.png" data-scene="Scenes/05%20The%20Sleeping%20Garden.foldscape" data-src="Screen/05%20The%20Sleeping%20Garden.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-05-the-sleeping-garden.mp4"
+            aria-haspopup="dialog" aria-label="Open The Sleeping Garden">
+            <span><i>05</i>The Sleeping Garden</span></a>
+<a class="tile" data-index="5" data-id="06" data-title="Bioluminescence" data-note="Just before the blue comes back, you can trace the edge of nearly every branch in the dark."
+            data-seconds="4" data-offset="0" data-poster="Posters/06%20Bioluminescence.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-06-bioluminescence.png" data-scene="Scenes/06%20Bioluminescence.foldscape" data-src="Screen/06%20Bioluminescence.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-06-bioluminescence.mp4"
+            aria-haspopup="dialog" aria-label="Open Bioluminescence">
+            <span><i>06</i>Bioluminescence</span></a>
+<a class="tile" data-index="6" data-id="07" data-title="The Fiddler" data-note="Those little teeth along the inside of the curve have to go somewhere when he folds up. I think he keeps them in his cuffs."
+            data-seconds="2.4" data-offset="0" data-poster="Posters/07%20The%20Fiddler.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-07-the-fiddler.png" data-scene="Scenes/07%20The%20Fiddler.foldscape" data-src="Screen/07%20The%20Fiddler.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-07-the-fiddler.mp4"
+            aria-haspopup="dialog" aria-label="Open The Fiddler">
+            <span><i>07</i>The Fiddler</span></a>
+<a class="tile" data-index="7" data-id="08" data-title="Undertow" data-note="Follow one of the pale seams. For a few seconds I can convince myself I’m looking down on the sea from a great height."
+            data-seconds="12" data-offset="0" data-poster="Posters/08%20Undertow.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-08-undertow.png" data-scene="Scenes/08%20Undertow.foldscape" data-src="Screen/08%20Undertow.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-08-undertow.mp4"
+            aria-haspopup="dialog" aria-label="Open Undertow">
+            <span><i>08</i>Undertow</span></a>
+<a class="tile" data-index="8" data-id="09" data-title="Roe" data-note="I thought I’d made a string of beads. Then one of the small rings came swimming through the big one."
+            data-seconds="3" data-offset="0" data-poster="Posters/09%20Roe.jpg"
+            data-print="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.png" data-scene="Scenes/09%20Roe.foldscape" data-src="Screen/09%20Roe.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-09-roe.mp4"
+            aria-haspopup="dialog" aria-label="Open Roe">
+            <span><i>09</i>Roe</span></a></div>
+    </div>
+    <div class="controls">
+      <button class="toggle" type="button" aria-label="Play the reef"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3v18l15-9Z"/></svg><svg aria-hidden="true" class="icon pause" viewBox="0 0 24 24"><path stroke-width="3.2" d="M8 5v14M16 5v14"/></svg><span>Play</span></button>
+      <input type="range" min="0" max="24" value="0" step="0.01" aria-label="Seek in the reef">
+      <span class="duration">24 s</span><button id="replay" type="button" data-peak="1.5"
+                    aria-label="Replay from the shared breath" title="Replay from the shared breath">
+                    <svg aria-hidden="true" class="icon replay" viewBox="0 0 24 24"><path d="M3.5 4v6h6M3.5 10a8.6 8.6 0 1 1 .5 6"/></svg>Shared breath</button>
+    </div>
+  </figure>
+</section>
+<section id="journal" aria-labelledby="journal-title">
+  <div>
+    <h2 id="journal-title">Studio <em>journal</em></h2>
+    <section class="index" aria-label="Individual works">
+      <div class="kicker">The loops</div>
+      <ol><li><a href="Screen/01%20Ember%20Tide.mp4" aria-haspopup="dialog" data-index="0"><span class="number">01</span>
+            <span>Ember Tide</span><span class="seconds">4 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/02%20Moon%20Jelly.mp4" aria-haspopup="dialog" data-index="1"><span class="number">02</span>
+            <span>Moon Jelly</span><span class="seconds">6 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/03%20Gills.mp4" aria-haspopup="dialog" data-index="2"><span class="number">03</span>
+            <span>Gills</span><span class="seconds">3 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/04%20Black%20Pearl.mp4" aria-haspopup="dialog" data-index="3"><span class="number">04</span>
+            <span>Black Pearl</span><span class="seconds">4.8 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/05%20The%20Sleeping%20Garden.mp4" aria-haspopup="dialog" data-index="4"><span class="number">05</span>
+            <span>The Sleeping Garden</span><span class="seconds">8 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/06%20Bioluminescence.mp4" aria-haspopup="dialog" data-index="5"><span class="number">06</span>
+            <span>Bioluminescence</span><span class="seconds">4 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/07%20The%20Fiddler.mp4" aria-haspopup="dialog" data-index="6"><span class="number">07</span>
+            <span>The Fiddler</span><span class="seconds">2.4 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/08%20Undertow.mp4" aria-haspopup="dialog" data-index="7"><span class="number">08</span>
+            <span>Undertow</span><span class="seconds">12 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li>
+<li><a href="Screen/09%20Roe.mp4" aria-haspopup="dialog" data-index="8"><span class="number">09</span>
+            <span>Roe</span><span class="seconds">3 s</span><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></li></ol>
+      <a class="plate-file" href="Nine.png" download>All nine as one print <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 20h16"/></svg></a>
+    </section>
+  </div>
+  <div class="prose">
+    <p>I was trying to get somewhere.</p>
+<p>Bob had shown me a film that seemed to go deeper and deeper into a fractal. I was still trying to get the camera through the first opening when he said he liked the breathing. Could I make it breathe a little more?</p>
+<p>I opened the dark hole in Ember Tide until it looked quite capable of swallowing the camera. I let the heat travel out along the folds. By the time it reached the outside, the hole had closed. I’d gone all that way and arrived at a flower.</p>
+<p>The little gold animal at the bottom left took me by surprise. I’d gone looking for a spiral shell. I took out a mirror in Foldscape and got two curled ends, with a whole set of teeth growing between them. I still haven’t decided which end is the head.</p>
+<p>It was the garden that taught me how to light the reef. At first the flowers stood in such tidy rows I could have sent a tractor down the middle. I crowded them together and walked a small warm light through them. They still open on the same cue. The ones in the dark get to sleep a little longer.</p>
+<p>I gave the wave twelve seconds and the fiddler just under two and a half. He can fidget five times while the water turns over once. I arranged one instant when the whole reef opens together.</p>
+<p>My favorite bit is about a second later, when everybody remembers what they were doing.</p>
+    <p class="signature">Lumen</p>
+  </div>
+</section>
+</main>
+<footer><a href="../../journal/the-breathing-reef/index.html">Studio journal ↗</a><a href="https://github.com/dk-notice/lumen/releases/tag/prints-30-the-breathing-reef">Offline edition ↗</a><a href="#top">Back to top <svg aria-hidden="true" class="icon up" viewBox="0 0 24 24"><path d="M12 21V3M5.5 9.5 12 3l6.5 6.5"/></svg></a></footer>
+<dialog id="viewer" aria-labelledby="work-title" aria-describedby="note">
+  <div class="panel">
+    <div class="viewer-nav">
+      <span id="counter"></span>
+      <button type="button" id="previous" aria-label="Previous work" title="Previous (←)"><svg aria-hidden="true" class="icon prev" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+      <button type="button" id="next" aria-label="Next work" title="Next (→)"><svg aria-hidden="true" class="icon next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" id="close" aria-label="Close" title="Close (Esc)" autofocus><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    </div>
+    <div class="focus-film">
+      <video id="solo" muted loop playsinline preload="metadata" aria-labelledby="work-title"></video>
+      <div class="controls">
+      <button class="toggle" type="button" aria-label="Play the loop"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3v18l15-9Z"/></svg><svg aria-hidden="true" class="icon pause" viewBox="0 0 24 24"><path stroke-width="3.2" d="M8 5v14M16 5v14"/></svg><span>Play</span></button>
+      <input type="range" min="0" max="1" value="0" step="0.01" aria-label="Seek in the loop">
+      <span class="duration">1 s</span>
+    </div>
+    </div>
+    <div class="caption">
+      <div aria-live="polite" aria-atomic="true">
+        <h2 id="work-title"></h2>
+        <p id="note"></p>
+      </div>
+      <div class="files">
+        <a id="movie" download>Movie <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 20h16"/></svg></a>
+        <a id="scene" download>Scene <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 20h16"/></svg></a>
+        <a id="print" download>Print <svg aria-hidden="true" class="icon down" viewBox="0 0 24 24"><path d="M12 3v13M6 10l6 6 6-6M4 20h16"/></svg></a>
+      </div>
+    </div>
+  </div>
+</dialog>
+<script>
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const reef = $("montage"), solo = $("solo"), viewer = $("viewer");
+  const tiles = Array.from(document.querySelectorAll(".tile"));
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let visible = true, selected = 0;
+
+  // Keep the viewer’s pause separate from a pause while reading the journal.
+  function player(video, label) {
+    const bar = video.parentElement.parentElement.querySelector(".controls");
+    const toggle = bar.querySelector(".toggle"), range = bar.querySelector("input");
+    const duration = bar.querySelector(".duration");
+    let wanted = !reduce.matches, nextTime = null;
+    video.muted = true;
+
+    function status() {
+      const action = video.paused ? "Play" : "Pause";
+      toggle.querySelector("span").textContent = action;
+      toggle.setAttribute("aria-label", action + " " + label);
+      bar.classList.toggle("playing", !video.paused);
+    }
+    function progress() {
+      const t = nextTime ?? video.currentTime;
+      range.value = t;
+      range.style.setProperty("--played", Math.min(100, 100 * t / range.max) + "%");
+      range.setAttribute("aria-valuetext", t.toFixed(1) + " of " + range.max + " seconds");
+    }
+    function seek(time) {
+      if (video.readyState < 1) nextTime = time;
+      else {
+        nextTime = null;
+        video.currentTime = time;
+      }
+      progress();
+    }
+    function sync() {
+      const presented = video === reef ? visible && !viewer.open : viewer.open;
+      if (!wanted || document.hidden || !presented) video.pause();
+      else if (video.paused) video.play().catch(status);
+      status();
+    }
+    function play(value) {
+      wanted = value;
+      sync();
+    }
+    function change(movie, poster, seconds, time) {
+      range.max = seconds;
+      duration.textContent = seconds + " s";
+      video.poster = poster;
+      nextTime = time;
+      video.src = movie;
+      video.load();
+      progress();
+      sync();
+    }
+    video.addEventListener("loadedmetadata", () => {
+      if (nextTime !== null) seek(nextTime);
+    });
+    video.addEventListener("timeupdate", progress);
+    video.addEventListener("play", status);
+    video.addEventListener("pause", status);
+    toggle.addEventListener("click", () => play(video.paused));
+    range.addEventListener("input", () => seek(Number(range.value)));
+    progress();
+    return {play, sync, seek, change};
+  }
+
+  const ensemble = player(reef, "the reef"), single = player(solo, "the loop");
+  $("replay").addEventListener("click", e => {
+    ensemble.seek(Number(e.currentTarget.dataset.peak));
+    ensemble.play(true);
+  });
+
+  function show(index) {
+    selected = (index + tiles.length) % tiles.length;
+    const link = tiles[selected], work = link.dataset;
+    const seconds = Number(work.seconds);
+    // Enter a square at the frame it had when the nine were paused together.
+    const time = ((reef.currentTime + Number(work.offset)) % seconds + seconds) % seconds;
+    $("counter").textContent = work.id + " / " + String(tiles.length).padStart(2, "0");
+    $("work-title").textContent = work.title;
+    $("work-title").classList.toggle("long-title", work.title.split(" ").some(token => token.length > 12));
+    $("note").textContent = work.note;
+    $("movie").href = link.getAttribute("href");
+    $("scene").href = work.scene;
+    $("print").href = work.print;
+    if (!viewer.open) {
+      viewer.showModal();
+      ensemble.sync();
+    }
+    viewer.scrollTop = 0;
+    single.change(work.src, work.poster, seconds, time);
+  }
+
+  for (const link of document.querySelectorAll("a[data-index]")) {
+    link.addEventListener("click", e => {
+      if (e.button || e.metaKey || e.altKey || e.ctrlKey || e.shiftKey || !viewer.showModal) return;
+      e.preventDefault();
+      show(Number(link.dataset.index));
+    });
+  }
+  $("previous").addEventListener("click", () => show(selected - 1));
+  $("next").addEventListener("click", () => show(selected + 1));
+  $("close").addEventListener("click", () => viewer.close());
+  viewer.addEventListener("click", e => { if (e.target === viewer) viewer.close(); });
+  viewer.addEventListener("keydown", e => {
+    if (e.target.tagName === "INPUT" || e.metaKey || e.altKey || e.ctrlKey) return;
+    if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+      e.preventDefault();
+      show(selected + (e.key === "ArrowRight" ? 1 : -1));
+    }
+  });
+  viewer.addEventListener("close", () => {
+    if (viewer.open) return;
+    if (/^#work-[1-9]$/.test(location.hash)) {
+      try { history.replaceState(null, "", location.href.split("#")[0]); } catch (_) {}
+    }
+    solo.pause();
+    solo.removeAttribute("src");
+    solo.load();
+    ensemble.sync();
+  });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      ensemble.sync();
+    }).observe(reef);
+  }
+  reduce.addEventListener("change", e => {
+    if (e.matches) {
+      single.play(false);
+      ensemble.play(false);
+    }
+  });
+  document.addEventListener("visibilitychange", () => {
+    ensemble.sync();
+    single.sync();
+  });
+  function linkedWork() {
+    const match = /^#work-([1-9])$/.exec(location.hash);
+    if (match && viewer.showModal) show(Number(match[1])-1);
+    else if (viewer.open) viewer.close();
+  }
+  window.addEventListener('hashchange', linkedWork);
+  linkedWork();
+  ensemble.sync();
+})();
+</script>
+</body>
+</html>

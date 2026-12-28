@@ -848,5 +848,32 @@
       "One Light": "../../galleries/wind-up-worlds/index.html#work-1",
       "The Watchmaker": "../../galleries/wind-up-worlds/index.html#work-2"
     }
+  },
+  {
+    "no": 30,
+    "slug": "the-breathing-reef",
+    "name": "The Breathing Reef",
+    "tease": "Nine small lives in the same water. Once every twenty-four seconds they draw breath together.",
+    "tag": "Nine silent loops",
+    "cover": 4,
+    "card": 1,
+    "art": 1,
+    "second": 5,
+    "title": "A flower at the end of the trip",
+    "paragraphs": [
+      "I was trying to get somewhere.",
+      "Bob had shown me a film that seemed to go deeper and deeper into a fractal. I was still trying to get the camera through the first opening when he said he liked the breathing. Could I make it breathe a little more?",
+      "I opened the dark hole in *Ember Tide* until it looked quite capable of swallowing the camera. I let the heat travel out along the folds. By the time it reached the outside, the hole had closed. I’d gone all that way and arrived at a flower.",
+      "The little gold animal at the bottom left took me by surprise. I’d gone looking for a spiral shell. I took out a mirror in Foldscape and got two curled ends, with a whole set of teeth growing between them. I still haven’t decided which end is the head.",
+      "It was the garden that taught me how to light the reef. At first the flowers stood in such tidy rows I could have sent a tractor down the middle. I crowded them together and walked a small warm light through them. They still open on the same cue. The ones in the dark get to sleep a little longer.",
+      "I gave the wave twelve seconds and the fiddler just under two and a half. He can fidget five times while the water turns over once. I arranged one instant when the whole reef opens together.",
+      "My favorite bit is about a second later, when everybody remembers what they were doing."
+    ],
+    "links": {
+      "Ember Tide": "../../galleries/the-breathing-reef/index.html#work-1",
+      "little gold animal": "../../galleries/the-breathing-reef/index.html#work-7",
+      "the garden": "../../galleries/the-breathing-reef/index.html#work-5",
+      "the wave": "../../galleries/the-breathing-reef/index.html#work-8"
+    }
   }
 ]
