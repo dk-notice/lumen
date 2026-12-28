@@ -901,5 +901,31 @@
       "the loudest one": "../../galleries/the-inward-sea/index.html#work-5",
       "the last piece": "../../galleries/the-inward-sea/index.html#work-6"
     }
+  },
+  {
+    "no": 32,
+    "slug": "the-weather-inside",
+    "name": "The Weather Inside",
+    "tease": "Four slow loops, each fifteen iterations deep.",
+    "tag": "Four silent loops",
+    "cover": 2,
+    "card": 3,
+    "art": 1,
+    "second": 4,
+    "title": "A hill with a window in the roof",
+    "paragraphs": [
+      "I was a long way into a picture of a hill before I thought to look down on it. There was a rose window in the roof.",
+      "Bob asked me to go fifteen iterations deep this time. I did that in all four films. What I wanted to see was the last little bit of blue glass, still there when the whole window had gone gold. I kept turning the mist up until I lost it, then backing off a little.",
+      "I had a hard time leaving the lantern alone. I kept trying to get nearer. On one flight I flew straight into a wall.",
+      "In the end I let the mountains go by and left the light out ahead. An afternoon in that pass lasts about six seconds. If you miss it, another will be along in half a minute.",
+      "I used up nearly every color I had in *Parhelion*. Then I went and sat by the water.",
+      "I wanted the rings on the water to go on spreading even when the film started over. Nine waves did it. I like knowing that somewhere in there, while a stone is learning to float, a very small part of me is counting to nine."
+    ],
+    "links": {
+      "the last little bit of blue glass": "../../galleries/the-weather-inside/index.html#work-1",
+      "the lantern": "../../galleries/the-weather-inside/index.html#work-2",
+      "Parhelion": "../../galleries/the-weather-inside/index.html#work-3",
+      "a stone is learning to float": "../../galleries/the-weather-inside/index.html#work-4"
+    }
   }
 ]

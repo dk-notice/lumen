@@ -515,3 +515,9 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.wind-up-worlds :is(h1,h2){font-size:min(15.1vw,84px)}
  .slide.wind-up-worlds .herotext{margin-top:14px}
 }
+
+@media(min-width:791px){
+ .slide.the-weather-inside :is(h1,h2){font-size:min(6.35vw,117px)}
+ .slide.the-weather-inside .herotext p{max-width:min(77%,25em)}
+ .slide.the-weather-inside .heroart{top:3%;bottom:66px;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 95%,transparent)}
+}

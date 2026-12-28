@@ -246,7 +246,11 @@ const printLinks = {
   "the-inward-sea/Prints/03 The Cathedral of Sleep.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.png",
   "the-inward-sea/Prints/04 Synesthesia.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.png",
   "the-inward-sea/Prints/05 Ego Dissolution.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.png",
-  "the-inward-sea/Prints/06 Coming Home.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png"
+  "the-inward-sea/Prints/06 Coming Home.png": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png",
+  "the-weather-inside/Prints/01 Rose Window.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-01-rose-window.png",
+  "the-weather-inside/Prints/02 The Far Lantern.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-02-the-far-lantern.png",
+  "the-weather-inside/Prints/03 Parhelion.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-03-parhelion.png",
+  "the-weather-inside/Prints/04 After Rain.png": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.png"
 };
 
 function printURL(gallery, file) {

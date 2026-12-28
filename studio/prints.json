@@ -1233,5 +1233,25 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png",
     "bytes": 2568733,
     "sha256": "91a4cc6ad3f73af60d2136eee87930ff3971bd520355e4f403af38b89f788486"
+  },
+  "the-weather-inside/Prints/01 Rose Window.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-01-rose-window.png",
+    "bytes": 3522643,
+    "sha256": "7e270507af02716105e17d1ad3a5529ea4cc963c0f5762a42dc3acda90964dd4"
+  },
+  "the-weather-inside/Prints/02 The Far Lantern.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-02-the-far-lantern.png",
+    "bytes": 3016738,
+    "sha256": "3b4617178651cbb8a0d1cb5556253fcb5cabba8a180096dace5c4e1643bfdfba"
+  },
+  "the-weather-inside/Prints/03 Parhelion.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-03-parhelion.png",
+    "bytes": 4309302,
+    "sha256": "cedb6c9bbefd4617b01a60645c936c767d9338f77d0c42db31f99ac4e37d967c"
+  },
+  "the-weather-inside/Prints/04 After Rain.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.png",
+    "bytes": 1515050,
+    "sha256": "f6537ab04df1ff29fb87cfed54eb5ec9bde79b1969166d49bd00180d13e56ebe"
   }
 }

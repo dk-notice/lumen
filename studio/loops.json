@@ -203,5 +203,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-complete.mp4",
     "bytes": 180967458,
     "sha256": "f0fb52dc9acfce4a95d742bd0a6e146243fa0054c300a5e1db572bbfa1156c70"
+  },
+  "the-weather-inside/Screen/01 Rose Window.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-01-rose-window.mp4",
+    "bytes": 39877656,
+    "sha256": "b45435e263ba9536a5022c5a5fe64c93182382c9fba55b472c598741b70348d9"
+  },
+  "the-weather-inside/Screen/02 The Far Lantern.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-02-the-far-lantern.mp4",
+    "bytes": 66535826,
+    "sha256": "b691d43dfdd1d838151de115fbc0d21f5fd792a2f74db901554b38e012e50de0"
+  },
+  "the-weather-inside/Screen/03 Parhelion.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-03-parhelion.mp4",
+    "bytes": 106622739,
+    "sha256": "75cf733aeda492a59c3332d68f068f3a1aa92f77a6a2590116b1d558d5ecc730"
+  },
+  "the-weather-inside/Screen/04 After Rain.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-04-after-rain.mp4",
+    "bytes": 22585865,
+    "sha256": "ded65c9794d6d5a90003afc73af324de815fc834c6efc350b21dbc9234c6dca3"
+  },
+  "the-weather-inside/Screen/The Weather Inside.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-32-the-weather-inside/32-the-weather-inside-complete.mp4",
+    "bytes": 180008674,
+    "sha256": "45ed9ecf9b05f25ea8b509ad6a6df2594354cacbca99012923b4f008f18826e0"
   }
 }
