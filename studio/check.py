@@ -3,7 +3,7 @@ from pathlib import Path
 import json, re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-from print_archive import ARCHIVE, LOOPS, PREFIX, SCRIPT, print_script
+from print_archive import ARCHIVE, LOOPS, DOWNLOADS, PREFIX, SCRIPT, print_script
 
 ROOT=Path(__file__).resolve().parents[1]
 links=[]
@@ -48,26 +48,45 @@ for key in ['slug','no']:
 if SCRIPT.read_text()!=print_script():
     errors.append('Outdated print links. Run python3 studio/build.py.')
 urls=set()
-for key,record in ARCHIVE.items():
+def check_record(key,record,extension):
     url=record['url']
-    if url in urls or not re.fullmatch(re.escape(PREFIX)+r'[\w.-]+/[\w.-]+\.png',url):
-        errors.append('Duplicate or invalid print URL for '+key)
+    if url in urls or not re.fullmatch(re.escape(PREFIX)+r'[\w.-]+/[\w.-]+'+re.escape(extension),url):
+        errors.append('Duplicate or invalid release URL for '+key)
     if not re.fullmatch('[0-9a-f]{64}',record['sha256']) or record['bytes']<=0:
-        errors.append('Invalid print metadata for '+key)
+        errors.append('Invalid release metadata for '+key)
     urls.add(url)
 
 galleries=ROOT/'galleries'
+for key,record in ARCHIVE.items():
+    check_record(key,record,'.png')
+
+retired=set(ARCHIVE)
+for key,record in DOWNLOADS.items():
+    path=Path(key)
+    check_record(key,record,path.suffix)
+    if path.suffix not in ('.png','.mp4') or key in retired or key in LOOPS or (galleries/key).exists():
+        errors.append('Unexpected or duplicated download path: '+key)
+    retired.add(key)
+    page=galleries/path.parts[0]/'index.html'
+    if path.parent.name=='Studies':
+        preview=page.parent/'preview'/'Studies'/path.with_suffix('.webp').name
+        lookup=f"printURL('{path.parts[0]}', 'Studies/"
+        if not preview.is_file() or lookup not in page.read_text():
+            errors.append('Missing study preview or download lookup for '+key)
+    elif (page,record['url']) not in links:
+        errors.append('Missing supplemental download for '+key)
+
 for key,record in LOOPS.items():
-    url=record['url']
-    if url in urls or not re.fullmatch(re.escape(PREFIX)+r'[\w.-]+/[\w.-]+\.mp4',url):
-        errors.append('Duplicate or invalid loop URL for '+key)
-    if not re.fullmatch('[0-9a-f]{64}',record['sha256']) or record['bytes']<=0:
-        errors.append('Invalid loop metadata for '+key)
+    check_record(key,record,'.mp4')
     screen=galleries/key
     page=screen.parent.parent/'index.html'
-    if not screen.is_file() or not page.is_file() or (page,url) not in links:
+    if not screen.is_file() or not page.is_file() or (page,record['url']) not in links:
         errors.append('Missing screen copy or original loop download for '+key)
-    urls.add(url)
+    if 'previousPath' in record:
+        old=record['previousPath']
+        if old in retired or (galleries/old).exists() or not old.startswith(Path(key).parts[0]+'/'):
+            errors.append('Invalid former loop path: '+old)
+        retired.add(old)
 expected=set()
 for c in items:
     base=galleries/c['slug']

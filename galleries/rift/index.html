@@ -49,7 +49,7 @@ svg{display:block;flex:none}[hidden]{display:none!important}h1,h2,p{margin:0}
 #bottom{display:grid;grid-template-columns:minmax(280px,1fr) minmax(220px,1.4fr) auto;gap:3vw;align-items:center}
 #title{font-size:clamp(23px,2.06vw,44px);font-weight:500;line-height:1.15;letter-spacing:-.045em;margin-top:4px}
 #note{color:#c3c4c0;font-size:clamp(14px,1.1vw,22px);max-width:50ch;line-height:1.45;text-wrap:pretty}
-#bottom .group{gap:1.5vw}
+#bottom .group{gap:1.5vw;flex-wrap:wrap}
 .round{height:42px;width:42px;border-radius:50%;border:1px solid #414443}
 .round:hover{border-color:var(--accent)}.arrows{display:flex;gap:8px;margin-left:10px}
 #view.alone{background:black;padding:0;gap:0}#view.alone #top,#view.alone #bottom{display:none}#view.alone #stage{width:min(100vw,177.777svh);max-height:100svh}
@@ -72,6 +72,7 @@ svg{display:block;flex:none}[hidden]{display:none!important}h1,h2,p{margin:0}
 #stage{width:100vw}#bottom{display:flex;flex-direction:column;align-items:stretch;gap:18px}
 #bottom .group{order:-1;border-bottom:1px solid var(--rule);padding-bottom:14px;gap:18px}
 .arrows{margin-left:auto}#title{font-size:30px}#note{font-size:16px}
+#bottom .group:has(#study-file:not([hidden])){gap:10px}
 .chip{font-size:10px;bottom:6px}#early{left:6px}#late{right:6px}#lever span{width:32px;height:32px}
 }
 @media(max-height:500px) and (orientation:landscape){#stage{width:min(96vw,calc((100svh - 122px)*16 / 9));max-height:none}#view{gap:5px;padding:3px 0}#note{display:none}#bottom{display:flex;align-items:center;justify-content:space-between}#bottom .group{order:1;padding:0;border:0}#title{font-size:20px}#bottom .micro{font-size:9px}}
@@ -123,6 +124,7 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
 <p id="note"></p>
 <div class="group">
 <a id="print" download title="Download the 2560 × 1440 print">Full PNG ↓</a>
+<a id="study-file" download hidden title="Download the earlier iteration study">Study PNG ↓</a>
 <a id="scene" download title="Download the Foldscape scene">Scene <span data-i="save"></span></a>
 <div class="arrows"><button class="round" id="prev" aria-label="Previous"><span data-i="left"></span></button><button class="round" id="next" aria-label="Next"><span data-i="right"></span></button></div>
 </div></footer>
@@ -184,6 +186,7 @@ range.oninput=slide;
 function compare(on){
  if(on)play(false);
  stage.classList.toggle('split',on);$('compare').setAttribute('aria-pressed',String(on));
+ $('study-file').hidden=!on;
  reset();range.value=50;slide();
 }
 function openWork(i){
@@ -195,6 +198,7 @@ function openWork(i){
  $('meta').textContent=pad(now+1)+' / 08   ·   '+hi+' iterations';
  $('final').src=web('Prints/'+file(now)+'.png');$('final').alt=alt;
  $('study').src=web('Studies/'+file(now)+'.png');$('study').alt=name+' at '+lo+' iterations';
+ $('study-file').href=printURL('rift', 'Studies/'+file(now)+'.png');
  $('print').href=printURL('rift', 'Prints/'+file(now)+'.png');$('scene').href='Scenes/'+file(now)+'.foldscape';$('scene').download=file(now)+'.foldscape';
  $('early').textContent=lo+' iterations';$('late').textContent=hi+' iterations';
  reset();range.value=50;slide();window.scrollTo(0,0);

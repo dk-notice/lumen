@@ -244,7 +244,7 @@ body:not(.focus) #player{height:calc(100dvh - 40px)}
   <header class="row"><span class="data lime">06 &nbsp; / &nbsp; The Escapement</span><span class="space"></span><button id="dismiss" title="Close (Esc)" aria-label="Close"><svg viewBox="0 0 24 24"><use href="#close"/></svg></button></header>
   <img id="cycle" alt="A ring of curled parts opens into a gear and grows back together.">
   <div id="time" class="row"><button id="run"></button><input type="range" id="dial" min="0" max="60" step="1" value="0" aria-label="4D unfold angle"><output id="angle" class="data" for="dial"></output></div>
-  <div class="row"><span class="dim data">4D Unfold</span><span class="space"></span><a download href="The Escapement.mp4" title="Save the full loop">MP4</a><span class="dim">·</span><a download id="phase" title="Open the PNG in Foldscape to edit its scene"><svg viewBox="0 0 24 24"><use href="#save"/></svg>Save frame</a></div>
+  <div class="row"><span class="dim data">4D Unfold</span><span class="space"></span><a download href="https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/06-the-living-machine-the-escapement.mp4" title="Save the full loop">MP4</a><span class="dim">·</span><a download id="phase" title="Open the PNG in Foldscape to edit its scene"><svg viewBox="0 0 24 24"><use href="#save"/></svg>Save frame</a></div>
  </div>
 </section><script src="../../assets/print-links.js"></script>
 <script>
@@ -425,14 +425,6 @@ document.addEventListener('keydown',e=>{
 });
 </script><script>
 if(location.hash==='#unfold')unfold();
-const entryMatch = location.hash.match(/^#work-(\d+)$/);
-if(entryMatch){
-  const entry = Number(entryMatch[1])-1;
-  if(entry >= 0 && entry < 6){plates.children[entry].click()}
-}
-</script>
-</body></html>
-</script><script>
 const entryMatch = location.hash.match(/^#work-(\d+)$/);
 if(entryMatch){
   const entry = Number(entryMatch[1])-1;

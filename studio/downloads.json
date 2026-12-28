@@ -1,0 +1,52 @@
+{
+  "rift/Studies/01 The Divide.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-01-the-divide-study.png",
+    "bytes": 2246738,
+    "sha256": "bc0d949ff6c6016d4ac3b05d0ef70226d1eb43ab9f9d4ca71ae194aa6543a8bc"
+  },
+  "rift/Studies/02 Fault Ice.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-02-fault-ice-study.png",
+    "bytes": 3282859,
+    "sha256": "2d9feaf941bb9c7226e81b07b6da24f6a26d60442b0c8d5c6ce4051bf221fa34"
+  },
+  "rift/Studies/03 Fossil Wood.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-03-fossil-wood-study.png",
+    "bytes": 3158794,
+    "sha256": "efb7a89e3d68b8f4344feb967487b5aa8b24219cd4b0d81c6fac2945ede1511c"
+  },
+  "rift/Studies/04 The Organ.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-04-the-organ-study.png",
+    "bytes": 3429825,
+    "sha256": "d7f84e907e3968f960688c234abd4b1e604b3a8bbeac8b88e6de5f8005e89faa"
+  },
+  "rift/Studies/05 Pyroclast.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-05-pyroclast-study.png",
+    "bytes": 3005694,
+    "sha256": "688832287e5ffc1c14da53f12a895011ae705246f7ce26ee5bea0467fef37e3b"
+  },
+  "rift/Studies/06 Sheet Lightning.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-06-sheet-lightning-study.png",
+    "bytes": 3803618,
+    "sha256": "4ef058bef17a7975adbe2d5f039aba2f900fc3d816938df0d284cb918650baba"
+  },
+  "rift/Studies/07 The White Pass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-07-the-white-pass-study.png",
+    "bytes": 994822,
+    "sha256": "6cabe40b9002472039de97f7e9a3a44bf619edff62699947a066f2ab633eb411"
+  },
+  "rift/Studies/08 The Red Sea.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/04-rift-08-the-red-sea-study.png",
+    "bytes": 1888052,
+    "sha256": "8bccbbab6a52e8262323d378a0f3fbb4a72be101061036bec4ca9c1a4f5b5a03"
+  },
+  "the-breathing-reef/Nine.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-30-the-breathing-reef/30-the-breathing-reef-nine.png",
+    "bytes": 12352217,
+    "sha256": "21bc8bb6f1eb14934ab18e9275ddb6aed325d2b3bdff67534a2c8eb349b961fb"
+  },
+  "the-living-machine/The Escapement.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/06-the-living-machine-the-escapement.mp4",
+    "bytes": 2999095,
+    "sha256": "464f95be5517a794768e62f16c0708891b284677865bbdb883e8040e39059a10"
+  }
+}

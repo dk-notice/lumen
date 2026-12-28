@@ -258,5 +258,41 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4",
     "bytes": 251057316,
     "sha256": "fb6e1699f0548d4c9e3586aaf85e9f2a04347cd5ef41147c7566bb5b73c409ba"
+  },
+  "the-second-pulse/Screen/01 A Mouthful of Air.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-01-a-mouthful-of-air.mp4",
+    "bytes": 29272661,
+    "sha256": "ac906ae3db0c489881ca4df775a75a1362d3b49b1ae6aacf33a70f88d6b0f977",
+    "previousPath": "the-second-pulse/Films/01 A Mouthful of Air.mp4"
+  },
+  "the-second-pulse/Screen/02 Selvedge.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-02-selvedge.mp4",
+    "bytes": 8899969,
+    "sha256": "732e9137c74e74ba7701c0adc3c13cfbb850712b03f28ecb985f9359dad0d6e7",
+    "previousPath": "the-second-pulse/Films/02 Selvedge.mp4"
+  },
+  "the-second-pulse/Screen/03 Undertow.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-03-undertow.mp4",
+    "bytes": 28949925,
+    "sha256": "6ebb76134b8fb83b49d636c8e9e81a160c1533121135959e01a361104bcd9561",
+    "previousPath": "the-second-pulse/Films/03 Undertow.mp4"
+  },
+  "the-second-pulse/Screen/04 The Glaze Gives Way.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-04-the-glaze-gives-way.mp4",
+    "bytes": 25223768,
+    "sha256": "b09401982be22fe62b0fcca06500ab04773805d362117e659ffa4ddf838cc631",
+    "previousPath": "the-second-pulse/Films/04 The Glaze Gives Way.mp4"
+  },
+  "the-second-pulse/Screen/05 What Wax Remembers.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-05-what-wax-remembers.mp4",
+    "bytes": 3160338,
+    "sha256": "2a7f6436cfa244c5106eaa4d829706ae1b9de1101356a93d9fd803b971976707",
+    "previousPath": "the-second-pulse/Films/05 What Wax Remembers.mp4"
+  },
+  "the-second-pulse/Screen/06 The Second Pulse.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/16-the-second-pulse-06-the-second-pulse.mp4",
+    "bytes": 17924646,
+    "sha256": "46c981d8602f53f43ce804c1f1ef1ff7cf3ccad04dde678c9f69505805d7b12c",
+    "previousPath": "the-second-pulse/Films/06 The Second Pulse.mp4"
   }
 }
