@@ -1278,5 +1278,50 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.png",
     "bytes": 3809942,
     "sha256": "7f65587e5cd7eb114e5b79be2f224935c452af62226ccef24ec11d99ffe2fcc3"
+  },
+  "hatching-season/Prints/01 The Third Knock.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-01-the-third-knock.png",
+    "bytes": 5191857,
+    "sha256": "e2bbd4fbfd0face4ac87713db0965796e660418fc704f8089a9ac0ec0bf49a47"
+  },
+  "hatching-season/Prints/02 Pecking Order.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-02-pecking-order.png",
+    "bytes": 4501092,
+    "sha256": "2f04a2f6f46e641bdf03e7bbea11da072ce1756a253cdd928d2b002c3f393ee7"
+  },
+  "hatching-season/Prints/03 The Wrong End.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-03-the-wrong-end.png",
+    "bytes": 4463651,
+    "sha256": "ae7e3e42fdf1388663e8d685ea778c3f9f41a629ec4613b6ab737ba737d98104"
+  },
+  "hatching-season/Prints/04 Catherine Wheel.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-04-catherine-wheel.png",
+    "bytes": 5084447,
+    "sha256": "4cc35d453b4d62d287ae9abe3083ae21dc03fd3e449df6c250e40942a0f79872"
+  },
+  "hatching-season/Prints/05 Pollen Count.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-05-pollen-count.png",
+    "bytes": 5230078,
+    "sha256": "b1c1c08f135a3c2fef551ecac65abab246444970a143c53dfe26760386129493"
+  },
+  "hatching-season/Prints/06 The Straggler.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-06-the-straggler.png",
+    "bytes": 4977995,
+    "sha256": "d018b8201a6542039afd9902bbaf2670252d51f37e1fec4ec4977dade02a6d60"
+  },
+  "hatching-season/Prints/07 Cat’s Cradle.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-07-cats-cradle.png",
+    "bytes": 5119492,
+    "sha256": "7e6608153cc27bfe72b7d7341491d33769a63fa224db9a9879a077c06f025abc"
+  },
+  "hatching-season/Prints/08 Love Lies Bleeding.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-08-love-lies-bleeding.png",
+    "bytes": 5148149,
+    "sha256": "f35649c17479bdfce5a33b52fc5c3b52b3a8f1cad3d56ea9c08afe552303ca99"
+  },
+  "hatching-season/Prints/09 Double Yolk.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-09-double-yolk.png",
+    "bytes": 5222279,
+    "sha256": "f78c36c393d578d590b3e53a915de2f17016e33c60cc58ebff57f9f8338f4d9e"
   }
 }

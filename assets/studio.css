@@ -521,3 +521,13 @@ body:has(#fitting[open]){overflow:hidden}
  .slide:is(.the-weather-inside,.when-the-glass-wakes) .herotext p{max-width:min(77%,25em)}
  .slide:is(.the-weather-inside,.when-the-glass-wakes) .heroart{top:3%;bottom:66px;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 95%,transparent)}
 }
+
+.slide.hatching-season .heroart img{width:auto;max-width:100%;aspect-ratio:1;mask-image:radial-gradient(circle closest-side,#000 82%,transparent)}
+@media(min-width:791px){
+ .slide.hatching-season .heroart{top:2%;bottom:60px;right:-5%}
+ .slide.hatching-season .herotext p{max-width:21em}
+}
+@media(max-width:790px){
+ .slide.hatching-season :is(h1,h2){font-size:min(15vw,82px)}
+ .slide.hatching-season .heroart{height:min(73vw,41svh)}
+}

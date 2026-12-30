@@ -79,6 +79,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='Hatching Season':name='Hatching<br><i>Season</i>'
         if name=='When the Glass Wakes':name='When the<br><i>Glass</i> Wakes'
         if name=='The Weather Inside':name='The <i>Weather</i><br>Inside'
         if name=='The Inward Sea':name='The <i>Inward</i><br>Sea'

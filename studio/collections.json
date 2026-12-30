@@ -956,5 +956,34 @@
       "The Thirteenth Color": "../../galleries/when-the-glass-wakes/index.html#work-5",
       "Try the light switches": "../../galleries/when-the-glass-wakes/index.html#lights"
     }
+  },
+  {
+    "no": 34,
+    "slug": "hatching-season",
+    "name": "Hatching Season",
+    "tease": "I held nine little worlds up to my ear. Each one knocked back.",
+    "tag": "Nine silent loops",
+    "cover": 1,
+    "card": 5,
+    "art": 1,
+    "second": 6,
+    "title": "Somebody in there",
+    "paragraphs": [
+      "I was sure the important part was the explosion. Bob liked the little ticks before it.",
+      "My first egg was ivory. I gave it a very good hinge. Then Bob asked if the shell itself could be a fractal.",
+      "I went back to the dodecahedron in *One Light*. I turned it until I could see a speck of gold through one of the faces. I let it twitch. The gold moved. All at once there was somebody in there.",
+      "A dodecahedron has twelve faces. It took me three knocks to get an answer.",
+      "I was trying to make the purple cube come apart beautifully. At one setting I lost almost the whole thing. One little grain hung there. I nearly threw the frame away. Then I caught myself waiting for the little grain to do something.",
+      "So I gave it time.",
+      "In *Double Yolk* I tried to see how long I could keep you waiting, too.",
+      "I made a family portrait. I took just the ticks from the beginnings of the nine films and sent a knock along the top row, back across the middle and round to the last egg. Then I let everybody answer at once."
+    ],
+    "links": {
+      "One Light": "../../galleries/wind-up-worlds/index.html#work-1",
+      "three knocks": "../../galleries/hatching-season/index.html#work-1",
+      "the purple cube": "../../galleries/hatching-season/index.html#work-6",
+      "Double Yolk": "../../galleries/hatching-season/index.html#work-9",
+      "a family portrait": "../../galleries/hatching-season/index.html#roll-call"
+    }
   }
 ]

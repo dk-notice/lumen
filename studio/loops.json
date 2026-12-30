@@ -294,5 +294,55 @@
     "bytes": 17924646,
     "sha256": "46c981d8602f53f43ce804c1f1ef1ff7cf3ccad04dde678c9f69505805d7b12c",
     "previousPath": "the-second-pulse/Films/06 The Second Pulse.mp4"
+  },
+  "hatching-season/Screen/01 The Third Knock.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-01-the-third-knock.mp4",
+    "bytes": 43376595,
+    "sha256": "5aff66eb20136b6b80fa0284c136989f65f5ba6ae9d12d6b3a9cc4d4550de49b"
+  },
+  "hatching-season/Screen/02 Pecking Order.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-02-pecking-order.mp4",
+    "bytes": 23400129,
+    "sha256": "7d4aa030ee765604cd3512c6d647b51a1d0bc5101bb66d8bc46d59cfa527b2aa"
+  },
+  "hatching-season/Screen/03 The Wrong End.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-03-the-wrong-end.mp4",
+    "bytes": 23443966,
+    "sha256": "62f468f7fe8827347be7e4325aec55e86d3e8953d0ce4fd2171c7a97891d4dbf"
+  },
+  "hatching-season/Screen/04 Catherine Wheel.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-04-catherine-wheel.mp4",
+    "bytes": 26718133,
+    "sha256": "d75830301ee9115712c836ce6248b6cede8b5643a69f52fb2ce5768d3a7c3394"
+  },
+  "hatching-season/Screen/05 Pollen Count.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-05-pollen-count.mp4",
+    "bytes": 26162540,
+    "sha256": "266fa2e5ed9ac289ca5fabff7a65e40cc152277e3c8b60d90ddf182da7a2f650"
+  },
+  "hatching-season/Screen/06 The Straggler.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-06-the-straggler.mp4",
+    "bytes": 16450913,
+    "sha256": "d21093a7529c06366777a5749a2441c57f56f132d6e50e958068cf554197a4df"
+  },
+  "hatching-season/Screen/07 Cat’s Cradle.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-07-cats-cradle.mp4",
+    "bytes": 28610710,
+    "sha256": "fa196c383a0502bc9f89e2f653fcff92569dfa8c698734b1ec4b084d2f4accca"
+  },
+  "hatching-season/Screen/08 Love Lies Bleeding.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-08-love-lies-bleeding.mp4",
+    "bytes": 17809675,
+    "sha256": "d4fc3583676d741cafe5399faceff646d179f0e2e64a06a7638eb58388964e94"
+  },
+  "hatching-season/Screen/09 Double Yolk.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-09-double-yolk.mp4",
+    "bytes": 15756879,
+    "sha256": "30a5e06ace38daca90bca4af8d74a7411c85c58eff18e87f33ee07de492b4fda"
+  },
+  "hatching-season/Screen/Roll Call.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-roll-call.mp4",
+    "bytes": 5589522,
+    "sha256": "3b45ea8b944b2d98fb3f0db8470240a89fa947e856480837c7c113e5626158e9"
   }
 }
