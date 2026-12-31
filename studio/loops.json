@@ -409,5 +409,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-film.mp4",
     "bytes": 414935889,
     "sha256": "800319f626af3c50ca1783148ce4686ff435bfb4e4dc9fdc69b6316eb4455078"
+  },
+  "the-thin-places/Screen/01 Under the Glaze.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-01-under-the-glaze.mp4",
+    "bytes": 4498250,
+    "sha256": "4062fe7c6ee8b119f92af0d0fd331044dbd7c9d97abb7d4bd346f068dca94963"
+  },
+  "the-thin-places/Screen/02 One Bee Left.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-02-one-bee-left.mp4",
+    "bytes": 13523815,
+    "sha256": "bf049345e0401e22df3b6c47ab68c5cfba0e8e0a19b1aa3c3ed7b31edcb8bb47"
+  },
+  "the-thin-places/Screen/03 Cricket Cage.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-03-cricket-cage.mp4",
+    "bytes": 8515474,
+    "sha256": "cca09f25a79f8917427ee6f0117a5bf354d18d5f84ef593f643efc7de3601326"
+  },
+  "the-thin-places/Screen/04 Orchard at Dawn.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-04-orchard-at-dawn.mp4",
+    "bytes": 13591483,
+    "sha256": "2b9b0185f0e3b4eb58b93d2264af80d801b40815e2c72129db41c917cf470e65"
+  },
+  "the-thin-places/Screen/05 A Second Match.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.mp4",
+    "bytes": 5048728,
+    "sha256": "45db765bbe7702d27207cdde725ade348075108fb516eaf883bd596128748296"
   }
 }

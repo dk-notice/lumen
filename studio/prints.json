@@ -1398,5 +1398,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.png",
     "bytes": 4528846,
     "sha256": "b9428f827589d91c1db88af076cb6d3ac5c32404d8a675e628dbb51c62ec87f1"
+  },
+  "the-thin-places/Prints/01 Under the Glaze.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-01-under-the-glaze.png",
+    "bytes": 2344783,
+    "sha256": "93ec78e920ede8f06d5137c12df820d9967883b131bf43a95ee4fc71bff0ec30"
+  },
+  "the-thin-places/Prints/02 One Bee Left.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-02-one-bee-left.png",
+    "bytes": 2930221,
+    "sha256": "b415d6c45ffa246278e7ccdb5f29fe8e83896893ce94b14c95bc11413d261d1d"
+  },
+  "the-thin-places/Prints/03 Cricket Cage.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-03-cricket-cage.png",
+    "bytes": 1750260,
+    "sha256": "414cb481201ed5f2c140b9cc7434b47dba9eab24c2d5905a1aeac881dbe4edee"
+  },
+  "the-thin-places/Prints/04 Orchard at Dawn.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-04-orchard-at-dawn.png",
+    "bytes": 3318702,
+    "sha256": "c3d2c5f9e8180090786ffcaefcd929b512c337ef76905404c3cc1128fdf47f86"
+  },
+  "the-thin-places/Prints/05 A Second Match.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.png",
+    "bytes": 1061725,
+    "sha256": "48227da50688f50420c125e40a10284469fdba36f4e03c7e01df03ec4d7bfaa3"
   }
 }

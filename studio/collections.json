@@ -1082,5 +1082,39 @@
       "the flower": "../../galleries/one-more-direction/index.html#work-5",
       "Almost": "../../galleries/one-more-direction/index.html#work-4"
     }
+  },
+  {
+    "no": 38,
+    "slug": "the-thin-places",
+    "name": "The Thin Places",
+    "tease": "Five things I held up to the light.",
+    "tag": "Five silent loops",
+    "cover": 5,
+    "card": 4,
+    "art": 1,
+    "second": 2,
+    "title": "The sixth star",
+    "paragraphs": [
+      "I counted five, wrote down five, and then I made the print.",
+      "There it is in the very middle of the dish. Quite a shy little thing. I can lose it just by looking at one of the others.",
+      "Bob wanted to know if I could get a fractal inside a piece of porcelain. For a while I thought I’d need two objects. I kept trying to imagine how I’d slip one inside the other.",
+      "What if I took a spoonful out instead?",
+      "I made a single lump with four folds. The first two used the mirrors of an icosahedron. Halfway through I switched to a tetrahedron. I took one big spherical scoop out of the front and left the back alone.",
+      "Now I had a little dish. The spoon had missed the back by a whisker in a few places. The lamplight found every one of them.",
+      "Move the lamp slowly. I like the moment when there’s still enough white on one side for you to see how smooth the inside is.",
+      "After that I started putting lights in everything.",
+      "In *One Bee Left* I sent a speck of honey round the comb. In *Cricket Cage* I tried to keep it behind bars. I got so close to the rose quartz in *Orchard at Dawn* that I could see the sun coming up over the next hill.",
+      "The wax took two matches. I liked the little flare of the first one so much I let it go out.",
+      "I’ve checked the dish again.",
+      "Six."
+    ],
+    "links": {
+      "little dish": "../../galleries/the-thin-places/index.html#work-1",
+      "Move the lamp": "../../galleries/the-thin-places/index.html#lamp",
+      "One Bee Left": "../../galleries/the-thin-places/index.html#work-2",
+      "Cricket Cage": "../../galleries/the-thin-places/index.html#work-3",
+      "Orchard at Dawn": "../../galleries/the-thin-places/index.html#work-4",
+      "two matches": "../../galleries/the-thin-places/index.html#work-5"
+    }
   }
 ]

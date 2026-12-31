@@ -1,0 +1,2331 @@
+{
+  "format" : "foldscape-scene",
+  "scene" : {
+    "camera" : {
+      "distance" : 1.48,
+      "fieldOfView" : 35,
+      "pitch" : 26,
+      "target" : [
+        0.15,
+        -0.014,
+        0.068
+      ],
+      "yaw" : -8
+    },
+    "fractal" : {
+      "boxFold" : false,
+      "boxFoldLimit" : 1,
+      "centre" : [
+        0.96,
+        0.16,
+        0.04
+      ],
+      "cutout" : {
+        "azimuth" : 0,
+        "center" : [
+          -0.9,
+          0.5,
+          -0.65
+        ],
+        "elevation" : 0,
+        "kind" : "off",
+        "offset" : 0,
+        "radius" : 1.15
+      },
+      "foldPasses" : 5,
+      "foldSmoothness" : 0.002,
+      "foldsTwice" : false,
+      "iterations" : 3,
+      "mengerFold" : false,
+      "mengerOffset" : 0.5,
+      "midFoldSplit" : 0,
+      "planes" : [
+        {
+          "normal" : [
+            1,
+            0,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            0,
+            1
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.30901699437494745,
+            0,
+            -0.9510565162951536
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            1,
+            0
+          ],
+          "offset" : 0
+        }
+      ],
+      "postTransform" : {
+        "rotation" : [
+          -38,
+          -7,
+          -6
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "preTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "rotateBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "rotationStep" : [
+        2,
+        1,
+        -3
+      ],
+      "scale" : 1.96,
+      "schedule" : {
+        "boxFold" : false,
+        "centre" : [
+          1,
+          1,
+          1
+        ],
+        "fold" : "same",
+        "isEnabled" : false,
+        "mengerFold" : false,
+        "scale" : 2.5,
+        "sphereFold" : false,
+        "startIteration" : 3
+      },
+      "shape" : {
+        "kind" : "bevelledBox",
+        "rounding" : 0.023,
+        "size" : 0.74,
+        "thickness" : 0.37
+      },
+      "shiftBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "slice4D" : {
+        "centreW" : 0.5,
+        "foldAngle" : 0,
+        "isEnabled" : false,
+        "sliceW" : 0,
+        "xw" : 0,
+        "yw" : 0,
+        "zw" : 0
+      },
+      "sphereFold" : false,
+      "sphereInnerRadius" : 0.5,
+      "sphereOuterRadius" : 1,
+      "warp" : {
+        "bend" : 0,
+        "inversionCenter" : [
+          0,
+          -2,
+          0
+        ],
+        "inversionEnabled" : false,
+        "inversionRadius" : 1.5,
+        "maxMarchDistance" : 60,
+        "repeatMode" : "off",
+        "repeatSpacing" : [
+          4,
+          4,
+          4
+        ],
+        "repeatX" : true,
+        "repeatY" : false,
+        "repeatZ" : true,
+        "twist" : 0,
+        "warpAxis" : "y"
+      }
+    },
+    "ground" : {
+      "amount" : 1,
+      "colour" : [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "height" : -1,
+      "isShown" : false,
+      "metal" : 0,
+      "radius" : 3,
+      "rippleAngle" : 0,
+      "ripplePattern" : "choppy",
+      "ripplePhase" : 0,
+      "rippleSize" : 0.3,
+      "ripples" : 0,
+      "roughness" : 1,
+      "shape" : "endless"
+    },
+    "lens" : {
+      "aperture" : 0.036,
+      "bokehBlades" : 6,
+      "bokehRotation" : 0,
+      "focus" : 0.6391892993092451
+    },
+    "lighting" : {
+      "backgroundBrightness" : 0.36,
+      "backgroundHorizon" : [
+        0.2888159727972186,
+        0.09868919754109445,
+        0.1247409453870513
+      ],
+      "backgroundZenith" : [
+        0.05637409755197975,
+        0.010397802292555288,
+        0.03994717100152558
+      ],
+      "bounces" : 2,
+      "emissiveIsOn" : true,
+      "emissiveMultiplier" : 1,
+      "fog" : {
+        "amount" : 1,
+        "anisotropy" : 0.6,
+        "distance" : 40,
+        "hug" : 0,
+        "isShown" : false,
+        "scatter" : 0
+      },
+      "haloSize" : 13.70415528025014,
+      "haloStrength" : 0,
+      "lights" : [
+        {
+          "azimuth" : -64,
+          "beamEdge" : 0.73,
+          "beamWidth" : 53,
+          "brightness" : 0.532,
+          "colour" : [
+            0.42590528570714575,
+            0.6120655998656237,
+            0.9322768502645428
+          ],
+          "distanceAhead" : 0.084,
+          "elevation" : 26,
+          "falloff" : 1,
+          "followsCamera" : false,
+          "isOn" : true,
+          "kind" : "directional",
+          "localDistance" : 3.5,
+          "localRadius" : 0.05,
+          "size" : 12
+        },
+        {
+          "azimuth" : -14,
+          "beamEdge" : 0.73,
+          "beamWidth" : 53,
+          "brightness" : 0.002,
+          "colour" : [
+            1,
+            0.12752977781342206,
+            0.2195197180748679
+          ],
+          "distanceAhead" : 0.084,
+          "elevation" : 17,
+          "falloff" : 0.63,
+          "followsCamera" : false,
+          "isOn" : true,
+          "kind" : "local",
+          "localDistance" : 0.58,
+          "localRadius" : 0.108,
+          "size" : 9
+        }
+      ],
+      "separateBackground" : true,
+      "skyBrightness" : 0.105,
+      "skyHorizon" : [
+        0.5731588750675233,
+        0.4478708418004099,
+        0.42590528570714575
+      ],
+      "skyIsOn" : true,
+      "skyZenith" : [
+        0.38891025653905886,
+        0.5356416093153108,
+        0.8277257944550337
+      ],
+      "sunAzimuth" : 158,
+      "sunBrightness" : 0.177,
+      "sunColour" : [
+        1,
+        0.8277257944550337,
+        0.6523701054108211
+      ],
+      "sunElevation" : 8,
+      "sunFollowsCamera" : false,
+      "sunIsOn" : true,
+      "sunSize" : 4
+    },
+    "material" : {
+      "absorptionDepth" : 1,
+      "bump" : 0.021,
+      "bumpPattern" : "grain",
+      "bumpSize" : 0.005,
+      "coat" : 0.38,
+      "coatDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "coatRoughness" : 0.142,
+      "cutFace" : {
+        "amount" : 1,
+        "coat" : 0,
+        "colour" : [
+          0.6382832153523972,
+          0.34239163959260344,
+          0.09462962659456918
+        ],
+        "colourAmount" : 1,
+        "emission" : 0,
+        "isEnabled" : false,
+        "metal" : 0,
+        "roughness" : 0.15
+      },
+      "emissionDriver" : {
+        "high" : 0.025,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "emissionDriverColour" : [
+        1,
+        0.47699978456654196,
+        0.0835351274258047
+      ],
+      "glitterSmoothing" : 0,
+      "gradientClamp" : true,
+      "gradientColours" : [
+        [
+          0.07382776632778461,
+          0.005028203456855536,
+          0.04614884242235095
+        ],
+        [
+          0.24680041960155044,
+          0.00837311774514858,
+          0.06381487094867724
+        ],
+        [
+          0.49361620131107364,
+          0.06381487094867724,
+          0.1061560678127439
+        ],
+        [
+          0.6800203421720954,
+          0.17677432164090326,
+          0.2195197180748679
+        ],
+        [
+          0.8912620368134188,
+          0.4590798924241601,
+          0.4313402138074096
+        ],
+        [
+          1,
+          0.6661169687758508,
+          0.5795466117825252
+        ],
+        [
+          0.940600707035753,
+          0.7372047873606051,
+          0.6455552724449345
+        ],
+        [
+          1,
+          0.9573695761995268,
+          0.9573695761995268
+        ]
+      ],
+      "gradientCount" : 8,
+      "gradientCurve" : "smooth",
+      "gradientEmissions" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gradientMax" : 1.28,
+      "gradientMidpoints" : [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "gradientMin" : 0.21,
+      "gradientOffset" : 0,
+      "gradientPositions" : [
+        0,
+        0.132,
+        0.266,
+        0.418,
+        0.546,
+        0.683,
+        0.834,
+        1
+      ],
+      "gradientRepeat" : 1,
+      "gradientSource" : "orbit",
+      "ior" : 1.5,
+      "mask" : {
+        "bump" : 0,
+        "coat" : 0,
+        "feather" : 0.05,
+        "metal" : 1,
+        "position" : 0.5,
+        "roughness" : 0.15,
+        "source" : "off",
+        "tint" : [
+          1,
+          0.5704815954749093,
+          0.09462962659456918
+        ],
+        "tintAmount" : 0,
+        "width" : 0.25
+      },
+      "metal" : 0.04,
+      "metalDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "roughness" : 0.36,
+      "roughnessDriver" : {
+        "high" : 0.15,
+        "low" : 1,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "sheen" : 0,
+      "sheenColour" : [
+        0.8900054069935289,
+        0.8688993866725532,
+        0.8275708303626798
+      ],
+      "sheenRoughness" : 0.5,
+      "slopeAmount" : 0,
+      "slopeAngle" : 60,
+      "subsurface" : 0.174,
+      "subsurfaceColour" : [
+        0.907547199521614,
+        0.12752977781342206,
+        0.1668722718907655
+      ],
+      "subsurfaceDepth" : 0.034,
+      "top" : [
+        0.6038273388553378,
+        0.5542217602988447,
+        0.46236136930676214
+      ],
+      "translucency" : 0.324,
+      "translucencyColour" : [
+        1,
+        0.5859729839496614,
+        0.5234431552143247
+      ],
+      "translucencyDepth" : 0.071,
+      "transmission" : 0
+    },
+    "placement" : {
+      "position" : [
+        0,
+        0,
+        0
+      ],
+      "rotation" : [
+        13,
+        0,
+        -13
+      ],
+      "size" : 1
+    },
+    "post" : {
+      "bloom" : 0.124,
+      "bloomRadius" : 0.28,
+      "bloomThreshold" : 0.62,
+      "chromaticAberration" : 0,
+      "curve" : {
+        "all" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "blue" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "green" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "red" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        }
+      },
+      "depthAberration" : 0,
+      "exposure" : -0.08,
+      "grade" : {
+        "all" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "blue" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "green" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "red" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        }
+      },
+      "grain" : 0,
+      "lensDistortion" : 0,
+      "toneMap" : "aces",
+      "vignette" : 0.44
+    }
+  },
+  "timeline" : {
+    "cameraPath" : "smooth",
+    "length" : 12,
+    "tracks" : {
+      "lens" : [
+        {
+          "easing" : "steady",
+          "id" : "AAE9D051-F613-4A04-81CB-2A2683B67029",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.036,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.6391892993092451
+            }
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "steady",
+          "id" : "19AB4D8C-F1ED-41DB-8D78-DC9489325C1A",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.03526313972081441,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.6665529465983683
+            }
+          },
+          "time" : 1
+        },
+        {
+          "easing" : "steady",
+          "id" : "47270C48-3A4C-4607-BDF3-5FF7275AD684",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.033249999999999995,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.7125248757631798
+            }
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "steady",
+          "id" : "22C31CA0-DB65-4D3F-B16F-6C800C53CDE7",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.0305,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.7647869455094676
+            }
+          },
+          "time" : 3
+        },
+        {
+          "easing" : "steady",
+          "id" : "E200A623-04D0-4D32-A88D-0FAB571D1F29",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.027749999999999997,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.8093355764539347
+            }
+          },
+          "time" : 4
+        },
+        {
+          "easing" : "steady",
+          "id" : "54F4669B-693F-46A4-9462-64059C899C81",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.025736860279185585,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.8342339989110993
+            }
+          },
+          "time" : 5
+        },
+        {
+          "easing" : "steady",
+          "id" : "56010418-E38F-432F-8EB7-566A0585DD85",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.024999999999999998,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.832810700690755
+            }
+          },
+          "time" : 6
+        },
+        {
+          "easing" : "steady",
+          "id" : "4A32EC73-4C0B-4C14-AEF0-67A2C17D31EF",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.025736860279185585,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.8054470534016317
+            }
+          },
+          "time" : 7
+        },
+        {
+          "easing" : "steady",
+          "id" : "3943033C-BBCC-40D5-9F2E-750C0DA0C9E8",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.027749999999999997,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.7594751242368202
+            }
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "steady",
+          "id" : "0474B6B8-0846-49A8-89F2-C0C30B2F2115",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.030499999999999996,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.7072130544905324
+            }
+          },
+          "time" : 9
+        },
+        {
+          "easing" : "steady",
+          "id" : "9D2C4D79-B2EB-4576-A901-A3AAEAA06721",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.033249999999999995,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.6626644235460653
+            }
+          },
+          "time" : 10
+        },
+        {
+          "easing" : "steady",
+          "id" : "984DD3A2-37EE-4D05-AF76-E41090206B76",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.03526313972081441,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.6377660010889007
+            }
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "steady",
+          "id" : "EFB8AC9F-33AA-4F7E-83C8-8A0FBE3B2EC2",
+          "settings" : {
+            "lens" : {
+              "aperture" : 0.036,
+              "bokehBlades" : 6,
+              "bokehRotation" : 0,
+              "focus" : 0.6391892993092451
+            }
+          },
+          "time" : 12
+        }
+      ],
+      "lights" : [
+        {
+          "easing" : "steady",
+          "id" : "E91E8D62-4DD5-432F-9588-42CB16B9FF1E",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -64,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.532,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : -14,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.002,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 17,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 158,
+            "sunBrightness" : 0.177,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 8,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "steady",
+          "id" : "62D485A4-134D-4516-A5EF-944DA6ECBA53",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -62.79422863405995,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.5172627944162883,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : -10.114736709748723,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.004478530029987883,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 18.607695154586736,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 149.6935750346352,
+            "sunBrightness" : 0.27011234436981507,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 10.00961894323342,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 1
+        },
+        {
+          "easing" : "steady",
+          "id" : "85F83BBD-E4CE-48BB-ADB3-6132785428D7",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -59.5,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.47700000000000004,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 0.49999999999999645,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.011249999999999998,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 23,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 127,
+            "sunBrightness" : 0.5245,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 15.499999999999998,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "steady",
+          "id" : "AB1101B6-0F1D-41AF-A57A-F85385E6BC47",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -55,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.42200000000000004,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 14.999999999999996,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.020499999999999997,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 29,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 96,
+            "sunBrightness" : 0.8719999999999999,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 23,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 3
+        },
+        {
+          "easing" : "steady",
+          "id" : "FE0977F8-67A1-4C76-83D5-4E766394F6A5",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -50.5,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.36700000000000005,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 29.499999999999993,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.02974999999999999,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 35,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 65.00000000000001,
+            "sunBrightness" : 1.2194999999999998,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 30.499999999999996,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 4
+        },
+        {
+          "easing" : "steady",
+          "id" : "2CE30F47-3CBE-4A61-8516-6D32690A5584",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -47.20577136594005,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.3267372055837118,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 40.114736709748726,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.03652146997001212,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 39.392304845413264,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 42.3064249653648,
+            "sunBrightness" : 1.473887655630185,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 35.99038105676658,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 5
+        },
+        {
+          "easing" : "steady",
+          "id" : "51E67102-60E3-499F-8192-83065B3C36F5",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -46,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.31200000000000006,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 44,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.039,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 41,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 34,
+            "sunBrightness" : 1.567,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 38,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 6
+        },
+        {
+          "easing" : "steady",
+          "id" : "77545BE1-7969-407A-A826-403D218C22CB",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -47.20577136594005,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.3267372055837118,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 40.11473670974872,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.03652146997001211,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 39.392304845413264,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 42.30642496536481,
+            "sunBrightness" : 1.4738876556301848,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 35.99038105676658,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 7
+        },
+        {
+          "easing" : "steady",
+          "id" : "D30BA749-33D1-4B1F-B621-AF70A6D10F2E",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -50.5,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.367,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 29.500000000000014,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.029750000000000006,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 35.00000000000001,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 64.99999999999997,
+            "sunBrightness" : 1.2195000000000003,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 30.500000000000007,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "steady",
+          "id" : "957C0C2A-5400-4984-AEF5-0BA50C56F7E5",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -55,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.422,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 15.000000000000007,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.020500000000000004,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 29.000000000000004,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 95.99999999999999,
+            "sunBrightness" : 0.8720000000000001,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 23.000000000000004,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 9
+        },
+        {
+          "easing" : "steady",
+          "id" : "1478491A-BF88-4C12-9F94-596ADF761855",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -59.5,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.47700000000000004,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : 0.49999999999999645,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.011249999999999998,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 23,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 127,
+            "sunBrightness" : 0.5245,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 15.499999999999998,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 10
+        },
+        {
+          "easing" : "steady",
+          "id" : "9B0AE356-E285-4B04-950C-18154D03F79A",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -62.79422863405995,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.5172627944162882,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : -10.114736709748712,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.00447853002998789,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 18.60769515458674,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 149.6935750346352,
+            "sunBrightness" : 0.2701123443698153,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 10.009618943233423,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "steady",
+          "id" : "6D91C5D8-9FF8-40BF-9450-0A1E4B6B10FE",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : -64,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.532,
+                "colour" : [
+                  0.42590528570714575,
+                  0.6120655998656237,
+                  0.9322768502645428
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 26,
+                "falloff" : 1,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "directional",
+                "localDistance" : 3.5,
+                "localRadius" : 0.05,
+                "size" : 12
+              },
+              {
+                "azimuth" : -14,
+                "beamEdge" : 0.73,
+                "beamWidth" : 53,
+                "brightness" : 0.002,
+                "colour" : [
+                  1,
+                  0.12752977781342206,
+                  0.2195197180748679
+                ],
+                "distanceAhead" : 0.084,
+                "elevation" : 17,
+                "falloff" : 0.63,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "local",
+                "localDistance" : 0.58,
+                "localRadius" : 0.108,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 158,
+            "sunBrightness" : 0.177,
+            "sunColour" : [
+              1,
+              0.8277257944550337,
+              0.6523701054108211
+            ],
+            "sunElevation" : 8,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : true,
+            "sunSize" : 4
+          },
+          "time" : 12
+        }
+      ],
+      "sky" : [
+        {
+          "easing" : "steady",
+          "id" : "F6357C5E-A492-4B50-80BE-DF470E17C3CC",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.105,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "steady",
+          "id" : "D0B94225-FC05-415B-B25C-11CCCF15761D",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.10834936490538903,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 1
+        },
+        {
+          "easing" : "steady",
+          "id" : "ED024095-BD58-4C14-816C-32EB5606EC4F",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.1175,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "steady",
+          "id" : "C15F0568-A39B-4D07-8E15-05D73D857954",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.13,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 3
+        },
+        {
+          "easing" : "steady",
+          "id" : "18A67B14-7A6E-46C0-88FA-668444B8BAD2",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.1425,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 4
+        },
+        {
+          "easing" : "steady",
+          "id" : "21CAE039-BA60-4A6C-B44E-3794BF2C2463",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.15165063509461096,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 5
+        },
+        {
+          "easing" : "steady",
+          "id" : "40BF6C47-EA97-4420-ABD7-9E135E3049E2",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.155,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 6
+        },
+        {
+          "easing" : "steady",
+          "id" : "17DE5082-2961-4033-ADAA-68FE6B984C07",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.15165063509461096,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 7
+        },
+        {
+          "easing" : "steady",
+          "id" : "A76341A7-B3FC-45E0-9DB7-F8B420136100",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.14250000000000002,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "steady",
+          "id" : "12CE0F0A-6858-4D5B-92C3-C92C443A35BD",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.13,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 9
+        },
+        {
+          "easing" : "steady",
+          "id" : "F31093F0-34A1-4480-913C-78EF00DE94AD",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.1175,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 10
+        },
+        {
+          "easing" : "steady",
+          "id" : "0F4385E1-9A8D-408E-B4FD-C1BEBADBAA71",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.10834936490538903,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "steady",
+          "id" : "F83C03E2-2A0D-4F54-9D3A-DAAA0335BEB3",
+          "settings" : {
+            "backgroundBrightness" : 0.36,
+            "backgroundHorizon" : [
+              0.2888159727972186,
+              0.09868919754109445,
+              0.1247409453870513
+            ],
+            "backgroundZenith" : [
+              0.05637409755197975,
+              0.010397802292555288,
+              0.03994717100152558
+            ],
+            "bounces" : 2,
+            "emissiveIsOn" : true,
+            "emissiveMultiplier" : 1,
+            "fog" : {
+              "amount" : 1,
+              "anisotropy" : 0.6,
+              "distance" : 40,
+              "hug" : 0,
+              "isShown" : false,
+              "scatter" : 0
+            },
+            "ground" : {
+              "amount" : 1,
+              "colour" : [
+                0.25,
+                0.25,
+                0.25
+              ],
+              "height" : -1,
+              "isShown" : false,
+              "metal" : 0,
+              "radius" : 3,
+              "rippleAngle" : 0,
+              "ripplePattern" : "choppy",
+              "ripplePhase" : 0,
+              "rippleSize" : 0.3,
+              "ripples" : 0,
+              "roughness" : 1,
+              "shape" : "endless"
+            },
+            "haloSize" : 13.70415528025014,
+            "haloStrength" : 0,
+            "separateBackground" : true,
+            "skyBrightness" : 0.105,
+            "skyHorizon" : [
+              0.5731588750675233,
+              0.4478708418004099,
+              0.42590528570714575
+            ],
+            "skyIsOn" : true,
+            "skyZenith" : [
+              0.38891025653905886,
+              0.5356416093153108,
+              0.8277257944550337
+            ]
+          },
+          "time" : 12
+        }
+      ]
+    }
+  },
+  "version" : 2
+}

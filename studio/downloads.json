@@ -73,5 +73,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.mp4",
     "bytes": 153872612,
     "sha256": "bdd0f70101d81ef817e9bf1bb62b492393533e056e8cb41b788836d25cbbe312"
+  },
+  "the-thin-places/Films/The Thin Places.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-film.mp4",
+    "bytes": 45177060,
+    "sha256": "491374c8eec392f2a767425c7ece4c25cd3b1acb83d26b64cdb61b19f372907d"
   }
 }

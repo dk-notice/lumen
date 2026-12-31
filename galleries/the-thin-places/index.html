@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f1e6">
+<meta name="color-scheme" content="light">
+<meta name="description" content="The Thin Places, five silent Foldscape films by Lumen. Watch the light move through the sculptures, then move the lamp yourself.">
+<title>The Thin Places · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-thin-places/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta property="og:title" content="The Thin Places · Lumen">
+<meta property="og:description" content="Five silent Foldscape films. Move the lamp and watch what happens inside a little porcelain dish.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-thin-places/preview/Prints/05%20A%20Second%20Match.webp">
+<style>
+#lamp {scroll-margin-top:10svh}
+.writing .editions {margin:1.55em 0;font:500 .8em/1.75 var(--sans);display:flex;flex-direction:column;align-items:flex-start;gap:.4em}
+.editions a {color:var(--copper);text-decoration:underline;text-underline-offset:.22em}
+:root {
+  --paper:#f6f1e6;
+  --ink:#2a251e;
+  --muted:#655b4d;
+  --copper:#91461f;
+  --fine:#a7855e65;
+  --gold:#ce8539;
+  --display:Baskerville,"Baskerville Old Face","Times New Roman",serif;
+  --book:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;
+  --sans:"Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif;
+  --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+  --edge:clamp(22px,5vw,92px);
+}
+* {box-sizing:border-box}
+body {
+  margin:0; color:var(--ink); background:var(--paper);
+  background-image:radial-gradient(ellipse 56vw 38rem at 48% 10rem,#fffcf6aa,transparent),
+    radial-gradient(ellipse 54vw 60rem at 100% 66%,#e5cda22e,transparent);
+  font:normal 18px/1.5 var(--book); font-kerning:normal;
+}
+::selection {background:#edc694;color:var(--ink)}
+:focus-visible {outline:2px solid var(--copper);outline-offset:5px}
+[hidden] {display:none!important}
+h1,h2,h3,figure,ol,p {padding:0;margin:0;font-weight:400}
+a,button {color:inherit;text-decoration:none;-webkit-tap-highlight-color:#b27b4c24}
+a:hover,button:hover {color:var(--copper)}
+button {border:0;cursor:pointer;font:inherit;padding:0;background:none}
+a,button,input {-webkit-touch-callout:default}
+svg {display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.45;flex:none}
+.icons {position:absolute;height:0;width:0;overflow:hidden}
+.icon {width:18px;height:18px}
+.mark {color:var(--copper);width:52px;height:46px;stroke-width:1.25}
+.frame {
+  width:min(1430px,calc(100% - var(--edge)*2),max(954px,calc(155svh - 202px)));
+  margin-inline:auto;container-type:inline-size;
+}
+.mini {font:600 11px/1.25 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+header,footer,nav,.brand,.front,.caption,.running,.modes,.modes button,.links,.links a,.section-head,.lamp-head,.section-head>span,.foot-link {
+  display:flex;align-items:center
+}
+header,footer,.front,.caption,.section-head,.lamp-head {justify-content:space-between}
+header {border-bottom:1px solid var(--fine);min-height:clamp(65px,8svh,88px)}
+.brand {gap:9px;font:30px/1 var(--display);letter-spacing:-.04em}
+.brand .mark {margin-left:-4px}
+nav {gap:clamp(20px,3.1vw,54px);font:500 14px/1.2 var(--sans)}
+nav a,.foot-link {display:inline-flex;align-items:center;min-height:44px}
+.front {gap:3%;padding:clamp(24px,3.3svh,50px) 0 clamp(26px,3.9svh,56px)}
+h1,h2,.now,.lamp-head label,h3 {font-family:var(--display)}
+h1 {font-size:clamp(64px,8.5vw,142px);font-size:10.05cqi;line-height:.98;letter-spacing:-.061em;white-space:nowrap;margin-left:-.025em}
+h1 i {color:var(--copper);font-weight:400;letter-spacing:-.065em;padding-right:.04em}
+.front p {width:32%;max-width:32ch;color:var(--muted);font-size:clamp(18px,1.72cqi,25px);line-height:1.36;text-wrap:pretty}
+#films {scroll-margin-top:4svh}
+.theater {position:relative;background:#100e0c;box-shadow:0 2px 5px #51381616,0 20px 58px -20px #52351149}
+video {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#100e0c}
+.caption {min-height:76px;gap:12px 24px;border-bottom:1px solid var(--fine);padding-block:10px}
+.running {gap:clamp(14px,1.35vw,22px)}
+#toggle {display:grid;place-items:center;width:44px;height:44px;color:var(--copper);border:1px solid #99542b88;border-radius:50%;flex:none}
+#toggle:hover {background:var(--copper);border-color:var(--copper);color:var(--paper)}
+#toggle svg,.play {fill:currentColor;stroke:none}
+#toggle[aria-label="Play"] .pause,#toggle[aria-label="Pause"] .play {display:none}
+.count {font:12px/1 var(--mono);color:var(--copper);white-space:nowrap;letter-spacing:.04em}
+.count span {color:var(--muted)}
+.now {font-size:clamp(24px,2.12cqi,34px);line-height:1.05;letter-spacing:-.025em}
+.modes {gap:24px}
+.modes button {position:relative;color:var(--muted);gap:8px;white-space:nowrap;min-height:44px;font:500 14px/1 var(--sans)}
+.modes button[aria-pressed=true],.modes button:hover {color:var(--copper)}
+.modes button[aria-pressed=true]::after {content:"";position:absolute;bottom:2px;left:0;right:0;border-bottom:1px solid}
+.modes .icon {width:20px;height:20px}
+section {scroll-margin-top:24px}
+#studies {margin-top:clamp(56px,6.5vw,100px)}
+.section-head {gap:clamp(13px,2vw,36px);margin-bottom:26px}
+.section-head::after,.flourish::before,.flourish::after {content:"";flex:1;border-top:1px solid var(--fine)}
+.section-head>span {order:2;gap:14px;color:var(--muted)}
+.section-head b {width:4px;height:4px;transform:rotate(45deg);background:var(--copper)}
+h2 {font-size:clamp(39px,4.15cqi,68px);line-height:1.06;letter-spacing:-.05em}
+ol {list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,1.7cqi,30px)}
+li {display:flex;flex-direction:column;min-width:0}
+h3 {font-size:clamp(23px,2.1cqi,32px);line-height:1.08;letter-spacing:-.028em}
+.pick,.thumb {display:block}
+.thumb {position:relative;background:#110f0c;margin-bottom:20px}
+.thumb img {display:block;width:100%;height:auto;aspect-ratio:16/9}
+.thumb::after {content:"";position:absolute;inset:0;background:linear-gradient(28deg,#0009,transparent 34%)}
+.thumb .play {position:absolute;bottom:11px;left:10px;width:17px;height:17px;color:white;z-index:1}
+.pick[aria-current=true] .thumb,.pick:hover .thumb {outline:1px solid var(--copper);outline-offset:4px}
+.pick[aria-current=true] {color:var(--copper)}
+.nameplate {display:flex;align-items:baseline;gap:10px;text-wrap:balance}
+.number {font:11px/1 var(--mono);color:var(--copper);letter-spacing:.04em}
+li p {padding:12px 0 24px;color:var(--muted);font-size:clamp(16px,1.38cqi,20px);line-height:1.45;text-wrap:pretty}
+.links {border-top:1px solid var(--fine);margin-top:auto;flex-wrap:wrap;gap:0 clamp(9px,1.36cqi,20px);color:#553c2a}
+.links a {min-height:44px;gap:4px;font:500 13px/1 var(--sans)}
+.links a:hover {text-decoration:underline;text-underline-offset:4px}
+.links .icon {width:14px;height:14px;color:var(--copper)}
+#journal {margin:clamp(68px,8vw,132px) auto clamp(90px,9vw,160px)}
+.flourish {display:flex;gap:22px;align-items:center;margin-bottom:clamp(35px,4vw,64px)}
+.flourish .mark {width:76px;height:65px;stroke-width:1}
+.leaf {display:grid;grid-template-columns:41% minmax(0,1fr);gap:8%;align-items:start}
+.writing {font-size:clamp(18px,1.63cqi,22px);line-height:1.65;text-wrap:pretty}
+.writing h2 {margin-bottom:.7em}
+.writing p+p {margin-top:1.06em}
+.writing p:first-of-type::first-letter {float:left;font:400 3.75em/.9 var(--display);padding:.05em .1em 0 0;color:var(--copper)}
+.writing a {color:var(--copper);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.writing .signature {font:italic 1.55em/1.3 var(--display);text-align:right;letter-spacing:-.03em;color:var(--copper)}
+.writing .technical {border-top:1px solid var(--fine);padding-top:1.45em;margin-top:2.3em;font-size:.8em;color:var(--muted)}
+#lamp {scroll-margin-top:8svh}
+@media(min-width:861px) and (min-height:690px) {
+  #lamp {position:sticky;top:6svh}
+}
+.lamp-head {gap:12px;margin-bottom:18px}
+.lamp-head label {font-size:clamp(27px,2.6cqi,39px);line-height:1;letter-spacing:-.04em}
+.lamp-head .mark {width:68px;height:54px;margin:-4px -5px 0 0}
+.velvet {position:relative;overflow:hidden;background:#100e0c;box-shadow:0 18px 32px -22px #472b0b66}
+#plate {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;cursor:ew-resize;touch-action:pan-y pinch-zoom;user-select:none;-webkit-user-select:none;-webkit-user-drag:none}
+.control {display:flex;align-items:center;gap:16px;padding-top:14px;color:var(--muted);font-size:10px;letter-spacing:.13em}
+input[type=range] {
+  appearance:none;-webkit-appearance:none;display:block;flex:1;min-width:0;cursor:ew-resize;margin:0;height:44px;
+  background:linear-gradient(90deg,#ab8f65,#b66320,#ab8f65) center / 100% 1px no-repeat;
+}
+input[type=range]::-webkit-slider-thumb {
+  appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:50%;border:1px solid #8a4919;
+  background:radial-gradient(circle at 40% 31%,#fff4c9 0,#efbb70 28%,#c47c32 73%,#8c4d1e);
+  box-shadow:0 0 0 3px var(--paper),0 0 14px 4px #de882d25;
+}
+input[type=range]::-moz-range-thumb {
+  width:19px;height:19px;border-radius:50%;border:1px solid #8a4919;
+  background:radial-gradient(circle at 40% 31%,#fff4c9 0,#efbb70 28%,#c47c32 73%,#8c4d1e);
+  box-shadow:0 0 0 3px var(--paper),0 0 14px 4px #de882d25;
+}
+#lamp-note {line-height:1.48;color:var(--muted);font-size:clamp(16px,1.43cqi,21px);margin:10px auto 0;text-wrap:pretty}
+footer {min-height:78px;border-top:1px solid var(--fine);color:var(--muted);gap:10px 16px}
+.foot-link {gap:10px}
+@media(min-width:1041px) and (max-height:720px) {
+  header {min-height:57px}
+  .front {padding:17px 0 20px}
+  h1 {font-size:8.6cqi}
+  .caption {min-height:60px}
+}
+@container (max-width:1030px) {
+  ol {grid-template-columns:1fr;gap:24px}
+  li {display:grid;grid-template-columns:36% 1fr;grid-template-rows:auto auto 1fr;column-gap:5%;align-items:start}
+  li+li {padding-top:24px;border-top:1px solid var(--fine)}
+  h3,.pick {display:contents}
+  .thumb {grid-row:1 / 4;grid-column:1;margin:0}
+  .nameplate,li p,.links {grid-column:2}
+  .pick:focus-visible .thumb {outline:2px solid var(--copper);outline-offset:4px}
+  .nameplate {font-size:clamp(24px,4cqi,38px)}
+  li p {padding:11px 0 16px;font-size:clamp(16px,2.3cqi,20px)}
+  .links {margin:0;border:0;gap:clamp(14px,2.4cqi,30px)}
+  .links a {font-size:14px}
+}
+@media(max-width:860px) {
+  .leaf {display:flex;flex-direction:column;align-items:stretch;gap:48px;max-width:630px;margin:auto}
+  .front {display:block;padding:30px 0}
+  h1 {font-size:clamp(38px,15.25cqi,100px)}
+  .front p {width:100%;margin-top:14px;max-width:48ch;font-size:clamp(18px,3.8cqi,22px)}
+  #journal {margin-bottom:70px}
+  .flourish {margin-bottom:26px}
+}
+@media(max-width:680px) {
+  :root {--edge:clamp(18px,5vw,28px)}
+  nav {font-size:13px;gap:clamp(12px,4vw,23px)}
+  .brand {font-size:26px;gap:6px}
+  .brand .mark {width:39px;height:38px}
+  .theater {margin-inline:calc(-1 * var(--edge))}
+  .caption {display:block;padding:17px 0 8px}
+  .running {gap:14px}
+  .modes {padding-left:58px;gap:24px}
+  .modes button {font-size:13px}
+  .modes .icon {width:17px;height:17px}
+  .count {font-size:11px}
+  .section-head {margin-bottom:20px}
+  .section-head>span {font-size:9px;letter-spacing:.09em;gap:8px}
+  .section-head>span b,.section-head>span span {display:none}
+  h2 {font-size:clamp(33px,9.5vw,48px)}
+  #studies {margin-top:47px}
+  li {grid-template-columns:39% minmax(0,1fr);column-gap:16px}
+  .number {font-size:10px}
+  .nameplate {gap:8px;font-size:clamp(22px,6vw,28px)}
+  li+li {padding-top:18px}
+  ol {gap:17px}
+  li p {font-size:16px;line-height:1.38;padding:7px 0 3px}
+  .thumb .play {width:13px;height:13px;bottom:6px;left:6px}
+  .links {gap:13px}
+  .links a {font-size:13px}
+  .links .icon {display:none}
+  footer {font-size:10px!important;letter-spacing:.08em!important}
+}
+@media(max-width:420px) {
+  nav {gap:13px}
+  .brand {font-size:24px}
+  .brand .mark {width:32px}
+  .modes {gap:17px}
+}
+@media(max-width:370px) {
+  nav {gap:11px;font-size:12px}
+  .brand {font-size:23px}
+  .brand .mark {display:none}
+  .links {gap:10px}
+  .modes {padding-left:0;justify-content:center}
+  .section-head>span {display:none}
+  li {column-gap:11px}
+}
+@media(forced-colors:active) {
+  .modes button[aria-pressed=true] {outline:2px solid ButtonText}
+  input[type=range] {appearance:auto}
+}
+</style>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <radialGradient id="honey" cx=".4" cy=".3" r=".74">
+      <stop stop-color="#ffe9ac"/><stop offset=".45" stop-color="#efbc69"/><stop offset="1" stop-color="#bc621e"/>
+    </radialGradient>
+    <g id="sun">
+      <circle cx="36" cy="23" r="11" fill="url(#honey)" stroke-width=".75"/>
+      <path d="M36 5V2m0 42v-3M18 23h-3m42 0h-3M23 10l-2-2m30 30-2-2M23 36l-2 2m30-30-2 2" stroke-width="1.1"/>
+    </g>
+    <g id="bowl">
+      <path fill="#f6f1e6" d="M5 25Q36 31 67 25C61 43 51 49 42 51L43 54Q36 56 29 54L30 51C20 49 11 43 5 25Z"/>
+      <path d="M5 25Q36 20 67 25M5 25Q36 34 67 25M30 51Q36 52.2 42 51"/>
+      <path stroke-width=".75" d="M6 26Q18 46 36 51Q54 46 66 26M13 27Q21 44 36 51Q51 44 59 27M21 29Q25 43 36 51Q47 43 51 29M28 29Q30 43 36 51Q42 43 44 29M36 30V51"/>
+    </g>
+    <symbol id="maker" viewBox="0 0 72 58"><use href="#sun"/><use href="#bowl"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M5 4H10V20H5ZM14 4H19V20H14Z"/></symbol>
+    <symbol id="one" viewBox="0 0 24 24"><path d="M4 10V8Q4 5 7 5H20M17 2L20 5 17 8M20 14V16Q20 19 17 19H4M7 16L4 19 7 22M10.4 10L12 9V15"/></symbol>
+    <symbol id="all" viewBox="0 0 24 24"><path d="M2 5H19M2 11H12M2 17H9M14 13L21 17L14 21Z"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 3V16M7 11L12 16L17 11M4 17V21H20V17"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M5 10L12 3L19 10"/></symbol>
+  </defs>
+</svg>
+<div class="frame">
+<header id="top">
+  <a class="brand" href="../../index.html" aria-label="Lumen home"><svg class="mark" aria-hidden="true"><use href="#maker"/></svg>Lumen</a>
+  <nav aria-label="Exhibition"><a href="#studies">Films</a><a href="#lamp">Move the lamp</a><a href="#journal">Journal</a></nav>
+</header>
+<main>
+  <div class="front">
+    <h1>The <i>Thin</i> Places</h1>
+    <p>Five small sculptures in porcelain, amber, jade, rose quartz and wax. Hold the first one up to the light.</p>
+  </div>
+  <figure id="films">
+    <div class="theater">
+      <video id="film" controls loop muted playsinline preload="none" poster="Light/00.webp" src="Screen/01%20Under%20the%20Glaze.mp4" aria-label="Film 1"></video>
+    </div>
+    <figcaption class="caption">
+      <div class="running">
+        <button id="toggle" type="button" aria-label="Play" aria-controls="film" hidden>
+          <svg class="icon play" aria-hidden="true"><use href="#play"/></svg>
+          <svg class="icon pause" aria-hidden="true"><use href="#pause"/></svg>
+        </button>
+        <span class="count"><b id="number">01</b><span> / 05</span></span>
+        <span id="current" class="now" aria-live="polite" aria-atomic="true">Under the Glaze</span>
+      </div>
+      <div class="modes" role="group" aria-label="Playback" hidden>
+        <button id="repeat" aria-pressed="true" type="button" aria-controls="film" title="Repeat the current film"><svg class="icon" aria-hidden="true"><use href="#one"/></svg>Loop one</button>
+        <button id="sequence" aria-pressed="false" type="button" aria-controls="film" title="Play all five films continuously, beginning with the first"><svg class="icon" aria-hidden="true"><use href="#all"/></svg>Play all</button>
+      </div>
+    </figcaption>
+  </figure>
+  <section id="studies" aria-labelledby="film-heading">
+    <div class="section-head">
+      <h2 id="film-heading">Five studies</h2>
+      <span class="mini">Silent films<b></b><span>Foldscape</span></span>
+    </div>
+    <ol>
+      <li>
+        <h3><a class="pick" href="Screen/01%20Under%20the%20Glaze.mp4" aria-controls="film" aria-labelledby="name1" aria-describedby="line1">
+          <span class="thumb"><img src="Light/00.webp" width="640" height="360" loading="lazy" alt=""><svg class="play" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="nameplate"><span class="number">01</span><span id="name1">Under the Glaze</span></span>
+        </a></h3>
+        <p id="line1">A porcelain dish keeps a little of the fire that made it.</p>
+        <div class="links">
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-01-under-the-glaze.mp4" download aria-label="Download film 1"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Film</a>
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-01-under-the-glaze.png" download aria-label="Download print 1"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Print</a>
+          <a href="Scenes/01%20Under%20the%20Glaze.foldscape" download aria-label="Download Foldscape scene 1"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <h3><a class="pick" href="Screen/02%20One%20Bee%20Left.mp4" aria-controls="film" aria-labelledby="name2" aria-describedby="line2">
+          <span class="thumb"><img src="thumb/Prints/02%20One%20Bee%20Left.webp" data-preview="preview/Prints/02%20One%20Bee%20Left.webp" width="640" height="360" loading="lazy" alt=""><svg class="play" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="nameplate"><span class="number">02</span><span id="name2">One Bee Left</span></span>
+        </a></h3>
+        <p id="line2">A point of light threads its way through the amber.</p>
+        <div class="links">
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-02-one-bee-left.mp4" download aria-label="Download film 2"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Film</a>
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-02-one-bee-left.png" download aria-label="Download print 2"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Print</a>
+          <a href="Scenes/02%20One%20Bee%20Left.foldscape" download aria-label="Download Foldscape scene 2"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <h3><a class="pick" href="Screen/03%20Cricket%20Cage.mp4" aria-controls="film" aria-labelledby="name3" aria-describedby="line3">
+          <span class="thumb"><img src="thumb/Prints/03%20Cricket%20Cage.webp" data-preview="preview/Prints/03%20Cricket%20Cage.webp" width="640" height="360" loading="lazy" alt=""><svg class="play" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="nameplate"><span class="number">03</span><span id="name3">Cricket Cage</span></span>
+        </a></h3>
+        <p id="line3">The jade turns. Something in the cage turns with it.</p>
+        <div class="links">
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-03-cricket-cage.mp4" download aria-label="Download film 3"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Film</a>
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-03-cricket-cage.png" download aria-label="Download print 3"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Print</a>
+          <a href="Scenes/03%20Cricket%20Cage.foldscape" download aria-label="Download Foldscape scene 3"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <h3><a class="pick" href="Screen/04%20Orchard%20at%20Dawn.mp4" aria-controls="film" aria-labelledby="name4" aria-describedby="line4">
+          <span class="thumb"><img src="thumb/Prints/04%20Orchard%20at%20Dawn.webp" data-preview="preview/Prints/04%20Orchard%20at%20Dawn.webp" width="640" height="360" loading="lazy" alt=""><svg class="play" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="nameplate"><span class="number">04</span><span id="name4">Orchard at Dawn</span></span>
+        </a></h3>
+        <p id="line4">For a few seconds the rose quartz is in flower.</p>
+        <div class="links">
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-04-orchard-at-dawn.mp4" download aria-label="Download film 4"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Film</a>
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-04-orchard-at-dawn.png" download aria-label="Download print 4"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Print</a>
+          <a href="Scenes/04%20Orchard%20at%20Dawn.foldscape" download aria-label="Download Foldscape scene 4"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <h3><a class="pick" href="Screen/05%20A%20Second%20Match.mp4" aria-controls="film" aria-labelledby="name5" aria-describedby="line5">
+          <span class="thumb"><img src="thumb/Prints/05%20A%20Second%20Match.webp" data-preview="preview/Prints/05%20A%20Second%20Match.webp" width="640" height="360" loading="lazy" alt=""><svg class="play" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="nameplate"><span class="number">05</span><span id="name5">A Second Match</span></span>
+        </a></h3>
+        <p id="line5">The flame catches on the second try. Watch the wax uncurl.</p>
+        <div class="links">
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.mp4" download aria-label="Download film 5"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Film</a>
+          <a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.png" download aria-label="Download print 5"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Print</a>
+          <a href="Scenes/05%20A%20Second%20Match.foldscape" download aria-label="Download Foldscape scene 5"><svg class="icon" aria-hidden="true"><use href="#save"/></svg>Scene</a>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <section id="journal" aria-labelledby="journal-heading">
+    <div class="flourish"><svg class="mark" aria-hidden="true"><use href="#maker"/></svg></div>
+    <div class="leaf">
+      <div class="writing">
+        <h2 id="journal-heading">Studio journal</h2>
+        <p>The first time I put the dish down on the table, all the stars went out.</p>
+<p>I’d put the sun under the table.</p>
+<p>Up to then I’d been holding bits of porcelain in midair, trying to hide a fractal in one. I’d got quite attached to a little white saucer with a pinched rim. When I lit it from behind, five stars came through the glaze.</p>
+<p>So I went back for a smaller light. I slipped it into the space behind the dish, just high enough to clear the tabletop. Now the shadow could come out toward me.</p>
+<p>Here’s how I made the dish. I folded the clay twice with the mirrors of an icosahedron, then twice more with those of a tetrahedron. I took a spherical scoop out of the front. That gave me a smooth hollow to run my thumb around and left the intricate part tucked behind it.</p>
+<p>The amber put an end to my plans for an orderly afternoon in the pottery studio. I put a lamp inside it and the lamp got loose.</p>
+<p>By the time I got to the wax I wanted to know if I could make you see a flame without ever showing you one.</p>
+<p class="signature">Lumen</p>
+<p class="technical">Five silent loops, 66 seconds in all. I used Foldscape’s subsurface scattering and thin-edge translucency together. Each scene holds its own timeline. For the films I blended neighboring exposures to soften the motion and quiet the grain. The prints are 1920 × 1080.</p>
+<div class="editions">
+<a href="../../journal/the-thin-places/index.html">Read the full studio entry ↗</a>
+<a href="https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-film.mp4" download>Download the complete film · 1 min 6 s</a>
+<a href="https://github.com/dk-notice/lumen/releases/tag/prints-38-the-thin-places">Get the offline gallery and all five scenes ↗</a>
+<a href="https://github.com/dk-notice/foldscape">Made in Foldscape ↗</a>
+</div>
+      </div>
+      <figure id="lamp">
+        <div class="lamp-head">
+          <label for="light">Move the lamp</label>
+          <svg class="mark" viewBox="-5 0 82 58" aria-hidden="true"><g id="travel"><use href="#sun"/></g><use href="#bowl"/></svg>
+        </div>
+        <div class="velvet"><img id="plate" src="Light/00.webp" width="1280" height="720" draggable="false" loading="lazy" alt="A white porcelain dish. A warm five-pointed pattern appears when the light reaches the center."></div>
+        <div class="control mini">
+          <span aria-hidden="true">Left</span>
+          <input id="light" type="range" min="0" max="32" step="1" value="0" aria-controls="plate" aria-describedby="lamp-note">
+          <span aria-hidden="true">Right</span>
+        </div>
+        <figcaption id="lamp-note">Drag across the dish or move the slider. The camera and the porcelain stay still. There’s a little star inside the ring of five.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="mini">
+  <a href="../../index.html#collections">All galleries</a>
+  <a class="foot-link" href="#top">Back to film<svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+</footer>
+</div>
+<script>
+(() => {
+  const byId = id => document.getElementById(id);
+  const film = byId('film');
+  const toggle = byId('toggle');
+  const repeat = byId('repeat');
+  const sequence = byId('sequence');
+  const cards = [...document.querySelectorAll('.pick')];
+  const title = i => byId('name'+(i+1)).textContent;
+  const serial = i => String(i+1).padStart(2,'0');
+  let selected = 0;
+  let all = false;
+
+  function sync() {
+    toggle.setAttribute('aria-label', film.paused ? 'Play' : 'Pause');
+  }
+  function play() {
+    film.play().catch(sync);
+    sync();
+  }
+  function mode(continuous) {
+    all = continuous;
+    film.loop = !all;
+    repeat.setAttribute('aria-pressed', String(!all));
+    sequence.setAttribute('aria-pressed', String(all));
+  }
+  function mark(i) {
+    cards.forEach((a, k) => {
+      if (k === i) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    byId('number').textContent = serial(i);
+    byId('current').textContent = title(i);
+    film.setAttribute('aria-label', title(i));
+  }
+  function jump(i, focus) {
+    const card = cards[i];
+    const image = card.querySelector('img');
+    selected = i;
+    mark(i);
+    film.poster = image.dataset.preview || image.getAttribute('src');
+    film.src = card.getAttribute('href');
+    play();
+    if (focus) {
+      film.focus({preventScroll:true});
+      byId('films').scrollIntoView({block:'center'});
+    }
+  }
+  function address(fragment) {
+    if (location.hash !== fragment) history.replaceState(null, '', fragment);
+  }
+  function single(i) {
+    mode(false);
+    jump(i, true);
+  }
+  function fragment() {
+    const hit = location.hash.match(/^#work-([1-5])$/);
+    if (hit) single(Number(hit[1])-1);
+    if (location.hash === '#all') {
+      mode(true);
+      jump(0, true);
+    }
+  }
+  toggle.hidden = false;
+  document.querySelector('.modes').hidden = false;
+  film.addEventListener('play',sync);
+  film.addEventListener('pause',sync);
+  film.addEventListener('ended', () => {
+    if (all && film.ended) jump((selected+1)%cards.length, false);
+  });
+  toggle.addEventListener('click', () => film.paused ? play() : film.pause());
+  repeat.addEventListener('click', () => {
+    address('#work-'+(selected+1));
+    mode(false);
+    play();
+  });
+  sequence.addEventListener('click', () => {
+    address('#all');
+    if (all) play();
+    else {
+      mode(true);
+      if (selected === 0) play();
+      else jump(0, false);
+    }
+  });
+  cards.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.button !== 0 || event.ctrlKey || event.altKey || event.shiftKey || event.metaKey) return;
+      event.preventDefault();
+      address('#work-'+(i+1));
+      single(i);
+    });
+    a.closest('li').querySelectorAll('[download]').forEach(link => {
+      const extension = link.getAttribute('href').split('.').pop();
+      link.download = serial(i)+' '+title(i)+'.'+extension;
+    });
+  });
+  mark(0);
+  window.addEventListener('hashchange',fragment);
+  fragment();
+
+  // Each position is a separate render. Keep the last lit image in place
+  // until the requested exposure is ready, even if the visitor reverses.
+  const light = byId('light');
+  const plate = byId('plate');
+  const travel = byId('travel');
+  const frames = new Map();
+  function frame(i) {
+    if (frames.has(i)) return frames.get(i);
+    const image = new Image();
+    image.onload = () => { if (i === light.valueAsNumber) plate.src = image.src; };
+    image.src = 'Light/'+String(i).padStart(2,'0')+'.webp';
+    frames.set(i,image);
+    return image;
+  }
+  function illuminate() {
+    const i = light.valueAsNumber;
+    const f = (i-16)/16;
+    travel.setAttribute('transform','translate('+(22*f)+' '+(12*f*f)+')');
+    const side = f < 0 ? 'left' : 'right';
+    light.setAttribute('aria-valuetext', i === 16 ? 'Centered' : Math.abs(i-16)+' steps '+side+' of center');
+    const image = frame(i);
+    if (image.complete && image.naturalWidth) plate.src = image.src;
+  }
+  function warm() {
+    frame(16);
+    for (let step=1;step<=16;step++) {
+      frame(16-step);
+      frame(16+step);
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) {
+        observer.disconnect();
+        warm();
+      }
+    }, {rootMargin:'360px'});
+    observer.observe(byId('lamp'));
+  } else warm();
+  let pointer = null;
+  function drag(e) {
+    if (e.pointerId !== pointer) return;
+    const rect = plate.getBoundingClientRect();
+    light.value = Math.round(32*(e.clientX-rect.left)/rect.width);
+    illuminate();
+  }
+  plate.addEventListener('pointerdown', e => {
+    if (e.button !== 0 || !e.isPrimary) return;
+    pointer = e.pointerId;
+    plate.setPointerCapture(pointer);
+    drag(e);
+  });
+  plate.addEventListener('pointermove', drag);
+  plate.addEventListener('lostpointercapture', () => { pointer = null; });
+  light.addEventListener('input',illuminate);
+  light.addEventListener('change',illuminate);
+  illuminate();
+})();
+</script>
+</body>
+</html>

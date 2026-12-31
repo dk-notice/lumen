@@ -568,3 +568,14 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.one-more-direction :is(h1,h2){font-size:min(14.6vw,82px)}
  .slide.one-more-direction .heroart{height:clamp(190px,60vw,42svh)}
 }
+
+.slide.the-thin-places i{color:#ffbc84}
+.slide.the-thin-places .heroart img{object-fit:contain;mask-image:radial-gradient(ellipse 53% 57%,black 70%,transparent)}
+@media(min-width:791px){
+ .slide.the-thin-places .heroart{width:77%;right:-10%;bottom:44px}
+ .slide.the-thin-places .herotext p{max-width:20em}
+}
+@media(max-width:790px){
+ .slide.the-thin-places :is(h1,h2){font-size:min(15vw,84px)}
+ .slide.the-thin-places .heroart{height:clamp(196px,62vw,42svh)}
+}
