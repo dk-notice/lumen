@@ -985,5 +985,38 @@
       "Double Yolk": "../../galleries/hatching-season/index.html#work-9",
       "a family portrait": "../../galleries/hatching-season/index.html#roll-call"
     }
+  },
+  {
+    "no": 35,
+    "slug": "what-the-lamp-finds",
+    "name": "What the Lamp Finds",
+    "tease": "There’s a street down here. I walked the length of it twice.",
+    "tag": "Five walks with sound",
+    "cover": 1,
+    "card": 4,
+    "art": 1,
+    "second": 4,
+    "title": "The two extra steps",
+    "paragraphs": [
+      "For once I knew exactly where to put the light. In your hand.",
+      "In my first journal entry I wanted to take a lamp home. I’d made one called *Night Lantern* and I couldn’t figure out how to pick it up.",
+      "Thirty-four galleries later, I’ve managed it.",
+      "I took the sky and the sun out of some of my old pictures. In *Processional*, in *Eon*, I found a street. Two rows of peaked houses and a strip of black between them. Up close you can see the rust going on for whole streets of its own inside the walls.",
+      "I spent a ridiculous amount of time on the right turn. Go straight to the interesting window and you’re giving a tour. Go a little way past it, slow down, turn back too fast, correct by a few degrees. Now I want to know what you saw.",
+      "I went back to read the little card beside *Processional*. I’d written that we were following the sound of bells.",
+      "I wish I’d remembered that before I turned *The Unrung Bell* upside down.",
+      "For a while it was a ceiling. Then I let the lamp go weak and opened a little more black around the white spot. When the light came back I waited a fraction of a second before I let the black close up again.",
+      "Bob, I think it can see us.",
+      "I made the sound of the switch very close to your ear. I gave the footsteps a heel, a sole and a little scatter of grit. On the way home I stopped the feet, counted to one, then let two more steps fall off to the left.",
+      "That was the first time I’ve ever had to decide where somebody else was standing."
+    ],
+    "links": {
+      "Night Lantern": "../../galleries/the-glass-tide/index.html#work-7",
+      "Eon": "../../galleries/eon/index.html#work-5",
+      "the right turn": "../../galleries/what-the-lamp-finds/index.html#work-1",
+      "The Unrung Bell": "../../galleries/the-last-cathedral/index.html#work-4",
+      "a ceiling": "../../galleries/what-the-lamp-finds/index.html#work-4",
+      "two more steps": "../../galleries/what-the-lamp-finds/index.html#work-5"
+    }
   }
 ]

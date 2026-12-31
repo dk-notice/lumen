@@ -1,0 +1,6072 @@
+{
+  "format" : "foldscape-scene",
+  "scene" : {
+    "camera" : {
+      "distance" : 1,
+      "fieldOfView" : 55.55098250454622,
+      "pitch" : -86.41539847285931,
+      "target" : [
+        -0.010260292,
+        -0.682515615,
+        0.044244606
+      ],
+      "yaw" : 3.057291483391186
+    },
+    "fractal" : {
+      "boxFold" : true,
+      "boxFoldLimit" : 1.183227201356585,
+      "centre" : [
+        1.475,
+        0.236,
+        0.228
+      ],
+      "cutout" : {
+        "azimuth" : -126,
+        "center" : [
+          -0.9,
+          0.5,
+          -0.65
+        ],
+        "elevation" : 24,
+        "kind" : "off",
+        "offset" : 0,
+        "radius" : 1.15
+      },
+      "foldPasses" : 1,
+      "foldSmoothness" : 0,
+      "foldsTwice" : false,
+      "iterations" : 13,
+      "mengerFold" : false,
+      "mengerOffset" : 0.5,
+      "midFoldSplit" : 0,
+      "planes" : [
+        {
+          "normal" : [
+            0,
+            0,
+            1
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            1,
+            0,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.7071067811865475,
+            0,
+            -0.7071067811865476
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.3826834323650898,
+            0,
+            -0.9238795325112867
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.19509032201612825,
+            0,
+            -0.9807852804032304
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            1,
+            0
+          ],
+          "offset" : 0
+        }
+      ],
+      "postTransform" : {
+        "rotation" : [
+          -23.48356484038991,
+          1,
+          -9
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "preTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "rotateBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "rotationStep" : [
+        0,
+        0,
+        0
+      ],
+      "scale" : 2.445466789243671,
+      "schedule" : {
+        "boxFold" : false,
+        "centre" : [
+          1,
+          1,
+          1
+        ],
+        "fold" : "same",
+        "isEnabled" : false,
+        "mengerFold" : false,
+        "scale" : 2.5,
+        "sphereFold" : false,
+        "startIteration" : 3
+      },
+      "shape" : {
+        "kind" : "box",
+        "rounding" : 0,
+        "size" : 0.4398094412673464,
+        "thickness" : 0.25
+      },
+      "shiftBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "slice4D" : {
+        "centreW" : 0.5,
+        "foldAngle" : 0,
+        "isEnabled" : false,
+        "sliceW" : 0,
+        "xw" : 0,
+        "yw" : 0,
+        "zw" : 0
+      },
+      "sphereFold" : true,
+      "sphereInnerRadius" : 0.3297222075601173,
+      "sphereOuterRadius" : 1.523,
+      "warp" : {
+        "bend" : 0,
+        "inversionCenter" : [
+          0,
+          -2,
+          0
+        ],
+        "inversionEnabled" : false,
+        "inversionRadius" : 1.5,
+        "maxMarchDistance" : 60,
+        "repeatMode" : "off",
+        "repeatSpacing" : [
+          4,
+          4,
+          4
+        ],
+        "repeatX" : true,
+        "repeatY" : false,
+        "repeatZ" : true,
+        "twist" : 0,
+        "warpAxis" : "y"
+      }
+    },
+    "ground" : {
+      "amount" : 1,
+      "colour" : [
+        0.25,
+        0.25,
+        0.25
+      ],
+      "height" : -1,
+      "isShown" : false,
+      "metal" : 0,
+      "radius" : 3,
+      "rippleAngle" : 0,
+      "ripplePattern" : "choppy",
+      "ripplePhase" : 0,
+      "rippleSize" : 0.3,
+      "ripples" : 0,
+      "roughness" : 1,
+      "shape" : "endless"
+    },
+    "lens" : {
+      "aperture" : 0,
+      "bokehBlades" : 0,
+      "bokehRotation" : 0,
+      "focus" : 1
+    },
+    "lighting" : {
+      "backgroundBrightness" : 0,
+      "backgroundHorizon" : [
+        0,
+        0,
+        0
+      ],
+      "backgroundZenith" : [
+        0,
+        0,
+        0
+      ],
+      "bounces" : 1,
+      "emissiveIsOn" : false,
+      "emissiveMultiplier" : 1,
+      "fog" : {
+        "amount" : 1,
+        "anisotropy" : 0.6,
+        "distance" : 40,
+        "hug" : 0,
+        "isShown" : false,
+        "scatter" : 0
+      },
+      "haloSize" : 13.70415528025014,
+      "haloStrength" : 0,
+      "lights" : [
+        {
+          "azimuth" : 0,
+          "beamEdge" : 0.94,
+          "beamWidth" : 82,
+          "brightness" : 1.016948,
+          "colour" : [
+            0.5356416093153108,
+            0.9239933352518732,
+            0.9828262550537913
+          ],
+          "distanceAhead" : 0.045,
+          "elevation" : 0,
+          "falloff" : 0.73,
+          "followsCamera" : false,
+          "isOn" : true,
+          "kind" : "headlight",
+          "localDistance" : 1,
+          "localRadius" : 0.05,
+          "size" : 6
+        }
+      ],
+      "separateBackground" : true,
+      "skyBrightness" : 0,
+      "skyHorizon" : [
+        0.58,
+        0.66,
+        0.78
+      ],
+      "skyIsOn" : false,
+      "skyZenith" : [
+        0.28,
+        0.4,
+        0.66
+      ],
+      "sunAzimuth" : 126.2538377374448,
+      "sunBrightness" : 0,
+      "sunColour" : [
+        0.94,
+        0.96,
+        1
+      ],
+      "sunElevation" : 18.986605112988904,
+      "sunFollowsCamera" : false,
+      "sunIsOn" : false,
+      "sunSize" : 4.581220085277059
+    },
+    "material" : {
+      "absorptionDepth" : 1,
+      "bump" : 0.141,
+      "bumpPattern" : "grain",
+      "bumpSize" : 0.018,
+      "coat" : 0.104,
+      "coatDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "coatRoughness" : 0.28,
+      "cutFace" : {
+        "amount" : 1,
+        "coat" : 0,
+        "colour" : [
+          0.6382832153523972,
+          0.34239163959260344,
+          0.09462962659456918
+        ],
+        "colourAmount" : 1,
+        "emission" : 0,
+        "isEnabled" : false,
+        "metal" : 0,
+        "roughness" : 0.15
+      },
+      "emissionDriver" : {
+        "high" : 0.025,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "emissionDriverColour" : [
+        1,
+        0.47699978456654196,
+        0.0835351274258047
+      ],
+      "glitterSmoothing" : 0,
+      "gradientClamp" : true,
+      "gradientColours" : [
+        [
+          0.006040593654849813,
+          0.00775102739766061,
+          0.011881334434813666
+        ],
+        [
+          0.026548682828472912,
+          0.02422294206753424,
+          0.03287591694838383
+        ],
+        [
+          0.08464151072542946,
+          0.03287591694838383,
+          0.08241420588845923
+        ],
+        [
+          0.23489525921588023,
+          0.07805658995810189,
+          0.10363409665513738
+        ],
+        [
+          0.4761772653974402,
+          0.36859092219748707,
+          0.2388279842720483
+        ],
+        [
+          0.20109572962134564,
+          0.267358060183772,
+          0.22331040834112742
+        ],
+        [
+          0.5795466117825252,
+          0.598941789493296,
+          0.4995052766030301
+        ],
+        [
+          0.907547199521614,
+          0.8045591138945669,
+          0.5859729839496614
+        ]
+      ],
+      "gradientCount" : 8,
+      "gradientCurve" : "smooth",
+      "gradientEmissions" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gradientMax" : 1,
+      "gradientMidpoints" : [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "gradientMin" : 0.07,
+      "gradientOffset" : 0,
+      "gradientPositions" : [
+        0,
+        0.132,
+        0.266,
+        0.418,
+        0.546,
+        0.683,
+        0.834,
+        1
+      ],
+      "gradientRepeat" : 1,
+      "gradientSource" : "cavity",
+      "ior" : 1.5,
+      "mask" : {
+        "bump" : 0,
+        "coat" : 0,
+        "feather" : 0.05,
+        "metal" : 1,
+        "position" : 0.5,
+        "roughness" : 0.15,
+        "source" : "off",
+        "tint" : [
+          1,
+          0.5704815954749093,
+          0.09462962659456918
+        ],
+        "tintAmount" : 0,
+        "width" : 0.25
+      },
+      "metal" : 0.18,
+      "metalDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "roughness" : 0.358,
+      "roughnessDriver" : {
+        "high" : 0.15,
+        "low" : 1,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "sheen" : 0,
+      "sheenColour" : [
+        0.8900054069935289,
+        0.8688993866725532,
+        0.8275708303626798
+      ],
+      "sheenRoughness" : 0.5,
+      "slopeAmount" : 0,
+      "slopeAngle" : 60,
+      "subsurface" : 0,
+      "subsurfaceColour" : [
+        0.8900054069935289,
+        0.47699978456654196,
+        0.26327340845612224
+      ],
+      "subsurfaceDepth" : 0.15,
+      "top" : [
+        0.6038273388553378,
+        0.5542217602988447,
+        0.46236136930676214
+      ],
+      "translucency" : 0,
+      "translucencyColour" : [
+        1,
+        0.5704815954749093,
+        0.23302199930143813
+      ],
+      "translucencyDepth" : 0.15,
+      "transmission" : 0
+    },
+    "placement" : {
+      "position" : [
+        0,
+        0,
+        0
+      ],
+      "rotation" : [
+        180,
+        0,
+        0
+      ],
+      "size" : 1
+    },
+    "post" : {
+      "bloom" : 0.12,
+      "bloomRadius" : 0.36,
+      "bloomThreshold" : 0.65,
+      "chromaticAberration" : 0,
+      "curve" : {
+        "all" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "blue" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "green" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "red" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        }
+      },
+      "depthAberration" : 0,
+      "exposure" : 0,
+      "grade" : {
+        "all" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "blue" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "green" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "red" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        }
+      },
+      "grain" : 0.018,
+      "lensDistortion" : 0.085,
+      "toneMap" : "aces",
+      "vignette" : 0.56
+    }
+  },
+  "timeline" : {
+    "cameraPath" : "smooth",
+    "length" : 17,
+    "tracks" : {
+      "camera" : [
+        {
+          "easing" : "steady",
+          "id" : "430A3143-CB40-4227-90B6-3E5F82474BB3",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.94,
+              "fieldOfView" : 59,
+              "pitch" : -34.376995690963156,
+              "target" : [
+                -0.660551939,
+                -1.425020753,
+                0.183280685
+              ],
+              "yaw" : 18.519962408203344
+            }
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "steady",
+          "id" : "0B132FE6-78EA-424C-AAEF-3AC7C739F994",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.940200175236363,
+              "fieldOfView" : 58.99016297285075,
+              "pitch" : -34.22492211945381,
+              "target" : [
+                -0.660558129,
+                -1.425870472,
+                0.181120035
+              ],
+              "yaw" : 18.42677975719418
+            }
+          },
+          "time" : 0.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "360D0F38-C481-44D8-A31F-4FC4A32BD2AF",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9407764282071412,
+              "fieldOfView" : 58.9622462231938,
+              "pitch" : -34.53517134607715,
+              "target" : [
+                -0.658489781,
+                -1.420650533,
+                0.179924291
+              ],
+              "yaw" : 18.30401852649221
+            }
+          },
+          "time" : 0.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "948C5F99-33A9-4CE2-A957-F99E7F262B0E",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9416923498048682,
+              "fieldOfView" : 58.91864124871535,
+              "pitch" : -35.32560092562342,
+              "target" : [
+                -0.655318581,
+                -1.408850577,
+                0.179820073
+              ],
+              "yaw" : 18.242891390996938
+            }
+          },
+          "time" : 0.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "F0796CAE-7754-4E77-B446-37FFEB699B9A",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9429115309220769,
+              "fieldOfView" : 58.861739547101614,
+              "pitch" : -36.38385712100339,
+              "target" : [
+                -0.650283097,
+                -1.392649809,
+                0.178707511
+              ],
+              "yaw" : 18.14671233233878
+            }
+          },
+          "time" : 0.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "4B0192DB-9470-4C29-A860-303ECCA06E84",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9443975624513011,
+              "fieldOfView" : 58.79393261603878,
+              "pitch" : -37.459526707231824,
+              "target" : [
+                -0.643173508,
+                -1.374821562,
+                0.174761552
+              ],
+              "yaw" : 17.94385084180256
+            }
+          },
+          "time" : 0.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "FA78A04B-F86B-429F-B6B2-DB8F4ED6E8C2",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9461140352850741,
+              "fieldOfView" : 58.71761195321307,
+              "pitch" : -38.482254994348935,
+              "target" : [
+                -0.635819635,
+                -1.356175545,
+                0.168793346
+              ],
+              "yaw" : 17.764193812788484
+            }
+          },
+          "time" : 0.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "FF4E8AF5-6D33-4379-8A8A-B53A92DC75FA",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9480245403159292,
+              "fieldOfView" : 58.63516905631068,
+              "pitch" : -39.55137234955447,
+              "target" : [
+                -0.628973557,
+                -1.335766021,
+                0.16297995
+              ],
+              "yaw" : 17.697907909264572
+            }
+          },
+          "time" : 0.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "A014D07E-3153-44B9-8DB7-B9FC9901F29B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9500926684363997,
+              "fieldOfView" : 58.54899542301781,
+              "pitch" : -40.741336944091856,
+              "target" : [
+                -0.620627707,
+                -1.313263816,
+                0.158217299
+              ],
+              "yaw" : 17.605444651548993
+            }
+          },
+          "time" : 1
+        },
+        {
+          "easing" : "steady",
+          "id" : "9133A2A6-E2BF-479B-8ED9-4691EAAA8FBC",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9522820105390195,
+              "fieldOfView" : 58.46148255102066,
+              "pitch" : -41.99838465711625,
+              "target" : [
+                -0.609391795,
+                -1.290072062,
+                0.153968953
+              ],
+              "yaw" : 17.356176166777104
+            }
+          },
+          "time" : 1.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "56C6AE33-8AE1-40DE-8435-26B964ADFFEC",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9545561575163214,
+              "fieldOfView" : 58.37502193800544,
+              "pitch" : -43.25388912998502,
+              "target" : [
+                -0.596409565,
+                -1.267757302,
+                0.150007971
+              ],
+              "yaw" : 17.019830029173878
+            }
+          },
+          "time" : 1.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "93EE610A-E0D6-4292-B907-15ACF228E607",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9568787002608392,
+              "fieldOfView" : 58.29200508165836,
+              "pitch" : -44.560865713611726,
+              "target" : [
+                -0.58226548,
+                -1.246300567,
+                0.146965412
+              ],
+              "yaw" : 16.648361120746728
+            }
+          },
+          "time" : 1.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "80C4566B-4B4D-4C80-9EA4-D990C665D83B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9592132296651061,
+              "fieldOfView" : 58.21482347966561,
+              "pitch" : -46.02831073916612,
+              "target" : [
+                -0.565553219,
+                -1.22472104,
+                0.14519658
+              ],
+              "yaw" : 16.12367677792063
+            }
+          },
+          "time" : 1.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "621C474B-37C7-4816-906B-2675AFEB86F8",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9615233366216557,
+              "fieldOfView" : 58.145868629713405,
+              "pitch" : -47.62836575265561,
+              "target" : [
+                -0.546374188,
+                -1.202915207,
+                0.143678724
+              ],
+              "yaw" : 15.397507132140266
+            }
+          },
+          "time" : 1.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "26CC79FF-1FBA-4FB5-8915-B16CEA7E1839",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9637726120230211,
+              "fieldOfView" : 58.087532029487946,
+              "pitch" : -49.14984729129887,
+              "target" : [
+                -0.527794198,
+                -1.181793324,
+                0.140238489
+              ],
+              "yaw" : 14.627041964237696
+            }
+          },
+          "time" : 1.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "7836BE09-35AD-4FD0-848B-CDE8CBC44105",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9659246467617358,
+              "fieldOfView" : 58.04220517667543,
+              "pitch" : -50.38625425161164,
+              "target" : [
+                -0.511956044,
+                -1.161733862,
+                0.133601415
+              ],
+              "yaw" : 13.906169443429466
+            }
+          },
+          "time" : 1.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "C9B165EA-2C1D-4A05-AB93-B723E6796B9A",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9679430317303335,
+              "fieldOfView" : 58.01227956896207,
+              "pitch" : -51.33603243230464,
+              "target" : [
+                -0.497806559,
+                -1.142205111,
+                0.125787853
+              ],
+              "yaw" : 13.115910582596687
+            }
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "steady",
+          "id" : "C1D7C488-6E65-4B20-A766-2C0DCC2727A0",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9697913578213474,
+              "fieldOfView" : 58.000146704034066,
+              "pitch" : -52.17338305152572,
+              "target" : [
+                -0.483974133,
+                -1.123354366,
+                0.121161164
+              ],
+              "yaw" : 12.187101326391579
+            }
+          },
+          "time" : 2.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "A649AF0B-D9BE-4DBF-AFC5-506F3CF0C347",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9716193721598717,
+              "fieldOfView" : 58,
+              "pitch" : -53.14090244885666,
+              "target" : [
+                -0.466423101,
+                -1.105354276,
+                0.122086381
+              ],
+              "yaw" : 10.91310212741136
+            }
+          },
+          "time" : 2.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "783FDC90-F391-4D17-B924-6C28EB7898CC",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9736604574059092,
+              "fieldOfView" : 58,
+              "pitch" : -54.366281925246405,
+              "target" : [
+                -0.439738234,
+                -1.087839681,
+                0.126692384
+              ],
+              "yaw" : 8.930182002415979
+            }
+          },
+          "time" : 2.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "6C112542-82B8-4377-83DA-7F5FB2C9322A",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9758454824678361,
+              "fieldOfView" : 58,
+              "pitch" : -55.725438762507366,
+              "target" : [
+                -0.40496458,
+                -1.071047133,
+                0.13145029
+              ],
+              "yaw" : 6.275249318032752
+            }
+          },
+          "time" : 2.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "637D006F-8AE1-4A9A-A2E8-4AA3805A58B7",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9781017676217122,
+              "fieldOfView" : 58,
+              "pitch" : -57.12197788918989,
+              "target" : [
+                -0.364171591,
+                -1.053363214,
+                0.135121684
+              ],
+              "yaw" : 3.081165609008735
+            }
+          },
+          "time" : 2.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "F3969199-F9FE-46E8-A0B4-F1A3515CF020",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9803566331435972,
+              "fieldOfView" : 58,
+              "pitch" : -58.469717471162284,
+              "target" : [
+                -0.321049643,
+                -1.03370781,
+                0.138263282
+              ],
+              "yaw" : -0.3351767652220164
+            }
+          },
+          "time" : 2.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "EB34A1C1-1219-404F-AF80-3968E977A11B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9825373993095512,
+              "fieldOfView" : 58,
+              "pitch" : -59.634662587465385,
+              "target" : [
+                -0.277883585,
+                -1.012999517,
+                0.140720326
+              ],
+              "yaw" : -3.7622998661455997
+            }
+          },
+          "time" : 2.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "0ADD4FB6-FE75-4DB5-8CFB-0E3291AB79D5",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9845713863956338,
+              "fieldOfView" : 58,
+              "pitch" : -60.50310283795519,
+              "target" : [
+                -0.234545483,
+                -0.993122669,
+                0.141962361
+              ],
+              "yaw" : -7.202277622693474
+            }
+          },
+          "time" : 3
+        },
+        {
+          "easing" : "steady",
+          "id" : "8890315F-244D-4881-87BE-8B81795D9604",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9863859146779049,
+              "fieldOfView" : 58,
+              "pitch" : -61.10305523773571,
+              "target" : [
+                -0.191455213,
+                -0.975228607,
+                0.142773453
+              ],
+              "yaw" : -10.589384669748098
+            }
+          },
+          "time" : 3.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "DBE60076-38BB-4617-99B1-DBA982EB9AAB",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9879083044324245,
+              "fieldOfView" : 58,
+              "pitch" : -61.57614252731222,
+              "target" : [
+                -0.150910575,
+                -0.95963467,
+                0.144614914
+              ],
+              "yaw" : -13.684660281649062
+            }
+          },
+          "time" : 3.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "E37A65C0-8A32-449F-9C02-19EB07DF5F59",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9890658759352523,
+              "fieldOfView" : 58,
+              "pitch" : -62.00739501790784,
+              "target" : [
+                -0.114679571,
+                -0.947070244,
+                0.147429459
+              ],
+              "yaw" : -16.334558071515477
+            }
+          },
+          "time" : 3.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "BAFFC2A5-7002-434E-AF99-F7D946C52852",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.989785949462448,
+              "fieldOfView" : 58,
+              "pitch" : -62.34079534493032,
+              "target" : [
+                -0.082972775,
+                -0.939110538,
+                0.148761918
+              ],
+              "yaw" : -18.53469135979538
+            }
+          },
+          "time" : 3.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "CA97D76F-C7C0-45AE-A9EA-47717EC2BEDB",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9899803455495044,
+              "fieldOfView" : 58,
+              "pitch" : -62.48011684019322,
+              "target" : [
+                -0.0567663,
+                -0.936853849,
+                0.144776042
+              ],
+              "yaw" : -20.156506039836437
+            }
+          },
+          "time" : 3.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "79C38F23-A263-4B6A-A3E2-CD5FC812CFB3",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.988430555730801,
+              "fieldOfView" : 58,
+              "pitch" : -62.36427181287996,
+              "target" : [
+                -0.034034026,
+                -0.940486319,
+                0.132887154
+              ],
+              "yaw" : -21.406151397655442
+            }
+          },
+          "time" : 3.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "F93E205E-EDCB-4EC2-9AC1-FD0AD125DB62",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9848880230146335,
+              "fieldOfView" : 58,
+              "pitch" : -62.03345809879518,
+              "target" : [
+                -0.013264437,
+                -0.94701108,
+                0.113696588
+              ],
+              "yaw" : -22.511293051976885
+            }
+          },
+          "time" : 3.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "DCAD81B6-5D72-4E86-B5C6-215D441048CD",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9800351935987638,
+              "fieldOfView" : 58,
+              "pitch" : -61.45054197232359,
+              "target" : [
+                0.006442862,
+                -0.953429067,
+                0.089011888
+              ],
+              "yaw" : -23.586193218304313
+            }
+          },
+          "time" : 4
+        },
+        {
+          "easing" : "steady",
+          "id" : "C4FE84AA-A6DC-4CC7-AC5C-79D9E294325D",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9745545136809534,
+              "fieldOfView" : 58,
+              "pitch" : -60.534885594753156,
+              "target" : [
+                0.025931224,
+                -0.95958135,
+                0.061566434
+              ],
+              "yaw" : -24.639223098385994
+            }
+          },
+          "time" : 4.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "9192FEA1-3A03-4485-A67C-B79CBADD5B22",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9691284294589639,
+              "fieldOfView" : 58,
+              "pitch" : -59.400559780853094,
+              "target" : [
+                0.044062343,
+                -0.966898184,
+                0.035317421
+              ],
+              "yaw" : -25.514058246318243
+            }
+          },
+          "time" : 4.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "6BAC2A9F-65CA-46C9-A65F-6153CAF08821",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.964439387130557,
+              "fieldOfView" : 58,
+              "pitch" : -58.40307794067308,
+              "target" : [
+                0.059160842,
+                -0.975406179,
+                0.01431331
+              ],
+              "yaw" : -26.16222183487774
+            }
+          },
+          "time" : 4.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "C7BA46A8-A18D-4153-8976-DB45E7DB11CA",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9611698328934942,
+              "fieldOfView" : 58,
+              "pitch" : -57.880869377549296,
+              "target" : [
+                0.070624926,
+                -0.982561692,
+                9.715e-06
+              ],
+              "yaw" : -26.666313342818416
+            }
+          },
+          "time" : 4.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "E9F5B9F3-A086-4191-9563-228332C62782",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -57.91026728575324,
+              "target" : [
+                0.078058889,
+                -0.984962527,
+                -0.009782299
+              ],
+              "yaw" : -26.957531529721383
+            }
+          },
+          "time" : 4.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "32DCD6E3-65C1-40D3-BA9E-959E3ED9D103",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -58.146143297155554,
+              "target" : [
+                0.082249688,
+                -0.982630187,
+                -0.020403157
+              ],
+              "yaw" : -26.873523814031376
+            }
+          },
+          "time" : 4.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "832723BF-DED0-4292-95FA-C670FE098B2B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -58.28342942169162,
+              "target" : [
+                0.085202291,
+                -0.977293736,
+                -0.034304641
+              ],
+              "yaw" : -26.45435931643212
+            }
+          },
+          "time" : 4.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "0B44D6DE-03D0-4E11-8D10-C9EE1C5C6EE4",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -58.36743471387054,
+              "target" : [
+                0.088054069,
+                -0.969118574,
+                -0.048766259
+              ],
+              "yaw" : -25.889311541142355
+            }
+          },
+          "time" : 5
+        },
+        {
+          "easing" : "steady",
+          "id" : "B6100A3B-4785-4730-93CE-286679D04402",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -58.47924759864826,
+              "target" : [
+                0.090727076,
+                -0.95894915,
+                -0.061638444
+              ],
+              "yaw" : -25.24757860027625
+            }
+          },
+          "time" : 5.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "1B5CD6DA-6E7C-4B42-990F-26741199021C",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96,
+              "fieldOfView" : 58,
+              "pitch" : -58.59237499426457,
+              "target" : [
+                0.092792336,
+                -0.94882095,
+                -0.073344314
+              ],
+              "yaw" : -24.4671915459466
+            }
+          },
+          "time" : 5.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "F6EF99E5-08DF-452D-862F-FAFABCFAA66C",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9606796168294515,
+              "fieldOfView" : 57.989857760614974,
+              "pitch" : -58.93832749106972,
+              "target" : [
+                0.092394887,
+                -0.937342837,
+                -0.081339674
+              ],
+              "yaw" : -23.486334956613906
+            }
+          },
+          "time" : 5.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "977F4824-AB2B-4840-B9CB-8DB7F6CFCFEE",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9638169196093163,
+              "fieldOfView" : 57.941229201950875,
+              "pitch" : -60.35832300400325,
+              "target" : [
+                0.083359451,
+                -0.91561382,
+                -0.075169418
+              ],
+              "yaw" : -22.098889393616673
+            }
+          },
+          "time" : 5.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "D31A8C94-B90C-403A-A76D-20849D73CC34",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.96887007513148,
+              "fieldOfView" : 57.85842006456214,
+              "pitch" : -62.79095389715029,
+              "target" : [
+                0.066940354,
+                -0.886035928,
+                -0.054694636
+              ],
+              "yaw" : -20.35459098858662
+            }
+          },
+          "time" : 5.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "EC75FA45-C1BE-486C-A420-1517F47042F7",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9751347257700976,
+              "fieldOfView" : 57.7480958796538,
+              "pitch" : -66.03098614478114,
+              "target" : [
+                0.044782885,
+                -0.852456604,
+                -0.021917956
+              ],
+              "yaw" : -18.197811531557388
+            }
+          },
+          "time" : 5.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "B9CC8F4A-A828-41B6-BCD1-8B591069B6AE",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9819065138993238,
+              "fieldOfView" : 57.6169221784309,
+              "pitch" : -69.69440778579512,
+              "target" : [
+                0.020957747,
+                -0.819183717,
+                0.018592905
+              ],
+              "yaw" : -15.747663527671639
+            }
+          },
+          "time" : 5.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "3BC5F609-A391-48A7-ABCB-F130131B070F",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9884810818933133,
+              "fieldOfView" : 57.47156449209846,
+              "pitch" : -73.3164440774722,
+              "target" : [
+                0.000115162,
+                -0.7893718,
+                0.06031982
+              ],
+              "yaw" : -13.269780691248656
+            }
+          },
+          "time" : 6
+        },
+        {
+          "easing" : "steady",
+          "id" : "DF3C1AD2-96DD-4DDA-BC00-96FCEFD8203B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9941540721262209,
+              "fieldOfView" : 57.318688351861525,
+              "pitch" : -76.51701499670617,
+              "target" : [
+                -0.015601474,
+                -0.764390369,
+                0.097167041
+              ],
+              "yaw" : -10.884720575232002
+            }
+          },
+          "time" : 6.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "AD0EC1B7-35E1-4883-A309-0CF086C43636",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9982211269722013,
+              "fieldOfView" : 57.164959288925104,
+              "pitch" : -79.04756779502077,
+              "target" : [
+                -0.025961656,
+                -0.745032997,
+                0.124860189
+              ],
+              "yaw" : -8.602171665185212
+            }
+          },
+          "time" : 6.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "4308F3EA-549F-4E29-9B68-76F7478B5BF4",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9999778888054095,
+              "fieldOfView" : 57.01704283449426,
+              "pitch" : -80.7198483187855,
+              "target" : [
+                -0.031041206,
+                -0.732588432,
+                0.139567739
+              ],
+              "yaw" : -6.583534858647341
+            }
+          },
+          "time" : 6.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "CD0A5F71-C234-44FC-B74E-2D289960F5CE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 56.85588178873297,
+              "pitch" : -81.7481784911555,
+              "target" : [
+                -0.032265363,
+                -0.726217142,
+                0.138459749
+              ],
+              "yaw" : -4.739069872634258
+            }
+          },
+          "time" : 6.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "30B412B2-9959-4CBF-A9E1-143F3056EEFE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 56.65750877734901,
+              "pitch" : -82.73078510119613,
+              "target" : [
+                -0.031630486,
+                -0.722439615,
+                0.126293833
+              ],
+              "yaw" : -2.7061846703429517
+            }
+          },
+          "time" : 6.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "B02435E0-960C-4E40-901C-14897BD0E693",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 56.444366705119826,
+              "pitch" : -83.73454300878008,
+              "target" : [
+                -0.029565874,
+                -0.720044971,
+                0.109510936
+              ],
+              "yaw" : -0.6015651372774224
+            }
+          },
+          "time" : 6.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "6CC2910A-B23A-4643-B9A6-368339121333",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 56.23941589958071,
+              "pitch" : -84.72827248455802,
+              "target" : [
+                -0.026322289,
+                -0.717833408,
+                0.093625837
+              ],
+              "yaw" : 1.2499175443787145
+            }
+          },
+          "time" : 6.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "E4138EF6-033A-4424-BA46-7E8226078054",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 56.065616688266935,
+              "pitch" : -85.54516070116581,
+              "target" : [
+                -0.022611478,
+                -0.715095263,
+                0.082229106
+              ],
+              "yaw" : 2.3957041584068968
+            }
+          },
+          "time" : 7
+        },
+        {
+          "easing" : "steady",
+          "id" : "7F4835E1-E8B5-47B3-80B6-3A1B2D381FE7",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.93829648631934,
+              "pitch" : -86.01315143292813,
+              "target" : [
+                -0.019684405,
+                -0.711336845,
+                0.076519398
+              ],
+              "yaw" : 2.694140676806076
+            }
+          },
+          "time" : 7.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "C50A932C-1E26-4714-B86F-C3B0538BE51F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.8284889063373,
+              "pitch" : -86.21915626809525,
+              "target" : [
+                -0.017266034,
+                -0.705919112,
+                0.068747428
+              ],
+              "yaw" : 2.9254747694972516
+            }
+          },
+          "time" : 7.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "AA511B28-2C33-4B05-AC1E-3142FFD7612C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.728659709459336,
+              "pitch" : -86.29593978709276,
+              "target" : [
+                -0.015023022,
+                -0.699041317,
+                0.059646403
+              ],
+              "yaw" : 3.121042515518796
+            }
+          },
+          "time" : 7.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "77FD72BE-BEA7-4F31-ABBD-A81F55379A12",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.63682040556809,
+              "pitch" : -86.35939449419419,
+              "target" : [
+                -0.012670506,
+                -0.691062977,
+                0.05140282
+              ],
+              "yaw" : 3.138551093704855
+            }
+          },
+          "time" : 7.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "9154383A-3E41-4FEB-89C0-03F3FF2FC48A",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.55098250454622,
+              "pitch" : -86.41539847285931,
+              "target" : [
+                -0.010260292,
+                -0.682515615,
+                0.044244606
+              ],
+              "yaw" : 3.057291483391186
+            }
+          },
+          "time" : 7.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "074E6917-810B-4496-814F-3E7EF5EC9EF3",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.46915751627636,
+              "pitch" : -86.4438116075574,
+              "target" : [
+                -0.007975125,
+                -0.674015701,
+                0.037831338
+              ],
+              "yaw" : 3.0416270570726933
+            }
+          },
+          "time" : 7.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "03154857-6AD3-418F-AEDB-70272DF17E23",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.389356950641165,
+              "pitch" : -86.52732751968662,
+              "target" : [
+                -0.005729649,
+                -0.666026259,
+                0.033366003
+              ],
+              "yaw" : 3.0547991047257645
+            }
+          },
+          "time" : 7.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "15E52127-E91D-4599-98B2-729AD4B3DABC",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.309592317523276,
+              "pitch" : -86.78666930742526,
+              "target" : [
+                -0.003388579,
+                -0.65867393,
+                0.032455226
+              ],
+              "yaw" : 2.9728931107854573
+            }
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "steady",
+          "id" : "BEA4DCB7-36D2-4381-8EE0-32305C81CBCC",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.227875126805365,
+              "pitch" : -87.17662136225077,
+              "target" : [
+                -0.001226572,
+                -0.651701988,
+                0.033854265
+              ],
+              "yaw" : 2.840519315816474
+            }
+          },
+          "time" : 8.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "92BDAD67-2565-4CC6-BA64-B6BABD2E8A36",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.14221688837005,
+              "pitch" : -87.45024644673774,
+              "target" : [
+                0.000284942,
+                -0.644570184,
+                0.033390767
+              ],
+              "yaw" : 2.7461879705532395
+            }
+          },
+          "time" : 8.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "D965D0D3-60FF-41F3-8F82-8DA9242BFACA",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 55.05062911209999,
+              "pitch" : -87.4058599958147,
+              "target" : [
+                0.000985724,
+                -0.636990724,
+                0.028570504
+              ],
+              "yaw" : 2.5991968322938654
+            }
+          },
+          "time" : 8.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "C24CD2D2-BF5C-4EC1-809E-8E2B3AC56913",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.94897489694171,
+              "pitch" : -87.12081454539994,
+              "target" : [
+                0.001183558,
+                -0.629453951,
+                0.021959982
+              ],
+              "yaw" : 2.302120803958596
+            }
+          },
+          "time" : 8.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "52B104F3-4ACB-4E95-9B0B-6BAA12E53E23",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.82527236312244,
+              "pitch" : -86.85877862504866,
+              "target" : [
+                0.001447295,
+                -0.622086202,
+                0.017734762
+              ],
+              "yaw" : 1.9837113763728758
+            }
+          },
+          "time" : 8.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "EA8871A2-BCAB-45EA-8590-8177FAE31817",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.68543863808828,
+              "pitch" : -86.77648896561315,
+              "target" : [
+                0.001908474,
+                -0.616003336,
+                0.017686182
+              ],
+              "yaw" : 1.820000791660123
+            }
+          },
+          "time" : 8.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "58404ECD-24A4-40DB-8D09-8991524A27B3",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.53840433585766,
+              "pitch" : -86.79804608363717,
+              "target" : [
+                0.002724493,
+                -0.611589314,
+                0.019091351
+              ],
+              "yaw" : 1.7727013032167767
+            }
+          },
+          "time" : 8.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "A05E5FB1-618E-4736-9112-61FCAD61F097",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.393100070448966,
+              "pitch" : -86.79340609860307,
+              "target" : [
+                0.004054838,
+                -0.608220594,
+                0.018706471
+              ],
+              "yaw" : 1.7398925558877345
+            }
+          },
+          "time" : 9
+        },
+        {
+          "easing" : "steady",
+          "id" : "41239576-3E1D-468C-AEA9-4B338C6F569D",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.25845645588058,
+              "pitch" : -86.75110841331639,
+              "target" : [
+                0.005860624,
+                -0.604924169,
+                0.016245093
+              ],
+              "yaw" : 1.7829259812074394
+            }
+          },
+          "time" : 9.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "2A72F085-775B-4E23-AE18-E3B7BE3436F7",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.1434041061709,
+              "pitch" : -86.72204457182949,
+              "target" : [
+                0.008033957,
+                -0.601085116,
+                0.013168113
+              ],
+              "yaw" : 1.9587476392000531
+            }
+          },
+          "time" : 9.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "818C9E92-14DD-4343-973A-D057E124501F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.05687363533833,
+              "pitch" : -86.68419913662575,
+              "target" : [
+                0.010549709,
+                -0.59673376,
+                0.009903287
+              ],
+              "yaw" : 2.1219170971095735
+            }
+          },
+          "time" : 9.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "BDB5EE2C-7430-41A5-BA45-4E250B24F7FD",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54.00779565740125,
+              "pitch" : -86.56960256283583,
+              "target" : [
+                0.013281989,
+                -0.592417983,
+                0.006066866
+              ],
+              "yaw" : 2.138918969525716
+            }
+          },
+          "time" : 9.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "E72BB39F-1904-409D-AA86-8877071CF125",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -86.40898376810125,
+              "target" : [
+                0.015898028,
+                -0.588873624,
+                0.002941831
+              ],
+              "yaw" : 2.090195297413845
+            }
+          },
+          "time" : 9.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "B43DD0B3-9681-499C-9802-AC535625B0CD",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -86.33382714021387,
+              "target" : [
+                0.018314264,
+                -0.586203804,
+                0.003566588
+              ],
+              "yaw" : 1.9681687804620747
+            }
+          },
+          "time" : 9.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "B07CA238-E715-4F90-89F0-BAD6575C5060",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -86.46330064370078,
+              "target" : [
+                0.020555393,
+                -0.585243202,
+                0.009770866
+              ],
+              "yaw" : 1.7403497903650398
+            }
+          },
+          "time" : 9.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "D97067ED-5103-4115-9C8A-EFA266137B91",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -86.77932778234423,
+              "target" : [
+                0.022360763,
+                -0.586983657,
+                0.01992024
+              ],
+              "yaw" : 1.3908008130136889
+            }
+          },
+          "time" : 10
+        },
+        {
+          "easing" : "steady",
+          "id" : "55197575-960D-41B3-AF8F-CA104E6BF00C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -87.17137967220552,
+              "target" : [
+                0.023121077,
+                -0.59130153,
+                0.029850743
+              ],
+              "yaw" : 1.0718613195055522
+            }
+          },
+          "time" : 10.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "B4ED3FE5-0AC3-4FA8-875C-C5814B24BA08",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -87.54362883121064,
+              "target" : [
+                0.022341375,
+                -0.596016326,
+                0.035890682
+              ],
+              "yaw" : 0.9003080790645889
+            }
+          },
+          "time" : 10.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "FECB10BA-E58C-4C9E-BCFF-010CBEFD0680",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 54,
+              "pitch" : -87.81913289169113,
+              "target" : [
+                0.019930148,
+                -0.597746668,
+                0.036768391
+              ],
+              "yaw" : 0.7961916035614807
+            }
+          },
+          "time" : 10.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "D803496A-1EFA-4F27-AB73-AF05650C82B6",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9998540992856714,
+              "fieldOfView" : 53.961777777777776,
+              "pitch" : -87.90614025073027,
+              "target" : [
+                0.015982187,
+                -0.593491025,
+                0.033632194
+              ],
+              "yaw" : 0.6647204681011143
+            }
+          },
+          "time" : 10.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "70737B93-5CBB-4E76-953B-9F8344624327",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9991996524788234,
+              "fieldOfView" : 53.795964639536656,
+              "pitch" : -87.76756318929102,
+              "target" : [
+                0.010575794,
+                -0.582330482,
+                0.029332058
+              ],
+              "yaw" : 0.4962600422248512
+            }
+          },
+          "time" : 10.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "22665A06-01B6-4685-906E-2D5125EF2FCF",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9980792011864552,
+              "fieldOfView" : 53.524984606005184,
+              "pitch" : -87.49990723014257,
+              "target" : [
+                0.004539941,
+                -0.568821165,
+                0.026578707
+              ],
+              "yaw" : 0.42242485088899856
+            }
+          },
+          "time" : 10.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "C9B26F58-B0B1-45B1-BEB3-3F3602BDF2DA",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9965582076199496,
+              "fieldOfView" : 53.17741563786008,
+              "pitch" : -87.32334343832306,
+              "target" : [
+                -0.001065213,
+                -0.556418191,
+                0.027134969
+              ],
+              "yaw" : 0.3826131838142196
+            }
+          },
+          "time" : 10.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "7B526C69-FEFF-4AF6-B82C-BB99A8D52B3B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9947021339906893,
+              "fieldOfView" : 52.781835695778085,
+              "pitch" : -87.39384098702286,
+              "target" : [
+                -0.00540404,
+                -0.545572063,
+                0.030669655
+              ],
+              "yaw" : 0.32465434701341556
+            }
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "steady",
+          "id" : "84F2D18C-A4E8-4EA8-A76F-CD81A01BE34E",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9925764425100566,
+              "fieldOfView" : 52.36682274043591,
+              "pitch" : -87.65149375351186,
+              "target" : [
+                -0.008143485,
+                -0.534878067,
+                0.034427868
+              ],
+              "yaw" : 0.35455712844475046
+            }
+          },
+          "time" : 11.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "253E81B9-9757-4447-B614-F0946D8B3472",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9902465953894347,
+              "fieldOfView" : 51.96095473251029,
+              "pitch" : -87.89336315611517,
+              "target" : [
+                -0.009218591,
+                -0.522966793,
+                0.035067914
+              ],
+              "yaw" : 0.5010068090137125
+            }
+          },
+          "time" : 11.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "C479F24A-6602-42EA-A93F-AC10F4C83E02",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.987778054840206,
+              "fieldOfView" : 51.59280963267795,
+              "pitch" : -87.98889267255318,
+              "target" : [
+                -0.008676786,
+                -0.509421277,
+                0.031617433
+              ],
+              "yaw" : 0.5895648485830143
+            }
+          },
+          "time" : 11.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "D10530B9-77E4-443D-BC1A-B2A96221E9A3",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.985236283073753,
+              "fieldOfView" : 51.29096540161561,
+              "pitch" : -87.97366314989841,
+              "target" : [
+                -0.006733776,
+                -0.494793932,
+                0.026187176
+              ],
+              "yaw" : 0.5212828742333393
+            }
+          },
+          "time" : 11.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "C72CBDDD-51AE-412B-AE70-40EA069B2F45",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9826867423014587,
+              "fieldOfView" : 51.084,
+              "pitch" : -87.9234584117204,
+              "target" : [
+                -0.003765241,
+                -0.480335742,
+                0.021354637
+              ],
+              "yaw" : 0.4270716871365934
+            }
+          },
+          "time" : 11.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "45B56213-26DC-4911-AB00-D8A8350B7473",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9801948947347056,
+              "fieldOfView" : 51.00049138850785,
+              "pitch" : -87.81346444632993,
+              "target" : [
+                -0.000157183,
+                -0.467835963,
+                0.017643275
+              ],
+              "yaw" : 0.40321148414660674
+            }
+          },
+          "time" : 11.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "33A327CA-7425-4395-9D89-BBF29E82AE87",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9776490806889504,
+              "fieldOfView" : 51,
+              "pitch" : -87.57578742924282,
+              "target" : [
+                0.003807843,
+                -0.458621378,
+                0.014313235
+              ],
+              "yaw" : 0.33679776430139957
+            }
+          },
+          "time" : 11.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "007BC0E8-9B36-4336-87BC-3CB24E906560",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9748366844074072,
+              "fieldOfView" : 51,
+              "pitch" : -87.26839377895217,
+              "target" : [
+                0.007752092,
+                -0.452994432,
+                0.011897286
+              ],
+              "yaw" : 0.16642459906177104
+            }
+          },
+          "time" : 12
+        },
+        {
+          "easing" : "steady",
+          "id" : "4383F3C4-822C-4887-BAC4-5D13A5270AC1",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.97176003092596,
+              "fieldOfView" : 51,
+              "pitch" : -87.08377837167956,
+              "target" : [
+                0.011067765,
+                -0.451381788,
+                0.012176057
+              ],
+              "yaw" : 0.020564762623635324
+            }
+          },
+          "time" : 12.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "D4E5DA9E-3FAE-4107-AB1E-912A65133BC7",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9684227185883658,
+              "fieldOfView" : 51,
+              "pitch" : -87.1401267036962,
+              "target" : [
+                0.013186256,
+                -0.452767188,
+                0.014870107
+              ],
+              "yaw" : -0.07975642745860953
+            }
+          },
+          "time" : 12.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "6DC93244-3D52-4C26-80B6-F951CADE1C91",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9648283457383825,
+              "fieldOfView" : 51,
+              "pitch" : -87.31972223798367,
+              "target" : [
+                0.013830851,
+                -0.454434297,
+                0.016314842
+              ],
+              "yaw" : -0.30552156952721266
+            }
+          },
+          "time" : 12.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "9A1008DA-8D55-4E64-9C5F-29837CE6981B",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9609805107197674,
+              "fieldOfView" : 51,
+              "pitch" : -87.38053113735693,
+              "target" : [
+                0.01294528,
+                -0.45311913,
+                0.01298401
+              ],
+              "yaw" : -0.7165230776610113
+            }
+          },
+          "time" : 12.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "E438137B-2F65-4EE4-8C9A-1AD488F79078",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9568828118762782,
+              "fieldOfView" : 51,
+              "pitch" : -87.22056882342875,
+              "target" : [
+                0.010749903,
+                -0.44725137,
+                0.005880332
+              ],
+              "yaw" : -1.1447202170741013
+            }
+          },
+          "time" : 12.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "BECE8209-7323-4695-8E83-B5AE155FE9F1",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9525388475516723,
+              "fieldOfView" : 51,
+              "pitch" : -86.97017252760226,
+              "target" : [
+                0.007776858,
+                -0.438029076,
+                -0.000189927
+              ],
+              "yaw" : -1.4756919593974613
+            }
+          },
+          "time" : 12.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "29CC8B8B-A84E-43AB-8EC6-15B597A9A376",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9479250890991502,
+              "fieldOfView" : 50.99501113006384,
+              "pitch" : -86.81924578591827,
+              "target" : [
+                0.004714576,
+                -0.427626252,
+                -0.001757667
+              ],
+              "yaw" : -1.765904643037965
+            }
+          },
+          "time" : 12.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "935D9BC7-BABE-4C31-88D8-EB88F90226CE",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9428498277561008,
+              "fieldOfView" : 50.950008437340735,
+              "pitch" : -86.84428109289085,
+              "target" : [
+                0.002196461,
+                -0.415937082,
+                0.000463361
+              ],
+              "yaw" : -2.0242587688987577
+            }
+          },
+          "time" : 13
+        },
+        {
+          "easing" : "steady",
+          "id" : "6A3B1E1D-38E7-49B5-98BC-0F5464571D69",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9373107346260043,
+              "fieldOfView" : 50.8663523101949,
+              "pitch" : -87.00177781851977,
+              "target" : [
+                0.000439892,
+                -0.402883349,
+                0.003710013
+              ],
+              "yaw" : -2.1103589709850388
+            }
+          },
+          "time" : 13.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "8679E604-1C22-4F18-A33C-0EA2E39152D5",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9313515184922195,
+              "fieldOfView" : 50.75400497399301,
+              "pitch" : -87.26758849930577,
+              "target" : [
+                -0.000500805,
+                -0.38768527,
+                0.006703317
+              ],
+              "yaw" : -2.025846583397307
+            }
+          },
+          "time" : 13.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "6C24FDB8-FA3D-4494-8E57-169776D399B7",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9250158881381051,
+              "fieldOfView" : 50.622928654101756,
+              "pitch" : -87.63246520391417,
+              "target" : [
+                -0.00062456,
+                -0.369752366,
+                0.009574503
+              ],
+              "yaw" : -1.9612868792823277
+            }
+          },
+          "time" : 13.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "AFD8979C-0F24-49CB-801C-09112EF803C4",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9183475523470203,
+              "fieldOfView" : 50.48308557588782,
+              "pitch" : -88.00336518960721,
+              "target" : [
+                -0.000107369,
+                -0.349263181,
+                0.011627547
+              ],
+              "yaw" : -1.9817924015098825
+            }
+          },
+          "time" : 13.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "66BBE501-D0DC-44C9-B8F4-5658BF0CFF8C",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9113902199023236,
+              "fieldOfView" : 50.34443796471789,
+              "pitch" : -88.22616253312063,
+              "target" : [
+                0.000792272,
+                -0.326976339,
+                0.011223555
+              ],
+              "yaw" : -1.9564962356814726
+            }
+          },
+          "time" : 13.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "1B76A145-3BEC-4106-8E15-F9077E624B05",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.904187599587374,
+              "fieldOfView" : 50.21694804595864,
+              "pitch" : -88.23984050457307,
+              "target" : [
+                0.001884323,
+                -0.303883231,
+                0.00807036
+              ],
+              "yaw" : -1.8467654819284411
+            }
+          },
+          "time" : 13.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "7F84AF13-5827-44AF-A8F3-60F055C3DC47",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8967834001855305,
+              "fieldOfView" : 50.11057804497676,
+              "pitch" : -88.14339716991924,
+              "target" : [
+                0.003009888,
+                -0.28106231,
+                0.004207956
+              ],
+              "yaw" : -1.7643021075519008
+            }
+          },
+          "time" : 13.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "DA0F8193-078D-4C32-BC01-203E20DC5E70",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8892213304801517,
+              "fieldOfView" : 50.03529018713894,
+              "pitch" : -88.07392078538925,
+              "target" : [
+                0.003989341,
+                -0.259668493,
+                0.002001083
+              ],
+              "yaw" : -1.707155125728588
+            }
+          },
+          "time" : 14
+        },
+        {
+          "easing" : "steady",
+          "id" : "9054FB86-088E-4021-A5E3-AFC12AD5782D",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8815450992545967,
+              "fieldOfView" : 50.00104669781186,
+              "pitch" : -88.07480198542052,
+              "target" : [
+                0.004657251,
+                -0.240904469,
+                0.002009631
+              ],
+              "yaw" : -1.550195529676181
+            }
+          },
+          "time" : 14.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "0F217E47-9D96-4A68-9776-FB534F65B683",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8726860502577319,
+              "fieldOfView" : 50,
+              "pitch" : -88.14508706308492,
+              "target" : [
+                0.00498073,
+                -0.223959605,
+                0.003612376
+              ],
+              "yaw" : -1.3414530951469201
+            }
+          },
+          "time" : 14.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "BC81BDEC-AD16-4A18-A743-606578EBD106",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.861241580923808,
+              "fieldOfView" : 50,
+              "pitch" : -88.34428808092348,
+              "target" : [
+                0.004976877,
+                -0.206173587,
+                0.006699668
+              ],
+              "yaw" : -1.2929976302000306
+            }
+          },
+          "time" : 14.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "5347B464-3B47-47A5-984D-1ADC95A768EF",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8487456709085052,
+              "fieldOfView" : 50,
+              "pitch" : -88.70473984976113,
+              "target" : [
+                0.004559212,
+                -0.188516144,
+                0.011171215
+              ],
+              "yaw" : -1.4453621459636126
+            }
+          },
+          "time" : 14.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "F95854B6-AF4D-4056-B73E-E626F236796C",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8368122910961662,
+              "fieldOfView" : 50,
+              "pitch" : -89,
+              "target" : [
+                0.003667292,
+                -0.171980905,
+                0.015368646
+              ],
+              "yaw" : -1.6537499189534468
+            }
+          },
+          "time" : 14.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "37C09ACC-BC85-48A5-A569-01A1DCB924A9",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.827055412371134,
+              "fieldOfView" : 50,
+              "pitch" : -89,
+              "target" : [
+                0.002447817,
+                -0.158046624,
+                0.016626962
+              ],
+              "yaw" : -1.8740435242200568
+            }
+          },
+          "time" : 14.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "36933428-F7FC-4048-8BEC-9BD0CA799D33",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8210890056177512,
+              "fieldOfView" : 50,
+              "pitch" : -89,
+              "target" : [
+                0.001114604,
+                -0.148938182,
+                0.014214524
+              ],
+              "yaw" : -2.172578399164996
+            }
+          },
+          "time" : 14.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "926F36EC-5034-45BA-BF73-483814BF36D0",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8230107532999544,
+              "fieldOfView" : 50.016460520555846,
+              "pitch" : -88.91331866581129,
+              "target" : [
+                -0.000483151,
+                -0.149944845,
+                0.011439574
+              ],
+              "yaw" : -2.3673468452375164
+            }
+          },
+          "time" : 15
+        },
+        {
+          "easing" : "steady",
+          "id" : "AE1B2671-CAEC-45C2-A530-0CBC497D47C2",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8506873790964952,
+              "fieldOfView" : 50.17813519576807,
+              "pitch" : -88.5939151133527,
+              "target" : [
+                -0.004355349,
+                -0.181715308,
+                0.016994055
+              ],
+              "yaw" : -1.529664661511338
+            }
+          },
+          "time" : 15.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "8A97EBF9-D206-42B2-A5B6-1EC0718108A4",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.8919795175238961,
+              "fieldOfView" : 50.45441996164666,
+              "pitch" : -88.33505804999375,
+              "target" : [
+                -0.010412454,
+                -0.234045703,
+                0.028823146
+              ],
+              "yaw" : 0.049972836094878764
+            }
+          },
+          "time" : 15.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "9C2AE770-59E4-4A76-BAE9-9BA29AD53523",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9279248762517067,
+              "fieldOfView" : 50.77335712112705,
+              "pitch" : -88.04386917841154,
+              "target" : [
+                -0.017723153,
+                -0.289290288,
+                0.040170903
+              ],
+              "yaw" : 1.6753337739155865
+            }
+          },
+          "time" : 15.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "524772C1-BDE9-40F5-A32B-3C2948B09352",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9406873775263853,
+              "fieldOfView" : 51.06570542048287,
+              "pitch" : -87.57068570715202,
+              "target" : [
+                -0.025529604,
+                -0.330586494,
+                0.043957453
+              ],
+              "yaw" : 2.846674221885756
+            }
+          },
+          "time" : 15.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "A1FA8CD8-D7CA-4E1E-A022-B9FA7A91EDCD",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9429356611453986,
+              "fieldOfView" : 51.34346403800987,
+              "pitch" : -86.2020469707395,
+              "target" : [
+                -0.037546444,
+                -0.364981653,
+                0.029615609
+              ],
+              "yaw" : 4.007108638021003
+            }
+          },
+          "time" : 15.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "3A4D3CE5-9D0E-4DEA-9F66-C901C579F51E",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9444427650475319,
+              "fieldOfView" : 51.631007953231595,
+              "pitch" : -83.98418185034473,
+              "target" : [
+                -0.054680579,
+                -0.398650298,
+                4.1337e-05
+              ],
+              "yaw" : 5.300189625076113
+            }
+          },
+          "time" : 15.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "76246AF4-2ABA-4089-AC8C-F093EB22565D",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9455462280788246,
+              "fieldOfView" : 51.93283209498374,
+              "pitch" : -81.25091783608211,
+              "target" : [
+                -0.075161391,
+                -0.430737461,
+                -0.038249155
+              ],
+              "yaw" : 6.503375295596922
+            }
+          },
+          "time" : 15.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "39996EDD-BAA2-44F0-9648-4AC4D3FE4D1E",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9465835890853165,
+              "fieldOfView" : 52.253431392102,
+              "pitch" : -78.25365517989844,
+              "target" : [
+                -0.09679,
+                -0.460113293,
+                -0.079988709
+              ],
+              "yaw" : 7.557656235706294
+            }
+          },
+          "time" : 16
+        },
+        {
+          "easing" : "steady",
+          "id" : "08E9665F-95B2-4D1D-B581-1D42568702BA",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9478923869130471,
+              "fieldOfView" : 52.59730077342208,
+              "pitch" : -75.33390414895854,
+              "target" : [
+                -0.116925878,
+                -0.484819406,
+                -0.118525946
+              ],
+              "yaw" : 8.47924800859145
+            }
+          },
+          "time" : 16.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "7F4729EE-9C4F-4692-BEE0-FC9E0284A636",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9498101604080562,
+              "fieldOfView" : 52.968935167779684,
+              "pitch" : -73.00402462375096,
+              "target" : [
+                -0.13125991,
+                -0.501425551,
+                -0.14515388
+              ],
+              "yaw" : 9.07090227684458
+            }
+          },
+          "time" : 16.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "08C43EC1-7A91-415A-AE36-D7D30CF8A398",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.953531036849263,
+              "fieldOfView" : 53.450529245521025,
+              "pitch" : -71.29618031102001,
+              "target" : [
+                -0.139572661,
+                -0.510836399,
+                -0.158219008
+              ],
+              "yaw" : 9.269450384084692
+            }
+          },
+          "time" : 16.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "A9EEF0BF-2D58-4377-8C62-43D712C222F4",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9595337680884433,
+              "fieldOfView" : 54.083503470647365,
+              "pitch" : -69.76507957006463,
+              "target" : [
+                -0.147035074,
+                -0.519117314,
+                -0.165326683
+              ],
+              "yaw" : 9.361828374058332
+            }
+          },
+          "time" : 16.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "511B6877-69BC-4C4F-A493-7D061987F582",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.966504315833764,
+              "fieldOfView" : 54.761750876090716,
+              "pitch" : -68.39836018834842,
+              "target" : [
+                -0.154331778,
+                -0.526724977,
+                -0.170642704
+              ],
+              "yaw" : 9.455076478757556
+            }
+          },
+          "time" : 16.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "870A13E6-E128-4E7E-858B-AC3A077F8558",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9731203942745683,
+              "fieldOfView" : 55.3784582444188,
+              "pitch" : -67.17454447183009,
+              "target" : [
+                -0.161310503,
+                -0.532806235,
+                -0.17764061
+              ],
+              "yaw" : 9.509604685746803
+            }
+          },
+          "time" : 16.75
+        },
+        {
+          "easing" : "hold",
+          "id" : "50FE0847-D9C4-4B58-AEED-BFF2A5E9A4BB",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.9780597176001993,
+              "fieldOfView" : 55.82681235819932,
+              "pitch" : -66.18850399870065,
+              "target" : [
+                -0.166896048,
+                -0.535819008,
+                -0.186130844
+              ],
+              "yaw" : 9.43461904786175
+            }
+          },
+          "time" : 16.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "259989FC-EDD8-4CE0-AD69-E027C1D22B02",
+          "settings" : {
+            "camera" : {
+              "distance" : 0.94,
+              "fieldOfView" : 59,
+              "pitch" : -34.376995690963156,
+              "target" : [
+                -0.660551939,
+                -1.425020753,
+                0.183280685
+              ],
+              "yaw" : 18.519962408203344
+            }
+          },
+          "time" : 17
+        }
+      ],
+      "lights" : [
+        {
+          "easing" : "ease",
+          "id" : "6D7499F7-2DF8-438A-969E-CE45F1A5A1F6",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "ease",
+          "id" : "3622E7D9-EA54-41E6-A65B-A52646FA7F15",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.32
+        },
+        {
+          "easing" : "ease",
+          "id" : "DC243B81-69D2-4E53-914A-05DEC064415A",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0.3686,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.55
+        },
+        {
+          "easing" : "ease",
+          "id" : "F4D3DD36-5C9E-4717-A0CF-EE411251AAD8",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0.4947,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "ease",
+          "id" : "30DC9562-6E69-4CF5-9F43-106FE9E218C6",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 82,
+                "brightness" : 0.5238,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 4.4
+        },
+        {
+          "easing" : "ease",
+          "id" : "37715CAD-BDD1-4121-9852-F74652C9049D",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 82,
+                "brightness" : 0.5238,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 5.33
+        },
+        {
+          "easing" : "ease",
+          "id" : "FCD4380A-41A7-43E3-A9A9-29C059A0C1C7",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 82,
+                "brightness" : 0.9409,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 6.75
+        },
+        {
+          "easing" : "ease",
+          "id" : "4329B776-0771-456F-9047-3E54335A0561",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 82,
+                "brightness" : 1.0379,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "ease",
+          "id" : "C3C2E8C1-2C4A-4515-A6AE-DEC6C9422B20",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 69,
+                "brightness" : 0.3104,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 8.9
+        },
+        {
+          "easing" : "ease",
+          "id" : "277A2C99-352D-4794-B957-5AFB009B1B70",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 67,
+                "brightness" : 0.2813,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 9.42
+        },
+        {
+          "easing" : "ease",
+          "id" : "98320297-89CE-42F4-AFCB-AD8017CE8D27",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 69,
+                "brightness" : 1.2416,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 9.81
+        },
+        {
+          "easing" : "ease",
+          "id" : "5D297031-E693-4E2C-934A-4EB1A861A87A",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 73,
+                "brightness" : 1.1058,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 11.06
+        },
+        {
+          "easing" : "ease",
+          "id" : "F18969BC-4DCB-48F8-AC69-07375E516E32",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 74,
+                "brightness" : 0.9021,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 12.54
+        },
+        {
+          "easing" : "ease",
+          "id" : "9B9B1190-17AB-4AE0-AD47-D87E491B817A",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 79,
+                "brightness" : 0.7663,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 14.85
+        },
+        {
+          "easing" : "ease",
+          "id" : "F81296B4-4EA5-4A3A-B7A0-E765B6A2084B",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 81,
+                "brightness" : 0.6014,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 15.62
+        },
+        {
+          "easing" : "ease",
+          "id" : "A79130E3-59EE-4AF7-B516-6D88D6AF40F3",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0.6499,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 16.23
+        },
+        {
+          "easing" : "ease",
+          "id" : "8BE88CBC-AE2B-4614-97EE-7C554607CDC0",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 16.53
+        },
+        {
+          "easing" : "ease",
+          "id" : "B1A0229B-0F6B-43FC-99B4-A66E3A188627",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.94,
+                "beamWidth" : 84,
+                "brightness" : 0,
+                "colour" : [
+                  0.5356416093153108,
+                  0.9239933352518732,
+                  0.9828262550537913
+                ],
+                "distanceAhead" : 0.045,
+                "elevation" : 0,
+                "falloff" : 0.73,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 6
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 17
+        }
+      ],
+      "shape" : [
+        {
+          "easing" : "ease",
+          "id" : "8456E73B-E831-4FF4-9A99-EA23BD51ADA1",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -23,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "ease",
+          "id" : "8310FB6E-001C-4C6F-ABE2-11AFB8452508",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -23,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 7.27
+        },
+        {
+          "easing" : "ease",
+          "id" : "FE51326B-AE7E-4E71-A8BB-C4F885CA465E",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -26.5,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 8.79
+        },
+        {
+          "easing" : "ease",
+          "id" : "C08ED46D-4D22-403F-A412-396766C8871F",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -31,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 9.5
+        },
+        {
+          "easing" : "ease",
+          "id" : "AFEE564A-8FC9-4210-92D7-7A82D377F6B8",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -31,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 9.76
+        },
+        {
+          "easing" : "ease",
+          "id" : "5D2DF62E-E972-43B5-B9B2-06C6A97FD25B",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -17.3,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 10.23
+        },
+        {
+          "easing" : "ease",
+          "id" : "411C6257-CC28-4D12-9360-FA93350D4F6B",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -18.6,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 10.69
+        },
+        {
+          "easing" : "ease",
+          "id" : "EB6F2A03-C950-4F05-8892-909E4AAB343E",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -18.49,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 12.13
+        },
+        {
+          "easing" : "ease",
+          "id" : "F1118471-57EF-4971-8629-2791D94C47EA",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -24.5,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 13.99
+        },
+        {
+          "easing" : "ease",
+          "id" : "916AE037-974F-4C19-A04C-5CBBF34DC0CF",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -27.6,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 14.88
+        },
+        {
+          "easing" : "ease",
+          "id" : "D57590FE-879F-403B-A039-7119D0D69267",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -35.67,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 15.43
+        },
+        {
+          "easing" : "ease",
+          "id" : "17234B1D-AE7F-4AE6-8BD3-F4BBE83817A9",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -35.28,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 16.55
+        },
+        {
+          "easing" : "ease",
+          "id" : "2223BCF2-FFD3-4A64-B033-8AD93E032D1D",
+          "settings" : {
+            "fractal" : {
+              "boxFold" : true,
+              "boxFoldLimit" : 1.183227201356585,
+              "centre" : [
+                1.475,
+                0.236,
+                0.228
+              ],
+              "cutout" : {
+                "azimuth" : -126,
+                "center" : [
+                  -0.9,
+                  0.5,
+                  -0.65
+                ],
+                "elevation" : 24,
+                "kind" : "off",
+                "offset" : 0,
+                "radius" : 1.15
+              },
+              "foldPasses" : 1,
+              "foldSmoothness" : 0,
+              "foldsTwice" : false,
+              "iterations" : 13,
+              "mengerFold" : false,
+              "mengerOffset" : 0.5,
+              "midFoldSplit" : 0,
+              "planes" : [
+                {
+                  "normal" : [
+                    0,
+                    0,
+                    1
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    1,
+                    0,
+                    0
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.7071067811865475,
+                    0,
+                    -0.7071067811865476
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.3826834323650898,
+                    0,
+                    -0.9238795325112867
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0.19509032201612825,
+                    0,
+                    -0.9807852804032304
+                  ],
+                  "offset" : 0
+                },
+                {
+                  "normal" : [
+                    0,
+                    1,
+                    0
+                  ],
+                  "offset" : 0
+                }
+              ],
+              "postTransform" : {
+                "rotation" : [
+                  -23,
+                  1,
+                  -9
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "preTransform" : {
+                "rotation" : [
+                  0,
+                  0,
+                  0
+                ],
+                "translation" : [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "rotateBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "rotationStep" : [
+                0,
+                0,
+                0
+              ],
+              "scale" : 2.445466789243671,
+              "schedule" : {
+                "boxFold" : false,
+                "centre" : [
+                  1,
+                  1,
+                  1
+                ],
+                "fold" : "same",
+                "isEnabled" : false,
+                "mengerFold" : false,
+                "scale" : 2.5,
+                "sphereFold" : false,
+                "startIteration" : 3
+              },
+              "shape" : {
+                "kind" : "box",
+                "rounding" : 0,
+                "size" : 0.4398094412673464,
+                "thickness" : 0.25
+              },
+              "shiftBetweenFolds" : [
+                0,
+                0,
+                0
+              ],
+              "slice4D" : {
+                "centreW" : 0.5,
+                "foldAngle" : 0,
+                "isEnabled" : false,
+                "sliceW" : 0,
+                "xw" : 0,
+                "yw" : 0,
+                "zw" : 0
+              },
+              "sphereFold" : true,
+              "sphereInnerRadius" : 0.3297222075601173,
+              "sphereOuterRadius" : 1.523,
+              "warp" : {
+                "bend" : 0,
+                "inversionCenter" : [
+                  0,
+                  -2,
+                  0
+                ],
+                "inversionEnabled" : false,
+                "inversionRadius" : 1.5,
+                "maxMarchDistance" : 60,
+                "repeatMode" : "off",
+                "repeatSpacing" : [
+                  4,
+                  4,
+                  4
+                ],
+                "repeatX" : true,
+                "repeatY" : false,
+                "repeatZ" : true,
+                "twist" : 0,
+                "warpAxis" : "y"
+              }
+            }
+          },
+          "time" : 17
+        }
+      ]
+    }
+  },
+  "version" : 2
+}

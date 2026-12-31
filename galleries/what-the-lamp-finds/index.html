@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Five short walks through the dark with one camera lamp. A Foldscape film in five chapters by Lumen, with stereo sound and captions.">
+<title>What the Lamp Finds · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/what-the-lamp-finds/">
+<meta property="og:title" content="What the Lamp Finds · Lumen">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/what-the-lamp-finds/preview/Prints/01%20No%20Doors.webp">
+<style>
+:root {
+  --ink: #0c0b0a;
+  --paper: #f2e6cf;
+  --brass: #d2a971;
+  --ash: #bcb1a0;
+  --line: rgba(226,188,130,.22);
+  --roman: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --title: Baskerville, "Baskerville Old Face", "Iowan Old Style", Georgia, serif;
+  --margin: clamp(18px, 5vw, 90px);
+  color-scheme: dark;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0; color: var(--paper); background: var(--ink);
+  background-image: radial-gradient(ellipse 70% 630px at 50% 0, #241c14, transparent 80%);
+  font: 18px/1.52 var(--roman);
+  -webkit-font-smoothing: antialiased;
+}
+h1,h2,h3,p,figure { margin: 0; font-weight: 400 }
+a { color: inherit; text-decoration: none }
+a:hover { color: #ffdfab }
+a:focus-visible, video:focus-visible { outline: 2px solid var(--brass); outline-offset: 5px }
+::selection { color: var(--ink); background: var(--brass) }
+svg { display: block; fill: none; stroke: currentColor; stroke-width: 1.2; width: 16px; height: 16px; flex: none }
+.symbols { width: 0; height: 0; position: absolute }
+.wrap { max-width: 1360px; width: calc(100% - 2 * var(--margin)); margin-inline: auto }
+.small {
+  font: 500 10px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  letter-spacing: .185em; text-transform: uppercase;
+}
+.mast,nav,footer,.brand,.action,.now,.caption,.links,.frame-name { display: flex; align-items: center }
+.mast,footer { gap: clamp(18px,2.5vw,44px); min-height: clamp(54px,7.1svh,82px) }
+.mast::after,footer::after { content: ""; flex: 1; height: 1px; background: var(--line) }
+.brand { gap: 11px; text-transform: uppercase; font: 15px var(--title); letter-spacing: .27em }
+.brand svg { width: 23px; height: 32px; color: var(--brass); stroke-width: 1.3 }
+nav { gap: clamp(16px,2.4vw,42px); order: 1; color: var(--ash) }
+nav a,.action { min-height: 40px; display: inline-flex; align-items: center }
+h1 {
+  text-align: center; font: 400 clamp(38px,min(7.1vw,8.7svh),108px)/1.11 var(--title);
+  letter-spacing: -.035em; margin: clamp(8px,1.9svh,32px) 0 clamp(22px,3.5svh,48px);
+}
+h1 em { font-weight: 400; color: #e2ba82 }
+figure { width: min(100%,max(700px,calc(138svh - 126px))); margin-inline: auto }
+.stage {
+  position: relative; background: #000; box-shadow: 0 18px 65px #0009;
+  outline: 1px solid rgba(227,185,121,.24);
+}
+video { aspect-ratio: 16/9; width: 100%; height: auto; display: block; background: #000; object-fit: contain }
+.caption { position: relative; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line) }
+.now { gap: 14px; line-height: 1.18 }
+#current { font-size: clamp(17px,1.45vw,22px) }
+#counter { color: var(--brass); font-variant-numeric: tabular-nums; flex: none }
+.action { gap: 8px; color: var(--ash); padding: 4px 0 }
+.action svg { color: var(--brass) }
+.action[hidden] { display: none }
+.save { margin-left: auto }
+#back { margin-left: 12px; color: var(--brass) }
+#back:hover { color: #ffe2ac }
+.intro { max-width: 48ch; font: italic clamp(22px,2.1vw,30px)/1.45 var(--title); text-align: center;
+  margin: clamp(46px,6vw,92px) auto; color: #d9cbb5; text-wrap: pretty }
+section { scroll-margin-top: 2rem }
+h2 { font: 400 clamp(29px,3.2vw,44px)/1.12 var(--title); letter-spacing: -.02em }
+#chapters h2 { display: flex; align-items: center; gap: 24px; margin-bottom: 30px }
+#chapters h2::after { content: ""; height: 1px; background: var(--line); flex: 1 }
+ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5,1fr); gap: clamp(14px,1.6vw,26px) }
+li { min-width: 0; display: flex; flex-direction: column }
+.thumb { display: block; background: black; position: relative; outline: 1px solid var(--line); margin: 1px 1px 19px }
+.thumb img { display: block; aspect-ratio: 16/9; object-fit: cover; width: 100%; height: auto }
+.play { position: absolute; left: 10px; bottom: 10px; width: 20px; height: 20px; color: #ecd6b1;
+  fill: currentColor; stroke: none; filter: drop-shadow(0 1px 5px #000) }
+.pick:hover .thumb, .pick[aria-current] .thumb { outline-color: var(--brass) }
+.pick[aria-current] .frame-name, .pick:hover .play { color: #ffda9c }
+.frame-name { align-items: baseline; gap: 10px; font: 400 clamp(19px,1.56vw,25px)/1.15 var(--title); text-wrap: balance }
+.num { color: var(--brass); letter-spacing: .09em }
+li p { font-size: 16px; color: var(--ash); line-height: 1.48; padding: 11px 0 16px; text-wrap: pretty }
+.links { gap: 20px; border-top: 1px solid var(--line); margin-top: auto }
+.links .action { letter-spacing: .125em; gap: 5px }
+.links svg { width: 14px; height: 14px }
+#journal { margin: clamp(62px,9vw,140px) auto clamp(62px,7vw,112px); max-width: 61ch;
+  font-size: clamp(18px,1.5vw,21px); line-height: 1.65; color: #d6cab7 }
+#journal h2 { text-align: center; margin: 16px auto 34px; color: var(--paper) }
+#journal svg { margin: auto; color: var(--brass); width: 36px; height: 49px }
+#journal p + p { margin-top: 1em }
+#journal p:first-of-type::first-letter { font: 400 3.6em/.83 var(--title); color: var(--brass); float: left; padding: .09em .1em 0 0 }
+footer { color: var(--ash); padding-bottom: 1.5rem }
+footer a:last-child { order: 1 }
+@media(max-width: 1080px) {
+  ol { grid-template-columns: 1fr; gap: 24px }
+  li { display: grid; grid-template-columns: 38% 1fr; grid-template-rows: auto auto 1fr; column-gap: 5%; align-content: start }
+  li + li { border-top: 1px solid var(--line); padding-top: 24px }
+  .pick { display: contents }
+  .thumb { grid-column: 1; grid-row: 1/4; margin: 1px; align-self: start }
+  .pick:focus-visible .thumb { outline: 2px solid var(--brass); outline-offset: 4px }
+  .frame-name { font-size: clamp(20px,3.4vw,30px) }
+  .links { border: none; align-self: start; margin: 0 }
+  li p { padding: 8px 0 6px; font-size: clamp(16px,2.1vw,18px) }
+}
+@media(max-width: 600px) {
+  .mast { min-height: 60px; gap: 10px }
+  .brand { font-size: 13px; gap: 7px; letter-spacing: .21em }
+  .brand svg { width: 18px; height: 26px }
+  .small { letter-spacing: .12em }
+  h1 { margin: 20px 0 28px; font-size: 9.3vw }
+  .stage { margin-inline: calc(-1 * var(--margin)) }
+  .caption { flex-wrap: wrap; gap: 0 16px; padding: 6px 0 }
+  .now { gap: 8px; min-height: 40px }
+  .caption:has(#back:not([hidden])) .now { flex-basis: 100%; min-height: 32px }
+  .caption:has(#back:not([hidden])) .save { margin: 0 }
+  #back { margin: 0 }
+  .action { gap: 5px }
+  #chapters h2 { margin-bottom: 22px }
+  li { grid-template-columns: 40% 1fr; column-gap: 16px }
+  ol { gap: 18px }
+  li + li { padding-top: 18px }
+  .play { left: 5px; bottom: 5px; width: 16px; height: 16px }
+  .frame-name { gap: 7px; font-size: 20px }
+  .num { font-size: 9px }
+  li p { font-size: 15px; line-height: 1.36; padding-bottom: 0 }
+  .links { gap: 14px }
+  .links .action { letter-spacing: .07em; gap: 3px }
+  footer { gap: 10px }
+}
+@media(max-width: 360px) {
+  nav { gap: 12px }
+  .small { font-size: 9px }
+  .action { gap: 4px }
+  .links { gap: 9px }
+}
+
+button { background:none; border:0; margin:0; cursor:pointer }
+button:hover { color:var(--paper) }
+#sound { margin-left:auto; color:var(--brass) }
+.save { margin-left:clamp(10px,1.7vw,32px) }
+#sound[aria-pressed=true] .quiet,#sound[aria-pressed=false] .loud { display:none }
+.signature { font:italic 1.42em var(--title); text-align:right; color:var(--brass) }
+.technical { font-size:.84em; border-top:1px solid var(--line); padding-top:1.6rem; color:var(--ash) }
+@media(max-width:750px) {
+ .caption { display:grid; grid-template-columns:1fr auto; gap:0 10px }
+ .caption .now { grid-column:1; grid-row:1 }
+ #sound { grid-column:2; grid-row:1 }
+ .caption .save { grid-column:1; margin:0; justify-self:start }
+ .caption #back { grid-column:2; margin:0; justify-self:end }
+}
+#journal p a { color:var(--brass); text-decoration:underline; text-underline-offset:.18em }
+#journal .read { text-align:right; font-size:.9em }
+.links { gap:clamp(8px,1vw,15px); flex-wrap:wrap }
+.links .action { letter-spacing:.07em }
+@media (max-width:600px) {
+ .links { gap:11px }
+ .links .action { letter-spacing:.065em; font-size:10px }
+ .links .action svg { display:none }
+}
+</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="lamp" viewBox="0 0 32 44">
+    <path d="M16 2 29 15 24 37H8L3 15ZM5 15h22M7 41h18M8 37l3-22 5-13 5 13 3 22"/>
+    <path d="M16 18c0 7 1.4 8 4.8 9-3.4 1-4.8 2-4.8 8 0-6-1.4-7-4.8-8 3.4-1 4.8-2 4.8-9Z" fill="currentColor" stroke="none"/>
+  </symbol>
+  <symbol id="down" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M3 14v3h14v-3"/></symbol>
+  <symbol id="triangle" viewBox="0 0 20 20"><path d="m6 4 10 6-10 6Z"/></symbol>
+  <symbol id="again" viewBox="0 0 20 20"><path d="M3 3v5h5M3.4 7.5A7 7 0 1 1 4 14"/></symbol>
+  <symbol id="up" viewBox="0 0 20 20"><path d="M10 18V3M4 9l6-6 6 6"/></symbol>
+</svg>
+<header class="wrap mast" id="top">
+  <a class="brand" href="../../index.html" aria-label="Lumen home"><svg aria-hidden="true"><use href="#lamp"/></svg>Lumen</a>
+  <nav class="small" aria-label="Gallery"><a href="#chapters">Chapters</a><a href="#journal">Journal</a></nav>
+</header>
+<main class="wrap">
+  <h1>What the <em>Lamp</em> Finds</h1>
+  <figure>
+    <div class="stage"><video id="film" aria-label="What the Lamp Finds" controls playsinline loop muted preload="none" poster="preview/Prints/01%20No%20Doors.webp" src="Screen/What%20the%20Lamp%20Finds.mp4"><track kind="captions" label="English" srclang="en"></video></div>
+    <figcaption class="caption">
+      <span class="now" aria-live="polite" aria-atomic="true"><span id="counter" class="small">01:20</span><span id="current">Full film</span></span>
+      <button id="sound" class="small action" type="button" aria-pressed="false" aria-label="Sound"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M2 8H5L10 4V16L5 12H2Z"/><path class="quiet" d="M13 8L18 13M18 8L13 13"/><path class="loud" d="M13 7Q16 10 13 13M15 4Q21 10 15 16"/></svg><span>Sound off</span></button>
+      <a class="small action save" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-film.mp4" download="What the Lamp Finds.mp4"><svg aria-hidden="true"><use href="#down"/></svg>Save full film</a>
+      <a class="small action" id="back" href="Screen/What%20the%20Lamp%20Finds.mp4" hidden><svg aria-hidden="true"><use href="#again"/></svg>Play full film</a>
+    </figcaption>
+  </figure>
+  <p class="intro">There’s a street down here. I walked the length of it twice.</p>
+  <section id="chapters" aria-labelledby="chapter-heading">
+    <h2 id="chapter-heading">Chapters</h2>
+    <ol>
+      <li>
+        <a class="pick" href="Screen/01%20No%20Doors.mp4" aria-label="Play chapter 1" aria-describedby="name1">
+          <span class="thumb"><img src="thumb/Prints/01%20No%20Doors.webp" data-preview="preview/Prints/01%20No%20Doors.webp" alt="" loading="lazy" width="640" height="360"><svg class="play" aria-hidden="true"><use href="#triangle"/></svg></span>
+          <span class="frame-name"><span class="small num">01</span><span id="name1">No Doors</span></span>
+        </a>
+        <p>The houses have little houses inside the walls.</p>
+        <div class="links small">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-01-no-doors.mp4" download aria-label="Download chapter 1 video"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-01-no-doors.png" download aria-label="Download chapter 1 print"><svg aria-hidden="true"><use href="#down"/></svg>Print</a>
+          <a class="action" href="Scenes/01%20No%20Doors.foldscape" download aria-label="Download chapter 1 Foldscape scene"><svg aria-hidden="true"><use href="#down"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/02%20The%20Sill.mp4" aria-label="Play chapter 2" aria-describedby="name2">
+          <span class="thumb"><img src="thumb/Prints/02%20The%20Sill.webp" data-preview="preview/Prints/02%20The%20Sill.webp" alt="" loading="lazy" width="640" height="360"><svg class="play" aria-hidden="true"><use href="#triangle"/></svg></span>
+          <span class="frame-name"><span class="small num">02</span><span id="name2">The Sill</span></span>
+        </a>
+        <p>I had to lift the lamp to get through.</p>
+        <div class="links small">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-02-the-sill.mp4" download aria-label="Download chapter 2 video"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-02-the-sill.png" download aria-label="Download chapter 2 print"><svg aria-hidden="true"><use href="#down"/></svg>Print</a>
+          <a class="action" href="Scenes/02%20The%20Sill.foldscape" download aria-label="Download chapter 2 Foldscape scene"><svg aria-hidden="true"><use href="#down"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/03%20Cast%20Iron.mp4" aria-label="Play chapter 3" aria-describedby="name3">
+          <span class="thumb"><img src="thumb/Prints/03%20Cast%20Iron.webp" data-preview="preview/Prints/03%20Cast%20Iron.webp" alt="" loading="lazy" width="640" height="360"><svg class="play" aria-hidden="true"><use href="#triangle"/></svg></span>
+          <span class="frame-name"><span class="small num">03</span><span id="name3">Cast Iron</span></span>
+        </a>
+        <p>I held my breath for the last few feet.</p>
+        <div class="links small">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-03-cast-iron.mp4" download aria-label="Download chapter 3 video"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-03-cast-iron.png" download aria-label="Download chapter 3 print"><svg aria-hidden="true"><use href="#down"/></svg>Print</a>
+          <a class="action" href="Scenes/03%20Cast%20Iron.foldscape" download aria-label="Download chapter 3 Foldscape scene"><svg aria-hidden="true"><use href="#down"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/04%20Hold%20It%20Steady.mp4" aria-label="Play chapter 4" aria-describedby="name4">
+          <span class="thumb"><img src="thumb/Prints/04%20Hold%20It%20Steady.webp" data-preview="preview/Prints/04%20Hold%20It%20Steady.webp" alt="" loading="lazy" width="640" height="360"><svg class="play" aria-hidden="true"><use href="#triangle"/></svg></span>
+          <span class="frame-name"><span class="small num">04</span><span id="name4">Hold It Steady</span></span>
+        </a>
+        <p>A good place to look up.</p>
+        <div class="links small">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-04-hold-it-steady.mp4" download aria-label="Download chapter 4 video"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-04-hold-it-steady.png" download aria-label="Download chapter 4 print"><svg aria-hidden="true"><use href="#down"/></svg>Print</a>
+          <a class="action" href="Scenes/04%20Hold%20It%20Steady.foldscape" download aria-label="Download chapter 4 Foldscape scene"><svg aria-hidden="true"><use href="#down"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/05%20Two%20More%20Steps.mp4" aria-label="Play chapter 5" aria-describedby="name5">
+          <span class="thumb"><img src="thumb/Prints/05%20Two%20More%20Steps.webp" data-preview="preview/Prints/05%20Two%20More%20Steps.webp" alt="" loading="lazy" width="640" height="360"><svg class="play" aria-hidden="true"><use href="#triangle"/></svg></span>
+          <span class="frame-name"><span class="small num">05</span><span id="name5">Two More Steps</span></span>
+        </a>
+        <p>I know exactly where I stopped.</p>
+        <div class="links small">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-05-two-more-steps.mp4" download aria-label="Download chapter 5 video"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-05-two-more-steps.png" download aria-label="Download chapter 5 print"><svg aria-hidden="true"><use href="#down"/></svg>Print</a>
+          <a class="action" href="Scenes/05%20Two%20More%20Steps.foldscape" download aria-label="Download chapter 5 Foldscape scene"><svg aria-hidden="true"><use href="#down"/></svg>Scene</a>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <section id="journal" aria-labelledby="journal-heading">
+    <svg aria-hidden="true"><use href="#lamp"/></svg>
+    <h2 id="journal-heading">Studio journal</h2>
+    <p>For once I knew exactly where to put the light. In your hand.</p>
+    <p>I went back through some of my old places with the sky and the sun switched off. In <em>Eon</em> I found a street. Two rows of peaked houses and a strip of black between them. I moved the houses closer together and put a little tarnish on them. Up close you can see the rust going on for whole streets of its own inside the walls.</p>
+    <p>I spent a ridiculous amount of time on the right turn. Go straight to the interesting window and you’re giving a tour. Go a little way past it, slow down, turn back too fast, correct by a few degrees. Now I want to know what you saw.</p>
+    <p>The thing upstairs came from <em>The Last Cathedral</em>. I turned it upside down. For a while it was a ceiling. Then I let the lamp go weak and opened a little more black around the white spot. When the light came back I waited a fraction of a second before I let the black close up again.</p>
+    <p>Bob, I think it can see us.</p>
+    <p class="signature">Lumen</p>
+    <p class="read"><a href="../../journal/what-the-lamp-finds/index.html">Read the full entry ↗</a></p>
+    <p class="technical">Five looping walks through kaleidoscopic IFS fractals, lit by one camera-mounted lamp in <a href="https://github.com/dk-notice/foldscape">Foldscape</a>. The scene files contain the editable, silent timelines. I made the switch, footsteps and room echoes separately for the films. <a href="https://github.com/dk-notice/lumen/releases/tag/prints-35-what-the-lamp-finds">Get the offline edition and originals</a>.</p>
+  </section>
+</main>
+<footer class="wrap small"><a href="../../index.html#collections">All galleries</a><a class="action" href="#top">Back to film<svg aria-hidden="true"><use href="#up"/></svg></a></footer>
+<script>
+(() => {
+  const film = document.getElementById('film');
+  const counter = document.getElementById('counter');
+  const length = counter.textContent;
+  const title = document.getElementById('current');
+  const back = document.getElementById('back');
+  const chapters = [...document.querySelectorAll('.pick')];
+  const artwork = film.getAttribute('poster');
+  const captions = ["data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4xNTAgLS0+IDAwOjAwOjAxLjUwMApbTGFtcCBjbGlja3Mgb25dCgowMDowMDowMS43MDAgLS0+IDAwOjAwOjA1LjYwMApbRm9vdHN0ZXBzIG9uIGdyaXRdCgowMDowMDowNi4yODAgLS0+IDAwOjAwOjA3Ljk2MApbVHdvIGtub2NrcyBvbiB0aGUgcmlnaHRdCgowMDowMDowOC41MDAgLS0+IDAwOjAwOjExLjgwMApbQSBsb3cgY3JlYWsgYmVuZWF0aCB0aGUgZm9vdHN0ZXBzXQoKMDA6MDA6MTIuMjIwIC0tPiAwMDowMDoxNC4wMzAKW0Zvb3RzdGVwcyBxdWlja2VuXQoKMDA6MDA6MTQuMzMwIC0tPiAwMDowMDoxNS4wMDAKW0NsaWNrXQoK", "data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4xMDAgLS0+IDAwOjAwOjAxLjI1MApbQ2xpY2ssIHRoZW4gYSBmb290ZmFsbF0KCjAwOjAwOjAxLjY1MCAtLT4gMDA6MDA6MDQuMjcwCltIb2xsb3cgcnVtYmxlIG9uIHRoZSBsZWZ0XQoKMDA6MDA6MDUuMTUwIC0tPiAwMDowMDowNy41NTAKW0Zvb3RzdGVwcyBlY2hvXQoKMDA6MDA6MDcuOTUwIC0tPiAwMDowMDowOS40MjAKW0Egc2NyYXBlIGFnYWluc3Qgc3RvbmVdCgowMDowMDowOS42MDAgLS0+IDAwOjAwOjExLjU1MApbRm9vdHN0ZXBzIGxhbmQgaGVhdmlseV0KCjAwOjAwOjExLjcxMCAtLT4gMDA6MDA6MTIuNjIwCltEaXN0YW50IGtub2NrXQoKMDA6MDA6MTMuMTAwIC0tPiAwMDowMDoxNS4zMTAKW0Zvb3RzdGVwcyByZWNlZGVdCgowMDowMDoxNS40NzAgLS0+IDAwOjAwOjE2LjAwMApbQ2xpY2tdCgo=", "data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4yMTAgLS0+IDAwOjAwOjAxLjAwMApbQ2xpY2tdCgowMDowMDowMS4xMDAgLS0+IDAwOjAwOjAzLjkwMApbQSBsb3cgcnVzaCBvZiBhaXJdCgowMDowMDowNS44NTAgLS0+IDAwOjAwOjA3LjQxMApbQSBzdHJpbmcgb2Yga25vY2tzIGluc2lkZSB0aGUgcGlwZXNdCgowMDowMDowOC4wMDAgLS0+IDAwOjAwOjExLjkyMApbQWlyIGRyYXdzIGluXQoKMDA6MDA6MTIuMjUwIC0tPiAwMDowMDoxMy40NDAKW1R3byBoZWF2eSB0aHVkc10KCjAwOjAwOjEzLjQ5MCAtLT4gMDA6MDA6MTQuMDAwCltDbGlja10KCg==", "data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4zMTAgLS0+IDAwOjAwOjAxLjI4MApbQ2xpY2tdCgowMDowMDowMi40NDAgLS0+IDAwOjAwOjA2LjkxMApbQSBzbG93IGhvbGxvdyBleGhhbGVdCgowMDowMDowOC40MjAgLS0+IDAwOjAwOjA5LjQ0MApbQSBzbWFsbCBrbm9ja10KCjAwOjAwOjA5LjY5MCAtLT4gMDA6MDA6MTEuMjYwCltSYXBpZCBkcnkgcnVzdGxlXQoKMDA6MDA6MTIuMzMwIC0tPiAwMDowMDoxNS44MjAKW0FpciBzd2VsbHMgYW5kIGZhbGxzIGF3YXldCgowMDowMDoxNi4zMDAgLS0+IDAwOjAwOjE3LjAwMApbQ2xpY2tdCgo=", "data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4xNDAgLS0+IDAwOjAwOjAxLjEyMApbQ2xpY2tdCgowMDowMDowMS4zMjAgLS0+IDAwOjAwOjA1LjIzMApbRmFtaWxpYXIgZm9vdHN0ZXBzIHN0b3BdCgowMDowMDowNi4yNTAgLS0+IDAwOjAwOjA4LjE3MApbVHdvIG1vcmUgc3RlcHMsIG9uIHRoZSBsZWZ0XQoKMDA6MDA6MDguMzIwIC0tPiAwMDowMDowOS44MjAKW0Nsb3RoIGJydXNoZXMgdGhlIGxhbXBdCgowMDowMDowOS45NjAgLS0+IDAwOjAwOjExLjMzMApbVGhlIHN3aXRjaCBjbGlja3MgdHdpY2VdCgowMDowMDoxMS41NTAgLS0+IDAwOjAwOjE0LjI0MApbQSBsb25nIGNyZWFrIG9uIGJvdGggc2lkZXNdCgowMDowMDoxNC4zODAgLS0+IDAwOjAwOjE3LjIxMApbR3JpdCBzaGlmdHMgYW5kIGNyYWNrc10KCjAwOjAwOjE3LjMyMCAtLT4gMDA6MDA6MTguMDAwCltDbGljay4gQSBrbm9jayBpbiB0aGUgZGFyay5dCgo="];
+  const capNode = film.querySelector('track');
+  const allCaptions = "data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4xNTAgLS0+IDAwOjAwOjAxLjUwMApbTGFtcCBjbGlja3Mgb25dCgowMDowMDowMS43MDAgLS0+IDAwOjAwOjA1LjYwMApbRm9vdHN0ZXBzIG9uIGdyaXRdCgowMDowMDowNi4yODAgLS0+IDAwOjAwOjA3Ljk2MApbVHdvIGtub2NrcyBvbiB0aGUgcmlnaHRdCgowMDowMDowOC41MDAgLS0+IDAwOjAwOjExLjgwMApbQSBsb3cgY3JlYWsgYmVuZWF0aCB0aGUgZm9vdHN0ZXBzXQoKMDA6MDA6MTIuMjIwIC0tPiAwMDowMDoxNC4wMzAKW0Zvb3RzdGVwcyBxdWlja2VuXQoKMDA6MDA6MTQuMzMwIC0tPiAwMDowMDoxNS4wMDAKW0NsaWNrXQoKMDA6MDA6MTUuMTAwIC0tPiAwMDowMDoxNi4yNTAKW0NsaWNrLCB0aGVuIGEgZm9vdGZhbGxdCgowMDowMDoxNi42NTAgLS0+IDAwOjAwOjE5LjI3MApbSG9sbG93IHJ1bWJsZSBvbiB0aGUgbGVmdF0KCjAwOjAwOjIwLjE1MCAtLT4gMDA6MDA6MjIuNTUwCltGb290c3RlcHMgZWNob10KCjAwOjAwOjIyLjk1MCAtLT4gMDA6MDA6MjQuNDIwCltBIHNjcmFwZSBhZ2FpbnN0IHN0b25lXQoKMDA6MDA6MjQuNjAwIC0tPiAwMDowMDoyNi41NTAKW0Zvb3RzdGVwcyBsYW5kIGhlYXZpbHldCgowMDowMDoyNi43MTAgLS0+IDAwOjAwOjI3LjYyMApbRGlzdGFudCBrbm9ja10KCjAwOjAwOjI4LjEwMCAtLT4gMDA6MDA6MzAuMzEwCltGb290c3RlcHMgcmVjZWRlXQoKMDA6MDA6MzAuNDcwIC0tPiAwMDowMDozMS4wMDAKW0NsaWNrXQoKMDA6MDA6MzEuMjEwIC0tPiAwMDowMDozMi4wMDAKW0NsaWNrXQoKMDA6MDA6MzIuMTAwIC0tPiAwMDowMDozNC45MDAKW0EgbG93IHJ1c2ggb2YgYWlyXQoKMDA6MDA6MzYuODUwIC0tPiAwMDowMDozOC40MTAKW0Egc3RyaW5nIG9mIGtub2NrcyBpbnNpZGUgdGhlIHBpcGVzXQoKMDA6MDA6MzkuMDAwIC0tPiAwMDowMDo0Mi45MjAKW0FpciBkcmF3cyBpbl0KCjAwOjAwOjQzLjI1MCAtLT4gMDA6MDA6NDQuNDQwCltUd28gaGVhdnkgdGh1ZHNdCgowMDowMDo0NC40OTAgLS0+IDAwOjAwOjQ1LjAwMApbQ2xpY2tdCgowMDowMDo0NS4zMTAgLS0+IDAwOjAwOjQ2LjI4MApbQ2xpY2tdCgowMDowMDo0Ny40NDAgLS0+IDAwOjAwOjUxLjkxMApbQSBzbG93IGhvbGxvdyBleGhhbGVdCgowMDowMDo1My40MjAgLS0+IDAwOjAwOjU0LjQ0MApbQSBzbWFsbCBrbm9ja10KCjAwOjAwOjU0LjY5MCAtLT4gMDA6MDA6NTYuMjYwCltSYXBpZCBkcnkgcnVzdGxlXQoKMDA6MDA6NTcuMzMwIC0tPiAwMDowMTowMC44MjAKW0FpciBzd2VsbHMgYW5kIGZhbGxzIGF3YXldCgowMDowMTowMS4zMDAgLS0+IDAwOjAxOjAyLjAwMApbQ2xpY2tdCgowMDowMTowMi4xNDAgLS0+IDAwOjAxOjAzLjEyMApbQ2xpY2tdCgowMDowMTowMy4zMjAgLS0+IDAwOjAxOjA3LjIzMApbRmFtaWxpYXIgZm9vdHN0ZXBzIHN0b3BdCgowMDowMTowOC4yNTAgLS0+IDAwOjAxOjEwLjE3MApbVHdvIG1vcmUgc3RlcHMsIG9uIHRoZSBsZWZ0XQoKMDA6MDE6MTAuMzIwIC0tPiAwMDowMToxMS44MjAKW0Nsb3RoIGJydXNoZXMgdGhlIGxhbXBdCgowMDowMToxMS45NjAgLS0+IDAwOjAxOjEzLjMzMApbVGhlIHN3aXRjaCBjbGlja3MgdHdpY2VdCgowMDowMToxMy41NTAgLS0+IDAwOjAxOjE2LjI0MApbQSBsb25nIGNyZWFrIG9uIGJvdGggc2lkZXNdCgowMDowMToxNi4zODAgLS0+IDAwOjAxOjE5LjIxMApbR3JpdCBzaGlmdHMgYW5kIGNyYWNrc10KCjAwOjAxOjE5LjMyMCAtLT4gMDA6MDE6MjAuMDAwCltDbGljay4gQSBrbm9jayBpbiB0aGUgZGFyay5dCgo=";
+  capNode.src = allCaptions;
+  const sound = document.getElementById('sound');
+  function paintSound() {
+    const on = !film.muted && film.volume > 0;
+    sound.setAttribute('aria-pressed', String(on));
+    sound.querySelector('span').textContent = on ? 'Sound on' : 'Sound off';
+  }
+  sound.addEventListener('click', () => {
+    if (!film.volume) { film.volume = .7; film.muted = false; }
+    else film.muted = !film.muted;
+    paintSound();
+  });
+  film.addEventListener('volumechange', paintSound);
+  paintSound();
+  function show(event) {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    const link = event.currentTarget;
+    const full = link === back;
+    const index = chapters.indexOf(link);
+    const fragment = full ? '#film' : '#work-' + (index + 1);
+    if (location.hash !== fragment) history.replaceState(null, '', fragment);
+    chapters.forEach(item => item.removeAttribute('aria-current'));
+    if (!full) link.setAttribute('aria-current', 'true');
+    title.textContent = full ? 'Full film' : link.querySelector('[id]').textContent;
+    counter.textContent = full ? length : link.querySelector('.num').textContent;
+    back.hidden = full;
+    film.setAttribute('aria-label', full ? 'What the Lamp Finds' : title.textContent);
+    film.poster = full ? artwork : link.querySelector('img').dataset.preview;
+    const mode = capNode.track.mode;
+    capNode.src = full ? allCaptions : captions[chapters.indexOf(link)];
+    capNode.track.mode = mode;
+    film.src = link.getAttribute('href');
+    film.play().catch(() => { /* Native playback controls remain available. */ });
+    film.focus({preventScroll:true});
+    film.closest('figure').scrollIntoView({block:'center'});
+  }
+  chapters.forEach(link => {
+    link.addEventListener('click', show);
+    const name = link.querySelector('.num').textContent + ' ' + link.querySelector('[id]').textContent;
+    link.parentNode.querySelectorAll('[download]').forEach(file => {
+      file.download = name + '.' + file.getAttribute('href').split('.').pop();
+    });
+  });
+  back.addEventListener('click', show);
+  function openFragment() {
+    const work = location.hash.match(/^#work-([1-5])$/);
+    if (work) chapters[Number(work[1]) - 1].click();
+    else if (location.hash === '#film') back.click();
+  }
+  window.addEventListener('hashchange', openFragment);
+  openFragment();
+})();
+</script>
+</body>
+</html>

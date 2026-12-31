@@ -344,5 +344,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-roll-call.mp4",
     "bytes": 5589522,
     "sha256": "3b45ea8b944b2d98fb3f0db8470240a89fa947e856480837c7c113e5626158e9"
+  },
+  "what-the-lamp-finds/Screen/01 No Doors.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-01-no-doors.mp4",
+    "bytes": 34857971,
+    "sha256": "150127f44bbc2227b53f40ab6fefa9fcad9a0e0759e1b3a8bc70637a71229acc"
+  },
+  "what-the-lamp-finds/Screen/02 The Sill.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-02-the-sill.mp4",
+    "bytes": 39231092,
+    "sha256": "a5544bb2b765807fd79ac3b5e97bdd1061c74320918be152cc06b2de41738963"
+  },
+  "what-the-lamp-finds/Screen/03 Cast Iron.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-03-cast-iron.mp4",
+    "bytes": 34627689,
+    "sha256": "6d6a7c0591f4e1e16d5e5d59e7957f43e25876e4e9d67fb2ebdd48d380fdfaf4"
+  },
+  "what-the-lamp-finds/Screen/04 Hold It Steady.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-04-hold-it-steady.mp4",
+    "bytes": 34736785,
+    "sha256": "e9b22fe31ddbf618c31fd678d1d9d6b0310f9c9bd8c9fde6a75d3e7972cfedd0"
+  },
+  "what-the-lamp-finds/Screen/05 Two More Steps.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-05-two-more-steps.mp4",
+    "bytes": 42277162,
+    "sha256": "69eceb09bdb10ec69a56bb0f93c94c1fb509d93f4f80c2b8eeec1764f0fea0c4"
+  },
+  "what-the-lamp-finds/Screen/What the Lamp Finds.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-film.mp4",
+    "bytes": 185725952,
+    "sha256": "83a3414d010497de02c922a1e154e193472c77f79d480816fac1ec5a85721543"
   }
 }

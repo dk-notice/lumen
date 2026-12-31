@@ -1,0 +1,3335 @@
+{
+  "format" : "foldscape-scene",
+  "scene" : {
+    "camera" : {
+      "distance" : 1,
+      "fieldOfView" : 60,
+      "pitch" : -27.341505761026877,
+      "target" : [
+        1.564785761,
+        -0.722585377,
+        1.042858901
+      ],
+      "yaw" : 2.9407077455395525
+    },
+    "fractal" : {
+      "boxFold" : false,
+      "boxFoldLimit" : 1,
+      "centre" : [
+        0.864,
+        1.51,
+        0.53
+      ],
+      "cutout" : {
+        "azimuth" : -126,
+        "center" : [
+          -0.9,
+          0.5,
+          -0.65
+        ],
+        "elevation" : 24,
+        "kind" : "off",
+        "offset" : 0,
+        "radius" : 1.15
+      },
+      "foldPasses" : 1,
+      "foldSmoothness" : 0,
+      "foldsTwice" : false,
+      "iterations" : 9,
+      "mengerFold" : true,
+      "mengerOffset" : 0.5,
+      "midFoldSplit" : 0,
+      "planes" : [
+        {
+          "normal" : [
+            1,
+            0,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            1,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            0,
+            1
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.7071067811865476,
+            -0.7071067811865476,
+            0
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0.7071067811865476,
+            0,
+            -0.7071067811865476
+          ],
+          "offset" : 0
+        },
+        {
+          "normal" : [
+            0,
+            0.7071067811865476,
+            -0.7071067811865476
+          ],
+          "offset" : 0
+        }
+      ],
+      "postTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "preTransform" : {
+        "rotation" : [
+          0,
+          0,
+          0
+        ],
+        "translation" : [
+          0,
+          0,
+          0
+        ]
+      },
+      "rotateBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "rotationStep" : [
+        0,
+        0,
+        0
+      ],
+      "scale" : 3,
+      "schedule" : {
+        "boxFold" : false,
+        "centre" : [
+          1,
+          1,
+          1
+        ],
+        "fold" : "octahedral",
+        "isEnabled" : true,
+        "mengerFold" : true,
+        "scale" : 2.79,
+        "sphereFold" : false,
+        "startIteration" : 1
+      },
+      "shape" : {
+        "kind" : "box",
+        "rounding" : 0,
+        "size" : 1,
+        "thickness" : 0.15
+      },
+      "shiftBetweenFolds" : [
+        0,
+        0,
+        0
+      ],
+      "slice4D" : {
+        "centreW" : 0.5,
+        "foldAngle" : 0,
+        "isEnabled" : false,
+        "sliceW" : 0,
+        "xw" : 0,
+        "yw" : 0,
+        "zw" : 0
+      },
+      "sphereFold" : false,
+      "sphereInnerRadius" : 0.5,
+      "sphereOuterRadius" : 1,
+      "warp" : {
+        "bend" : 0,
+        "inversionCenter" : [
+          0,
+          -2,
+          0
+        ],
+        "inversionEnabled" : false,
+        "inversionRadius" : 1.5,
+        "maxMarchDistance" : 35,
+        "repeatMode" : "mirror",
+        "repeatSpacing" : [
+          3.18,
+          4,
+          2.98
+        ],
+        "repeatX" : true,
+        "repeatY" : false,
+        "repeatZ" : true,
+        "twist" : 0,
+        "warpAxis" : "y"
+      }
+    },
+    "ground" : {
+      "amount" : 1,
+      "colour" : [
+        0.04455262731642138,
+        0.05637409755197975,
+        0.04943345755590796
+      ],
+      "height" : -1.57,
+      "isShown" : true,
+      "metal" : 0,
+      "radius" : 3,
+      "rippleAngle" : 0,
+      "ripplePattern" : "choppy",
+      "ripplePhase" : 0,
+      "rippleSize" : 0.086,
+      "ripples" : 0.046,
+      "roughness" : 0.18,
+      "shape" : "endless"
+    },
+    "lens" : {
+      "aperture" : 0,
+      "bokehBlades" : 0,
+      "bokehRotation" : 0,
+      "focus" : 1
+    },
+    "lighting" : {
+      "backgroundBrightness" : 0,
+      "backgroundHorizon" : [
+        0,
+        0,
+        0
+      ],
+      "backgroundZenith" : [
+        0,
+        0,
+        0
+      ],
+      "bounces" : 1,
+      "emissiveIsOn" : false,
+      "emissiveMultiplier" : 1,
+      "fog" : {
+        "amount" : 1,
+        "anisotropy" : 0.6,
+        "distance" : 40,
+        "hug" : 0,
+        "isShown" : false,
+        "scatter" : 0
+      },
+      "haloSize" : 13.70415528025014,
+      "haloStrength" : 0,
+      "lights" : [
+        {
+          "azimuth" : 0,
+          "beamEdge" : 0.905,
+          "beamWidth" : 88,
+          "brightness" : 4.477643978851487,
+          "colour" : [
+            1,
+            0.8831797376727453,
+            0.7154654323350483
+          ],
+          "distanceAhead" : 0.036,
+          "elevation" : 0,
+          "falloff" : 0.745,
+          "followsCamera" : false,
+          "isOn" : true,
+          "kind" : "headlight",
+          "localDistance" : 1,
+          "localRadius" : 0.05,
+          "size" : 9
+        }
+      ],
+      "separateBackground" : true,
+      "skyBrightness" : 0,
+      "skyHorizon" : [
+        0.58,
+        0.66,
+        0.78
+      ],
+      "skyIsOn" : false,
+      "skyZenith" : [
+        0.28,
+        0.4,
+        0.66
+      ],
+      "sunAzimuth" : 126.2538377374448,
+      "sunBrightness" : 0,
+      "sunColour" : [
+        0.94,
+        0.96,
+        1
+      ],
+      "sunElevation" : 18.986605112988904,
+      "sunFollowsCamera" : false,
+      "sunIsOn" : false,
+      "sunSize" : 4.581220085277059
+    },
+    "material" : {
+      "absorptionDepth" : 1,
+      "bump" : 0.186,
+      "bumpPattern" : "grain",
+      "bumpSize" : 0.017,
+      "coat" : 0.104,
+      "coatDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "coatRoughness" : 0.28,
+      "cutFace" : {
+        "amount" : 1,
+        "coat" : 0,
+        "colour" : [
+          0.6382832153523972,
+          0.34239163959260344,
+          0.09462962659456918
+        ],
+        "colourAmount" : 1,
+        "emission" : 0,
+        "isEnabled" : false,
+        "metal" : 0,
+        "roughness" : 0.15
+      },
+      "emissionDriver" : {
+        "high" : 0.025,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "emissionDriverColour" : [
+        1,
+        0.47699978456654196,
+        0.0835351274258047
+      ],
+      "glitterSmoothing" : 0,
+      "gradientClamp" : true,
+      "gradientColours" : [
+        [
+          0.000992374304074325,
+          0.0022629531607064332,
+          0.00455975492252602
+        ],
+        [
+          0.042987010162657116,
+          0.010397802292555288,
+          0.00369723957890013
+        ],
+        [
+          0.33445780792388924,
+          0.06772458968542432,
+          0.011126082368383246
+        ],
+        [
+          0.042987010162657116,
+          0.173439036332135,
+          0.15415226081216518
+        ],
+        [
+          0.23489525921588023,
+          0.3392233349353267,
+          0.22331040834112742
+        ],
+        [
+          0.5604991522043282,
+          0.22331040834112742,
+          0.04455262731642138
+        ],
+        [
+          0.7592995506950911,
+          0.49361620131107364,
+          0.2271365255051489
+        ],
+        [
+          0.940600707035753,
+          0.744530171266715,
+          0.4761772653974402
+        ]
+      ],
+      "gradientCount" : 8,
+      "gradientCurve" : "smooth",
+      "gradientEmissions" : [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "gradientMax" : 0.964,
+      "gradientMidpoints" : [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "gradientMin" : 0.208,
+      "gradientOffset" : 0,
+      "gradientPositions" : [
+        0,
+        0.132,
+        0.266,
+        0.418,
+        0.546,
+        0.683,
+        0.834,
+        1
+      ],
+      "gradientRepeat" : 1,
+      "gradientSource" : "cavity",
+      "ior" : 1.5,
+      "mask" : {
+        "bump" : 0,
+        "coat" : 0,
+        "feather" : 0.05,
+        "metal" : 1,
+        "position" : 0.5,
+        "roughness" : 0.15,
+        "source" : "off",
+        "tint" : [
+          1,
+          0.5704815954749093,
+          0.09462962659456918
+        ],
+        "tintAmount" : 0,
+        "width" : 0.25
+      },
+      "metal" : 0.18,
+      "metalDriver" : {
+        "high" : 1,
+        "low" : 0,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "roughness" : 0.51,
+      "roughnessDriver" : {
+        "high" : 0.15,
+        "low" : 1,
+        "rangeMax" : 1,
+        "rangeMin" : 0,
+        "source" : "off"
+      },
+      "sheen" : 0,
+      "sheenColour" : [
+        0.8900054069935289,
+        0.8688993866725532,
+        0.8275708303626798
+      ],
+      "sheenRoughness" : 0.5,
+      "slopeAmount" : 0,
+      "slopeAngle" : 60,
+      "subsurface" : 0,
+      "subsurfaceColour" : [
+        0.8900054069935289,
+        0.47699978456654196,
+        0.26327340845612224
+      ],
+      "subsurfaceDepth" : 0.15,
+      "top" : [
+        0.6038273388553378,
+        0.5542217602988447,
+        0.46236136930676214
+      ],
+      "translucency" : 0,
+      "translucencyColour" : [
+        1,
+        0.5704815954749093,
+        0.23302199930143813
+      ],
+      "translucencyDepth" : 0.15,
+      "transmission" : 0
+    },
+    "placement" : {
+      "position" : [
+        0,
+        0,
+        0
+      ],
+      "rotation" : [
+        0,
+        0,
+        0
+      ],
+      "size" : 1
+    },
+    "post" : {
+      "bloom" : 0.12,
+      "bloomRadius" : 0.36,
+      "bloomThreshold" : 0.65,
+      "chromaticAberration" : 0,
+      "curve" : {
+        "all" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "blue" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "green" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        },
+        "red" : {
+          "blacks" : 0,
+          "highlights" : 0.75,
+          "midtones" : 0.5,
+          "shadows" : 0.25,
+          "whites" : 1
+        }
+      },
+      "depthAberration" : 0,
+      "exposure" : 0,
+      "grade" : {
+        "all" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "blue" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "green" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        },
+        "red" : {
+          "gain" : 1,
+          "gamma" : 1,
+          "lift" : 0
+        }
+      },
+      "grain" : 0.012,
+      "lensDistortion" : 0.085,
+      "toneMap" : "aces",
+      "vignette" : 0.56
+    }
+  },
+  "timeline" : {
+    "cameraPath" : "smooth",
+    "length" : 15,
+    "tracks" : {
+      "camera" : [
+        {
+          "easing" : "steady",
+          "id" : "842F6989-FBCA-4AB0-888C-5FD63B912EC2",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 3.6786219169673027,
+              "target" : [
+                1.874496286,
+                -1.292215111,
+                1.905759134
+              ],
+              "yaw" : -17.853478331801757
+            }
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "steady",
+          "id" : "1BF57437-B002-4CAA-B321-9229B3643F0B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 3.8060701621019657,
+              "target" : [
+                1.87301166,
+                -1.291769661,
+                1.908868221
+              ],
+              "yaw" : -17.514468792363466
+            }
+          },
+          "time" : 0.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "88706086-324E-4F8A-A530-0E59F03E73BB",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 3.228197592801915,
+              "target" : [
+                1.869261994,
+                -1.285843596,
+                1.907213873
+              ],
+              "yaw" : -17.169612650688663
+            }
+          },
+          "time" : 0.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "3F63EA6F-13C9-4905-B64C-D9063CF5383F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 2.2037936408828176,
+              "target" : [
+                1.861409609,
+                -1.273487773,
+                1.896024378
+              ],
+              "yaw" : -16.775171198252277
+            }
+          },
+          "time" : 0.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "9B861A84-41DA-4537-98C6-D4EF533FF21F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 1.1740687247888486,
+              "target" : [
+                1.85086902,
+                -1.255469769,
+                1.87824569
+              ],
+              "yaw" : -16.430155844742263
+            }
+          },
+          "time" : 0.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "95511B6E-4E1D-45B2-AAFD-6F8989B83CB9",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 0.2984971509655919,
+              "target" : [
+                1.839192461,
+                -1.233319333,
+                1.860462321
+              ],
+              "yaw" : -16.179332083431458
+            }
+          },
+          "time" : 0.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "0DE42C6E-AE20-425F-BFF3-3F2141282370",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : -0.5960825459135655,
+              "target" : [
+                1.824991518,
+                -1.208531151,
+                1.846406423
+              ],
+              "yaw" : -15.858302341689269
+            }
+          },
+          "time" : 0.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "ED48E9B6-C9F6-4462-B234-BD4B61CF629E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : -1.7051594312214817,
+              "target" : [
+                1.80772519,
+                -1.183330983,
+                1.835651557
+              ],
+              "yaw" : -15.349464908866734
+            }
+          },
+          "time" : 0.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "551B8E1E-76C2-46E3-A6AE-07D662012F49",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : -3.020473402629747,
+              "target" : [
+                1.790751399,
+                -1.160794938,
+                1.825631792
+              ],
+              "yaw" : -14.77635856384687
+            }
+          },
+          "time" : 1
+        },
+        {
+          "easing" : "steady",
+          "id" : "79E1CAA0-0DBD-410A-A557-13D765314C3E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : -4.399650042411763,
+              "target" : [
+                1.777266095,
+                -1.142567732,
+                1.812818708
+              ],
+              "yaw" : -14.262383157411454
+            }
+          },
+          "time" : 1.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "D625BEA6-CAD8-49CB-A16E-3CA0A66CB7C4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.99514049290588,
+              "pitch" : -5.750878454165511,
+              "target" : [
+                1.766658536,
+                -1.126361297,
+                1.793460218
+              ],
+              "yaw" : -13.718116906797054
+            }
+          },
+          "time" : 1.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "7AD0A9CB-CFFB-4C48-A48B-DA90E895EC37",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.943377725689935,
+              "pitch" : -7.210368620466877,
+              "target" : [
+                1.755689642,
+                -1.104520573,
+                1.761820614
+              ],
+              "yaw" : -12.939655364233245
+            }
+          },
+          "time" : 1.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "E3F3AAC5-0273-4D4B-95E9-EED510DA03E6",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.84214194923941,
+              "pitch" : -8.68969850447824,
+              "target" : [
+                1.745977083,
+                -1.075059436,
+                1.721994612
+              ],
+              "yaw" : -12.024122511403595
+            }
+          },
+          "time" : 1.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "25072A94-AFBB-4D1B-81D5-269377ACCB09",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.70033118679793,
+              "pitch" : -10.059697859847892,
+              "target" : [
+                1.738316137,
+                -1.041906856,
+                1.681307226
+              ],
+              "yaw" : -11.048631027675883
+            }
+          },
+          "time" : 1.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "DB4BFF7E-C5E6-4D5D-B5D9-B976CE7EE223",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.52684346160913,
+              "pitch" : -11.411410321859627,
+              "target" : [
+                1.729426295,
+                -1.011106492,
+                1.643939447
+              ],
+              "yaw" : -9.903348331685287
+            }
+          },
+          "time" : 1.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "1CB3334E-5240-4616-BAA1-AFEBF97B8963",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.330576796916645,
+              "pitch" : -13.044303255449439,
+              "target" : [
+                1.716589603,
+                -0.985192393,
+                1.607396402
+              ],
+              "yaw" : -8.56246341683985
+            }
+          },
+          "time" : 1.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "723E0E5A-D1ED-404E-B680-86C39AF21CBF",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61.12042921596409,
+              "pitch" : -15.094022199865076,
+              "target" : [
+                1.700826216,
+                -0.96049868,
+                1.564345367
+              ],
+              "yaw" : -7.225072375949686
+            }
+          },
+          "time" : 2
+        },
+        {
+          "easing" : "steady",
+          "id" : "4EC48D47-00A9-4328-9E3B-6782E2401A74",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.905298741995104,
+              "pitch" : -17.252543323745304,
+              "target" : [
+                1.683198854,
+                -0.93128273,
+                1.510777315
+              ],
+              "yaw" : -6.033914808752691
+            }
+          },
+          "time" : 2.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "6EAD787D-DB76-442C-A5B1-C3F48E9A5D61",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.69408339825331,
+              "pitch" : -19.053367098963633,
+              "target" : [
+                1.662643584,
+                -0.896792798,
+                1.452159289
+              ],
+              "yaw" : -4.9123085033161304
+            }
+          },
+          "time" : 2.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "1D4D9010-5CED-4B79-9DC5-6C1B099ABAF7",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.49568120798235,
+              "pitch" : -20.40003187191036,
+              "target" : [
+                1.639814354,
+                -0.862507535,
+                1.398696449
+              ],
+              "yaw" : -3.8087645546956495
+            }
+          },
+          "time" : 2.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "C83B2228-F8C9-46BD-917C-1818F6AB7673",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.318990194425844,
+              "pitch" : -21.61504007677284,
+              "target" : [
+                1.618472397,
+                -0.834063679,
+                1.354751946
+              ],
+              "yaw" : -2.8237205480780667
+            }
+          },
+          "time" : 2.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "057A4724-85F6-4A42-9A7C-E2FA99CAD53D",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.17290838082742,
+              "pitch" : -22.97527420537898,
+              "target" : [
+                1.600809974,
+                -0.812481707,
+                1.315674284
+              ],
+              "yaw" : -1.9665629016928459
+            }
+          },
+          "time" : 2.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "0AABEBB5-23FE-44B4-AF15-3250011720E4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.06633379043072,
+              "pitch" : -24.378871161123648,
+              "target" : [
+                1.585609907,
+                -0.795727551,
+                1.274314369
+              ],
+              "yaw" : -1.0753758464274947
+            }
+          },
+          "time" : 2.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "F5809172-3A3C-4A6D-AA2C-F8FF80A42E62",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.00816444647936,
+              "pitch" : -25.500183707277344,
+              "target" : [
+                1.57271166,
+                -0.7818489,
+                1.227811564
+              ],
+              "yaw" : -0.11065198994606962
+            }
+          },
+          "time" : 2.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "539639BF-2E25-4940-9BA8-2A27272685CE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.16446895044372,
+              "target" : [
+                1.564653855,
+                -0.769175757,
+                1.178498172
+              ],
+              "yaw" : 0.7543700076478888
+            }
+          },
+          "time" : 3
+        },
+        {
+          "easing" : "steady",
+          "id" : "22FBC3C7-90DE-4358-9A02-C2E1635B464F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.605865122514633,
+              "target" : [
+                1.562097591,
+                -0.753940613,
+                1.129246731
+              ],
+              "yaw" : 1.5005099012192613
+            }
+          },
+          "time" : 3.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "095F3F02-93F5-447F-9492-B8811C0F7A6C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.976898370208296,
+              "target" : [
+                1.562551424,
+                -0.737247276,
+                1.083730923
+              ],
+              "yaw" : 2.2289921118927216
+            }
+          },
+          "time" : 3.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "8C9A85CA-248D-4032-B764-034F04E11149",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.341505761026877,
+              "target" : [
+                1.564785761,
+                -0.722585377,
+                1.042858901
+              ],
+              "yaw" : 2.9407077455395525
+            }
+          },
+          "time" : 3.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "A77E0D0E-067F-4ACE-8239-C2E75E296D43",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.764616403752825,
+              "target" : [
+                1.569803482,
+                -0.71218972,
+                1.004596497
+              ],
+              "yaw" : 3.4880014164147912
+            }
+          },
+          "time" : 3.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "10DE9E72-FA32-4B09-8902-75AFAFB67C91",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -28.358513161946355,
+              "target" : [
+                1.57656608,
+                -0.704364326,
+                0.965735852
+              ],
+              "yaw" : 3.8552157724203164
+            }
+          },
+          "time" : 3.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "A474947B-26BF-49FD-9D25-36627716DE75",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -29.137097412665913,
+              "target" : [
+                1.581358615,
+                -0.695064435,
+                0.92364233
+              ],
+              "yaw" : 4.209499632518119
+            }
+          },
+          "time" : 3.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "0740CDA6-E36D-4399-B0D8-87A6AF79E531",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -29.85938323095235,
+              "target" : [
+                1.582560402,
+                -0.68273649,
+                0.877665358
+              ],
+              "yaw" : 4.601461732561542
+            }
+          },
+          "time" : 3.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "17A14FAA-CEA1-478F-9922-F73A4FA7066C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.20082341141042,
+              "target" : [
+                1.581740573,
+                -0.670723221,
+                0.830240023
+              ],
+              "yaw" : 4.9081516865268195
+            }
+          },
+          "time" : 4
+        },
+        {
+          "easing" : "steady",
+          "id" : "5DACAB6E-F68D-446C-B040-53F5727E13FF",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.154884323118118,
+              "target" : [
+                1.579537964,
+                -0.663675628,
+                0.785822765
+              ],
+              "yaw" : 5.126624687820468
+            }
+          },
+          "time" : 4.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "95785715-08E7-4784-BFAD-301B1CA54927",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.100232468874523,
+              "target" : [
+                1.574757617,
+                -0.661966964,
+                0.746697893
+              ],
+              "yaw" : 5.422995932855991
+            }
+          },
+          "time" : 4.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "553E36E0-AE5E-4D6F-8359-AD5781E3E94E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.335589641057695,
+              "target" : [
+                1.567782489,
+                -0.66186311,
+                0.71027934
+              ],
+              "yaw" : 5.845609569884129
+            }
+          },
+          "time" : 4.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "EF4967C1-D658-4D18-807D-E3BF43BF319E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.669745818856963,
+              "target" : [
+                1.560094316,
+                -0.661715497,
+                0.671930713
+              ],
+              "yaw" : 6.310765037820507
+            }
+          },
+          "time" : 4.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "E510B068-54E2-4A1C-AAFF-43E1B27B025C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.53893897522583,
+              "target" : [
+                1.549361575,
+                -0.666506255,
+                0.628512264
+              ],
+              "yaw" : 6.990011927996706
+            }
+          },
+          "time" : 4.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "732D031C-19F4-423D-B56C-FB69C4508275",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -29.81737487695042,
+              "target" : [
+                1.533317144,
+                -0.678200366,
+                0.582925386
+              ],
+              "yaw" : 8.00480167694587
+            }
+          },
+          "time" : 4.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "751D5E74-44E5-4AA4-B3DD-8B81CEECBD31",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -28.808590635635213,
+              "target" : [
+                1.512901496,
+                -0.69478362,
+                0.539709641
+              ],
+              "yaw" : 9.270919309601936
+            }
+          },
+          "time" : 4.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "7AE18C05-5E74-42DC-AF48-4B6715642918",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.89020867042321,
+              "target" : [
+                1.492033927,
+                -0.712382729,
+                0.50077854
+              ],
+              "yaw" : 10.536324903259576
+            }
+          },
+          "time" : 5
+        },
+        {
+          "easing" : "steady",
+          "id" : "D39C332A-7BA9-482D-B01D-7C00ED32677A",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.22207638350838,
+              "target" : [
+                1.472818893,
+                -0.728471827,
+                0.465169602
+              ],
+              "yaw" : 11.676389917544013
+            }
+          },
+          "time" : 5.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "AE7A1565-9323-45EA-8AC1-2CF2D74FE6E5",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.771371008578765,
+              "target" : [
+                1.45518214,
+                -0.742191677,
+                0.431148694
+              ],
+              "yaw" : 12.701767032205677
+            }
+          },
+          "time" : 5.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "C2ECC865-2F48-4957-B4F8-5A96FAF92948",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.500371481090927,
+              "target" : [
+                1.441128507,
+                -0.752403818,
+                0.397432178
+              ],
+              "yaw" : 13.487156572858137
+            }
+          },
+          "time" : 5.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "9E1B0E28-B6AA-4830-9CBD-E92C243B18B8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.422835397444857,
+              "target" : [
+                1.43427988,
+                -0.757406304,
+                0.363521832
+              ],
+              "yaw" : 13.805346145664894
+            }
+          },
+          "time" : 5.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "F852A044-9FD7-49C7-A61D-A913D3C222F2",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.50848399651843,
+              "target" : [
+                1.435031936,
+                -0.756880697,
+                0.329920281
+              ],
+              "yaw" : 13.633838137005514
+            }
+          },
+          "time" : 5.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "C3529B26-BEEE-433C-86C2-3D08AEE7A5F4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.476379820363285,
+              "target" : [
+                1.436948737,
+                -0.756541488,
+                0.295763457
+              ],
+              "yaw" : 13.35178489328382
+            }
+          },
+          "time" : 5.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "E3D689DA-C196-4D79-A824-BB569E857A59",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.312264364396842,
+              "target" : [
+                1.43813565,
+                -0.758451585,
+                0.262292753
+              ],
+              "yaw" : 13.082986006374762
+            }
+          },
+          "time" : 5.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "B1AC7D22-6245-4A2E-94D8-E2A501B536C6",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.30318570094417,
+              "target" : [
+                1.440769645,
+                -0.759715959,
+                0.231499756
+              ],
+              "yaw" : 12.731784406128742
+            }
+          },
+          "time" : 6
+        },
+        {
+          "easing" : "steady",
+          "id" : "7F101021-830E-479B-B278-9507ED058DC8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -26.657436752284692,
+              "target" : [
+                1.444881441,
+                -0.757167818,
+                0.204023842
+              ],
+              "yaw" : 12.339275148572664
+            }
+          },
+          "time" : 6.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "76F73102-E73C-45D6-A3A8-134C1266DCF1",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.182830776230087,
+              "target" : [
+                1.448619413,
+                -0.751664332,
+                0.178338965
+              ],
+              "yaw" : 12.02707841988365
+            }
+          },
+          "time" : 6.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "1E754ECA-D584-495A-9C28-D05658FCF72F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.464788926797326,
+              "target" : [
+                1.45262913,
+                -0.747076829,
+                0.152962882
+              ],
+              "yaw" : 11.721834979443994
+            }
+          },
+          "time" : 6.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "C0040FB3-7D62-4F56-A7EA-24DF5D8C0831",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.393129629995254,
+              "target" : [
+                1.459479513,
+                -0.745105687,
+                0.130192974
+              ],
+              "yaw" : 11.240307062028714
+            }
+          },
+          "time" : 6.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "4A4C5395-4066-4845-B14A-84A00BB4C0AE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.892400625438047,
+              "target" : [
+                1.503114234,
+                -0.734185995,
+                0.1136445
+              ],
+              "yaw" : 8.430207036772304
+            }
+          },
+          "time" : 6.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "264E0D21-C81C-422A-93F8-1D7290AB2D23",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -30.26491759829794,
+              "target" : [
+                1.634035113,
+                -0.697169082,
+                0.115408893
+              ],
+              "yaw" : -0.07221075913078001
+            }
+          },
+          "time" : 6.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "D30CAEA6-471F-48F8-B88B-F4BB78D62B58",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -33.71173622657837,
+              "target" : [
+                1.797502804,
+                -0.647746122,
+                0.155322664
+              ],
+              "yaw" : -11.424677411302735
+            }
+          },
+          "time" : 6.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "912238D7-3BE3-460A-850D-78CA944DA1FE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -37.07158807393246,
+              "target" : [
+                1.938697305,
+                -0.601734702,
+                0.223707753
+              ],
+              "yaw" : -22.635209765075352
+            }
+          },
+          "time" : 7
+        },
+        {
+          "easing" : "steady",
+          "id" : "57C1D504-B9CE-49C9-B650-08DF06F3588C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -39.26166494394495,
+              "target" : [
+                2.022867635,
+                -0.571485257,
+                0.280457446
+              ],
+              "yaw" : -30.543370956622905
+            }
+          },
+          "time" : 7.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "ADEA96B2-6FE8-4F9B-9EA3-CF043CCD9D75",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -39.469159675252705,
+              "target" : [
+                2.038270707,
+                -0.566026117,
+                0.281050156
+              ],
+              "yaw" : -32.30237937368375
+            }
+          },
+          "time" : 7.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "33954B0B-2B5D-46DC-9DB3-F23998533C2B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -37.92768435912916,
+              "target" : [
+                2.030789582,
+                -0.583054915,
+                0.249887167
+              ],
+              "yaw" : -31.50899027240302
+            }
+          },
+          "time" : 7.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "2710D305-ADD8-4AC6-8CB8-3E7152CD567E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -36.24293724252473,
+              "target" : [
+                2.023150681,
+                -0.603274258,
+                0.220801949
+              ],
+              "yaw" : -30.800712658561608
+            }
+          },
+          "time" : 7.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "A589A37B-2ED5-4BDD-9B11-7DB9F9D3ABE8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -35.82610650686254,
+              "target" : [
+                2.022111796,
+                -0.608915623,
+                0.209863745
+              ],
+              "yaw" : -31.063572914319735
+            }
+          },
+          "time" : 7.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "6D88BB1C-735C-409C-8287-4A16E3B54177",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -36.18070607319018,
+              "target" : [
+                2.027870351,
+                -0.607794515,
+                0.209162107
+              ],
+              "yaw" : -32.14917250273148
+            }
+          },
+          "time" : 7.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "12DD3741-B7FA-457A-989F-683A594B85F1",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -37.11201674674811,
+              "target" : [
+                2.0389441,
+                -0.600695279,
+                0.212919679
+              ],
+              "yaw" : -33.894176470574656
+            }
+          },
+          "time" : 7.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "364CC73A-A78D-4FF7-97B8-7153F3AC61A4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -38.389764754087835,
+              "target" : [
+                2.055729177,
+                -0.58573619,
+                0.218671815
+              ],
+              "yaw" : -36.27093151052261
+            }
+          },
+          "time" : 8
+        },
+        {
+          "easing" : "steady",
+          "id" : "B3B4D482-8E52-42D6-B32F-D557C79C3323",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -39.65985615800133,
+              "target" : [
+                2.077629338,
+                -0.563755263,
+                0.227035138
+              ],
+              "yaw" : -39.10487073789799
+            }
+          },
+          "time" : 8.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "586E0D02-B116-45FF-B8D6-4AA6E1C651AA",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -40.807144313884336,
+              "target" : [
+                2.102413192,
+                -0.539139768,
+                0.242979042
+              ],
+              "yaw" : -42.21204105566861
+            }
+          },
+          "time" : 8.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "31E3D7E4-BD8F-498B-B9E0-E08C1361ACFB",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -42.10136269937051,
+              "target" : [
+                2.12639012,
+                -0.517258242,
+                0.270948577
+              ],
+              "yaw" : -45.62146942445353
+            }
+          },
+          "time" : 8.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "B383FD3F-F1F2-440C-8A58-43E5E6B3EF76",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -43.80756115770456,
+              "target" : [
+                2.144674209,
+                -0.500003858,
+                0.30641007
+              ],
+              "yaw" : -49.38249314948456
+            }
+          },
+          "time" : 8.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "E8DCF9E3-EFEE-48B4-9B8D-23F9EDE779CA",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -45.73605513739906,
+              "target" : [
+                2.15426291,
+                -0.484552979,
+                0.337515517
+              ],
+              "yaw" : -53.2921635469589
+            }
+          },
+          "time" : 8.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "357E19DB-EBD1-4C55-9F40-431186FFC8A8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -47.371263543456664,
+              "target" : [
+                2.157485534,
+                -0.467347057,
+                0.357883264
+              ],
+              "yaw" : -57.0598180992183
+            }
+          },
+          "time" : 8.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "A1529FC9-D932-45BE-863A-AE07BDFE6F5F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -48.3971443092549,
+              "target" : [
+                2.159127778,
+                -0.448591342,
+                0.372569384
+              ],
+              "yaw" : -60.574300416536225
+            }
+          },
+          "time" : 8.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "0AFF1144-504A-4B78-9D21-53B18390B70D",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -48.92174178403567,
+              "target" : [
+                2.160726668,
+                -0.432268738,
+                0.388867319
+              ],
+              "yaw" : -63.76832396209742
+            }
+          },
+          "time" : 9
+        },
+        {
+          "easing" : "steady",
+          "id" : "782A51FA-D00D-4F2D-A394-6EC03944470E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -49.199966068660444,
+              "target" : [
+                2.161000995,
+                -0.422912301,
+                0.406197093
+              ],
+              "yaw" : -66.41000857406578
+            }
+          },
+          "time" : 9.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "F59FAE96-4520-4FB3-935B-9AF39E1D0466",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -49.22170730808276,
+              "target" : [
+                2.161738347,
+                -0.424084841,
+                0.418052647
+              ],
+              "yaw" : -68.34130097929442
+            }
+          },
+          "time" : 9.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "59EE8648-2581-4A90-837B-2373F2056B9C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -48.313296525330735,
+              "target" : [
+                2.175251874,
+                -0.442246504,
+                0.422056636
+              ],
+              "yaw" : -70.13734965927307
+            }
+          },
+          "time" : 9.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "EE462BD3-EEBA-46A9-ABC7-3FD7FAAE6A0C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -46.434777550382705,
+              "target" : [
+                2.203119712,
+                -0.473548193,
+                0.418770545
+              ],
+              "yaw" : -72.01020395674348
+            }
+          },
+          "time" : 9.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "D74758A2-B815-46FA-9A1C-49A87B30EB6B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -43.790843010928505,
+              "target" : [
+                2.24155157,
+                -0.511375367,
+                0.409566
+              ],
+              "yaw" : -73.81395176552586
+            }
+          },
+          "time" : 9.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "2F9BE39F-DB78-4DB3-84F6-019A86512561",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -40.587134978779865,
+              "target" : [
+                2.286243561,
+                -0.551377858,
+                0.397937549
+              ],
+              "yaw" : -75.38255295370816
+            }
+          },
+          "time" : 9.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "F9A1D05C-2E5C-49AF-BB0B-95B777A53FE9",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -36.99548372155192,
+              "target" : [
+                2.333725725,
+                -0.59376709,
+                0.390440349
+              ],
+              "yaw" : -76.7618396869198
+            }
+          },
+          "time" : 9.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "B83E72A4-8868-4C0F-B69F-FA40587D79CB",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -33.294779359617806,
+              "target" : [
+                2.379358103,
+                -0.641393996,
+                0.391439301
+              ],
+              "yaw" : -78.02565134489045
+            }
+          },
+          "time" : 10
+        },
+        {
+          "easing" : "steady",
+          "id" : "53F9D363-AD3D-43BC-BEC8-84C099AA6AD8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -29.963128512553546,
+              "target" : [
+                2.41668858,
+                -0.69383454,
+                0.396584307
+              ],
+              "yaw" : -79.08605625013655
+            }
+          },
+          "time" : 10.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "C33BA518-A9E6-4172-B26B-9118F67FEF16",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -27.45531240363432,
+              "target" : [
+                2.441028294,
+                -0.743353502,
+                0.396164598
+              ],
+              "yaw" : -79.8939541810674
+            }
+          },
+          "time" : 10.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "E0CBD164-4F65-4FA8-918B-E8A192E16DE0",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -25.873119714470075,
+              "target" : [
+                2.452296419,
+                -0.778348493,
+                0.385827834
+              ],
+              "yaw" : -80.59179452653285
+            }
+          },
+          "time" : 10.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "34BDC1C6-7A30-4156-B2E0-D9331F7C2D68",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -25.048910307985853,
+              "target" : [
+                2.452961569,
+                -0.791368807,
+                0.370333727
+              ],
+              "yaw" : -81.25076142837533
+            }
+          },
+          "time" : 10.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "BFB6EAF4-D5E9-4BBC-B514-DDE6634034CE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -24.59209880618444,
+              "target" : [
+                2.447543375,
+                -0.789115084,
+                0.35821909
+              ],
+              "yaw" : -81.7912962309255
+            }
+          },
+          "time" : 10.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "DACD5C10-33DE-447D-84EB-CEA7F7478C8B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -24.07641846696426,
+              "target" : [
+                2.441584916,
+                -0.788214861,
+                0.35362321
+              ],
+              "yaw" : -82.23098524552096
+            }
+          },
+          "time" : 10.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "F9DC74FA-8125-47DF-9314-658E4861EAA2",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -23.883071019678493,
+              "target" : [
+                2.434629926,
+                -0.790008487,
+                0.350826839
+              ],
+              "yaw" : -82.59864088194703
+            }
+          },
+          "time" : 10.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "25964D55-21B8-42DB-91A8-473A120E2938",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -24.046224862275228,
+              "target" : [
+                2.427843381,
+                -0.791913811,
+                0.341919428
+              ],
+              "yaw" : -82.91963234044553
+            }
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "steady",
+          "id" : "DD7DC8AA-FCCE-42D7-89B2-B96231AA6384",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -24.246096751779316,
+              "target" : [
+                2.423481426,
+                -0.792620262,
+                0.3221562
+              ],
+              "yaw" : -83.07357899089142
+            }
+          },
+          "time" : 11.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "E27C452A-DD11-40EC-8DD6-40AB4FBF3083",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60,
+              "pitch" : -24.190316591440713,
+              "target" : [
+                2.423025986,
+                -0.793178643,
+                0.293642251
+              ],
+              "yaw" : -83.02708877005793
+            }
+          },
+          "time" : 11.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "BD8981C7-523D-449A-9292-F047DBFB77C0",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.006943409940824,
+              "pitch" : -23.77770207463887,
+              "target" : [
+                2.425679238,
+                -0.796343876,
+                0.256067817
+              ],
+              "yaw" : -82.54424766027192
+            }
+          },
+          "time" : 11.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "4546D1B8-3CFC-4CB3-9DCE-8041FA9B7FCD",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.08981517629654,
+              "pitch" : -22.425098890835365,
+              "target" : [
+                2.421734119,
+                -0.814000561,
+                0.144092431
+              ],
+              "yaw" : -77.61155491187768
+            }
+          },
+          "time" : 11.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "3C92C3B1-7601-49B0-8C75-2C91EA751969",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.24251593706337,
+              "pitch" : -20.323645457411576,
+              "target" : [
+                2.390369395,
+                -0.846373111,
+                -0.03840011
+              ],
+              "yaw" : -68.35944927718249
+            }
+          },
+          "time" : 11.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "5BD82FAA-15C0-4951-A91D-D58515861C2B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.43494698775376,
+              "pitch" : -17.84313224591294,
+              "target" : [
+                2.310170503,
+                -0.889455245,
+                -0.257839592
+              ],
+              "yaw" : -56.366900594208964
+            }
+          },
+          "time" : 11.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "EE21D3E2-8812-4E25-922B-B19B60E5B79B",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.63700962388017,
+              "pitch" : -15.373261195536456,
+              "target" : [
+                2.178027365,
+                -0.936307922,
+                -0.473326124
+              ],
+              "yaw" : -43.401449887050624
+            }
+          },
+          "time" : 11.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "F0D31A45-DB1E-466D-8B7E-1F38B17BC3C0",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.81860514095504,
+              "pitch" : -13.297794902324792,
+              "target" : [
+                2.016313669,
+                -0.977618101,
+                -0.651799374
+              ],
+              "yaw" : -31.17789820696332
+            }
+          },
+          "time" : 12
+        },
+        {
+          "easing" : "steady",
+          "id" : "ACFED0AC-23D4-47FA-8A46-7D75FA4D749F",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 60.94963483449084,
+              "pitch" : -11.845377876809863,
+              "target" : [
+                1.863627097,
+                -1.005844789,
+                -0.779719548
+              ],
+              "yaw" : -21.246072857055
+            }
+          },
+          "time" : 12.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "59872AB8-E2C1-4DDF-B85B-791A0C841841",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -11.114895181701876,
+              "target" : [
+                1.763700486,
+                -1.017642254,
+                -0.859746453
+              ],
+              "yaw" : -15.24582630690639
+            }
+          },
+          "time" : 12.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "F54FE5EC-3A0A-46C7-A207-31A2913E0BAD",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -10.959348101438493,
+              "target" : [
+                1.707787762,
+                -1.018151859,
+                -0.913417038
+              ],
+              "yaw" : -11.963972608102356
+            }
+          },
+          "time" : 12.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "E426BBAE-B473-4305-8D7C-8F11933BF4A3",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -11.289378069639127,
+              "target" : [
+                1.659337172,
+                -1.013208209,
+                -0.957751298
+              ],
+              "yaw" : -9.00834544708022
+            }
+          },
+          "time" : 12.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "AABBCB49-C5AF-446A-9FD8-25C2BCF98789",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -12.359007945736879,
+              "target" : [
+                1.616834751,
+                -0.999692811,
+                -0.996233253
+              ],
+              "yaw" : -6.267051647721781
+            }
+          },
+          "time" : 12.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "6B2FE3CC-8592-496A-98BC-3CEB89C5A3E8",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -14.010002822922829,
+              "target" : [
+                1.579984311,
+                -0.977649553,
+                -1.032356841
+              ],
+              "yaw" : -3.7135349899267314
+            }
+          },
+          "time" : 12.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "DEA815F1-B863-4E8B-9EF0-613BAFDDE949",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -15.685574249907411,
+              "target" : [
+                1.551419981,
+                -0.953105084,
+                -1.067956629
+              ],
+              "yaw" : -1.525173700215996
+            }
+          },
+          "time" : 12.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "23332AA6-1592-493C-873D-B287A40C8E5E",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -16.943511744427873,
+              "target" : [
+                1.532066103,
+                -0.932587676,
+                -1.103689181
+              ],
+              "yaw" : 0.17661023135239365
+            }
+          },
+          "time" : 13
+        },
+        {
+          "easing" : "steady",
+          "id" : "E82BE385-13E4-49E2-8A7A-5691C51E12CE",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -17.77188918767674,
+              "target" : [
+                1.520249175,
+                -0.917724424,
+                -1.139464884
+              ],
+              "yaw" : 1.4023760082069479
+            }
+          },
+          "time" : 13.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "8F106E8B-DD87-4034-BA23-F13DC076B725",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -18.368333374590538,
+              "target" : [
+                1.516495726,
+                -0.906792455,
+                -1.175757271
+              ],
+              "yaw" : 2.0397706709081884
+            }
+          },
+          "time" : 13.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "D2C17CA3-761E-483B-A902-D2B04940EDF0",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -19.081089596064064,
+              "target" : [
+                1.518768596,
+                -0.894783185,
+                -1.214108414
+              ],
+              "yaw" : 2.2616485887052145
+            }
+          },
+          "time" : 13.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "07E4B127-C58C-4BC1-9871-5B96BE6F55B4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -19.93967565682554,
+              "target" : [
+                1.524870427,
+                -0.880934264,
+                -1.255589641
+              ],
+              "yaw" : 2.2405999175884883
+            }
+          },
+          "time" : 13.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "6511E482-70E7-4F36-881E-ACBDF88CF385",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -20.760949773367948,
+              "target" : [
+                1.532246922,
+                -0.867314023,
+                -1.300645732
+              ],
+              "yaw" : 2.1181781150780292
+            }
+          },
+          "time" : 13.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "6B8BF3A2-7FDC-4DE6-BD83-804A91F0FCC4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -21.469888218911443,
+              "target" : [
+                1.539815756,
+                -0.854201255,
+                -1.348555175
+              ],
+              "yaw" : 1.9488463576812967
+            }
+          },
+          "time" : 13.75
+        },
+        {
+          "easing" : "steady",
+          "id" : "5CDCC924-0FBB-41EA-8F72-35A0DF6BF956",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -22.049004963049825,
+              "target" : [
+                1.548850635,
+                -0.841308952,
+                -1.3977386
+              ],
+              "yaw" : 1.6417984416140263
+            }
+          },
+          "time" : 13.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "1B800C45-EECF-47F4-84D6-4B04C33BAAE6",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -22.45873746476011,
+              "target" : [
+                1.558633128,
+                -0.829517319,
+                -1.44625368
+              ],
+              "yaw" : 1.2290564887142947
+            }
+          },
+          "time" : 14
+        },
+        {
+          "easing" : "steady",
+          "id" : "27D2953E-1EDC-4E8F-8241-9335DAE88A3C",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -22.722460688893698,
+              "target" : [
+                1.566342021,
+                -0.819872677,
+                -1.491902999
+              ],
+              "yaw" : 0.880462207607927
+            }
+          },
+          "time" : 14.125
+        },
+        {
+          "easing" : "steady",
+          "id" : "C4701F1F-67D1-4355-8A9A-60EFBED0F711",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -23.03374264724584,
+              "target" : [
+                1.571821344,
+                -0.81145557,
+                -1.532723762
+              ],
+              "yaw" : 0.6141056682395815
+            }
+          },
+          "time" : 14.25
+        },
+        {
+          "easing" : "steady",
+          "id" : "1199A2B7-714E-47BA-B32E-9423BD9B0C21",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -23.60146787373015,
+              "target" : [
+                1.577671631,
+                -0.802061843,
+                -1.568540399
+              ],
+              "yaw" : 0.29121344192447907
+            }
+          },
+          "time" : 14.375
+        },
+        {
+          "easing" : "steady",
+          "id" : "7D4F41D9-9E03-4D05-AE17-343002EEAA34",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -24.32546316613811,
+              "target" : [
+                1.584328446,
+                -0.79143361,
+                -1.601576942
+              ],
+              "yaw" : -0.08240135736652851
+            }
+          },
+          "time" : 14.5
+        },
+        {
+          "easing" : "steady",
+          "id" : "2559F673-958C-4D7B-AD16-610982CB5961",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -24.788495266605217,
+              "target" : [
+                1.589839153,
+                -0.782345038,
+                -1.633572035
+              ],
+              "yaw" : -0.3509755229229653
+            }
+          },
+          "time" : 14.625
+        },
+        {
+          "easing" : "steady",
+          "id" : "32B32A3D-1922-4B98-9D35-BE722D82F0B4",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -24.64235735459869,
+              "target" : [
+                1.594783465,
+                -0.778792899,
+                -1.662871262
+              ],
+              "yaw" : -0.5343097261558705
+            }
+          },
+          "time" : 14.75
+        },
+        {
+          "easing" : "hold",
+          "id" : "B48851A8-8D2E-4DC3-A6F6-38981282758A",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 61,
+              "pitch" : -23.744473517761822,
+              "target" : [
+                1.603453193,
+                -0.786058741,
+                -1.688644612
+              ],
+              "yaw" : -0.8998834259756164
+            }
+          },
+          "time" : 14.875
+        },
+        {
+          "easing" : "steady",
+          "id" : "571F1EF2-FD1D-414C-995F-833EAE17F586",
+          "settings" : {
+            "camera" : {
+              "distance" : 1,
+              "fieldOfView" : 62,
+              "pitch" : 3.6786219169673027,
+              "target" : [
+                1.874496286,
+                -1.292215111,
+                1.905759134
+              ],
+              "yaw" : -17.853478331801757
+            }
+          },
+          "time" : 15
+        }
+      ],
+      "lights" : [
+        {
+          "easing" : "ease",
+          "id" : "939A0D9D-7E5D-4568-8EC2-DAB85DE3D45C",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 0,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0
+        },
+        {
+          "easing" : "ease",
+          "id" : "3D07D172-3E45-42B6-88EB-52F9099E7641",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 0,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.21
+        },
+        {
+          "easing" : "ease",
+          "id" : "04528A88-F43C-4F21-952D-2C5CBDDB4ED9",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 2.6474,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.34
+        },
+        {
+          "easing" : "ease",
+          "id" : "74A5C4F0-026E-4373-B4B4-52E246790B26",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 1.3664,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.49
+        },
+        {
+          "easing" : "ease",
+          "id" : "BA035B70-5382-4453-8F9B-9FA96F74CF21",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.27,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 0.72
+        },
+        {
+          "easing" : "ease",
+          "id" : "6F4F885C-3EBB-4AE0-BF5D-8F8561B07554",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.5262,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 4.4
+        },
+        {
+          "easing" : "ease",
+          "id" : "DF9A606B-E31B-49C9-A41E-8315DE2A3709",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.0565,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 6.4
+        },
+        {
+          "easing" : "ease",
+          "id" : "92F85DAE-368E-4F3C-9397-2292D6C71A6C",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 3.7576,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 7.25
+        },
+        {
+          "easing" : "ease",
+          "id" : "5EBE61AA-9452-4918-887B-75C4076C52C0",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 3.1598,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 9.1
+        },
+        {
+          "easing" : "ease",
+          "id" : "05E4E389-E515-47B2-967A-AB9D09657AC9",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 2.9036,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 11
+        },
+        {
+          "easing" : "ease",
+          "id" : "E17EDAFF-5517-4E77-BC39-FE5D162574B9",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.27,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 12.43
+        },
+        {
+          "easing" : "ease",
+          "id" : "872F574B-9BFB-4090-805E-A04A83DA8BA0",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.3554,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 14.05
+        },
+        {
+          "easing" : "ease",
+          "id" : "9EF03F6A-DBD7-4735-AD1B-330C93492244",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 4.0565,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 14.38
+        },
+        {
+          "easing" : "ease",
+          "id" : "FF86DD63-A7BD-4D00-9A88-69831FD6E5FD",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 0,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 14.53
+        },
+        {
+          "easing" : "ease",
+          "id" : "DB4FEDA2-329F-45D7-8BE1-B1F9B9115799",
+          "settings" : {
+            "lights" : [
+              {
+                "azimuth" : 0,
+                "beamEdge" : 0.905,
+                "beamWidth" : 88,
+                "brightness" : 0,
+                "colour" : [
+                  1,
+                  0.8831797376727453,
+                  0.7154654323350483
+                ],
+                "distanceAhead" : 0.036,
+                "elevation" : 0,
+                "falloff" : 0.745,
+                "followsCamera" : false,
+                "isOn" : true,
+                "kind" : "headlight",
+                "localDistance" : 1,
+                "localRadius" : 0.05,
+                "size" : 9
+              }
+            ],
+            "sunAzimuth" : 126.2538377374448,
+            "sunBrightness" : 0,
+            "sunColour" : [
+              0.94,
+              0.96,
+              1
+            ],
+            "sunElevation" : 18.986605112988904,
+            "sunFollowsCamera" : false,
+            "sunIsOn" : false,
+            "sunSize" : 4.581220085277059
+          },
+          "time" : 15
+        }
+      ]
+    }
+  },
+  "version" : 2
+}

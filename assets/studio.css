@@ -531,3 +531,14 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.hatching-season :is(h1,h2){font-size:min(15vw,82px)}
  .slide.hatching-season .heroart{height:min(73vw,41svh)}
 }
+
+.slide.what-the-lamp-finds .heroart img{mask-image:radial-gradient(ellipse 51% 49%,#000 66%,transparent)}
+@media(min-width:791px){
+ .slide.what-the-lamp-finds :is(h1,h2){font-size:min(6.7vw,132px)}
+ .slide.what-the-lamp-finds .herotext p{max-width:min(82%,21em)}
+ .slide.what-the-lamp-finds .heroart{width:75%;right:-9%;top:2%;bottom:54px}
+}
+@media(max-width:790px){
+ .slide.what-the-lamp-finds :is(h1,h2){font-size:min(14vw,80px)}
+ .slide.what-the-lamp-finds .heroart{height:clamp(220px,66vw,44svh)}
+}

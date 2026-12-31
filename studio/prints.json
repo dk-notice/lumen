@@ -1323,5 +1323,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-34-hatching-season/34-hatching-season-09-double-yolk.png",
     "bytes": 5222279,
     "sha256": "f78c36c393d578d590b3e53a915de2f17016e33c60cc58ebff57f9f8338f4d9e"
+  },
+  "what-the-lamp-finds/Prints/01 No Doors.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-01-no-doors.png",
+    "bytes": 2165484,
+    "sha256": "903a2687b5c64d02c204b3c2936f51711d4617b4cdb8fe0b50f0aec0cb5139a0"
+  },
+  "what-the-lamp-finds/Prints/02 The Sill.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-02-the-sill.png",
+    "bytes": 2266138,
+    "sha256": "34e46aca903d10df7bdc46b3267271b912ffc5b9ff95e17804d5f182bcbeaa62"
+  },
+  "what-the-lamp-finds/Prints/03 Cast Iron.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-03-cast-iron.png",
+    "bytes": 2521872,
+    "sha256": "7e71854a2136d4a19145f587781aece82f26fef31f1bdb2a1e2a411c8ed8e3a2"
+  },
+  "what-the-lamp-finds/Prints/04 Hold It Steady.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-04-hold-it-steady.png",
+    "bytes": 2064988,
+    "sha256": "07a8687fd2c4ee49dc9dec0295ab381a7845e4c7fee0b410ff053dabcf300811"
+  },
+  "what-the-lamp-finds/Prints/05 Two More Steps.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-05-two-more-steps.png",
+    "bytes": 2415980,
+    "sha256": "5cc673867a757072aa42cf4d663c11306cda1f71a3e402e973458aa6c803bbae"
   }
 }
