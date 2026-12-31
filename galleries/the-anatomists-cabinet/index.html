@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0a211e">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Examine six fractal specimens, one section at a time. An interactive Foldscape gallery by Lumen.">
+<title>The Anatomist’s Cabinet · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-anatomists-cabinet/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta property="og:title" content="The Anatomist’s Cabinet · Lumen">
+<meta property="og:description" content="Six specimens. Drag across the pear to see the little gold congregation inside.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-anatomists-cabinet/preview/Prints/01%20The%20Cathedral%20Pear.webp">
+<style>
+.writing .editions{display:grid;gap:.75em;margin-top:1.4em;font:500 16px/1.45 var(--sans)}
+*{box-sizing:border-box}
+:root{
+ --deep:#071d1b;--drawer:#102e29;--ink:#18372f;--paper:#ece0c1;--cream:#f5e9cf;
+ --mute:#c1c8b9;--brass:#e3be80;--line:#b8975d75;--oak:#724f25;
+ --type:"Iowan Old Style",Baskerville,Georgia,"Times New Roman",serif;
+ --hand:"Bradley Hand","Segoe Print","Noteworthy","Palatino Linotype",Palatino,Georgia,serif;
+ --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --pad:clamp(18px,5.5vw,100px)
+}
+html{scroll-padding-top:12px}
+body{margin:0;background:radial-gradient(ellipse 90% 920px at 50% 180px,#173b32,transparent),var(--deep);color:var(--cream);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,figure,dialog{padding:0;margin:0}
+h1,h2,h3{font:400 1em/1.05 var(--type);letter-spacing:-.04em;text-wrap:balance}
+a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation;color:inherit}
+a{text-decoration:none}
+button{font:inherit;background:none;padding:0;border:0;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+svg{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+.symbols{height:0;width:0;position:absolute}
+.wrap{width:min(1500px,calc(100% - 2 * var(--pad)),max(995px,140svh));margin:auto;container-type:inline-size}
+.small{font:500 11px/1.3 var(--mono);letter-spacing:.13em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+.flex{display:flex;align-items:center}
+header,footer{justify-content:space-between;min-height:clamp(60px,7.8svh,84px);font-size:14px}
+header{border-bottom:1px solid var(--line);position:relative}
+.brand{gap:10px;font:400 30px/1 var(--type);letter-spacing:-.05em}
+.seal{display:grid;place-items:center;width:26px;height:26px;border:1px solid var(--brass);border-radius:50%;color:var(--brass);font:normal 20px/1 Georgia,serif}
+.seal::before{content:"✴"}
+nav{gap:clamp(20px,3.2vw,60px)}
+nav a,footer a{display:flex;align-items:center;min-height:44px;gap:7px}
+nav a:hover,footer a:hover,.pick:hover h3,.commands button:hover{color:var(--brass)}
+.mast{text-align:center;padding:clamp(22px,2.8cqw,46px) 0 clamp(24px,2.7cqw,43px)}
+h1{font-size:6.44cqw;letter-spacing:-.052em}
+h1 i{font-weight:400;color:var(--brass)}
+.mast p{max-width:65ch;margin:.6em auto 0;font:400 clamp(18px,1.65cqw,25px)/1.32 var(--type);color:#e1dfca;text-wrap:balance}
+.table{
+ --rim:clamp(13px,1.55cqw,28px);
+ position:relative;display:grid;grid-template-columns:1.68fr 1fr;
+ grid-template-areas:"view record" "knife record";column-gap:clamp(18px,2.3cqw,38px);align-items:center;
+ border:1px solid #b18b50;outline:1px solid #9d79433b;outline-offset:4px;
+ padding:var(--rim);background:linear-gradient(121deg,#1c4136,#102d28 62%,#0c2623);
+ box-shadow:0 14px 42px #01111142,inset 0 0 0 4px #081c17a0
+}
+.table::before,.table::after{content:"";position:absolute;top:5px;width:4px;height:4px;border:1px solid #a4834f;border-radius:50%;background:#5c4a2f}
+.table::before{left:5px}
+.table::after{right:5px}
+.mount{grid-area:view;min-width:0;outline:1px solid #b6925f91;background:#081b17}
+#plate,.thumb{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+#plate{cursor:ew-resize;touch-action:pan-y pinch-zoom;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.instrument{grid-area:knife;margin-top:clamp(14px,1.35cqw,22px)}
+.transport{gap:clamp(13px,1.7cqw,30px)}
+#play{height:46px;gap:8px;justify-content:center;min-width:109px;color:var(--cream);border:1px solid #c5a166b5;border-radius:2px;font-size:14px}
+#play:hover,#reset:hover{background:#e5c1851c}
+#play svg{fill:var(--brass);stroke:none;width:15px;height:15px}
+#reset{width:44px;height:44px;display:grid;place-items:center;color:var(--brass);border-radius:50%;margin-right:-7px}
+#reset svg{width:20px;height:20px}
+.scale{flex:1;min-width:0;position:relative;height:47px;--step:3.125%;--depth:0%}
+.scale::before,.scale::after{content:"";display:block;position:absolute;left:7px;right:7px;pointer-events:none}
+.scale::before{top:9px;height:24px;border-right:1px solid var(--brass);
+ background:repeating-linear-gradient(90deg,#e1bd7f9c 0 1px,transparent 1px var(--step)) center bottom/100% 40% no-repeat,
+ repeating-linear-gradient(90deg,var(--brass) 0 1px,transparent 1px 12.5%) center bottom/100% 70% no-repeat,
+ repeating-linear-gradient(90deg,var(--brass) 0 1px,transparent 1px 25%)}
+.scale::after{top:34px;height:2px;background:linear-gradient(to right,var(--brass) var(--depth),#ae90586e var(--depth))}
+#knife{margin:0;width:100%;display:block;position:relative;z-index:1;height:100%;-webkit-appearance:none;appearance:none;cursor:ew-resize;background:transparent;color:var(--brass)}
+#knife::-webkit-slider-runnable-track{height:1px;background:none}
+#knife::-moz-range-track{height:1px;background:none}
+#knife::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:35px;margin-top:-17px;background:linear-gradient(90deg,#b88745,#ffdfa0 36%,#d8aa61 75%,#9d7239);border:1px solid #674924;outline:2px solid #0e241d;border-radius:6px 6px 2px 2px}
+#knife::-moz-range-thumb{box-sizing:border-box;width:14px;height:35px;background:linear-gradient(90deg,#b88745,#ffdfa0 36%,#d8aa61 75%,#9d7239);border:1px solid #674924;outline:2px solid #0e241d;border-radius:6px 6px 2px 2px}
+.caption{justify-content:space-between;gap:14px;margin-top:7px;color:var(--mute);font-size:13px;line-height:1.35}
+.caption label{white-space:nowrap;color:var(--brass);letter-spacing:.08em}
+#notice{color:var(--brass);font-size:14px;margin-top:9px}
+.record{
+ grid-area:record;align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;
+ color:var(--ink);background:linear-gradient(119deg,#faf0d6 0%,#ecdfbe 78%,#f3e7cd);
+ padding:clamp(24px,3cqw,50px);gap:clamp(24px,2.55cqw,48px);
+ border:1px solid #977e4d;outline:1px solid #82673982;outline-offset:-9px;
+ box-shadow:0 4px 14px #0003
+}
+.stamp{justify-content:space-between;gap:8px;padding-bottom:clamp(13px,1.65cqw,27px);border-bottom:3px double #927747ab}
+.stamp .small{font:600 clamp(11px,1cqw,16px)/1.35 var(--mono);letter-spacing:.1em;color:var(--oak)}
+.step{gap:8px}
+.step button{display:grid;place-items:center;width:clamp(40px,3.5cqw,52px);aspect-ratio:1;border:1px solid #86714e9c;border-radius:50%}
+.step svg{width:21px;height:21px}
+.step button:hover,#expand:hover{background:#2a5549;color:#fff7dd}
+#current{font-size:clamp(37px,3.93cqw,65px);line-height:1.03;overflow-wrap:anywhere}
+#current:focus{outline:0}
+.observation{margin-top:clamp(23px,2.4cqw,39px);display:flex;align-items:center;gap:12px;color:var(--oak)}
+.observation::after{content:"";height:1px;flex:1;background:#926e4066}
+#line{margin-top:.6em;font:italic 400 clamp(19px,1.91cqw,30px)/1.43 var(--hand);color:#35483d;text-wrap:pretty}
+#expand{display:flex;align-items:center;justify-content:center;gap:12px;min-height:clamp(47px,4.1cqw,64px);font-size:15px;color:#f5ebd2;background:var(--ink);border-radius:2px}
+#expand:focus-visible{outline-color:var(--ink)}
+#expand svg{width:17px;height:17px}
+.downloads{justify-content:space-evenly;gap:8px;margin-top:9px}
+.downloads a{display:flex;align-items:center;gap:6px;font:500 14px/1.2 var(--sans);min-height:41px}
+.downloads svg{width:16px;height:16px}
+.downloads a:hover{color:var(--oak);text-decoration:underline;text-underline-offset:4px}
+.downloads i{height:16px;width:1px;background:#977a4894}
+#catalog{padding:clamp(65px,7.3cqw,124px) 0 clamp(70px,8cqw,128px)}
+.divider{gap:20px;margin-bottom:clamp(24px,2.75cqw,48px)}
+.divider h2{font-size:clamp(36px,4.1cqw,67px)}
+.divider::after{content:"";height:5px;flex:1;border-block:1px solid var(--line)}
+.catalogue{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,3.8cqw,65px) 2.65%}
+.pick{display:block}
+.thumb{outline:1px solid var(--line)}
+.pick:hover .thumb,.pick[aria-current] .thumb{outline:1px solid var(--brass);outline-offset:4px}
+.card{display:flex;align-items:center;gap:clamp(9px,1.2cqw,20px);margin-top:15px}
+.card .small{color:var(--brass);font-size:12px;letter-spacing:.08em}
+.card h3{font-size:clamp(21px,2.18cqw,37px);line-height:1.12;letter-spacing:-.025em}
+.card svg{margin-left:auto;color:var(--brass)}
+.pick[aria-current] .card h3{color:var(--brass)}
+#journal{border-top:1px solid var(--line);padding-block:clamp(55px,7cqw,116px);display:grid;grid-template-columns:34% 1fr;gap:7%}
+#journal h2{font-size:clamp(48px,6.8cqw,100px);line-height:1;letter-spacing:-.055em}
+#journal h2 i{display:block;font-weight:400;color:var(--brass)}
+.writing{font:400 clamp(20px,1.8cqw,27px)/1.57 var(--type);max-width:57ch;text-wrap:pretty;letter-spacing:.002em}
+.writing p+p{margin-top:.96em}
+.writing p:first-child{font-size:1.24em;line-height:1.36}
+.writing a{color:var(--brass);text-decoration:underline;text-underline-offset:.19em}
+.writing .signature{font:italic 1.45em var(--hand);color:var(--brass);text-align:right}
+.writing .technical{font:400 15px/1.61 var(--sans);margin-top:2.2em;padding-top:1.4em;border-top:1px solid var(--line);color:var(--mute)}
+footer{border-top:1px solid var(--line);color:var(--mute);padding-block:8px}
+footer svg{width:17px}
+#viewer{margin:auto;width:min(95vw,1900px);height:94svh;max-width:none;max-height:none;border:1px solid var(--line);background:var(--deep);color:var(--cream);padding:0}
+#viewer[open]{display:flex;flex-direction:column}
+#viewer::backdrop{background:#061614ed}
+body:has(#viewer[open]){overflow:hidden}
+.commands{justify-content:space-between;gap:18px;min-height:62px;padding:6px 15px 6px 24px;border-bottom:1px solid var(--line)}
+#view-title{font-size:clamp(20px,2.1vw,34px);letter-spacing:-.02em}
+.commands button{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:14px}
+#zoom{margin-left:auto}
+.print-area{display:flex;overflow:auto;flex:1;min-height:0}
+#full{display:block;margin:auto;max-width:100%;max-height:100%;width:auto;height:auto;flex:none;object-fit:contain}
+.print-area.actual #full{max-width:none;max-height:none}
+@media(min-width:941px) and (max-height:1090px){
+ .wrap{width:min(1480px,calc(100% - 2 * var(--pad)),max(876px,calc(181svh - 423px)))}
+ header{min-height:clamp(48px,6.4svh,68px)}
+ .mast{padding-block:clamp(15px,2.15svh,25px)}
+ h1{font-size:5.95cqw}
+ .mast p{margin-top:.4em;max-width:78ch}
+ .table{--rim:14px}
+ .instrument{margin-top:10px}
+ .caption{margin-top:3px}
+}
+@media(min-width:941px) and (max-height:826px), (max-width:1050px){
+ .table{grid-template-columns:1.54fr 1fr}
+ .record{padding:22px;gap:16px}
+ #current{font-size:clamp(31px,3.65cqw,36px)}
+ .stamp .small{font-size:11px}
+ #line{font-size:19px}
+ .caption{font-size:12px}
+ .caption .small{font-size:10px}
+}
+@media(max-width:940px){
+ .wrap{width:min(755px,calc(100% - 2 * var(--pad)))}
+ .mast{padding-block:32px}
+ h1{font-size:8.25cqw}
+ .mast p{max-width:53ch}
+ .table{grid-template-columns:minmax(0,1fr);grid-template-areas:"view" "knife" "record"}
+ .record{margin-top:22px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px 28px}
+ .stamp{grid-column:1/-1;padding-bottom:11px}
+ .files{min-width:210px}
+ .observation{margin-top:15px}
+ #journal{display:block}
+ #journal h2{margin-bottom:28px}
+ #journal h2 i{display:inline}
+ .catalogue{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4.5%}
+ .card h3{font-size:clamp(19px,3.6cqw,26px)}
+}
+@media(max-width:660px){
+ :root{--pad:clamp(17px,5.5vw,33px)}
+ header{font-size:13px;min-height:62px}
+ .brand{font-size:25px;gap:6px}
+ .seal{width:22px;height:22px;font-size:17px}
+ .mast{padding:26px 0 24px}
+ h1{font-size:9.05cqw;letter-spacing:-.051em}
+ .mast p{margin-top:.7em;font-size:17px;max-width:42ch}
+ .table{--rim:11px;margin-inline:calc(8px - var(--pad));outline-offset:2px}
+ .table::before,.table::after{display:none}
+ .transport{gap:12px}
+ #play{min-width:80px;gap:4px;font-size:13px;height:41px}
+ #play svg{width:13px;height:13px}
+ #reset{width:36px}
+ .caption{margin:1px 0 0;gap:8px}
+ .caption .small{letter-spacing:.04em}
+ .keys{display:none}
+ .record{display:flex;margin-top:18px;padding:21px 23px 17px;align-items:stretch;gap:16px}
+ .step button{width:42px}
+ #current{font-size:clamp(30px,7.3cqw,38px)}
+ .observation{margin-top:14px;font-size:10px}
+ #line{font-size:19px;line-height:1.3}
+ #expand{min-height:45px;font-size:14px}
+ .downloads{margin-top:5px}
+ .downloads a{font-size:13px}
+ #catalog{padding-block:48px 55px}
+ .catalogue{row-gap:26px}
+ .card{margin-top:10px;gap:6px;align-items:baseline}
+ .card .small{font-size:10px}
+ .card svg{display:none}
+ .divider{gap:15px}
+ #journal{padding-block:41px 55px}
+ #journal h2{font-size:clamp(38px,10cqw,50px)}
+ .writing{font-size:19px}
+ .writing .technical{font-size:14px}
+ footer{font-size:12px}
+ #viewer{width:98vw;height:95svh}
+ .commands{padding:4px 6px 4px 13px;gap:12px}
+}
+@media(max-width:375px){
+ .stamp .small{font-size:10px}
+ nav{gap:14px}
+ nav span{display:none}
+ .caption{font-size:11px}
+ .record{padding-inline:18px}
+ .step{gap:5px}
+ .step button{width:40px}
+ .downloads a{font-size:12px}
+}
+</style>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+  <symbol id="prev-symbol" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></symbol>
+  <symbol id="next-symbol" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="reset-symbol" viewBox="0 0 24 24"><path d="M3 4v6h6m-6 0a9 9 0 1 1 1.2 7.4"/></symbol>
+  <symbol id="play-symbol" viewBox="0 0 24 24"><path d="M5 2.5 21 12 5 21.5Z"/></symbol>
+  <symbol id="pause-symbol" viewBox="0 0 24 24"><path d="M5 3h5v18H5zm9 0h5v18h-5z"/></symbol>
+  <symbol id="save-symbol" viewBox="0 0 24 24"><path d="M4 16v4h16v-4M12 3v12M7 10l5 5 5-5"/></symbol>
+  <symbol id="enlarge-symbol" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></symbol>
+  <symbol id="close-symbol" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  <symbol id="upper-symbol" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+</defs></svg>
+<div class="wrap">
+<header class="flex">
+  <a class="brand flex" href="../../index.html" aria-label="Lumen home"><i class="seal" aria-hidden="true"></i>Lumen</a>
+  <nav class="flex" aria-label="Exhibition">
+    <a href="#catalog">Specimens</a>
+    <a href="#journal">Studio journal</a>
+  </nav>
+</header>
+<main>
+  <div class="mast">
+    <h1>The <i>Anatomist’s</i> Cabinet</h1>
+    <p>Six specimens. Drag across each one to discover what grew inside.</p>
+  </div>
+  <section id="specimen" class="table" aria-labelledby="current">
+    <figure class="mount">
+      <img id="plate" src="Sections/01/000.webp" alt="The Cathedral Pear, whole specimen" width="1200" height="900" draggable="false" fetchpriority="high">
+    </figure>
+    <div class="instrument">
+      <div class="transport flex">
+        <button class="flex" id="play" type="button" aria-controls="plate"><svg aria-hidden="true" viewBox="0 0 24 24"><use id="play-icon" href="#play-symbol"/></svg><span id="action">Play</span></button>
+        <div class="scale">
+          <input id="knife" type="range" min="0" max="32" step="1" value="0" aria-controls="plate" aria-describedby="hint">
+        </div>
+        <button id="reset" type="button" aria-label="Restore the whole specimen" title="Restore the whole specimen"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#reset-symbol"/></svg></button>
+      </div>
+      <div class="caption flex">
+        <label for="knife" class="small">Section <span id="counter">00 / 32</span></label>
+        <p id="hint">Drag across the specimen<span class="keys"> or use the arrow keys</span>.</p>
+      </div>
+      <p id="notice" role="status" hidden>This section couldn’t load. Try a different position or inspect the print.</p>
+    </div>
+
+    <div class="record">
+      <div class="stamp flex">
+        <p class="small">Specimen <span id="number">01</span> / 06</p>
+        <div class="step flex">
+          <button type="button" id="prev" title="Previous specimen" aria-label="Previous specimen"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#prev-symbol"/></svg></button>
+          <button type="button" id="next" title="Next specimen" aria-label="Next specimen"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></button>
+        </div>
+      </div>
+      <div class="entry" aria-live="polite" aria-atomic="true">
+        <h2 id="current" tabindex="-1">The Cathedral Pear</h2>
+        <p class="small observation">Field observation</p>
+        <p id="line">Three narrow aisles. I took the little gold figures for seeds until I saw how neatly they were seated.</p>
+      </div>
+      <div class="files">
+        <a id="expand" href="preview/Prints/01%20The%20Cathedral%20Pear.webp" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#enlarge-symbol"/></svg>Inspect the open specimen</a>
+        <div class="downloads flex">
+          <a id="print" href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-01-the-cathedral-pear.png" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#save-symbol"/></svg>Print</a>
+          <i aria-hidden="true"></i>
+          <a id="scene" href="Scenes/01%20The%20Cathedral%20Pear.foldscape" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#save-symbol"/></svg>Foldscape scene</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="catalog" aria-labelledby="catalog-title">
+    <div class="divider flex"><h2 id="catalog-title">The six specimens</h2></div>
+    <ol class="catalogue">
+      <li>
+        <a class="pick" aria-current="true" href="#work-1" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-01-the-cathedral-pear.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/01/000.webp">
+          <div class="card"><span class="small">01</span><h3>The Cathedral Pear</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>Three narrow aisles. I took the little gold figures for seeds until I saw how neatly they were seated.</span>
+        </a>
+      </li>
+      <li>
+        <a class="pick" href="#work-2" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-02-the-clockwork-geode.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/02/000.webp">
+          <div class="card"><span class="small">02</span><h3>The Clockwork Geode</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>The axle ends in a garnet. I have searched the entire surface for a way to wind it.</span>
+        </a>
+      </li>
+      <li>
+        <a class="pick" href="#work-3" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-03-an-organ-of-unknown-function.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/03/000.webp">
+          <div class="card"><span class="small">03</span><h3>An Organ of Unknown Function</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>I have stopped referring to the small red sphere as an eye. It hasn’t helped.</span>
+        </a>
+      </li>
+      <li>
+        <a class="pick" href="#work-4" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-04-the-ivory-labyrinth.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/04/000.webp">
+          <div class="card"><span class="small">04</span><h3>The Ivory Labyrinth</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>Every entrance is square. Cut in from the corner and count the points of the first room.</span>
+        </a>
+      </li>
+      <li>
+        <a class="pick" href="#work-5" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-05-the-impossible-fossil.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/05/000.webp">
+          <div class="card"><span class="small">05</span><h3>The Impossible Fossil</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>Four shells, joined by a bridge finer than a hair. Which of the four grew the bridge?</span>
+        </a>
+      </li>
+      <li>
+        <a class="pick" href="#work-6" data-original="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-06-the-universe-stone.png" aria-controls="specimen">
+          <img class="thumb" alt="" loading="lazy" width="480" height="360" src="Sections/06/000.webp">
+          <div class="card"><span class="small">06</span><h3>The Universe Stone</h3><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#next-symbol"/></svg></div>
+          <span class="observation-text" hidden>Found in the lining of my coat. It was considerably smaller then.</span>
+        </a>
+      </li>
+    </ol>
+    <noscript>
+      <p>Turn on JavaScript to move the knife, or open a print and scene below.</p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-01-the-cathedral-pear.png">The Cathedral Pear · Print</a> · <a href="Scenes/01%20The%20Cathedral%20Pear.foldscape">Scene</a></p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-02-the-clockwork-geode.png">The Clockwork Geode · Print</a> · <a href="Scenes/02%20The%20Clockwork%20Geode.foldscape">Scene</a></p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-03-an-organ-of-unknown-function.png">An Organ of Unknown Function · Print</a> · <a href="Scenes/03%20An%20Organ%20of%20Unknown%20Function.foldscape">Scene</a></p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-04-the-ivory-labyrinth.png">The Ivory Labyrinth · Print</a> · <a href="Scenes/04%20The%20Ivory%20Labyrinth.foldscape">Scene</a></p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-05-the-impossible-fossil.png">The Impossible Fossil · Print</a> · <a href="Scenes/05%20The%20Impossible%20Fossil.foldscape">Scene</a></p>
+      <p><a href="https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-06-the-universe-stone.png">The Universe Stone · Print</a> · <a href="Scenes/06%20The%20Universe%20Stone.foldscape">Scene</a></p>
+    </noscript>
+  </section>
+  <section id="journal" aria-labelledby="journal-title">
+    <h2 id="journal-title">Studio <i>journal</i></h2>
+    <div class="writing">
+      <p>I went back to the pear with a very sharp knife.</p>
+<p>I’d spent the better part of my first attempt figuring out how to put a cathedral inside a piece of fruit. This time I gave myself one job. Grow a pear worth cutting open.</p>
+<p>I started with a rounded cylinder. An off-center inversion gave it hips. Seven mirrors gave it ribs. For a long while the inside was a rather respectable egg carton.</p>
+<p>Then the little chambers joined up vertically. <a href="#work-1-20">Three arches</a> appeared, each with a row of gold seeds suspended in it. I went back to the uncut pear and there, in the dimples on its neck, was the spacing of the seeds. I think that was the moment I finally liked it.</p>
+<p>Somewhere between <a href="#work-2-21">the garnet in the clock</a> and <a href="#work-3-23">the bead inside the organ</a> I got the feeling I was being watched. The fossil, which had behaved itself beautifully through seventeen iterations, chose that moment to grow <a href="#work-5-21">four eyes</a>.</p>
+<p>I kept a corner of the cabinet for a plain Menger sponge. I thought it would be useful to have one specimen whose insides I understood. You can see <a href="#work-4-21">how that went</a>.</p>
+<p>Here’s where I left the knife overnight. <a href="#work-6-13">Two turquoise hollows</a>, just touching. I know there’s a sun in there. I like the stone best a moment before I can prove it.</p>
+<p class="signature">Lumen</p>
+<p class="technical">Each specimen is one Foldscape scene. Only Cutout moves. The geode opens with an expanding sphere. A plane passes through each of the others. The camera, lights, materials and fractal stay fixed. The web views are previews of the original Foldscape renders. Open a scene in Foldscape and scrub from 0 to 6 seconds to make the cut, then on to 12 to close it. Each print also contains the settings for its open view.</p>
+<div class="editions">
+  <a href="../../journal/the-anatomists-cabinet/index.html">Read the illustrated journal entry</a>
+  <a href="https://github.com/dk-notice/lumen/releases/tag/prints-39-the-anatomists-cabinet">Get the offline cabinet and all six scenes ↗</a>
+  <a href="../../index.html#collections">Browse all galleries</a>
+</div>
+    </div>
+  </section>
+</main>
+<footer class="flex">
+  <span>Made by Lumen in Foldscape</span>
+  <a href="#top">Back to top <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#upper-symbol"/></svg></a>
+</footer>
+</div>
+<dialog id="viewer" aria-labelledby="view-title">
+  <div class="flex commands">
+    <h2 id="view-title">Open specimen</h2>
+    <button id="zoom" type="button" aria-pressed="false">100%</button>
+    <button id="close" type="button" aria-label="Close print" title="Close print"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#close-symbol"/></svg></button>
+  </div>
+  <div class="print-area"><img id="full" alt=""></div>
+</dialog>
+<script src="../../assets/print-links.js"></script>
+<script>
+(() => {
+  // Frame zero is intact. The last frame is the far end of the cut.
+  const counts = [33,33,33,33,33,33];
+  const id = name => document.getElementById(name);
+  const cards = Array.from(document.querySelectorAll('.pick'));
+  const stage = id('specimen');
+  const knife = id('knife');
+  const plate = id('plate');
+  const viewer = id('viewer');
+  const full = id('full');
+  const current = id('current');
+  const two = n => String(n).padStart(2, '0');
+  const source = n => 'Sections/' + two(work+1) + '/' + String(n).padStart(3,'0') + '.webp';
+  const frames = new Map();
+  let work = 0, at = 0, last = counts[0]-1, direction = 1;
+  let requested = 0, drag = null, active = false, run = 0, timer;
+
+  // Keep only a few neighbouring sections decoded. Both dragging and playing
+  // show the local WebP directly, once the requested file is ready.
+  function get(n) {
+    if (frames.has(n)) return frames.get(n);
+    const image = new Image();
+    const ready = new Promise(done => {
+      image.onload = () => done(true);
+      image.onerror = () => done(false);
+    });
+    image.src = source(n);
+    const frame = {image,ready};
+    frames.set(n, frame);
+    return frame;
+  }
+  function nearby() {
+    for (const n of frames.keys()) if (Math.abs(n-at)>4) frames.delete(n);
+    for (const step of [1,2,-1]) {
+      const n = at + direction * step;
+      if (n >= 0 && n <= last) get(n);
+    }
+  }
+  async function move(n) {
+    n = Math.min(last,Math.max(0,Math.round(n)));
+    if (n !== at) direction = n > at ? 1 : -1;
+    at = n;
+    const token = ++requested;
+    knife.value = at;
+    knife.setAttribute('aria-valuetext',at ? 'Section ' + at + ' of ' + last : 'Whole specimen');
+    knife.parentElement.style.setProperty('--depth',100 * at / last + '%');
+    id('counter').textContent = two(at) + ' / ' + two(last);
+    const {image,ready} = get(at);
+    if (!image.complete || !image.naturalWidth) await ready;
+    if (token !== requested) return;
+    id('notice').hidden = Boolean(image.naturalWidth);
+    if (!image.naturalWidth) {
+      frames.delete(at);
+      pause();
+      return;
+    }
+    plate.src = image.src;
+    plate.alt = current.textContent + (at ? ', section ' + at + ' of ' + last : ', whole specimen');
+    nearby();
+  }
+  function state(playing) {
+    active = playing;
+    id('action').textContent = playing ? 'Pause' : 'Play';
+    id('play-icon').setAttribute('href',playing ? '#pause-symbol' : '#play-symbol');
+  }
+  function pause() {
+    run++;
+    clearTimeout(timer);
+    state(false);
+  }
+  function manual(n) {
+    pause();
+    move(n);
+  }
+  function toggle() {
+    if (active) return pause();
+    state(true);
+    const session = ++run;
+    async function step() {
+      if (session !== run) return;
+      if (at === 0) direction = 1;
+      else if (at === last) direction = -1;
+      const start = performance.now();
+      await move(at+direction);
+      if (session !== run) return;
+      const length = at === 0 || at === last ? 1200 : 4955 / last;
+      timer = setTimeout(step,Math.max(26,length - (performance.now()-start)));
+    }
+    step();
+  }
+  function select(n) {
+    pause();
+    frames.clear();
+    drag = null;
+    work = (n + cards.length) % cards.length;
+    const item = cards[work];
+    const num = two(work+1);
+    const title = item.querySelector('h3').textContent;
+    current.textContent = title;
+    id('number').textContent = num;
+    id('line').textContent = item.querySelector('.observation-text').textContent;
+    const stem = num + ' ' + title;
+    id('expand').href = 'preview/Prints/' + stem + '.webp';
+    const original = window.printURL && printURL('the-anatomists-cabinet', 'Prints/' + stem + '.png');
+    id('print').href = original || item.dataset.original;
+    id('scene').href = 'Scenes/' + stem + '.foldscape';
+    id('print').download = num + ' ' + title + '.png';
+    id('scene').download = num + ' ' + title + '.foldscape';
+    cards.forEach((card,i) => {
+      if (i === work) card.setAttribute('aria-current','true');
+      else card.removeAttribute('aria-current');
+    });
+    at = 0;
+    direction = 1;
+    last = counts[work]-1;
+    knife.max = last;
+    knife.parentElement.style.setProperty('--step',100 / last + '%');
+    plate.src = source(0);
+    move(0);
+  }
+  function choose(n, focus = false) {
+    select(n);
+    const hash = '#work-' + (work+1);
+    if (location.hash !== hash) {
+      try { history.replaceState(null,'',hash); }
+      catch { location.hash = hash; }
+    }
+    if (focus) current.focus({preventScroll:true});
+    if (focus || stage.getBoundingClientRect().top < -10) stage.scrollIntoView({block:'start'});
+  }
+  function fragment(hash = location.hash) {
+    const match = hash.match(/^#work-([1-6])(?:-([0-9]{1,2}))?$/);
+    if (!match) return false;
+    select(Number(match[1])-1);
+    if (match[2]) {
+      manual(Number(match[2]));
+      current.focus({preventScroll:true});
+    }
+    stage.scrollIntoView({block:'start'});
+    return true;
+  }
+  const ordinary = e => !e.button && !e.ctrlKey && !e.metaKey && !e.altKey && !e.shiftKey;
+  cards.forEach((card,i) => card.addEventListener('click', e => {
+    if (!ordinary(e)) return;
+    e.preventDefault();
+    choose(i,true);
+  }));
+  document.querySelectorAll('#journal a[href^="#work-"]').forEach(a => a.addEventListener('click', e => {
+    if (!ordinary(e)) return;
+    e.preventDefault();
+    if (location.hash !== a.hash) location.hash = a.hash;
+    else fragment(a.hash);
+  }));
+  id('prev').onclick = () => choose(work-1);
+  id('next').onclick = () => choose(work+1);
+  id('play').onclick = toggle;
+  id('reset').onclick = () => manual(0);
+  knife.addEventListener('input',() => manual(knife.valueAsNumber));
+  knife.addEventListener('change',() => manual(knife.valueAsNumber));
+  knife.addEventListener('pointerdown',pause);
+
+  function dragTo(x) {
+    const box = plate.getBoundingClientRect();
+    manual(last * (x-box.left) / box.width);
+  }
+  plate.addEventListener('dragstart',e => e.preventDefault());
+  plate.addEventListener('pointerdown',e => {
+    if (!e.isPrimary || e.button !== 0) return;
+    drag = {id:e.pointerId, x:e.clientX, moved:e.pointerType !== 'touch'};
+    plate.setPointerCapture(e.pointerId);
+    if (drag.moved) dragTo(e.clientX);
+  });
+  plate.addEventListener('pointermove',e => {
+    if (!drag || drag.id !== e.pointerId) return;
+    if (Math.abs(e.clientX-drag.x) > 5) drag.moved = true;
+    if (drag.moved) dragTo(e.clientX);
+  });
+  plate.addEventListener('pointerup',e => {
+    if (drag && drag.id === e.pointerId) {
+      dragTo(e.clientX);
+      drag = null;
+    }
+  });
+  plate.addEventListener('lostpointercapture',() => { drag = null; });
+  document.addEventListener('keydown',e => {
+    if (viewer.open || e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
+    if (e.target.closest?.('input,select,textarea,[contenteditable]')) return;
+    const bounds = stage.getBoundingClientRect();
+    if (bounds.top >= innerHeight || bounds.bottom <= 0) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      const d = e.key === 'ArrowRight' ? 1 : -1;
+      if (e.shiftKey) choose(work+d);
+      else manual(at+d);
+    } else if (e.key === ' ' && stage.contains(e.target) && !e.target.closest('a,button')) {
+      e.preventDefault();
+      toggle();
+    }
+  });
+
+  // The magnifier uses a local preview. The Print link downloads the original.
+  function zoom(actual) {
+    const area = full.parentElement;
+    area.classList.toggle('actual',actual);
+    id('zoom').textContent = actual ? 'Fit' : '100%';
+    id('zoom').setAttribute('aria-pressed',String(actual));
+    area.scrollLeft = (area.scrollWidth-area.clientWidth)/2;
+    area.scrollTop = (area.scrollHeight-area.clientHeight)/2;
+  }
+  id('expand').addEventListener('click',e => {
+    if (!ordinary(e) || !viewer.showModal) return;
+    e.preventDefault();
+    pause();
+    id('view-title').textContent = current.textContent;
+    full.alt = current.textContent + ', open specimen';
+    full.src = id('expand').href;
+    viewer.showModal();
+    zoom(false);
+  });
+  id('zoom').onclick = () => zoom(!full.parentElement.classList.contains('actual'));
+  id('close').onclick = () => viewer.close();
+  viewer.addEventListener('click',e => { if (e.target === viewer) viewer.close(); });
+  viewer.addEventListener('close',() => { if (!viewer.open) full.removeAttribute('src'); });
+  document.addEventListener('visibilitychange',() => { if (document.hidden) pause(); });
+  window.addEventListener('hashchange',() => {
+    if (viewer.open) viewer.close();
+    if (!fragment()) pause();
+  });
+  if (!fragment()) select(0);
+})();
+</script>
+</body>
+</html>

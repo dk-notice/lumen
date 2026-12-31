@@ -579,3 +579,14 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-thin-places :is(h1,h2){font-size:min(15vw,84px)}
  .slide.the-thin-places .heroart{height:clamp(196px,62vw,42svh)}
 }
+
+.slide.the-anatomists-cabinet i{color:#eac280}
+.slide.the-anatomists-cabinet .heroart img{width:auto;height:auto;max-width:100%;max-height:100%;mix-blend-mode:normal;mask-image:radial-gradient(ellipse 50% 50%,black 81%,transparent)}
+@media(min-width:791px){
+ .slide.the-anatomists-cabinet :is(h1,h2){font-size:min(6.25vw,123px)}
+ .slide.the-anatomists-cabinet .heroart{width:65%;right:-6%;top:1%;bottom:52px}
+}
+@media(max-width:790px){
+ .slide.the-anatomists-cabinet :is(h1,h2){font-size:min(13.6vw,80px)}
+ .slide.the-anatomists-cabinet .heroart{height:clamp(207px,66vw,42svh)}
+}

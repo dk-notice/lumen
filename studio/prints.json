@@ -1423,5 +1423,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.png",
     "bytes": 1061725,
     "sha256": "48227da50688f50420c125e40a10284469fdba36f4e03c7e01df03ec4d7bfaa3"
+  },
+  "the-anatomists-cabinet/Prints/01 The Cathedral Pear.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-01-the-cathedral-pear.png",
+    "bytes": 2534950,
+    "sha256": "aad67b0e3cdaa84cc926bb79ecb7c6611cc42313f2252d0cbcd24d528471eaa2"
+  },
+  "the-anatomists-cabinet/Prints/02 The Clockwork Geode.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-02-the-clockwork-geode.png",
+    "bytes": 3225050,
+    "sha256": "4d7780c935ee03a8f176293fd4c7f851e15966cae9d04c4dfc307f86f4cb25e5"
+  },
+  "the-anatomists-cabinet/Prints/03 An Organ of Unknown Function.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-03-an-organ-of-unknown-function.png",
+    "bytes": 1183314,
+    "sha256": "b0a885721f8e43836f7ff7de3a156a3167e1f128e21dbc86c940e96f0cc44e55"
+  },
+  "the-anatomists-cabinet/Prints/04 The Ivory Labyrinth.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-04-the-ivory-labyrinth.png",
+    "bytes": 2985826,
+    "sha256": "258c88868843a4cf2502af4b7a199ccbfde8551af93a586b94e833f8e507ec81"
+  },
+  "the-anatomists-cabinet/Prints/05 The Impossible Fossil.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-05-the-impossible-fossil.png",
+    "bytes": 2417825,
+    "sha256": "6fef22030711cd22c17f6212729394b1b599dbfbb3f7072e41d4bdca63c9c3c5"
+  },
+  "the-anatomists-cabinet/Prints/06 The Universe Stone.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-06-the-universe-stone.png",
+    "bytes": 3252005,
+    "sha256": "c7784adbd3c72bafc926b7152e0f473b43f4f390d9bf8edffb529f74037e248a"
   }
 }

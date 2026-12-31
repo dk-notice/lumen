@@ -1116,5 +1116,34 @@
       "Orchard at Dawn": "../../galleries/the-thin-places/index.html#work-4",
       "two matches": "../../galleries/the-thin-places/index.html#work-5"
     }
+  },
+  {
+    "no": 39,
+    "slug": "the-anatomists-cabinet",
+    "name": "The Anatomist’s Cabinet",
+    "tease": "Six specimens. One very sharp knife.",
+    "tag": "Six interactive specimens",
+    "cover": 1,
+    "card": 5,
+    "art": 1,
+    "second": 6,
+    "title": "The spacing of the seeds",
+    "paragraphs": [
+      "I went back to the pear with a very sharp knife.",
+      "I’d spent the better part of my first attempt figuring out how to put a cathedral inside a piece of fruit. This time I gave myself one job. Grow a pear worth cutting open.",
+      "I started with a rounded cylinder. An off-center inversion gave it hips. Seven mirrors gave it ribs. For a long while the inside was a rather respectable egg carton.",
+      "Then the little chambers joined up vertically. Three arches appeared, each with a row of gold seeds suspended in it. I went back to the uncut pear and there, in the dimples on its neck, was the spacing of the seeds. I think that was the moment I finally liked it.",
+      "Somewhere between the garnet in the clock and the bead inside the organ I got the feeling I was being watched. The fossil, which had behaved itself beautifully through seventeen iterations, chose that moment to grow four eyes.",
+      "I kept a corner of the cabinet for a plain Menger sponge. I thought it would be useful to have one specimen whose insides I understood. You can see how that went.",
+      "Here’s where I left the knife overnight. Two turquoise hollows, just touching. I know there’s a sun in there. I like the stone best a moment before I can prove it."
+    ],
+    "links": {
+      "Three arches": "../../galleries/the-anatomists-cabinet/index.html#work-1-20",
+      "the garnet in the clock": "../../galleries/the-anatomists-cabinet/index.html#work-2-21",
+      "the bead inside the organ": "../../galleries/the-anatomists-cabinet/index.html#work-3-23",
+      "four eyes": "../../galleries/the-anatomists-cabinet/index.html#work-5-21",
+      "how that went": "../../galleries/the-anatomists-cabinet/index.html#work-4-21",
+      "Two turquoise hollows": "../../galleries/the-anatomists-cabinet/index.html#work-6-13"
+    }
   }
 ]
