@@ -26,8 +26,9 @@ const prefix = '/lumen/galleries/';
 if (location.pathname.startsWith(prefix)) {
   const key = decodeURIComponent(location.pathname.slice(prefix.length));
   if (Object.hasOwn(printLinks, key)) {
-    const title = key.split('/').pop().replace(/^\d+ /, '').slice(0, -4);
-    const format = key.endsWith('.mp4') ? 'MP4' : 'PNG';
+    const stem = key.split('/').pop().replace(/^\d+ /, '').slice(0, -4);
+    const title = stem === 'the-tide-at-the-windowsill' ? 'The Tide at the Windowsill' : stem;
+    const format = key.split('.').pop().toUpperCase();
     document.title = title + ' · Lumen';
     document.querySelector('h1').textContent = title;
     document.querySelector('p').textContent = 'The original file has moved to GitHub Releases.';

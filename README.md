@@ -14,6 +14,12 @@ Open `index.html` in a browser. Gallery images, playback, comparisons and editab
 
 The [early films and studies](https://github.com/dk-notice/lumen/releases/tag/films-and-studies-04-06-16) include the six original exports from *The Second Pulse*, *The Escapement* from *The Living Machine* and all eight early landscapes from *Rift*. Choose **Compare** in *Rift* to download a study alongside its final print.
 
+### Shared frames
+
+*The Second Pulse* and *Wind-Up Worlds* keep one copy of each video frame. On the web, Play all loads the individual clips, then uses the byte ranges and small MP4 headers in each `reel.json` to play the full film with continuous seeking. `python3 studio/check.py` assembles the same bytes and checks them against the original file’s size and SHA-256. Keep the clip files and their reel index together.
+
+From a folder opened directly in a browser, Play all advances clip by clip. For a single seek bar offline, serve the checkout on localhost or download the [complete Second Pulse reel](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/16-the-second-pulse-complete.mp4) and [Wind-Up Worlds film](https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4). The [picture book PDF](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/the-tide-at-the-windowsill.pdf) is in the archive too.
+
 ## Print archive
 
 `studio/prints.json` pairs each original print path under `galleries/` with the release URL, byte count and SHA-256 digest. `studio/loops.json` uses the local playback path as its key. If a separate download used to live on Pages, record that path in `previousPath`. `studio/downloads.json` records other originals such as studies, composite prints and movies that only appeared as downloads.

@@ -3,6 +3,7 @@ from pathlib import Path
 import json, re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+from reels import check_reel
 from print_archive import ARCHIVE, LOOPS, DOWNLOADS, PREFIX, SCRIPT, print_script
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -64,7 +65,7 @@ retired=set(ARCHIVE)
 for key,record in DOWNLOADS.items():
     path=Path(key)
     check_record(key,record,path.suffix)
-    if path.suffix not in ('.png','.mp4') or key in retired or key in LOOPS or (galleries/key).exists():
+    if path.suffix not in ('.png','.mp4','.pdf') or key in retired or key in LOOPS or (galleries/key).exists():
         errors.append('Unexpected or duplicated download path: '+key)
     retired.add(key)
     page=galleries/path.parts[0]/'index.html'
@@ -75,6 +76,11 @@ for key,record in DOWNLOADS.items():
             errors.append('Missing study preview or download lookup for '+key)
     elif (page,record['url']) not in links:
         errors.append('Missing supplemental download for '+key)
+
+for g in ['the-second-pulse', 'wind-up-worlds']:
+    folder = galleries / g
+    manifest = folder / 'reel.json'
+    check_reel(manifest, DOWNLOADS)
 
 for key,record in LOOPS.items():
     check_record(key,record,'.mp4')

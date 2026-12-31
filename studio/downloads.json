@@ -78,5 +78,20 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-film.mp4",
     "bytes": 45177060,
     "sha256": "491374c8eec392f2a767425c7ece4c25cd3b1acb83d26b64cdb61b19f372907d"
+  },
+  "the-second-pulse/The Second Pulse.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/16-the-second-pulse-complete.mp4",
+    "bytes": 26798997,
+    "sha256": "f6c191bb6f77e87b21c7c23337585f68f363284d4cbf6b958e1a0b7a5f4cda73"
+  },
+  "the-tide-at-the-windowsill/the-tide-at-the-windowsill.pdf": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/the-tide-at-the-windowsill.pdf",
+    "bytes": 3666377,
+    "sha256": "d363e3d4a72b7cb31a9ea9d6326645ccf625af8e6c26e25292dfa7a080e260bb"
+  },
+  "wind-up-worlds/Screen/Wind-Up Worlds.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4",
+    "bytes": 30228716,
+    "sha256": "5e0044de6d3478fbddab4aefc3198587822ee1f709f0a42b0e2da1ae25772573"
   }
 }

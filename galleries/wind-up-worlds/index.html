@@ -111,7 +111,7 @@ dialog::backdrop{background:#02060be8;backdrop-filter:blur(10px)}
 <div class="intro"><div class="cap"><span class="hair"></span> Collection 29</div>
 <h1 id="exhibit">Wind-Up<br><em>Worlds</em></h1>
 <p>Ten little machines. Each has a few seconds to do its trick, then put itself back together.</p>
-<a id="reel" class="watch" href="Screen/Wind-Up%20Worlds.mp4"><span>▶</span> Watch all ten <small>40 s</small></a></div>
+<a id="reel" class="watch" href="https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4"><span>▶</span> Watch all ten <small>40 s</small></a></div>
 <figure><a class="feature" href="Screen/08%20The%20Bell.mp4" aria-label="Open The Bell">
 <video width="960" height="540" preload="none" loop muted playsinline poster="Posters/08%20The%20Bell.jpg" aria-label="A golden bell above dark rippling water"></video></a>
 <figcaption><span class="mark">08</span> <i>The Bell</i> <div class="spacer"></div><button id="motion" type="button">Play</button></figcaption></figure>
@@ -208,13 +208,16 @@ dialog::backdrop{background:#02060be8;backdrop-filter:blur(10px)}
 <dialog id="viewer" aria-labelledby="label">
 <div class="panel">
 <div class="top"><span id="counter" class="cap"></span><div class="spacer"></div><button id="prev" aria-label="Previous work">←</button><button id="next" aria-label="Next work">→</button><button id="close" aria-label="Close">×</button></div>
+<span id="loading" role="status" hidden>Loading the reel…</span>
 <video id="movie" playsinline loop controls muted preload="none"></video>
 <div class="ribbon"><h2 id="label"></h2><div class="speeds" role="group" aria-label="Playback speed"><button data-speed=".25">¼×</button><button data-speed=".5">½×</button><button data-speed="1" aria-pressed="true">1×</button></div></div>
 <p id="detail"></p><div class="files" id="downloads"><a download href="https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4">Download film</a></div>
 </div>
 </dialog>
+<script src="../../assets/reel.js"></script>
 <script>const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
 const viewer=$('#viewer'),movie=$('#movie'),feature=$('.feature video'),motion=$('#motion'),cards=all('article');
+const player=reelPlayer(movie,cards.map(c=>c.querySelector('.cover').href),$('#loading'));
 const fullDownload=$('#downloads').innerHTML;
 const reel=$('#reel'), reduce=matchMedia('(prefers-reduced-motion: reduce)');
 let current=0,activePreview,visible=true,wantPlay=!reduce.matches,rate=1;
@@ -251,7 +254,8 @@ function show(n){
  movie.pause();
  const title=combined?'Wind-Up Worlds':card.querySelector('h3').textContent;
  movie.poster=combined?feature.poster:card.querySelector('video').poster;
- movie.src=combined?reel.href:card.querySelector('a').href;
+ player.stop();
+ if(!combined)movie.src=card.querySelector('a').href;
  movie.setAttribute('aria-label',combined?'All ten sculptures in sequence':card.querySelector('video').getAttribute('aria-label'));
  $('#counter').textContent=combined?'Full film':String(n).padStart(2,'0')+' / 10';
  $('#label').textContent=title;
@@ -259,7 +263,8 @@ function show(n){
  $('#downloads').innerHTML=combined?fullDownload:card.querySelector('.files').innerHTML;
  viewer.style.setProperty('--ink',combined?'var(--copper)':card.style.getPropertyValue('--ink'));
  $('#next').hidden=$('#prev').hidden=combined;
- speed(rate);movie.defaultPlaybackRate=rate;play(movie);
+ movie.defaultPlaybackRate=rate;speed(rate);
+ if(combined)player.start();else play(movie);
  viewer.scrollTop=0;
 }
 function trigger(a,n){
@@ -278,7 +283,7 @@ $('#next').onclick=()=>show(current%10+1);
 $('#prev').onclick=()=>show((current+8)%10+1);
 $('#close').onclick=()=>viewer.close();
 viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
-viewer.addEventListener('close',()=>{movie.pause();movie.removeAttribute('src');movie.load();rate=1;sync()});
+viewer.addEventListener('close',()=>{player.stop();movie.pause();movie.removeAttribute('src');movie.load();rate=1;sync()});
 viewer.addEventListener('keydown',e=>{
  if(!current||e.target===movie)return;
  if(e.key==='ArrowLeft')$('#prev').click();
