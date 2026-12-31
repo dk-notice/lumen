@@ -374,5 +374,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-film.mp4",
     "bytes": 185725952,
     "sha256": "83a3414d010497de02c922a1e154e193472c77f79d480816fac1ec5a85721543"
+  },
+  "out-of-register/Screen/01 The Gutter.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-01-the-gutter.mp4",
+    "bytes": 21030133,
+    "sha256": "c170e400c92edca99b0d444a2f2a7eff3c8142584843a52ecf2146bfb49f366c"
+  },
+  "out-of-register/Screen/02 Dog-Ear.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-02-dog-ear.mp4",
+    "bytes": 14489119,
+    "sha256": "d73b8cade925854ea3cf698de9e035fccca279d562f3da7e7aeca639b9ed9076"
+  },
+  "out-of-register/Screen/03 Accordion Fold.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-03-accordion-fold.mp4",
+    "bytes": 17857368,
+    "sha256": "4c017a7e7da79ca147dca6a04f593762b0a4684933f8166fe1d2a64716138f92"
+  },
+  "out-of-register/Screen/04 Loose Type.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-04-loose-type.mp4",
+    "bytes": 26541898,
+    "sha256": "25e502be4426306d9ec1fe0bdf7b59bf48924b37e2892f8b8d5fca5954166883"
+  },
+  "out-of-register/Screen/05 Full Bleed.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-05-full-bleed.mp4",
+    "bytes": 55394526,
+    "sha256": "04bb138267a1643967bd83568fbeea80204e55cc8dd10745e7fcff401529a3da"
+  },
+  "out-of-register/Screen/Out of Register.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-film.mp4",
+    "bytes": 135307365,
+    "sha256": "652743315b2253bf229112df2df0c1d9e2e98f0eae5f5ffbaac3069c6798ba01"
   }
 }

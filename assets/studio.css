@@ -542,3 +542,17 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.what-the-lamp-finds :is(h1,h2){font-size:min(14vw,80px)}
  .slide.what-the-lamp-finds .heroart{height:clamp(220px,66vw,44svh)}
 }
+
+.slide.out-of-register i{color:#f7e4b2;text-shadow:-.022em .009em #16bfc9,.022em -.009em #e94c32}
+.slide.out-of-register .heroart img{object-fit:cover;mix-blend-mode:normal}
+@media(min-width:791px){
+ .slide.out-of-register :is(h1,h2){font-size:min(7.7vw,146px)}
+ .slide.out-of-register .herotext p{max-width:min(76%,21em)}
+ .slide.out-of-register .heroart{width:77%;right:calc(-1 * var(--pad));mask-image:linear-gradient(to right,transparent 1%,#0002 16%,#000 47%)}
+ .slide.out-of-register .heroart img{object-position:42% 50%;mask-image:linear-gradient(black 70%,#0009 85%,#0001)}
+ .slide.out-of-register .detail{text-shadow:0 1px 4px #000}
+}
+@media(max-width:790px){
+ .slide.out-of-register :is(h1,h2){font-size:min(15vw,79px)}
+ .slide.out-of-register .heroart{height:clamp(212px,70vw,42svh);mask-image:linear-gradient(black 66%,transparent)}
+}

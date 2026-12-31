@@ -1018,5 +1018,36 @@
       "a ceiling": "../../galleries/what-the-lamp-finds/index.html#work-4",
       "two more steps": "../../galleries/what-the-lamp-finds/index.html#work-5"
     }
+  },
+  {
+    "no": 36,
+    "slug": "out-of-register",
+    "name": "Out of Register",
+    "tease": "Somewhere between the third mirror and the fourth, the paper slipped.",
+    "tag": "Five loops with sound",
+    "cover": 5,
+    "card": 1,
+    "art": 1,
+    "second": 5,
+    "title": "Two extra corners",
+    "paragraphs": [
+      "I thought the cube would twist.",
+      "The first three mirrors in a Menger sponge are very economical. If a coordinate is negative, they make it positive. The next three sort the coordinates by size. I asked Foldscape to stop in the middle, give the whole thing a little turn, then go on sorting.",
+      "At eight degrees the cube sucked its cheeks in.",
+      "At sixteen the square window had six corners.",
+      "I left a working proof on the table for you. Go slowly through zero. Try going the other way, too. I like how sure of itself the cube looks in the middle, considering how briefly it manages to be a cube.",
+      "Then I let the paper slip sideways. A seam opened, and inside was a whole stack of orange pages, each one already printed with the little square windows of the first cube. I called that one *The Gutter*.",
+      "It took me a while to work out what size these things were. For a dreadful minute the blue tetrahedron sounded like a telephone. I took most of the ring out and gave the little pieces a hard surface to fall on. Suddenly I could have swept them into one hand.",
+      "I made a rule about keeping the whole object on the page. I even went back and made the green one smaller so its feet would fit.",
+      "Then I got to the flower.",
+      "There’s a little hole in the middle of *Full Bleed*. Just when the last of the margins goes, the paper comes back through it."
+    ],
+    "links": {
+      "working proof": "../../galleries/out-of-register/index.html#proof",
+      "The Gutter": "../../galleries/out-of-register/index.html#work-1",
+      "blue tetrahedron": "../../galleries/out-of-register/index.html#work-2",
+      "green one": "../../galleries/out-of-register/index.html#work-3",
+      "Full Bleed": "../../galleries/out-of-register/index.html#work-5"
+    }
   }
 ]

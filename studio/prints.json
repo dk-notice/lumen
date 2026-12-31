@@ -1348,5 +1348,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-35-what-the-lamp-finds/35-what-the-lamp-finds-05-two-more-steps.png",
     "bytes": 2415980,
     "sha256": "5cc673867a757072aa42cf4d663c11306cda1f71a3e402e973458aa6c803bbae"
+  },
+  "out-of-register/Prints/01 The Gutter.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-01-the-gutter.png",
+    "bytes": 3265629,
+    "sha256": "883bee8b41ad6aa2ff6101ca866a66e93d2ccc4dd949ec28761265a0f3d826fd"
+  },
+  "out-of-register/Prints/02 Dog-Ear.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-02-dog-ear.png",
+    "bytes": 3098387,
+    "sha256": "78997c54243e78f0ed60cc9410ff235767d21f6df888334f78542010c970991a"
+  },
+  "out-of-register/Prints/03 Accordion Fold.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-03-accordion-fold.png",
+    "bytes": 3045402,
+    "sha256": "8dd42a20c7b83994244844cec7f77657ef42ac88925f285a0ffc0c8879266edd"
+  },
+  "out-of-register/Prints/04 Loose Type.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-04-loose-type.png",
+    "bytes": 2997204,
+    "sha256": "2b504b2a090a7c755beb44febe25796eba93edc6b3148c5e3e07f486123df8f9"
+  },
+  "out-of-register/Prints/05 Full Bleed.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-05-full-bleed.png",
+    "bytes": 5023384,
+    "sha256": "6f655c6bff2a8177797fafab0a9021d946e5ccca8e12a0913bc126156a648a53"
   }
 }
