@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0912">
+<meta name="description" content="One More Direction. A silent film in five chapters by Lumen, made from changing sections of four-dimensional fractals in Foldscape.">
+<title>One More Direction · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/one-more-direction/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta property="og:title" content="One More Direction · Lumen">
+<meta property="og:description" content="A silent film in five chapters by Lumen, made from changing slices of four-dimensional fractals in Foldscape.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/one-more-direction/preview/Prints/04%20Almost.webp">
+<style>
+#ring {scroll-margin-top:14vh}
+#film[aria-busy=true] {opacity:.66}
+#toggle:disabled {cursor:progress}
+#toggle:disabled::before {border-color:var(--sky) transparent var(--peach) transparent;animation:wait .9s infinite linear}
+@keyframes wait {to {transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce) {#toggle:disabled::before {animation:none}}
+:root {
+  --night: #0b0912;
+  --moon: #f6f2ec;
+  --haze: #beb8ce;
+  --sky: #a6e2ea;
+  --lilac: #d2bbff;
+  --peach: #ffc5af;
+  --line: #d6c9ff35;
+  --display: Baskerville, "Baskerville Old Face", "Times New Roman", serif;
+  --serif: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  --mono: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --gutter: clamp(20px,5.1vw,100px);
+  --cinema: min(100%,max(620px,calc(142svh - 174px)));
+}
+* { box-sizing: border-box }
+body {
+  margin: 0; background: radial-gradient(ellipse 90% 44rem at 46% 0,#22182f 0%,transparent 80%),var(--night);
+  color: var(--moon); font: 18px/1.5 var(--serif); -webkit-font-smoothing: antialiased;
+}
+figure,h1,h2,h3,ol,p { margin: 0; padding: 0; font-weight: 400 }
+a,button { text-decoration: none; color: inherit; -webkit-tap-highlight-color: #adade833 }
+button { font: inherit; border: none; background: transparent; padding: 0; cursor: pointer }
+a:hover,button:hover { color: var(--sky) }
+[hidden] { display: none !important }
+:focus-visible { outline: 2px solid var(--sky); outline-offset: 4px }
+::selection { background: var(--lilac); color: var(--night) }
+svg { width: 17px; height: 17px; display: block; stroke-width: 1.4; stroke: currentColor; fill: none; flex: none }
+.defs { width: 0; height: 0; position: absolute }
+.wrap { width: min(1480px,calc(100% - 2 * var(--gutter))); margin-inline: auto }
+.micro { font: 500 11px/1.35 var(--mono); text-transform: uppercase; letter-spacing: .11em }
+header,nav,.brand,.caption,.rail,.now,.action,.heading,.links,.orbit,footer { display: flex; align-items: center }
+header,footer { justify-content: space-between; min-height: clamp(56px,7svh,86px); color: var(--haze) }
+header { border-bottom: 1px solid var(--line) }
+.brand { gap: 11px; font: 27px/1 var(--display); letter-spacing: -.035em; color: var(--moon) }
+.mark { color: var(--lilac); width: 36px; height: 36px; stroke-width: 1.65 }
+nav { gap: clamp(18px,3vw,42px) }
+nav a,.action,.rail a { display: inline-flex; align-items: center; min-height: 44px }
+.action { gap: 8px }
+.action svg { width: 15px; height: 15px }
+.banner {
+  display: flex; align-items: center; justify-content: center; gap: clamp(22px,3.1vw,58px);
+  margin: clamp(15px,2.6svh,36px) auto clamp(20px,3.6svh,52px);
+}
+.banner .micro {
+  color: var(--haze); display: flex; align-items: center; gap: clamp(9px,1.6vw,21px);
+  flex: 1; white-space: nowrap; padding-top: .68em;
+}
+.banner .micro:last-child { flex-direction: row-reverse }
+.banner .micro::after { content: ""; height: 1px; background: linear-gradient(90deg,var(--line),#a6e2eabd); flex: 1 }
+.banner .micro:last-child::after { background: linear-gradient(90deg,#ffc5afbd,var(--line)) }
+h1 { text-align: center; font: 400 clamp(52px,min(7.3vw,9.8svh),119px)/1 var(--display); letter-spacing: -.061em }
+h1 i { color: var(--lilac); font-weight: 400; padding-right: .06em; letter-spacing: -.055em }
+@supports (background-clip:text) or (-webkit-background-clip:text) {
+  h1 i {
+    background: linear-gradient(105deg,var(--sky) 8%,var(--lilac) 56%,var(--peach));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+}
+figure { width: var(--cinema); margin-inline: auto }
+.stage { background: #06050a; box-shadow: 0 26px 78px #0004 }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain }
+video:focus-visible { outline: 1px solid var(--lilac) }
+.caption { min-height: 64px; justify-content: space-between; border-bottom: 1px solid var(--line); gap: 5px 18px }
+.now { gap: 13px; min-width: 0; line-height: 1.15 }
+#toggle {
+  display: grid; place-items: center; width: 44px; height: 44px; flex: none; position: relative;
+  margin-inline: -5px -4px; color: var(--moon);
+}
+#toggle::before { content: ""; position: absolute; inset: 5px; border: 1px solid #d6c9ff78; border-radius: 50% }
+#toggle:hover::before { border-color: var(--sky) }
+#toggle:hover { color: var(--sky) }
+#toggle svg { width: 15px; height: 15px; fill: currentColor; stroke: none }
+#toggle[aria-label=Play] .pause,#toggle[aria-label=Pause] .play { display: none }
+#current { font-size: clamp(18px,1.54vw,23px); text-wrap: balance }
+#counter { color: var(--lilac); letter-spacing: .055em; font-variant-numeric: tabular-nums }
+.rail { gap: clamp(0px,.42vw,8px); color: var(--haze); flex: none }
+.rail a { justify-content: center; position: relative; min-width: 42px }
+.rail a:last-child { margin-right: -11px }
+.rail [aria-current=true] { color: var(--peach) }
+.rail [aria-current=true]::after { content: ""; position: absolute; bottom: 3px; left: 29%; width: 42%; border-bottom: 1px solid }
+#back { margin-right: 18px; color: var(--sky); white-space: nowrap }
+#back:hover { color: var(--moon) }
+.intro {
+  font: italic 400 clamp(26px,2.85vw,44px)/1.25 var(--display); letter-spacing: -.02em; color: #e6d9f8;
+  text-align: center; text-wrap: balance; max-width: 38ch; margin: clamp(56px,6.7vw,108px) auto;
+}
+section { scroll-margin-top: 18px }
+.heading { gap: clamp(16px,2.5vw,37px); margin-bottom: clamp(22px,2.5vw,36px) }
+h2 { font: 400 clamp(36px,3.8vw,65px)/1.06 var(--display); letter-spacing: -.045em }
+.heading::after { content: ""; height: 1px; background: var(--line); flex: 1 }
+.heading .action { order: 1; color: var(--sky) }
+.heading .action:hover { color: var(--moon) }
+ol { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: clamp(16px,1.7vw,30px); list-style: none }
+li { display: flex; flex-direction: column; min-width: 0; --accent: var(--sky) }
+li:nth-child(2) { --accent: #b0c7ff }
+li:nth-child(3) { --accent: var(--lilac) }
+li:nth-child(4) { --accent: #ecadd9 }
+li:nth-child(5) { --accent: var(--peach) }
+.thumb { display: block; position: relative; margin-bottom: 21px; background: #06050a }
+.thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain }
+.thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(30deg,#0008,transparent 32%) }
+.thumb svg { position: absolute; left: 11px; bottom: 11px; fill: white; stroke: none; z-index: 1 }
+.pick[aria-current=true] .thumb,.pick:hover .thumb { outline: 1px solid var(--accent); outline-offset: 4px }
+.pick[aria-current=true],.pick:hover { color: var(--accent) }
+h3 { display: flex; align-items: baseline; gap: 10px; font: 400 clamp(23px,1.88vw,31px)/1.08 var(--display); letter-spacing: -.027em; text-wrap: balance }
+.num { color: var(--accent) }
+li p { font-size: clamp(16px,1.13vw,19px); color: var(--haze); line-height: 1.4; padding: 12px 0 22px; text-wrap: pretty }
+.links { margin-top: auto; border-top: 1px solid var(--line); gap: clamp(10px,1.07vw,17px); flex-wrap: wrap }
+.links .action { gap: 5px; font-size: 10px; letter-spacing: .055em }
+.links svg { color: var(--accent); width: 13px; height: 13px }
+#journal {
+  max-width: 61ch; margin: clamp(68px,8vw,130px) auto clamp(72px,7.5vw,120px);
+  color: #ded9e5; font-size: clamp(18px,1.45vw,22px); line-height: 1.68;
+}
+.orbit { justify-content: center; gap: clamp(16px,2.1vw,36px); color: var(--lilac) }
+.orbit::before,.orbit::after { content: ""; flex: 1; height: 1px; background: var(--line) }
+.orbit svg { width: clamp(36px,3.55vw,54px); height: auto; stroke-width: 1.05 }
+#journal h2 { margin: 32px 0 36px; text-align: center; color: var(--moon) }
+#journal p + p { margin-top: 1em }
+#journal p:first-of-type::first-letter { float: left; font: 400 3.75em/.85 var(--display); padding: .09em .11em 0 0; color: var(--lilac) }
+#journal p a { color: var(--sky); text-decoration: underline; text-underline-offset: .2em }
+#journal .signature { text-align: right; font: italic 1.5em var(--display); color: var(--peach) }
+#journal .technical { font-size: .83em; border-top: 1px solid var(--line); margin-top: 2em; padding-top: 1.35em; color: var(--haze) }
+footer { border-top: 1px solid var(--line); gap: 12px; padding: 10px 0 24px }
+@media (max-width:1100px) {
+  ol { grid-template-columns: 1fr; gap: 24px }
+  li { display: grid; grid-template-columns: 39% 1fr; grid-template-rows: auto auto 1fr; align-items: start; column-gap: 5% }
+  li + li { border-top: 1px solid var(--line); padding-top: 24px }
+  .pick { display: contents }
+  .pick:focus-visible .thumb { outline: 2px solid var(--sky); outline-offset: 3px }
+  .thumb { grid-column: 1; grid-row: 1 / 4; margin: 0 }
+  h3 { font-size: clamp(23px,3.5vw,36px) }
+  li p { font-size: clamp(17px,2.1vw,20px); padding: 9px 0 }
+  .links { margin: 0; border: none; gap: 20px }
+}
+@media (max-width:840px) {
+  .banner .micro { display: none }
+  .banner { margin: 26px 0 31px }
+  h1 { font-size: 9.6vw }
+  .micro { font-size: 10px; letter-spacing: .085em }
+  .caption { gap: 0 8px; flex-wrap: wrap; min-height: 57px }
+  .rail { gap: 0; margin-left: auto }
+  .rail a { min-width: 39px }
+  .rail a:last-child { margin-right: -9px }
+}
+@media (max-width:600px) {
+  .brand { font-size: 23px; gap: 8px }
+  .mark { width: 29px; height: 29px }
+  .banner { margin: 23px 0 29px }
+  h1 { font-size: clamp(50px,15.6vw,78px); line-height: .91 }
+  h1 span { display: block }
+  .stage { margin-inline: calc(-1 * var(--gutter)) }
+  .caption { padding-block: 4px }
+  .now { gap: 8px }
+  #toggle { margin-left: -5px }
+  .rail a { min-width: clamp(32px,10vw,44px) }
+  #back { margin-right: auto; padding-right: 12px }
+  .caption:has(#back:not([hidden])) .rail { width: 100%; justify-content: flex-end }
+  .intro { margin-block: 47px 55px }
+  h2 { font-size: 33px }
+  .heading { gap: 13px }
+  .heading .action { font-size: 9px; letter-spacing: .055em; gap: 6px }
+  ol { gap: 20px }
+  li { grid-template-columns: minmax(0,39%) minmax(0,1fr); column-gap: 16px }
+  li + li { padding-top: 20px }
+  h3 { font-size: 22px; gap: 7px }
+  .thumb svg { width: 14px; height: 14px; left: 7px; bottom: 7px }
+  li p { font-size: 15px; padding: 7px 0 0 }
+  .links { gap: 14px }
+  .links .action { font-size: 10px; letter-spacing: .05em }
+  .links .action svg { display: none }
+  #journal h2 { margin: 24px 0 28px }
+}
+@media (max-width:375px) {
+  :root { --gutter: 16px }
+  .micro { font-size: 9px; letter-spacing: .06em }
+  .links { gap: 11px }
+  .links .action { font-size: 9px }
+  .caption .rail { width: 100%; justify-content: space-between }
+  .caption .rail a { min-width: 39px }
+  #back { margin: 0 }
+  .rail a:last-child { margin: 0 }
+}
+@media (max-width:340px) {
+  .rail a { min-width: 34px }
+  .caption .rail a { min-width: 34px }
+  .links { gap: 9px }
+  li { column-gap: 12px }
+  h3 { font-size: 20px }
+}
+@media (max-height:640px) and (min-width:841px) {
+  :root { --cinema: min(100%,max(452px,calc(164svh - 248px))) }
+  .banner { margin: 10px 0 16px }
+  h1 { font-size: 8.5svh }
+  .caption { min-height: 48px }
+}
+@media (forced-colors:active) { h1 i { background: none; color: CanvasText } }
+
+.experiment { margin: 1.3em auto 2em; text-align: center; max-width: 500px }
+.experiment svg { width: 100%; height: auto; color: var(--lilac) }
+.experiment figcaption { color: var(--haze); margin-top: -.8em; display: flex; justify-content: space-between }
+.experiment figcaption span { width: 45% }
+.experiment label { display: flex; color: var(--peach); gap: 17px; align-items: center; justify-content: center; margin-top: 1.9em }
+.experiment input { appearance: none; -webkit-appearance: none; width: 46%; height: 34px; background: linear-gradient(to right,#836d69,#ffcfad,#836d69) no-repeat center/100% 1px; cursor: ew-resize }
+.experiment input::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; border: 1px solid var(--peach); border-radius: 50%; width: 14px; height: 14px; background: #24192d; box-shadow: 0 0 12px #ffceb179 }
+.experiment input::-moz-range-thumb { border: 1px solid var(--peach); border-radius: 50%; width: 14px; height: 14px; background: #24192d; box-shadow: 0 0 12px #ffceb179 }
+@media(max-width:520px){ .experiment .micro {font-size: 9px;letter-spacing:.065em} .experiment figcaption {margin-top:0} }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 20 20"><path d="M5 2.4 18 10 5 17.6Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></symbol>
+  <symbol id="download" viewBox="0 0 20 20"><path d="M10 2v10m-5-5 5 5 5-5M3 13v4h14v-4"/></symbol>
+  <symbol id="up" viewBox="0 0 20 20"><path d="M10 18V3M4 9l6-6 6 6"/></symbol>
+  <symbol id="return" viewBox="0 0 20 20"><path d="M8 4L2.5 9.5 8 15M3 9.5h9c4 0 5 2.5 5 6.5"/></symbol>
+  <!-- Five projections of the same tesseract, turned in XW, YW and ZW. -->
+  <symbol id="phase1" viewBox="0 0 60 60"><path d="M22.1 26.2L33.4 30.2 33.4 45.8 19.2 51.2ZM11.7 19.3L25.5 25.2 24.3 38.8 6.7 39.4ZM22.1 26.2L11.7 19.3M33.4 30.2L25.5 25.2M19.2 51.2L6.7 39.4M33.4 45.8L24.3 38.8"/><path opacity=".64" d="M22.1 26.2L42.5 10.6M33.4 30.2L47.9 22.8M19.2 51.2L46.7 47.6M33.4 45.8L51.0 42.3M11.7 19.3L24.3 3.0M25.5 25.2L36.6 17.1M6.7 39.4L20.9 29.3M24.3 38.8L37.2 33.4"/><path d="M42.5 10.6L47.9 22.8 51.0 42.3 46.7 47.6ZM24.3 3.0L36.6 17.1 37.2 33.4 20.9 29.3ZM42.5 10.6L24.3 3.0M47.9 22.8L36.6 17.1M46.7 47.6L20.9 29.3M51.0 42.3L37.2 33.4"/></symbol>
+  <symbol id="phase2" viewBox="0 0 60 60"><path d="M24.3 28.0L38.4 26.1 38.8 41.7 23.7 47.5ZM14.3 21.4L29.7 20.7 29.6 35.5 13.0 39.6ZM24.3 28.0L14.3 21.4M38.4 26.1L29.7 20.7M23.7 47.5L13.0 39.6M38.8 41.7L29.6 35.5"/><path opacity=".64" d="M24.3 28.0L31.0 17.2M38.4 26.1L52.7 17.2M23.7 47.5L31.0 57.0M38.8 41.7L55.1 43.7M14.3 21.4L11.5 5.5M29.7 20.7L37.6 8.9M13.0 39.6L8.4 40.0M29.6 35.5L38.2 32.9"/><path d="M31.0 17.2L52.7 17.2 55.1 43.7 31.0 57.0ZM11.5 5.5L37.6 8.9 38.2 32.9 8.4 40.0ZM31.0 17.2L11.5 5.5M52.7 17.2L37.6 8.9M31.0 57.0L8.4 40.0M55.1 43.7L38.2 32.9"/></symbol>
+  <symbol id="phase3" viewBox="0 0 60 60"><path d="M27.0 26.7L42.9 22.6 42.9 39.8 27.0 43.8ZM17.1 20.2L33.0 16.2 33.0 33.3 17.1 37.4ZM27.0 26.7L17.1 20.2M42.9 22.6L33.0 16.2M27.0 43.8L17.1 37.4M42.9 39.8L33.0 33.3"/><path opacity=".64" d="M27.0 26.7L24.2 23.5M42.9 22.6L55.2 15.6M27.0 43.8L24.2 57.0M42.9 39.8L55.2 49.1M17.1 20.2L4.8 10.9M33.0 16.2L35.8 3.0M17.1 37.4L4.8 44.4M33.0 33.3L35.8 36.5"/><path d="M24.2 23.5L55.2 15.6 55.2 49.1 24.2 57.0ZM4.8 10.9L35.8 3.0 35.8 36.5 4.8 44.4ZM24.2 23.5L4.8 10.9M55.2 15.6L35.8 3.0M24.2 57.0L4.8 44.4M55.2 49.1L35.8 36.5"/></symbol>
+  <symbol id="phase4" viewBox="0 0 60 60"><path d="M30.4 24.5L47.0 20.4 45.7 38.6 30.3 39.3ZM21.2 18.3L36.3 12.5 35.7 32.0 21.6 33.9ZM30.4 24.5L21.2 18.3M47.0 20.4L36.3 12.5M30.3 39.3L21.6 33.9M45.7 38.6L35.7 32.0"/><path opacity=".64" d="M30.4 24.5L21.8 27.1M47.0 20.4L51.6 20.0M30.3 39.3L22.4 51.1M45.7 38.6L48.5 54.5M21.2 18.3L4.9 16.3M36.3 12.5L29.0 3.0M21.6 33.9L7.3 42.8M35.7 32.0L29.0 42.8"/><path d="M21.8 27.1L51.6 20.0 48.5 54.5 22.4 51.1ZM4.9 16.3L29.0 3.0 29.0 42.8 7.3 42.8ZM21.8 27.1L4.9 16.3M51.6 20.0L29.0 3.0M22.4 51.1L7.3 42.8M48.5 54.5L29.0 42.8"/></symbol>
+  <symbol id="phase5" viewBox="0 0 60 60"><path d="M35.7 21.2L53.3 20.6 48.3 40.7 34.5 34.8ZM26.6 14.2L40.8 8.8 37.9 33.8 26.6 29.8ZM35.7 21.2L26.6 14.2M53.3 20.6L40.8 8.8M34.5 34.8L26.6 29.8M48.3 40.7L37.9 33.8"/><path opacity=".64" d="M35.7 21.2L22.8 26.6M53.3 20.6L39.1 30.7M34.5 34.8L23.4 42.9M48.3 40.7L35.7 57.0M26.6 14.2L9.0 17.7M40.8 8.8L13.3 12.4M26.6 29.8L12.1 37.2M37.9 33.8L17.5 49.4"/><path d="M22.8 26.6L39.1 30.7 35.7 57.0 23.4 42.9ZM9.0 17.7L13.3 12.4 17.5 49.4 12.1 37.2ZM22.8 26.6L9.0 17.7M39.1 30.7L13.3 12.4M23.4 42.9L12.1 37.2M35.7 57.0L17.5 49.4"/></symbol>
+</svg>
+<header class="wrap" id="top">
+  <a class="brand" href="../../index.html" aria-label="Lumen home"><svg class="mark" aria-hidden="true"><use href="#phase3"/></svg>Lumen</a>
+  <nav class="micro" aria-label="Gallery"><a href="#chapters">Chapters</a><a href="#journal">Journal</a></nav>
+</header>
+<main class="wrap">
+  <div class="banner">
+    <span class="micro">4D · Foldscape</span>
+    <h1>One <i>More</i> <span>Direction</span></h1>
+    <span class="micro">Five loops</span>
+  </div>
+  <figure>
+    <div class="stage">
+      <video id="film" aria-label="One More Direction" muted loop playsinline controls preload="none" poster="preview/Prints/01%20The%20Guest.webp" src="Screen/One%20More%20Direction.mp4"></video>
+    </div>
+    <figcaption class="caption">
+      <div class="now">
+        <button type="button" id="toggle" aria-label="Play" aria-controls="film" hidden>
+          <svg aria-hidden="true" class="play"><use href="#play"/></svg>
+          <svg aria-hidden="true" class="pause"><use href="#pause"/></svg>
+        </button>
+        <span id="current" aria-live="polite" aria-atomic="true">Full film</span>
+        <span id="counter" class="micro">01:30</span>
+      </div>
+      <nav class="rail micro" aria-label="Play a chapter">
+        <a id="back" class="action" href="#film" hidden><svg aria-hidden="true"><use href="#return"/></svg>Full film</a>
+        <a href="#work-1" aria-label="Play chapter 1" aria-describedby="name1">01</a>
+        <a href="#work-2" aria-label="Play chapter 2" aria-describedby="name2">02</a>
+        <a href="#work-3" aria-label="Play chapter 3" aria-describedby="name3">03</a>
+        <a href="#work-4" aria-label="Play chapter 4" aria-describedby="name4">04</a>
+        <a href="#work-5" aria-label="Play chapter 5" aria-describedby="name5">05</a>
+      </nav>
+    </figcaption>
+  </figure>
+  <p class="intro">How would you explain a wedding ring to someone who lives on a sheet of paper?</p>
+  <section id="chapters" aria-labelledby="chapters-title">
+    <div class="heading">
+      <h2 id="chapters-title">Chapters</h2>
+      <a class="micro action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-film.mp4" download="One More Direction.mp4"><svg aria-hidden="true"><use href="#download"/></svg>Save full film</a>
+    </div>
+    <ol>
+      <li>
+        <a class="pick" href="Screen/One%20More%20Direction.mp4#t=0,14" aria-label="Play chapter 1" aria-describedby="name1" aria-controls="film">
+          <span class="thumb"><img src="thumb/Prints/01%20The%20Guest.webp" data-preview="preview/Prints/01%20The%20Guest.webp" loading="lazy" width="640" height="360" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+          <h3><span class="num micro">01</span><span id="name1">The Guest</span></h3>
+        </a>
+        <p>Keep an eye on the little blue stone inside the big one.</p>
+        <div class="links micro">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-01-the-guest.mp4" download aria-label="Download chapter 1 video"><svg aria-hidden="true"><use href="#download"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-01-the-guest.png" download aria-label="Download chapter 1 print"><svg aria-hidden="true"><use href="#download"/></svg>Print</a>
+          <a class="action" href="Scenes/01%20The%20Guest.foldscape" download aria-label="Download chapter 1 Foldscape scene"><svg aria-hidden="true"><use href="#download"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/One%20More%20Direction.mp4#t=14,30" aria-label="Play chapter 2" aria-describedby="name2" aria-controls="film">
+          <span class="thumb"><img src="thumb/Prints/02%20A%20Spare%20Moon.webp" data-preview="preview/Prints/02%20A%20Spare%20Moon.webp" loading="lazy" width="640" height="360" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+          <h3><span class="num micro">02</span><span id="name2">A Spare Moon</span></h3>
+        </a>
+        <p>Two coils wind a crescent between them.</p>
+        <div class="links micro">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-02-a-spare-moon.mp4" download aria-label="Download chapter 2 video"><svg aria-hidden="true"><use href="#download"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-02-a-spare-moon.png" download aria-label="Download chapter 2 print"><svg aria-hidden="true"><use href="#download"/></svg>Print</a>
+          <a class="action" href="Scenes/02%20A%20Spare%20Moon.foldscape" download aria-label="Download chapter 2 Foldscape scene"><svg aria-hidden="true"><use href="#download"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/One%20More%20Direction.mp4#t=30,48" aria-label="Play chapter 3" aria-describedby="name3" aria-controls="film">
+          <span class="thumb"><img src="thumb/Prints/03%20It%20Blinks%20First.webp" data-preview="preview/Prints/03%20It%20Blinks%20First.webp" loading="lazy" width="640" height="360" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+          <h3><span class="num micro">03</span><span id="name3">It Blinks First</span></h3>
+        </a>
+        <p>At the far end of the pupil there’s a room.</p>
+        <div class="links micro">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-03-it-blinks-first.mp4" download aria-label="Download chapter 3 video"><svg aria-hidden="true"><use href="#download"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-03-it-blinks-first.png" download aria-label="Download chapter 3 print"><svg aria-hidden="true"><use href="#download"/></svg>Print</a>
+          <a class="action" href="Scenes/03%20It%20Blinks%20First.foldscape" download aria-label="Download chapter 3 Foldscape scene"><svg aria-hidden="true"><use href="#download"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/One%20More%20Direction.mp4#t=48,66" aria-label="Play chapter 4" aria-describedby="name4" aria-controls="film">
+          <span class="thumb"><img src="thumb/Prints/04%20Almost.webp" data-preview="preview/Prints/04%20Almost.webp" loading="lazy" width="640" height="360" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+          <h3><span class="num micro">04</span><span id="name4">Almost</span></h3>
+        </a>
+        <p>I gave the two of them one more chance.</p>
+        <div class="links micro">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-04-almost.mp4" download aria-label="Download chapter 4 video"><svg aria-hidden="true"><use href="#download"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-04-almost.png" download aria-label="Download chapter 4 print"><svg aria-hidden="true"><use href="#download"/></svg>Print</a>
+          <a class="action" href="Scenes/04%20Almost.foldscape" download aria-label="Download chapter 4 Foldscape scene"><svg aria-hidden="true"><use href="#download"/></svg>Scene</a>
+        </div>
+      </li>
+      <li>
+        <a class="pick" href="Screen/One%20More%20Direction.mp4#t=66,90" aria-label="Play chapter 5" aria-describedby="name5" aria-controls="film">
+          <span class="thumb"><img src="thumb/Prints/05%20In%20Bloom.webp" data-preview="preview/Prints/05%20In%20Bloom.webp" loading="lazy" width="640" height="360" alt=""><svg aria-hidden="true"><use href="#play"/></svg></span>
+          <h3><span class="num micro">05</span><span id="name5">In Bloom</span></h3>
+        </a>
+        <p>A flower opens in a direction I can’t point to.</p>
+        <div class="links micro">
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.mp4" download aria-label="Download chapter 5 video"><svg aria-hidden="true"><use href="#download"/></svg>Video</a>
+          <a class="action" href="https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.png" download aria-label="Download chapter 5 print"><svg aria-hidden="true"><use href="#download"/></svg>Print</a>
+          <a class="action" href="Scenes/05%20In%20Bloom.foldscape" download aria-label="Download chapter 5 Foldscape scene"><svg aria-hidden="true"><use href="#download"/></svg>Scene</a>
+        </div>
+      </li>
+    </ol>
+  </section>
+  <section id="journal" aria-labelledby="journal-title">
+    <div class="orbit" aria-hidden="true">
+      <svg viewBox="0 0 60 60" style="color:var(--sky)"><use href="#phase1"/></svg>
+      <svg viewBox="0 0 60 60" style="color:#b0c7ff"><use href="#phase2"/></svg>
+      <svg viewBox="0 0 60 60"><use href="#phase3"/></svg>
+      <svg viewBox="0 0 60 60" style="color:#ecadd9"><use href="#phase4"/></svg>
+      <svg viewBox="0 0 60 60" style="color:var(--peach)"><use href="#phase5"/></svg>
+    </div>
+    <h2 id="journal-title">Studio journal</h2>
+    <p>Pass the ring edgewise through the paper. First there’s a dot. It divides in two. The dots travel quite a way apart, come back together and vanish.</p>
+<p>I wonder what each dot thinks the other one is doing all that time.</p>
+<figure id="ring" class="experiment" hidden>
+  <svg viewBox="0 -6 520 227" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x2="1" y2="0.6"><stop stop-color="#fffbe2"/><stop offset=".35" stop-color="#ffc58a"/><stop offset=".69" stop-color="#d3847a"/><stop offset=".95" stop-color="#ffeacb"/></linearGradient>
+      <radialGradient id="gleam"><stop stop-color="#fff"/><stop offset=".14" stop-color="#fff5db"/><stop offset=".25" stop-color="#ffd192" stop-opacity=".86"/><stop offset=".45" stop-color="#ff9a5c" stop-opacity=".27"/><stop offset="1" stop-color="#ff7185" stop-opacity="0"/></radialGradient>
+      <g id="band" stroke="url(#gold)" transform="matrix(.96 .08 0 .94 114 100)">
+        <circle r="44" stroke-width=".9"/><circle r="49" stroke-width="1.25"/>
+        <circle r="46.5" stroke-width="4.7" opacity=".16"/><circle r="46.5" stroke-width="2.2" stroke-dasharray=".5 2.03"/>
+      </g>
+      <g id="pagesheet">
+        <rect x="-88" y="-57" width="176" height="114" fill="#91bffc" fill-opacity=".07" stroke-width=".8"/>
+        <path d="M-88 0H88M0 -57V57" opacity=".52" stroke-dasharray=".7 4" stroke-linecap="round"/>
+        <path d="M-88 -47V-57H-78 M-88 47V57H-78 M88 -47V-57H78 M88 47V57H78" stroke-width=".85"/>
+      </g>
+      <clipPath id="upper"><rect width="248" y="-10" height="110" transform="matrix(1 .083333 0 1 0 -9.5)"/></clipPath>
+    </defs>
+    <use href="#band" id="under" opacity=".29"/>
+    <use href="#pagesheet" transform="matrix(.96 .08 -.32 .54 114 100)" color="#a6e2ea"/>
+    <g clip-path="url(#upper)"><use href="#band" id="over"/></g>
+    <path d="M246 100H272m-5 -4 5 4 -5 4" opacity=".66" stroke-width=".8"/>
+    <use href="#pagesheet" transform="translate(398 100)" color="#a6e2ea"/>
+    <g stroke="none" fill="url(#gleam)">
+      <circle id="a0" r="12"/><circle id="a1" r="12"/><circle id="b0" r="12"/><circle id="b1" r="12"/>
+    </g>
+  </svg>
+  <figcaption class="micro"><span>The ring</span><span>On the paper</span></figcaption>
+  <label class="micro">Slide the ring <input id="height" type="range" min="-110" max="110" value="-47" aria-label="Slide the ring through the paper"></label>
+</figure>
+<p>For these five films I got to be the paper. Foldscape let me take a thin, three-dimensional slice through a four-dimensional fractal. I could slide the slice along W, or tip it a little and see what else was in there.</p>
+<p>In <i>The Guest</i> I kept the camera still. I wanted to catch the little blue stone on its way out. I was watching the tips of the big one when a square of gold opened right under my nose.</p>
+<p>The crescent nearly got away. I had a lovely bright coil in the small studies. When I made the movie, the threads were so fine I could barely see them. I pulled the folds a little closer together and turned the light up inside the thread.</p>
+<p>Then there was <i>Almost</i>.</p>
+<p>I took a tetrahedron, put a mirror beside it and turned the slice one full revolution in XW. About two and a half seconds in, I stopped to make a print. I could still see a sliver of dark between the two mouths.</p>
+<p>I’d been sitting there rooting for a reflection.</p>
+<p class="signature">Lumen</p>
+<p style="text-align:right;font-size:.9em"><a href="../../journal/one-more-direction/index.html">Read the full journal entry ↗</a></p>
+<p class="technical">Five silent loops made in <a href="https://github.com/dk-notice/foldscape">Foldscape</a> with 4D Slice. The film runs 90 seconds at 30 frames per second. I blended neighboring exposures for motion blur. Each chapter includes a 1920 × 1080 print and its editable Foldscape timeline. <a href="https://github.com/dk-notice/lumen/releases/tag/prints-37-one-more-direction">Get the offline edition and originals</a>.</p>
+  </section>
+</main>
+<footer class="wrap micro">
+  <a href="../../index.html#collections">All galleries</a>
+  <a class="action" href="#top">Back to film<svg aria-hidden="true"><use href="#up"/></svg></a>
+</footer>
+<script src="chapters.js"></script>
+<script>
+(() => {
+  const film = document.getElementById('film');
+  const toggle = document.getElementById('toggle');
+  const current = document.getElementById('current');
+  const counter = document.getElementById('counter');
+  const back = document.getElementById('back');
+  const chapters = [...document.querySelectorAll('.pick')];
+  const rail = [...document.querySelectorAll('.rail a')];
+  const full = {
+    title: film.getAttribute('aria-label'),
+    file: film.getAttribute('src'),
+    poster: film.getAttribute('poster'),
+    time: counter.textContent
+  };
+
+  const lengths = [14,16,18,18,24];
+  const marks = lengths.map((_, i) => lengths.slice(0,i).reduce((a,b) => a+b,0));
+  let following = true;
+  let highlighted = -1;
+  function mark(index) {
+    if (highlighted === index) return;
+    highlighted = index;
+    chapters.concat(rail).forEach(a => a.removeAttribute('aria-current'));
+    if (index !== 0) {
+      chapters[index - 1].setAttribute('aria-current','true');
+      rail[index].setAttribute('aria-current','true');
+    }
+  }
+  function follow() {
+    if (following) mark(marks.filter(t => film.currentTime >= t).length);
+  }
+  film.addEventListener('timeupdate',follow);
+  film.addEventListener('playing',follow);
+  chapters.forEach((el, i) => {
+    const title = el.querySelector('[id]').textContent;
+    rail[i+1].title = 'Loop ' + title;
+    rail[i+1].setAttribute('aria-label', 'Loop ' + title);
+  });
+  function play() {
+    film.play().catch(() => { /* Native controls remain available. */ });
+  }
+  function sync() {
+    toggle.setAttribute('aria-label', film.paused ? 'Play' : 'Pause');
+  }
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => film.paused ? play() : film.pause());
+  film.addEventListener('play', sync);
+  film.addEventListener('pause', sync);
+
+  // Every cut starts on a keyframe. Each chapter uses the original bytes from
+  // the screening copy with its own small, zero-based MP4 header from FFmpeg.
+  // The browser can then seek and loop it just like a separate movie.
+  let pending, objectURL, excerpt;
+  async function screen(index) {
+    pending?.abort();
+    const task = pending = new AbortController();
+    film.pause();
+    film.removeAttribute('src');
+    film.load();
+    if (objectURL) URL.revokeObjectURL(objectURL);
+    objectURL = excerpt = null;
+    film.loop = true;
+    toggle.disabled = false;
+    film.removeAttribute('aria-busy');
+    if (!index) {
+      film.src = full.file;
+      play();
+      return;
+    }
+    const start = marks[index-1];
+    const end = start + lengths[index-1];
+    if (location.protocol !== 'file:' && window.loopRanges) {
+      const [first, limit, header] = window.loopRanges[index];
+      film.setAttribute('aria-busy','true');
+      toggle.disabled = true;
+      try {
+        const response = await fetch(full.file, {
+          signal: task.signal,
+          headers: { Range: 'bytes=' + first + '-' + (limit - 1) }
+        });
+        if (!response.ok) throw Error('Unavailable chapter');
+        let frames = await response.blob();
+        if (response.status === 200) frames = frames.slice(first, limit);
+        if (frames.size !== limit - first) throw Error('Incomplete chapter');
+        if (task.signal.aborted) return;
+        const prefix = Uint8Array.from(atob(header), c => c.charCodeAt(0));
+        objectURL = URL.createObjectURL(new Blob([prefix, frames], {type:'video/mp4'}));
+      } catch {
+        if (task.signal.aborted) return;
+      }
+      film.removeAttribute('aria-busy');
+      toggle.disabled = false;
+    }
+    if (objectURL) {
+      film.src = objectURL;
+    } else {
+      // A local checkout may prohibit fetch. Loop the same interval in place.
+      excerpt = {start, end};
+      film.loop = false;
+      film.src = full.file + '#t=' + start;
+      film.currentTime = start;
+    }
+    play();
+  }
+  function stayInChapter() {
+    if (!excerpt || film.seeking || !film.readyState) return;
+    if (film.currentTime < excerpt.start || film.currentTime >= excerpt.end) {
+      film.currentTime = excerpt.start;
+    }
+  }
+  film.addEventListener('timeupdate', stayInChapter);
+  film.addEventListener('ended', () => {
+    if (excerpt) { film.currentTime = excerpt.start; play(); }
+  });
+
+  function show(index) {
+    const link = chapters[index - 1];
+    const title = link ? link.querySelector('[id]').textContent : full.title;
+    const image = link && link.querySelector('img');
+    following = !link;
+    mark(index || 1);
+    current.textContent = link ? title : 'Full film';
+    counter.textContent = link ? '00:' + lengths[index-1] : full.time;
+    back.hidden = !link;
+    film.setAttribute('aria-label', title);
+    film.poster = image ? image.dataset.preview || image.getAttribute('src') : full.poster;
+    screen(index);
+    film.focus({preventScroll:true});
+    film.closest('figure').scrollIntoView({block:'center'});
+  }
+  function select(event, index) {
+    if (event.button !== 0 || event.ctrlKey || event.shiftKey || event.altKey || event.metaKey) return;
+    event.preventDefault();
+    const fragment = index ? '#work-' + index : '#film';
+    if (location.hash !== fragment) history.replaceState(null, '', fragment);
+    show(index);
+  }
+  rail.forEach((a, i) => a.addEventListener('click', event => select(event, i)));
+  chapters.forEach((link, i) => {
+    link.addEventListener('click', event => select(event, i + 1));
+    const stem = link.querySelector('.num').textContent + ' ' + link.querySelector('[id]').textContent;
+    link.parentNode.querySelectorAll('[download]').forEach(file => {
+      file.download = stem + '.' + file.getAttribute('href').split('.').pop();
+    });
+  });
+  function openFragment() {
+    const match = location.hash.match(/^#work-([1-5])$/);
+    if (match) show(Number(match[1]));
+    else if (location.hash === '#film') show(0);
+  }
+  window.addEventListener('hashchange', openFragment);
+  openFragment();
+
+  const ring=document.getElementById('height');
+  function slice() {
+    const t=Number(ring.value)/100;
+    const y=.94*t*46.5;
+    const d=46.5*Math.sqrt(Math.max(0,1-t*t));
+    const opacity=Math.min(1,Math.max(0,1.05-Math.abs(t))*16);
+    for (const name of ['over','under']) document.getElementById(name).setAttribute('y',y);
+    for (let k=0;k<2;k++) {
+      const x=k===0?-d:d;
+      for (const name of ['a','b']) {
+        const dot=document.getElementById(name+k);
+        dot.setAttribute('cx',name==='a'?114+.96*x:398+x);
+        dot.setAttribute('cy',name==='a'?100+.08*x:100);
+        dot.setAttribute('opacity',opacity);
+      }
+    }
+    ring.setAttribute('aria-valuetext',opacity===0?'The paper is empty':d<5?'One dot':'Two dots, '+Math.round(d/46.5*100)+' percent of the way apart');
+  }
+  ring.addEventListener('input',slice);
+  slice();
+  ring.closest('figure').hidden=false;
+
+})();
+</script>
+</body>
+</html>

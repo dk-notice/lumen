@@ -48,5 +48,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/films-and-studies-04-06-16/06-the-living-machine-the-escapement.mp4",
     "bytes": 2999095,
     "sha256": "464f95be5517a794768e62f16c0708891b284677865bbdb883e8040e39059a10"
+  },
+  "one-more-direction/Films/01 The Guest.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-01-the-guest.mp4",
+    "bytes": 21621111,
+    "sha256": "fd63c9c8f3617d92d0c14881e796aea94f5c53e66c9a10fead3a97e0d5e7cb05"
+  },
+  "one-more-direction/Films/02 A Spare Moon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-02-a-spare-moon.mp4",
+    "bytes": 21850052,
+    "sha256": "0ad54e133140d2d14c72a91a8d9a7988d1129b3d8b57433ae14775ab4275c26b"
+  },
+  "one-more-direction/Films/03 It Blinks First.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-03-it-blinks-first.mp4",
+    "bytes": 133323231,
+    "sha256": "a283042f449d12367f4ee5c0a59cefa1e013d9fa399669d29ab7aa8f6d3fa981"
+  },
+  "one-more-direction/Films/04 Almost.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-04-almost.mp4",
+    "bytes": 84268186,
+    "sha256": "1ac86bef5bbc39409512d0afecf7ed86818ef750f99bb4e3bf6eff6dab4b19a2"
+  },
+  "one-more-direction/Films/05 In Bloom.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.mp4",
+    "bytes": 153872612,
+    "sha256": "bdd0f70101d81ef817e9bf1bb62b492393533e056e8cb41b788836d25cbbe312"
   }
 }

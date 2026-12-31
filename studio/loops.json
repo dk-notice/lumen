@@ -404,5 +404,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-film.mp4",
     "bytes": 135307365,
     "sha256": "652743315b2253bf229112df2df0c1d9e2e98f0eae5f5ffbaac3069c6798ba01"
+  },
+  "one-more-direction/Screen/One More Direction.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-film.mp4",
+    "bytes": 414935889,
+    "sha256": "800319f626af3c50ca1783148ce4686ff435bfb4e4dc9fdc69b6316eb4455078"
   }
 }

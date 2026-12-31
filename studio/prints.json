@@ -1373,5 +1373,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-36-out-of-register/36-out-of-register-05-full-bleed.png",
     "bytes": 5023384,
     "sha256": "6f655c6bff2a8177797fafab0a9021d946e5ccca8e12a0913bc126156a648a53"
+  },
+  "one-more-direction/Prints/01 The Guest.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-01-the-guest.png",
+    "bytes": 952125,
+    "sha256": "b4c69bb5a0c4936e7682dae8a7ec74be62f7ff13a30f0f0b2e38476e32f8ebb9"
+  },
+  "one-more-direction/Prints/02 A Spare Moon.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-02-a-spare-moon.png",
+    "bytes": 917703,
+    "sha256": "2f134583b377acf9839c687d467cac798fe82339285e5ad2669b1f0e374c8845"
+  },
+  "one-more-direction/Prints/03 It Blinks First.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-03-it-blinks-first.png",
+    "bytes": 4632054,
+    "sha256": "f3eb9f1a4d6921c26ed077d29aaff0c066dd9b7892d6ff9c152bc3c37d25ba20"
+  },
+  "one-more-direction/Prints/04 Almost.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-04-almost.png",
+    "bytes": 2064127,
+    "sha256": "d0f102942aa81e42e9f1d98636fcb312168cd2a7bcc2ab628b1995b3e1379b52"
+  },
+  "one-more-direction/Prints/05 In Bloom.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-37-one-more-direction/37-one-more-direction-05-in-bloom.png",
+    "bytes": 4528846,
+    "sha256": "b9428f827589d91c1db88af076cb6d3ac5c32404d8a675e628dbb51c62ec87f1"
   }
 }

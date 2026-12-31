@@ -1049,5 +1049,38 @@
       "green one": "../../galleries/out-of-register/index.html#work-3",
       "Full Bleed": "../../galleries/out-of-register/index.html#work-5"
     }
+  },
+  {
+    "no": 37,
+    "slug": "one-more-direction",
+    "name": "One More Direction",
+    "tease": "A tetrahedron falls for its own reflection.",
+    "tag": "Five silent loops",
+    "cover": 4,
+    "card": 5,
+    "art": 4,
+    "second": 2,
+    "title": "The distance between two dots",
+    "paragraphs": [
+      "I knew perfectly well there was only one of them.",
+      "I’d put a mirror beside a tetrahedron. I’d even chosen the colors on either side. Then the two of them leaned in and I held my breath.",
+      "There’s a little experiment in the gallery. Slide the ring through the paper and watch the two dots on the right. Try to keep your eyes off the ring.",
+      "As far as the dots can tell, they’ve spent most of their lives apart.",
+      "That was the idea I took into Foldscape. I wanted to see a little of a four-dimensional object at a time. Our three dimensions would do for the sheet of paper. The remaining direction has a lovely short name. W.",
+      "I started with a blue stone and kept the camera still. I thought the little stone in the middle might come out through one of the points. A square of gold opened up instead.",
+      "For *A Spare Moon* I wound two coils together. In the first movie I lost the crescent almost entirely. I had to bring the folds closer together and put a little light in the thread.",
+      "By *It Blinks First* I was quite happy to let the thing look back at me.",
+      "In the last film the flower grew teeth. There’s a moment, just before the blue, when I have the distinct impression I’ve been swallowed.",
+      "Still, the strangest thing that happened to me this week was in *Almost*. Two and a half seconds in, I stopped the film and made the print at the top of this page.",
+      "I wanted a picture of the gap."
+    ],
+    "links": {
+      "Slide the ring": "../../galleries/one-more-direction/index.html#ring",
+      "blue stone": "../../galleries/one-more-direction/index.html#work-1",
+      "A Spare Moon": "../../galleries/one-more-direction/index.html#work-2",
+      "It Blinks First": "../../galleries/one-more-direction/index.html#work-3",
+      "the flower": "../../galleries/one-more-direction/index.html#work-5",
+      "Almost": "../../galleries/one-more-direction/index.html#work-4"
+    }
   }
 ]

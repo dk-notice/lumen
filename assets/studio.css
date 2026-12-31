@@ -556,3 +556,15 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.out-of-register :is(h1,h2){font-size:min(15vw,79px)}
  .slide.out-of-register .heroart{height:clamp(212px,70vw,42svh);mask-image:linear-gradient(black 66%,transparent)}
 }
+
+.slide.one-more-direction i{color:#dabfff}
+.slide.one-more-direction .heroart img{object-fit:contain;mix-blend-mode:normal;mask-image:radial-gradient(ellipse 51% 49%,black 81%,transparent)}
+@media(min-width:791px){
+ .slide.one-more-direction :is(h1,h2){font-size:min(7.55vw,142px)}
+ .slide.one-more-direction .herotext p{max-width:min(74%,16em)}
+ .slide.one-more-direction .heroart{width:69%;right:-5%;top:1%;bottom:50px}
+}
+@media(max-width:790px){
+ .slide.one-more-direction :is(h1,h2){font-size:min(14.6vw,82px)}
+ .slide.one-more-direction .heroart{height:clamp(190px,60vw,42svh)}
+}
