@@ -609,5 +609,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement.mp4",
     "bytes": 48530606,
     "sha256": "f507317d1ec7b46f78912b1a365b47aa3f549d9da92421cbe0b020be2da644cf"
+  },
+  "low-pass/Screen/01 Ground Effect.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-01-ground-effect.mp4",
+    "bytes": 460066123,
+    "sha256": "ca35869d09e8ad83c5c66b7b3c9d21994190cf3642923c92fe08dd756b7aebcd"
+  },
+  "low-pass/Screen/02 The Blue Hour.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-02-the-blue-hour.mp4",
+    "bytes": 235159215,
+    "sha256": "1482781eddbb64c0e5cad3b07cc03d9c3339068a323c3559b67c1c41b1e4b24b"
+  },
+  "low-pass/Screen/03 Thread the Needle.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-03-thread-the-needle.mp4",
+    "bytes": 186069503,
+    "sha256": "0db5b0ff1a7897e36b33bc0ff7c8c842709249777445c3543e442f1f643f9d63"
+  },
+  "low-pass/Screen/04 The Golden Reeds.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-04-the-golden-reeds.mp4",
+    "bytes": 182198101,
+    "sha256": "47add64e88a07f589461d09f3b14f852a2a3eb5a1924af7aa9f4dd437bdc5c28"
+  },
+  "low-pass/Screen/05 Redline.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-05-redline.mp4",
+    "bytes": 206488169,
+    "sha256": "845bc776de6e7f9242ffddce063d522b2637db1f94cf272f659d6d4423bed913"
   }
 }

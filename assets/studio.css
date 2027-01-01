@@ -657,3 +657,15 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-machinery-of-life .heroart{height:clamp(248px,77vw,44svh);mask-image:none;margin-bottom:14px}
  .slide.the-machinery-of-life :is(h1,h2){font-size:clamp(34px,12.1vw,74px)}
 }
+
+.slide.low-pass i{color:#ffbd84}
+.slide.low-pass .heroart img{object-fit:cover;mix-blend-mode:normal;object-position:58% 50%;mask-image:linear-gradient(black 62%,transparent)}
+@media(min-width:791px){
+ .slide.low-pass .heroart{width:85%;right:calc(-1 * var(--pad));mask-image:linear-gradient(to right,transparent,#0002 17%,black 54%)}
+ .slide.low-pass .herotext p{max-width:21em}
+ .slide.low-pass :is(h1,h2){font-size:clamp(64px,8.1vw,148px)}
+}
+@media(max-width:790px){
+ .slide.low-pass .heroart{height:clamp(238px,70vw,43svh);mask-image:none}
+ .slide.low-pass :is(h1,h2){font-size:clamp(55px,15vw,84px)}
+}

@@ -1307,5 +1307,29 @@
       "the clock": "../../galleries/the-machinery-of-life/index.html#work-6-at-20",
       "The Living Machine": "../../galleries/the-living-machine/index.html"
     }
+  },
+  {
+    "no": 46,
+    "slug": "low-pass",
+    "name": "Low Pass",
+    "tease": "Five flights through landscapes small enough to hold. Skim a copper canyon, slip between shelves of ice and roll through the heart of a turbine.",
+    "tag": "Five silent films",
+    "cover": 1,
+    "card": 5,
+    "art": 1,
+    "second": 2,
+    "title": "The way out",
+    "paragraphs": [
+      "I used to think the dangerous part would be the dive. You have the whole thing in front of you. You pick a gap, you aim for it, and the gap gets bigger. Lovely.",
+      "It’s leaving that’s difficult.",
+      "I lost the world on my first way out of *Ground Effect*. A second of perfectly empty orange sky. When the cube came back into view it looked like I had cut to another shot. I had to start looking back while there was still rock going past my ear.",
+      "I kept that lesson for the ice. There are two shelves in *The Blue Hour*, with a thin line of pink daylight between them. I flew along that line until I could turn my head and watch the ceiling and the floor become the two edges of a single crack.",
+      "I think that’s my favorite distance in this whole collection. About half a second before a place becomes an object again."
+    ],
+    "links": {
+      "Ground Effect": "../../galleries/low-pass/index.html#work-1-at-36",
+      "a thin line of pink daylight": "../../galleries/low-pass/index.html#work-2-at-22",
+      "a single crack": "../../galleries/low-pass/index.html#work-2-at-28"
+    }
   }
 ]

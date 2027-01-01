@@ -1633,5 +1633,30 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement.png",
     "bytes": 729874,
     "sha256": "915257f13446002cf24ef58cb610d2b41f494f3537bac8a3403ca48d0d7fa956"
+  },
+  "low-pass/Prints/01 Ground Effect.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-01-ground-effect.png",
+    "bytes": 2646258,
+    "sha256": "bc0a462633553ddd6f7c0c8c943d360abc123ffed142abc1ef88e3501fcdaea5"
+  },
+  "low-pass/Prints/02 The Blue Hour.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-02-the-blue-hour.png",
+    "bytes": 2571019,
+    "sha256": "c871c13c43d7fdde29cdf7d71ea52dcd4337dbfaa75c683a4cbc62063b4fb19b"
+  },
+  "low-pass/Prints/03 Thread the Needle.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-03-thread-the-needle.png",
+    "bytes": 2803096,
+    "sha256": "c30985a15ec886eed6b08718abcc849e7071873b13662de7ee76a181f7f8c75f"
+  },
+  "low-pass/Prints/04 The Golden Reeds.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-04-the-golden-reeds.png",
+    "bytes": 2722237,
+    "sha256": "b91221d2d032bbff81552662db16e1efd27a337cbd3a072ea4a7841e2eefc35b"
+  },
+  "low-pass/Prints/05 Redline.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-05-redline.png",
+    "bytes": 2995156,
+    "sha256": "d5ea07e800e55490c98dec4dcc183bd2f5a24be6efad81e619b7e368d829c641"
   }
 }
