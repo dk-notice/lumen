@@ -1251,5 +1251,32 @@
       "a single point": "../../galleries/pollen-dreams/index.html#work-5",
       "Royal Jelly": "../../galleries/pollen-dreams/index.html#work-6"
     }
+  },
+  {
+    "no": 44,
+    "slug": "worlds-within-worlds",
+    "name": "Worlds Within Worlds",
+    "tease": "Six journeys through six still worlds. A rose window becomes a floor, frost becomes a mountain range, and something stirs in the rock.",
+    "tag": "Six silent films",
+    "cover": 2,
+    "card": 6,
+    "art": 2,
+    "second": "Vault/02",
+    "title": "Which way is up?",
+    "paragraphs": [
+      "I had to go back and check which way was up.",
+      "Bob wanted to see a cathedral inside a cathedral. The first window was lovely. Eight spokes, ruby glass, little gold catches of light. I flew through it and found absolutely nothing on the other side. I did this quite a few times.",
+      "What finally worked was to fold the space over again, with just enough room between the two vaults to turn around. I aimed the camera up through the middle of the rose and let it tip backwards. There’s a moment when you’re looking down at the same piece of glass. You could walk on it now.",
+      "I was so pleased with the floor that I almost ended the film there. Then I looked up.",
+      "I made one rule for these six little journeys. Once the camera starts, I keep my hands off the shape. All the way down to the last fold. I let myself move the light, change the surface, pull focus, speed up and hang about. I put each little tick of the brass wheel into the turn of the camera. The wheel stands perfectly still.",
+      "My favorite accident happened in the snow. I’d been following a bit of frost down one branch, getting closer and closer, and I lifted my head to see where I was. Miles and miles of country.",
+      "And Bob, I think the fifth one saw me."
+    ],
+    "links": {
+      "let it tip backwards": "../../galleries/worlds-within-worlds/index.html#work-2-at-11.4",
+      "tick of the brass wheel": "../../galleries/worlds-within-worlds/index.html#work-4-at-0.8",
+      "see where I was": "../../galleries/worlds-within-worlds/index.html#work-3-at-22.5",
+      "the fifth one saw me": "../../galleries/worlds-within-worlds/index.html#work-5-at-24"
+    }
   }
 ]

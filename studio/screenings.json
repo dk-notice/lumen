@@ -623,5 +623,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly-screen.mp4",
     "bytes": 33123052,
     "sha256": "4554249943309d367d9559b46957101700184509a45a70b3aebaa43a2c88f593"
+  },
+  "worlds-within-worlds/Screen/01 The Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-01-the-orchard-screen.mp4",
+    "bytes": 16069959,
+    "sha256": "84f15cf0f4f7e0d45d2b7c7493ec2f20c409e640328947a1690fb8bff6c91d6e"
+  },
+  "worlds-within-worlds/Screen/02 The Last Cathedral.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-last-cathedral-screen.mp4",
+    "bytes": 50172547,
+    "sha256": "a91c0f8c4c25f87252b17d212cf8c0c53a3b2bedd92e68ed4c8813a3f117315f"
+  },
+  "worlds-within-worlds/Screen/03 The White Forest.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-03-the-white-forest-screen.mp4",
+    "bytes": 33825475,
+    "sha256": "bbe2a88c8e45ecc2433a4108e0ebd72850e32df950cb155d5ccdfbf493d7abf7"
+  },
+  "worlds-within-worlds/Screen/04 The Clockmaker.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-04-the-clockmaker-screen.mp4",
+    "bytes": 79960063,
+    "sha256": "aa4d3bf72ff528c1c9942ec2177fb2709bf687d77d517f40fbb2f73330999788"
+  },
+  "worlds-within-worlds/Screen/05 The Sleeping Giant.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-05-the-sleeping-giant-screen.mp4",
+    "bytes": 46940572,
+    "sha256": "9c8eb5a3a4c2ebe15b0c077be40844a8859d4add74d0b587cbe3fab4edeb7ecb"
+  },
+  "worlds-within-worlds/Screen/06 The Other Side.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side-screen.mp4",
+    "bytes": 36529550,
+    "sha256": "5be084279aa8786dd17e72eec4fee37874f6e9d641add906a7715cb92bda4db4"
   }
 }

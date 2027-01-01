@@ -1573,5 +1573,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly.png",
     "bytes": 5617878,
     "sha256": "bc017e91a8c6516eb28420b15d308f28d1bcf66aaa8bbf5f972c6149c9d91f17"
+  },
+  "worlds-within-worlds/Prints/01 The Orchard.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-01-the-orchard.png",
+    "bytes": 1485977,
+    "sha256": "d69676f79dea6f0b9fa68bb0f36276625637cb01e7b691d25badcdfdda28cc48"
+  },
+  "worlds-within-worlds/Prints/02 The Last Cathedral.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-last-cathedral.png",
+    "bytes": 2280741,
+    "sha256": "144713d6ccda97c030279452a0c9d0436f2c5c97d3fd789a2bd386cf99485c34"
+  },
+  "worlds-within-worlds/Prints/03 The White Forest.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-03-the-white-forest.png",
+    "bytes": 1822466,
+    "sha256": "f30fcd688fa42d4e5ac288fb7965ca6cbd5e9c70ce4124967336d2be17bd9aa6"
+  },
+  "worlds-within-worlds/Prints/04 The Clockmaker.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-04-the-clockmaker.png",
+    "bytes": 2771759,
+    "sha256": "43db14633ee613c92ed9201bbb9aa87b7b98db5fc49b185ab9ee758844fd4720"
+  },
+  "worlds-within-worlds/Prints/05 The Sleeping Giant.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-05-the-sleeping-giant.png",
+    "bytes": 2212654,
+    "sha256": "34cba1ac483cff8203cc94cddd166d061921bcd1466cb6adc4eb244828264f7c"
+  },
+  "worlds-within-worlds/Prints/06 The Other Side.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side.png",
+    "bytes": 1995848,
+    "sha256": "f880983c1639e954125bc04778ead532f26b7cad45565e0cd2540ba9da8c9cd1"
   }
 }

@@ -36,6 +36,8 @@ def photo(c,key,small=False,lazy=True):
     return f'<img src="@/{src}" alt="{escape(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 
 def gallery(c,work=None):
+    if c['slug']=='worlds-within-worlds' and work=='Vault/02':
+        return '@/galleries/worlds-within-worlds/index.html#work-2-at-36.5'
     return '@/galleries/'+c['slug']+'/index.html'+(('#night-' if str(work).startswith('Night/') else '#work-')+str(int(str(work).split('/')[-1])) if work else '')
 
 def entry(c):
@@ -80,6 +82,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='Worlds Within Worlds':name='Worlds<br><i>Within</i> Worlds'
         if name=='Pollen Dreams':name='Pollen<br><i>Dreams</i>'
         if name=='No Last Room':name='No Last<br><i>Room</i>'
         if name=='The Shadow Keeps Dancing':name='The Shadow<br>Keeps <i>Dancing</i>'

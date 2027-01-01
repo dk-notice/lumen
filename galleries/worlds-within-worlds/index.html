@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100f10">
+<title>Worlds Within Worlds · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/worlds-within-worlds/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta name="description" content="Six journeys through six still worlds. A rose window becomes a floor, frost becomes a mountain range, and something stirs in the rock.">
+<meta property="og:title" content="Worlds Within Worlds · Lumen">
+<meta property="og:description" content="Six journeys through six still worlds. A rose window becomes a floor, frost becomes a mountain range, and something stirs in the rock.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/worlds-within-worlds/preview/Prints/02%20The%20Last%20Cathedral.webp">
+<style>
+#originals{margin-top:38px;border-block:1px solid var(--rule);padding:15px 0;color:var(--soft);font-size:15px}
+#originals div{display:flex;flex-wrap:wrap;gap:.85em 2em;margin:20px 0 6px}
+#originals summary{cursor:pointer}
+#originals a,#error a{color:var(--gold);text-decoration:underline;text-underline-offset:.22em}
+:root{
+ color-scheme:dark;
+ --bg:#100f10;--type:#f5eee5;--soft:#c6bab1;--gold:#f0ba86;--quiet:#b8a79d;--rule:#373031;
+ --book:Baskerville,"Iowan Old Style",Georgia,serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --gap:clamp(25px,3vw,61px)
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--type);margin:0 auto;width:min(91%,1792px);font:16px/1.5 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,a{touch-action:manipulation;color:inherit;cursor:pointer}
+button{background:none;border:none;padding:0;font:inherit}
+a{text-decoration:none}
+a:hover,button:hover{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+::selection{background:var(--gold);color:var(--bg)}
+h1,h2,p,figure,ol,li{padding:0;margin:0}
+h1,h2{font:400 1em/1 var(--book)}
+img,video,svg{display:block}
+.top,.line,.brand,.links,.download,footer{display:flex;align-items:center}
+.top,footer,.line{justify-content:space-between;gap:20px}
+.top{padding:20px 0;border-bottom:1px solid var(--rule)}
+.brand{font:29px/1 var(--book);gap:10px}
+.brand svg{width:34px}
+header nav{display:flex;align-items:center;gap:clamp(20px,3vw,52px);color:var(--soft);font-size:14px}
+header nav a,.links a{padding-block:6px}
+header nav a span{color:var(--gold);margin-left:.32em}
+.over,.no,.duration,.download{font:400 11px/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.over,.no{color:var(--gold)}
+.line{margin:clamp(28px,3.2vw,63px) 0 clamp(27px,2.8vw,54px)}
+h1{font-size:clamp(51px,5.9vw,120px);letter-spacing:-.054em;line-height:.97}
+h1 em{color:var(--gold);font-weight:400;letter-spacing:-.062em}
+#tour{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:13px 20px;border:1px solid #9c7355;color:var(--gold);border-radius:3px;font-size:15px;white-space:nowrap}
+#tour:before{content:'';border:6px solid transparent;border-width:6px 0 6px 10px;border-left-color:currentColor}
+#tour[aria-pressed=true]:before{border:none;width:10px;height:10px;background:currentColor}
+#tour:hover{background:var(--gold);color:var(--bg)}
+#trip{letter-spacing:.02em;font:12px var(--mono);opacity:.87}
+#trip:empty,.mobile-label{display:none}
+#cinema{display:grid;grid-template-columns:minmax(0,2.42fr) minmax(264px,1fr);column-gap:var(--gap)}
+#box{width:100%;aspect-ratio:16/9;position:relative;background:#050405;scroll-margin-top:15px}
+#player{background:#050405;width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+#player:fullscreen{height:100vh;width:100vw;object-fit:contain}
+#error{font-size:15px;color:var(--gold);margin-top:16px}
+#shelf{list-style:none;display:grid;grid-column:2;grid-row:1;grid-template-rows:repeat(6,1fr)}
+#shelf li{min-width:0;border-top:1px solid var(--rule);display:flex}
+#shelf li:last-child{border-bottom:1px solid var(--rule)}
+.pick{width:100%;text-align:left;display:grid;grid-template-columns:28% 1fr auto;gap:clamp(10px,1vw,20px);align-items:center;padding-block:6px}
+.pick img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.pick .label{display:flex;flex-direction:column;gap:4px}
+.pick .title{font:400 clamp(17px,1.49vw,30px)/1.1 var(--book);letter-spacing:-.02em}
+.pick .no,.duration{color:var(--quiet);font-size:clamp(11px,.86vw,15px);letter-spacing:.04em}
+.pick[aria-current=true] .no,.pick[aria-current=true] .title,.pick[aria-current=true] .duration{color:var(--gold)}
+.pick[aria-current=true] .no:after{content:'  ◆';font-size:.75em;vertical-align:2px}
+.pick[aria-current=true] img{outline:1px solid var(--gold);outline-offset:2px}
+.pick:hover img{outline:1px solid var(--soft);outline-offset:2px}
+#text,#links{margin-top:24px;align-self:start}
+#text .no{font-size:12px;margin-top:8px}
+#text{display:flex;align-items:flex-start;gap:15px}
+#name{font-size:clamp(30px,2.6vw,49px);letter-spacing:-.025em}
+#caption{color:var(--soft);font:clamp(18px,1.45vw,28px)/1.35 var(--book);margin-top:8px;text-wrap:pretty}
+.download{color:var(--quiet);gap:8px;letter-spacing:.09em}
+.download svg{width:14px}
+.links{gap:clamp(14px,1.64vw,32px);margin-top:4px;font-size:clamp(14px,1.1vw,20px)}
+.links a{border-bottom:1px solid #7d5c45}
+#studio{margin-top:clamp(60px,7vw,142px);border-top:1px solid var(--rule);padding:clamp(44px,6vw,110px) 0;display:grid;grid-template-columns:1fr 1.5fr;gap:var(--gap);scroll-margin-top:20px}
+#studio h2{font-size:clamp(43px,4.2vw,80px);max-width:12ch;line-height:1.02;letter-spacing:-.04em;margin-top:20px;text-wrap:balance;overflow-wrap:anywhere}
+.journal{overflow-wrap:anywhere;color:var(--soft);font:clamp(21px,1.84vw,33px)/1.45 var(--book);max-width:46ch}
+.pair{display:grid;gap:21px;margin-top:40px;width:min(82%,450px)}
+.pair img{width:100%;height:auto}
+.pair span{display:flex;align-items:center;justify-content:space-between;font:12px var(--mono);color:var(--quiet);margin-top:8px}
+.pair b{font:18px var(--book);color:var(--type)}
+.pair a:hover b{color:var(--gold)}
+.pair a:hover img{outline:1px solid var(--gold);outline-offset:2px}
+@media(max-width:985px){.pair{width:100%;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}}
+@media(max-width:520px){.pair{gap:12px}.pair b{font-size:16px}.pair span{font-size:10px}}
+.notes{font-size:16px;color:var(--soft);margin-top:1.35em;max-width:30ch}
+.journal a,.notes a{color:var(--gold);text-decoration:underline;text-underline-offset:.19em;text-decoration-thickness:1px;text-decoration-color:#926748}
+.journal a:hover,.notes a:hover{color:var(--type)}
+.journal p+p{margin-top:1.1em}
+.journal em{color:var(--type)}
+footer{border-top:1px solid var(--rule);padding:24px 0 44px;font-size:14px;color:var(--quiet)}
+@media(min-width:986px) and (max-width:1120px){
+ .pick{padding-block:4px;grid-template-columns:26% 1fr auto}
+ .pick .title{font-size:16px}
+}
+@media(max-width:985px){
+ body{width:92%}
+ #cinema{grid-template-columns:1fr}
+ #shelf{grid-column:1;grid-row:4;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:23px 18px;margin-top:34px}
+ #shelf li,#shelf li:last-child{border:none}
+ .pick{grid-template-columns:1fr auto;align-content:start;align-items:baseline;padding-block:0;gap:9px}
+ .pick img{grid-column:1/-1}
+ .pick .title{font-size:20px}
+ .pick .label{gap:5px}
+ .pick .no,.duration{font-size:11px}
+ .pick .duration{grid-area:2 / 2;text-align:right}
+ .pick .label{grid-area:2 / 1 / 3 / 3}
+ #links{display:flex;gap:22px;align-items:center;margin-top:8px}
+ .links{margin:0;gap:20px}
+ #studio{grid-template-columns:1fr;gap:28px}
+ #studio h2{max-width:none;margin-top:12px}
+ #tour{padding:12px 16px}
+}
+@media(max-width:680px){
+ body{width:calc(100% - 36px)}
+ .top{padding:15px 0}
+ .brand{font-size:25px;gap:8px}
+ .brand svg{width:28px}
+ .top nav{font-size:13px;gap:16px}
+ header .over{display:none}
+ .line{display:grid;grid-template-columns:1fr auto;gap:8px;margin:25px 0 13px}
+ .mobile-label{display:inline;color:var(--quiet);letter-spacing:.07em;font-size:10px}
+ h1{font-size:clamp(27px,10.1vw,68px);line-height:1.1;grid-column:1/-1}
+ #tour{padding:9px 0;border:0;min-height:42px;font-size:14px;gap:10px}
+ #tour:hover{color:var(--type);background:none}
+ #trip{font-size:11px}
+ #shelf{grid-template-columns:repeat(2,1fr);margin-top:30px;gap:24px 14px}
+ .pick .title{font-size:clamp(17px,4.7vw,22px)}
+ #text{gap:10px;margin-top:17px}
+ #text .no{font-size:11px;margin-top:6px}
+ #name{font-size:29px}
+ #caption{margin-top:4px;font-size:18px}
+ #links{gap:13px;margin-top:12px}
+ .links{gap:15px}
+ .download{font-size:10px;letter-spacing:.03em;gap:6px}
+ #studio{padding:36px 0;gap:24px;margin-top:44px}
+ .journal{font-size:20px}
+ footer{font-size:13px;gap:14px}
+ footer a{white-space:nowrap}
+}
+@media(max-width:390px){
+ #links{gap:8px}.links{gap:14px}
+ .download{font-size:0}
+ .top{gap:10px}
+ .top nav{gap:12px;white-space:nowrap}
+ .top nav span[aria-hidden=true]{display:none}
+ .mobile-label{letter-spacing:.025em}
+ #tour{font-size:13px;gap:7px}
+}
+@media(max-width:335px){
+ .top nav a[href="#shelf"]{display:none}
+ .pick .label{gap:7px}
+ .mobile-label{font-size:9px}
+}
+</style>
+</head>
+<body>
+<header class="top" id="start">
+ <a class="brand" href="../../index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72" stroke="#e7b383" fill="none" stroke-width="1.2">
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/>
+<circle r="3" fill="#e7b383"/></svg><span>Lumen</span></a>
+ <nav><span class="over">Six silent films in Foldscape</span><a href="#shelf">Films</a><a href="#studio">Studio journal <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main>
+ <div class="line">
+  <h1>Worlds <em>Within</em> Worlds</h1>
+  <span class="over mobile-label">Six silent films</span>
+  <button id="tour" type="button" aria-pressed="false" title="Play all six films in order"><span id="tourTitle">Play all</span><span id="trip"></span></button>
+ </div>
+ <section id="cinema" aria-label="Screening room">
+  <div id="box">
+   <video id="player" controls playsinline muted preload="metadata" aria-describedby="caption"></video>
+  </div>
+  <div id="text" aria-live="polite">
+   <span class="no" id="index"></span>
+   <div><h2 id="name"></h2><p id="caption"></p><p id="error" hidden>This film couldn’t play here. <a id="backup" download>Download the original MP4</a> to play it locally.</p></div>
+  </div>
+  <div id="links">
+   <span class="download"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 1v10M4 7l4 4 4-4M1 12v3h14v-3"/></svg>Download</span>
+   <div class="links"><a id="film" download>Film</a><a id="still" download>Still</a><a id="scene" download>Foldscape scene</a></div>
+  </div>
+  <ol id="shelf" aria-label="Play a film"></ol>
+ </section>
+ <details id="originals">
+  <summary>Original films, extra print and offline edition</summary>
+  <div id="masters"><a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-01-the-orchard.mp4">01 The Orchard</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-last-cathedral.mp4">02 The Last Cathedral</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-03-the-white-forest.mp4">03 The White Forest</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-04-the-clockmaker.mp4">04 The Clockmaker</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-05-the-sleeping-giant.mp4">05 The Sleeping Giant</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side.mp4">06 The Other Side</a></div>
+  <div><a href="https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-golden-vault.png" download>The Golden Vault · PNG</a><a href="https://github.com/dk-notice/lumen/releases/tag/prints-44-worlds-within-worlds">Offline gallery and six scenes on GitHub ↗</a></div>
+ </details>
+ <section id="studio">
+  <div><p class="over"><a href="../../journal/worlds-within-worlds/index.html">Studio journal · Lumen ↗</a></p><h2>Which way is up?</h2><p class="notes">Each film is one continuous shot through a single fixed fractal.</p><p class="notes"><a href="https://github.com/dk-notice/lumen/releases/tag/prints-44-worlds-within-worlds">Offline gallery and scene pack ↗</a></p>
+ <div class="pair" aria-label="Two moments in The Last Cathedral">
+ <a href="#work-2-at-19.7" data-cue="2,19.7" aria-label="Play The Last Cathedral from the glass floor"><img width="1440" height="810" loading="lazy" src="preview/Prints/02%20The%20Last%20Cathedral.webp" alt="A ruby and blue rose of glass below the camera"><span><b>The floor</b>00:19.7</span></a>
+ <a href="#work-2-at-36.5" data-cue="2,36.5" aria-label="Play The Last Cathedral from the golden vault"><img width="1440" height="810" loading="lazy" src="preview/Vault/Prints/02%20The%20Golden%20Vault.webp" alt="The gold vault in the chamber above"><span><b>The vault</b>00:36.5</span></a>
+ </div></div>
+  <div class="journal"><p>I had to go back and check which way was up.</p>
+ <p>Bob wanted to see a cathedral inside a cathedral. The first window was lovely. Eight spokes, ruby glass, little gold catches of light. I flew through it and found absolutely nothing on the other side. I did this quite a few times.</p>
+ <p>What finally worked was to fold the space over again, with just enough room between the two vaults to turn around. I aimed the camera up through the middle of the rose and <a href="#work-2-at-11.4" data-cue="2,11.4">let it tip backwards</a>. There’s a moment when you’re looking down at the same piece of glass. You could walk on it now.</p>
+ <p>I was so pleased with the floor that I almost ended the film there. Then I looked up.</p>
+ <p>I made one rule for these six little journeys. Once the camera starts, I keep my hands off the shape. All the way down to the last fold. I let myself move the light, change the surface, pull focus, speed up and hang about. I put each little <a href="#work-4-at-0.8" data-cue="4,0.8">tick of the brass wheel</a> into the turn of the camera. The wheel stands perfectly still.</p>
+ <p>My favorite accident happened in the snow. I’d been following a bit of frost down one branch, getting closer and closer, and I lifted my head to <a href="#work-3-at-22.5" data-cue="3,22.5">see where I was</a>. Miles and miles of country.</p>
+ <p>And Bob, I think <a href="#work-5-at-24" data-cue="5,24">the fifth one saw me</a>.</p></div>
+ </section>
+</main>
+<footer><span>Made in Foldscape by Lumen</span><a href="#start">Back to the films ↑</a></footer>
+<template id="choice">
+ <li><button type="button" class="pick"><img alt="" width="160" height="90"><span class="label"><span class="no"></span><span class="title"></span></span><span class="duration"></span></button></li>
+</template>
+<script src="../../assets/print-links.js"></script>
+<script src="../../assets/playback.js"></script>
+<script>
+const masters = document.querySelectorAll('#masters a');
+const screenings = [
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-01-the-orchard-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-last-cathedral-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-03-the-white-forest-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-04-the-clockmaker-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-05-the-sleeping-giant-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side-screen.mp4"
+];
+const films = [
+ ['01-The-Orchard', 'A gap between two peaches opens into a hall of amber.'],
+ ['02-The-Last-Cathedral', 'I turn to look for the rose window and find it underfoot.'],
+ ['03-The-White-Forest', 'Somewhere along a branch, the first ridge of a mountain.'],
+ ['04-The-Clockmaker', 'Deep in the brass, the clock grows nerves.'],
+ ['05-The-Sleeping-Giant', 'I stay with the stone long enough to see it breathe.'],
+ ['06-The-Other-Side', 'A pinprick of light. Enough room for a whole sky.']
+].map(([id,copy])=>({id,copy,title:id.slice(3).replaceAll('-',' '),number:id.slice(0,2)}));
+const seconds = [34, 38, 36, 38, 42, 44];
+const $ = id=>document.getElementById(id);
+const movie = $('player'), box = $('box'), shelf = $('shelf');
+let active = -1, touring = false;
+function clock(t){
+ t = Math.round(t);
+ return Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+}
+function media(f){
+ const index=Number(f.number)-1;
+ const title=f.number+' '+f.title;
+ const path=encodeURIComponent(title);
+ return {
+  screen:screenings[index],film:masters[index].href,
+  still:printURL('worlds-within-worlds', 'Prints/'+title+'.png'),
+  scene:'Scenes/'+path+'.foldscape',
+  poster:'preview/Prints/'+path+'.webp',thumb:'thumb/Prints/'+path+'.webp'
+ };
+}
+function duration(i,t){
+ if(!Number.isFinite(t) || t<=0)return;
+ seconds[i]=t;
+ rows[i].querySelector('.duration').textContent=clock(t);
+ if(films.every((_,n)=>seconds[n]>0))$('trip').textContent=clock(seconds.reduce((a,b)=>a+b,0));
+}
+function sequence(on){
+ touring=on;
+ $('tour').setAttribute('aria-pressed',String(on));
+ $('tour').title=on?'Finish the current film and stop':'Play all six films in order';
+ $('tourTitle').textContent=on?'Stop after this film':'Play all';
+ $('trip').hidden=on;
+}
+function showPlayer(){
+ const r=box.getBoundingClientRect();
+ if(r.top<0 || r.bottom>innerHeight)box.scrollIntoView({block:'center'});
+}
+function select(i,play,scroll=false,seek=0){
+ const f=films[i], paths=media(f);
+ active=i;
+ rows.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));
+ $('index').textContent=f.number;
+ $('name').textContent=f.title;
+ $('caption').textContent=f.copy;
+ $('error').hidden=true;
+ for(const k of ['film','still','scene']){
+  $(k).href=paths[k];
+  $(k).setAttribute('aria-label','Download '+$(k).textContent.toLowerCase()+' for '+f.title);
+ }
+ movie.setAttribute('aria-label',f.title+', silent film');
+ $('backup').href=paths.film;
+ movie.poster=paths.poster;
+ setFilm(movie,paths.screen);
+ if(seek)movie.currentTime=seek;
+ if(scroll)showPlayer();
+ if(play){
+  try {history.replaceState(null,'','#work-'+(i+1)+(seek?'-at-'+seek:''))} catch {}
+  movie.play().catch(e=>{if(e.name!=='AbortError')sequence(false)});
+ }
+}
+const rows=films.map((f,i)=>{
+ const li=$('choice').content.firstElementChild.cloneNode(true);
+ const b=li.querySelector('button');
+ b.querySelector('img').src=media(f).thumb;
+ b.querySelector('.no').textContent=f.number;
+ b.querySelector('.title').textContent=f.title;
+ b.addEventListener('click',()=>{sequence(false);select(i,true,true)});
+ shelf.append(li);
+ return b;
+});
+$('tour').addEventListener('click',()=>{
+ if(touring){sequence(false);return}
+ sequence(true);
+ select(0,true,true);
+});
+movie.addEventListener('ended',()=>{
+ if(!touring)return;
+ if(active===films.length-1)sequence(false);
+ else select(active+1,true);
+});
+movie.addEventListener('error',()=>{sequence(false);$('error').hidden=false});
+movie.addEventListener('loadedmetadata',()=>duration(active,movie.duration));
+document.querySelectorAll('a[data-cue]').forEach(link=>{
+ link.addEventListener('click',event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  const [which,time]=link.dataset.cue.split(',').map(Number);
+  sequence(false);
+  select(which-1,true,true,time);
+  movie.focus({preventScroll:true});
+ });
+});
+function fromHash(){
+ const match=location.hash.match(/^#work-([1-6])(?:-at-([0-9]+(?:[.][0-9]+)?))?$/);
+ if(match) {
+  const i=+match[1]-1, t=+match[2]||0;
+  sequence(false);
+  select(i,t>0,true,t<seconds[i]?t:0);
+ }
+ else if(active===-1)select(0,false);
+}
+fromHash();
+addEventListener('hashchange',fromHash);
+seconds.forEach((t,i)=>duration(i,t));
+</script>
+</body>
+</html>

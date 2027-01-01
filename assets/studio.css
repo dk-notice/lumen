@@ -633,3 +633,15 @@ body:has(#fitting[open]){overflow:hidden}
 @media(max-width:790px){
  .slide.pollen-dreams .heroart{height:clamp(275px,85vw,44svh);mask-image:none;margin-bottom:14px}
 }
+
+.slide.worlds-within-worlds i{color:#efa782}
+.slide.worlds-within-worlds .heroart img{object-fit:cover;mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 61%,transparent 100%)}
+@media(min-width:791px){
+ .slide.worlds-within-worlds .heroart{width:62%;right:-5%;top:-4%;bottom:1%}
+ .slide.worlds-within-worlds .herotext p{max-width:23em}
+ .slide.worlds-within-worlds :is(h1,h2){font-size:clamp(48px,7.1vw,112px)}
+}
+@media(max-width:790px){
+ .slide.worlds-within-worlds .heroart{height:clamp(248px,81vw,44svh);mask-image:none;margin-bottom:14px}
+ .slide.worlds-within-worlds :is(h1,h2){font-size:clamp(40px,13.1vw,74px)}
+}

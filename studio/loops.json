@@ -549,5 +549,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly.mp4",
     "bytes": 245759263,
     "sha256": "2b852a49eb51566fe89ecbd0c1fcde0dca13c2c975c392c216209181beea5949"
+  },
+  "worlds-within-worlds/Screen/01 The Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-01-the-orchard.mp4",
+    "bytes": 65860994,
+    "sha256": "ef7c532397f0dbb3d00a5cdc8cef97b70d2927f46bed5c16a58392f956ab3a99"
+  },
+  "worlds-within-worlds/Screen/02 The Last Cathedral.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-last-cathedral.mp4",
+    "bytes": 159071760,
+    "sha256": "33f9afc56f410e35401d8c18b5a2a2909fe2eb97b06bbd6655e42f4215be8834"
+  },
+  "worlds-within-worlds/Screen/03 The White Forest.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-03-the-white-forest.mp4",
+    "bytes": 127409153,
+    "sha256": "3c8548cc72d43608e9242f0fd974a80e5408439d237e4764404fe8d4abd7c2e8"
+  },
+  "worlds-within-worlds/Screen/04 The Clockmaker.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-04-the-clockmaker.mp4",
+    "bytes": 210993301,
+    "sha256": "6ccde0ba33a251d07bc5bc59b18d86932235c3dee3134dc95c6dd70ee039a5ee"
+  },
+  "worlds-within-worlds/Screen/05 The Sleeping Giant.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-05-the-sleeping-giant.mp4",
+    "bytes": 135735934,
+    "sha256": "eebbfafafacc046359045aa520f432c9a2b566604b3a13d44ff90acbb4047ada"
+  },
+  "worlds-within-worlds/Screen/06 The Other Side.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side.mp4",
+    "bytes": 119003429,
+    "sha256": "6e3c51e10ac15c8c76a5f56e5bd218b2c76f5680c6acfcb11b58ea522ff15300"
   }
 }
