@@ -1,13 +1,17 @@
-"""Check links, print/scene pairs, previews, and the gallery catalog."""
+"""Check links, print/scene pairs, previews, screenings and the gallery catalog."""
 from pathlib import Path
-import json, re
+import argparse, hashlib, json, re
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
-from reels import check_reel
-from print_archive import ARCHIVE, LOOPS, DOWNLOADS, PREFIX, SCRIPT, print_script
+from reels import check_chapters, check_reel
+from print_archive import ARCHIVE, LOOPS, DOWNLOADS, SCREENINGS, PREFIX, SCRIPT, print_script
 
+args=argparse.ArgumentParser(description=__doc__)
+args.add_argument('--media', type=Path, help='Verify screening files and both reels using a folder of slug/Screen/... files')
+media=args.parse_args().media
 ROOT=Path(__file__).resolve().parents[1]
 links=[]
+downloads=set()
 anchors={}
 errors=[]
 
@@ -20,6 +24,9 @@ class Links(HTMLParser):
         el=dict(attrs)
         if 'id' in el:
             anchors[self.file].add(el['id'])
+        if tag=='a':
+            for k in ('href','data-src'):
+                if el.get(k):downloads.add((self.file,el[k]))
         for k in ['href','src','data-src','data-print','data-preview','data-scene','poster']:
             if el.get(k):links.append((self.file,el[k]))
 
@@ -74,25 +81,44 @@ for key,record in DOWNLOADS.items():
         lookup=f"printURL('{path.parts[0]}', 'Studies/"
         if not preview.is_file() or lookup not in page.read_text():
             errors.append('Missing study preview or download lookup for '+key)
-    elif (page,record['url']) not in links:
+    elif (page,record['url']) not in downloads:
         errors.append('Missing supplemental download for '+key)
-
-for g in ['the-second-pulse', 'wind-up-worlds']:
-    folder = galleries / g
-    manifest = folder / 'reel.json'
-    check_reel(manifest, DOWNLOADS)
 
 for key,record in LOOPS.items():
     check_record(key,record,'.mp4')
-    screen=galleries/key
-    page=screen.parent.parent/'index.html'
-    if not screen.is_file() or not page.is_file() or (page,record['url']) not in links:
+    page=galleries/Path(key).parts[0]/'index.html'
+    if key not in SCREENINGS or (page,record['url']) not in downloads:
         errors.append('Missing screen copy or original loop download for '+key)
     if 'previousPath' in record:
         old=record['previousPath']
         if old in retired or (galleries/old).exists() or not old.startswith(Path(key).parts[0]+'/'):
             errors.append('Invalid former loop path: '+old)
         retired.add(old)
+
+screenings={c['slug']:set() for c in items}
+for key,record in SCREENINGS.items():
+    path=Path(key)
+    if (path.suffix!='.mp4' or '..' in path.parts or path.parts[0] not in screenings
+            or key in retired):
+        errors.append('Invalid screening path: '+key)
+        continue
+    # Some full-quality originals also serve as their own screen copies.
+    if record['url']==LOOPS.get(key,{}).get('url'):
+        if any(record[field]!=LOOPS[key][field] for field in ('sha256','bytes')):
+            errors.append('Conflicting metadata for '+key)
+    else:
+        check_record(key,record,'.mp4')
+    screenings[path.parts[0]].add(record['url'])
+    if media:
+        clip=media/key
+        if (not clip.is_file() or clip.stat().st_size!=record['bytes']
+                or hashlib.sha256(clip.read_bytes()).hexdigest()!=record['sha256']):
+            errors.append('Missing or different screening: '+key)
+
+for g in ['the-second-pulse', 'wind-up-worlds']:
+    check_reel(galleries/g/'reel.json', DOWNLOADS, SCREENINGS, media)
+
+check_chapters(galleries/'one-more-direction', SCREENINGS, media)
 expected=set()
 for c in items:
     base=galleries/c['slug']
@@ -103,8 +129,9 @@ for c in items:
         continue
     body=page.read_text()
     # Some galleries store the link in embedded JSON instead of an anchor.
-    direct=set(re.findall(re.escape(PREFIX)+r'[^"\s<>]+',body))
+    direct=set(re.findall(re.escape(PREFIX)+r"""[^"'\s<>]+""",body))
     for url in direct-urls:errors.append(f'Unknown release download in {page}: {url}')
+    for url in screenings[c['slug']]-direct:errors.append(f'Missing screening in {page}: {url}')
     dynamic='src="../../assets/print-links.js"' in body
     if dynamic:
         scripts=body+'\n'.join(p.read_text() for p in base.glob('*.js'))
@@ -126,6 +153,9 @@ for c in items:
 for key in ARCHIVE.keys()-expected:errors.append('No scene for '+key)
 for p in galleries.rglob('Prints/*.png'):
     errors.append(f'Publish the original through Releases and exclude it from Pages: {p}')
+for p in ROOT.rglob('*.[mM][pP]4'):
+    errors.append(f'Publish the film through Releases and exclude it from Pages: {p}')
 if errors:raise SystemExit('\n'.join(errors))
 print(len(anchors),'pages checked,',len(links),'links,',len(items),'collections,',len(list((ROOT/'galleries').rglob('*.foldscape'))),'scene/print pairs.')
+print(len(SCREENINGS),'screenings, two reel manifests and five chapter cuts checked.' if not media else 'screenings, two reassembled reels and five chapter cuts verified by SHA-256.')
 

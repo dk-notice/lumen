@@ -7,14 +7,15 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = json.loads((ROOT / 'studio/prints.json').read_text())
 LOOPS = json.loads((ROOT / 'studio/loops.json').read_text())
 DOWNLOADS = json.loads((ROOT / 'studio/downloads.json').read_text())
+SCREENINGS = json.loads((ROOT / 'studio/screenings.json').read_text())
 SCRIPT = ROOT / 'assets/print-links.js'
 PREFIX = 'https://github.com/dk-notice/lumen/releases/download/'
 
 
 def print_script():
     # A local map lets the standalone galleries work without any API requests.
-    urls = {k: v['url'] for k, v in (ARCHIVE | DOWNLOADS).items()}
-    # Playback paths still exist. Only point the old download paths at Releases.
+    urls = {k: v['url'] for k, v in (ARCHIVE | DOWNLOADS | SCREENINGS).items()}
+    # A bookmarked screen copy and the original download can be different files.
     for record in LOOPS.values():
         if 'previousPath' in record:
             urls[record['previousPath']] = record['url']
@@ -28,26 +29,30 @@ function printURL(gallery, file) {
 
 
 def check_releases():
-    """Optional online check. Verify published metadata without fetching the images."""
-    originals = ARCHIVE | LOOPS | DOWNLOADS
-    tags = {row['url'].removeprefix(PREFIX).split('/')[0] for row in originals.values()}
-    assets = {}
-    for tag in sorted(tags):
+    """Verify published metadata without downloading the files."""
+    # LOOPS and SCREENINGS use the same keys, even when the assets differ.
+    records = [item for catalog in (ARCHIVE, LOOPS, DOWNLOADS, SCREENINGS) for item in catalog.items()]
+    tags = {row['url'].removeprefix(PREFIX).split('/')[0] for _, row in records}
+    def pages(endpoint):
         output = subprocess.check_output([
-            'gh', 'release', 'view', tag, '--repo', 'dk-notice/lumen',
-            '--json', 'isDraft,assets'
+            'gh', 'api', 'repos/dk-notice/lumen/releases' + endpoint + '?per_page=100',
+            '--paginate', '--slurp'
         ])
-        release = json.loads(output)
-        if release['isDraft']:
-            raise SystemExit(f'Unpublished release {tag}')
-        for item in release['assets']:
+        return (item for page in json.loads(output) for item in page)
+
+    assets = {}
+    for release in pages(''):
+        if release['draft'] or release['tag_name'] not in tags:
+            continue
+        # The screening room alone spans two pages of assets.
+        for item in pages(f"/{release['id']}/assets"):
             if item['state'] == 'uploaded':
-                assets[item['url']] = (item['size'], item['digest'])
-    for path, row in originals.items():
+                assets[item['browser_download_url']] = (item['size'], item['digest'])
+    for path, row in records:
         if assets.get(row['url']) != (row['bytes'], 'sha256:' + row['sha256']):
             raise SystemExit(f'Missing or different release file for {path}')
-    print(len(ARCHIVE), 'prints,', len(LOOPS), 'original loops and', len(DOWNLOADS),
-          'supplemental downloads verified by size and SHA-256 digest.')
+    print(len(ARCHIVE), 'prints,', len(LOOPS), 'original loops,', len(DOWNLOADS),
+          'supplemental downloads and', len(SCREENINGS), 'screenings verified by size and SHA-256 digest.')
 
 
 if __name__ == '__main__':

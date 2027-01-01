@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Find a download · Lumen</title>
 <link rel="stylesheet" href="/lumen/assets/studio.css">
-<script src="/lumen/assets/print-links.js"></script>
+<script src="/lumen/assets/print-links.js?screenings=1"></script>
 </head>
 <body>
 <main class="wrap block">
@@ -31,7 +31,7 @@ if (location.pathname.startsWith(prefix)) {
     const format = key.split('.').pop().toUpperCase();
     document.title = title + ' · Lumen';
     document.querySelector('h1').textContent = title;
-    document.querySelector('p').textContent = 'The original file has moved to GitHub Releases.';
+    document.querySelector('p').textContent = 'This file has moved to GitHub Releases.';
     const file = document.querySelector('#archive');
     file.href = printLinks[key];
     file.textContent = 'Download ' + format + ' ↓';

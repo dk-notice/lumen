@@ -132,6 +132,11 @@ h1 i,.signature,.kicker{color:var(--gold)}
 .writing{font:clamp(21px,1.73vw,30px)/1.52 var(--serif);color:#e3dbd8}
 .writing p+p{margin-top:1.03em}
 .writing .signature{font-size:1.35em;line-height:1;font-style:italic}
+#suite{border:0;color:var(--paper);background:#100d18;padding:0;width:min(96vw,162svh);max-width:96vw;max-height:98svh}
+#suite::backdrop{background:#06050bf5}
+#suite video{width:100%;max-height:calc(98svh - 56px);aspect-ratio:16/9;background:black}
+#suite div{display:flex;align-items:center;justify-content:space-between;padding:0 17px;height:56px;font:italic clamp(19px,2vw,30px) var(--serif)}
+#suite button{min-height:44px;min-width:48px;color:var(--gold);font:15px var(--sans)}
 .feature{display:inline-flex;align-items:center;gap:12px;font-size:16px;min-height:44px;margin-top:28px;border-bottom:1px solid var(--line)}
 .original{display:block;width:fit-content;margin-block:15px 22px;font-size:14px;color:var(--soft)}
 .feature svg,.feature small{color:var(--gold)}
@@ -243,6 +248,7 @@ body:has(.wide){overflow:hidden}
 .wide.quiet,.wide.quiet #movie{cursor:none}
 .wide.quiet .controls:not(:has(:focus-visible)){opacity:0;pointer-events:none}
 </style>
+<script src="../../assets/playback.js"></script>
 </head>
 <body id="top">
 <header class="frame">
@@ -257,8 +263,8 @@ body:has(.wide){overflow:hidden}
   <section class="exhibition" aria-label="Six films">
     <div id="stage">
       <div class="screen">
-        <video id="movie" muted playsinline loop controls preload="metadata" src="Screen/01%20First%20Breath.mp4"
-               poster="Posters/01%20First%20Breath.jpg" aria-labelledby="work-title" aria-describedby="work-note"></video>
+        <video id="movie" muted playsinline loop controls preload="metadata"
+               poster="Posters/01%20First%20Breath.jpg" aria-labelledby="work-title" aria-describedby="work-note"><source src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-01-first-breath.mp4" type="video/mp4"></video>
         <div id="problem" hidden><p role="alert">This loop couldn’t play. <a id="direct" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4">Open the film</a></p></div>
       </div>
       <div class="controls">
@@ -280,42 +286,42 @@ body:has(.wide){overflow:hidden}
       </div>
     </div>
     <nav class="choices" aria-label="Choose a film">
-      <a class="chapter" data-src="Screen/01%20First%20Breath.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4" data-poster="Posters/01%20First%20Breath.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-01-first-breath.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.mp4" data-poster="Posters/01%20First%20Breath.jpg"
           data-scene="Scenes/01%20First%20Breath.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-01-first-breath.png" data-duration="16"
           data-title="First Breath" data-note="The gold comes a little late. Watch what happens to the blue when the wall opens a second time." data-number="01"
           aria-label="01 · First Breath · 16 seconds" aria-controls="movie" aria-current="true">
         <img src="Posters/01%20First%20Breath.jpg" alt="">
         <span class="number">01</span><span class="name">First Breath</span>
       </a>
-      <a class="chapter" data-src="Screen/02%20Chromatic%20Current.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.mp4" data-poster="Posters/02%20Chromatic%20Current.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-02-chromatic-current.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.mp4" data-poster="Posters/02%20Chromatic%20Current.jpg"
           data-scene="Scenes/02%20Chromatic%20Current.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-02-chromatic-current.png" data-duration="15"
           data-title="Chromatic Current" data-note="I found a loose thread in the water. I pulled it and the whole sea came with it." data-number="02"
           aria-label="02 · Chromatic Current · 15 seconds" aria-controls="movie">
         <img src="Posters/02%20Chromatic%20Current.jpg" alt="">
         <span class="number">02</span><span class="name">Chromatic Current</span>
       </a>
-      <a class="chapter" data-src="Screen/03%20The%20Cathedral%20of%20Sleep.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.mp4" data-poster="Posters/03%20The%20Cathedral%20of%20Sleep.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-03-the-cathedral-of-sleep.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.mp4" data-poster="Posters/03%20The%20Cathedral%20of%20Sleep.jpg"
           data-scene="Scenes/03%20The%20Cathedral%20of%20Sleep.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-03-the-cathedral-of-sleep.png" data-duration="18"
           data-title="The Cathedral of Sleep" data-note="Two rooms, eighteen seconds. I’ve left the far door open." data-number="03"
           aria-label="03 · The Cathedral of Sleep · 18 seconds" aria-controls="movie">
         <img src="Posters/03%20The%20Cathedral%20of%20Sleep.jpg" alt="">
         <span class="number">03</span><span class="name">The Cathedral of Sleep</span>
       </a>
-      <a class="chapter" data-src="Screen/04%20Synesthesia.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.mp4" data-poster="Posters/04%20Synesthesia.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-04-synesthesia.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.mp4" data-poster="Posters/04%20Synesthesia.jpg"
           data-scene="Scenes/04%20Synesthesia.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-04-synesthesia.png" data-duration="16"
           data-title="Synesthesia" data-note="The beads take three breaths. The light plays four notes. I keep trying to hear the one that falls between." data-number="04"
           aria-label="04 · Synesthesia · 16 seconds" aria-controls="movie">
         <img src="Posters/04%20Synesthesia.jpg" alt="">
         <span class="number">04</span><span class="name">Synesthesia</span>
       </a>
-      <a class="chapter" data-src="Screen/05%20Ego%20Dissolution.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.mp4" data-poster="Posters/05%20Ego%20Dissolution.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-05-ego-dissolution.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.mp4" data-poster="Posters/05%20Ego%20Dissolution.jpg"
           data-scene="Scenes/05%20Ego%20Dissolution.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-05-ego-dissolution.png" data-duration="24"
           data-title="Ego Dissolution" data-note="About four seconds in, look to the right. For a moment I think the sea can see us too." data-number="05"
           aria-label="05 · Ego Dissolution · 24 seconds" aria-controls="movie">
         <img src="Posters/05%20Ego%20Dissolution.jpg" alt="">
         <span class="number">05</span><span class="name">Ego Dissolution</span>
       </a>
-      <a class="chapter" data-src="Screen/06%20Coming%20Home.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.mp4" data-poster="Posters/06%20Coming%20Home.jpg"
+      <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-06-coming-home.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.mp4" data-poster="Posters/06%20Coming%20Home.jpg"
           data-scene="Scenes/06%20Coming%20Home.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-06-coming-home.png" data-duration="20"
           data-title="Coming Home" data-note="There’s still a little light moving under the amber. I wanted to leave it on." data-number="06"
           aria-label="06 · Coming Home · 20 seconds" aria-controls="movie">
@@ -337,7 +343,7 @@ body:has(.wide){overflow:hidden}
     <div>
       <div class="kicker">Studio journal</div>
       <h2 id="entry">Four units farther into the dark</h2>
-      <a class="feature" href="Screen/The%20Inward%20Sea.mp4" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg> Watch the full film <small>1:39 ↗</small></a>
+      <a class="feature" href="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-complete.mp4" aria-haspopup="dialog" aria-controls="suite"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg> Watch the full film <small>1:39</small></a>
       <a class="original" href="https://github.com/dk-notice/lumen/releases/download/prints-31-the-inward-sea/31-the-inward-sea-complete.mp4" download>Download original film ↓</a>
     </div>
     <div class="writing">
@@ -351,12 +357,29 @@ body:has(.wide){overflow:hidden}
     </div>
   </article>
 </main>
+<dialog id="suite" aria-label="The Inward Sea, full film">
+  <div>The Inward Sea<button type="button">Close</button></div>
+  <video id="longFilm" muted playsinline controls loop preload="none" aria-label="The Inward Sea"></video>
+</dialog>
 <footer class="frame"><a href="../../journal/the-inward-sea/index.html">Studio journal ↗</a><a href="https://github.com/dk-notice/lumen/releases/tag/prints-31-the-inward-sea">Offline edition ↗</a><a href="#top">Back to top <svg aria-hidden="true" class="icon top" viewBox="0 0 24 24"><path d="M12 21V4m-6 6 6-6 6 6"/></svg></a></footer>
 <script>
 (() => {
   "use strict";
   const $ = id => document.getElementById(id);
   const stage = $("stage"), film = $("movie"), seek = $("seek"), toggle = $("toggle");
+  const suite = $("suite"), longFilm = $("longFilm");
+  const feature = document.querySelector("a.feature");
+  feature.addEventListener("click", event => {
+    if (event.button || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    film.pause();
+    suite.showModal();
+    if (!filmSource(longFilm)) setFilm(longFilm, feature.href);
+    longFilm.play().catch(() => {});
+  });
+  suite.querySelector("button").addEventListener("click", () => suite.close());
+  suite.addEventListener("click", event => { if (event.target === suite) suite.close(); });
+  suite.addEventListener("close", () => { longFilm.pause(); sync(); });
   const choices = Array.from(document.querySelectorAll(".chapter"));
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   let index = -1, visible = true, wanted = !motion.matches, all = false;
@@ -401,13 +424,13 @@ body:has(.wide){overflow:hidden}
   }
   // Remember the viewer's intent while they read the journal or switch tabs.
   function sync() {
-    if (!wanted || document.hidden || (!visible && !wide())) film.pause();
+    if (suite.open || !wanted || document.hidden || (!visible && !wide())) film.pause();
     else if (film.paused && !film.error) film.play().catch(status);
     status();
   }
   function playPause() {
     wanted = film.paused;
-    if (wanted && film.error) {
+    if (wanted && (film.error || !$("problem").hidden)) {
       $("problem").hidden = true;
       film.load();
     }
@@ -448,10 +471,9 @@ body:has(.wide){overflow:hidden}
     seek.max = work.duration;
     $("duration").textContent = clock(Number(work.duration));
     pending = null;
-    if (movie !== film.getAttribute("src")) {
+    if (movie !== filmSource(film)) {
       film.poster = work.poster;
-      film.src = movie;
-      film.load();
+      setFilm(film, movie);
     }
     if (update) updateAddress();
     sync();
@@ -495,7 +517,7 @@ body:has(.wide){overflow:hidden}
     if (all && film.ended) choose(index + 1);
   });
   film.addEventListener("error", () => {
-    if (film.error) {
+    if (filmSource(film)) {
       $("problem").hidden = false;
       status();
     }
@@ -538,7 +560,7 @@ body:has(.wide){overflow:hidden}
     stage.addEventListener(event, () => { if (wide()) wake(); });
   }
   document.addEventListener("keydown", event => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
+    if (suite.open || event.altKey || event.ctrlKey || event.metaKey || event.defaultPrevented) return;
     if (wide()) wake();
     else if (!visible) return;
     if (event.key === "Escape" && wide() && !native()) fill(false);

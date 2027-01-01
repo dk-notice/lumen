@@ -1,0 +1,567 @@
+{
+  "borrowed-time/Loops/01 The Last Sun.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-01-the-last-sun.mp4",
+    "bytes": 11413191,
+    "sha256": "d86f5d97e0cdb8d5947a8b0b96ab49823d87dd9e4d0ca3133323b81e2e40af7d"
+  },
+  "borrowed-time/Loops/02 Night Shift.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-02-night-shift.mp4",
+    "bytes": 20378337,
+    "sha256": "015fa84440cf9197ac9f606830ee968023fc8f7d13c88f1e5ddad39eb4de3b56"
+  },
+  "borrowed-time/Loops/03 Pollen.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-03-pollen.mp4",
+    "bytes": 24365843,
+    "sha256": "5acca5350a8fd17e992a08a015600e115abbc4bac745edc2ee93abc3fea28f6c"
+  },
+  "borrowed-time/preview/Loops/01 The Last Sun.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-mobile-01-the-last-sun.mp4",
+    "bytes": 1726226,
+    "sha256": "896bee7e40bebe0ac6b4fc3877cfdcf420a2d233e80f81da00bfe29c8db4c54f"
+  },
+  "borrowed-time/preview/Loops/02 Night Shift.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-mobile-02-night-shift.mp4",
+    "bytes": 2818226,
+    "sha256": "9c6287b8934ecfb0d23e8148c3bab70acd41f1a95eda76ccc7efd1e27853dfe6"
+  },
+  "borrowed-time/preview/Loops/03 Pollen.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/15-borrowed-time-mobile-03-pollen.mp4",
+    "bytes": 3898431,
+    "sha256": "a047cdadeaeefde4c4bc0945e7d572aac203faedcb7eabb7d07eabcf7b5a9cf6"
+  },
+  "for-claude/Encore.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/08-for-claude-encore.mp4",
+    "bytes": 18303422,
+    "sha256": "6167d84a2a8dc9570029880267d96b79444133bd21aef992c50636d3773a0953"
+  },
+  "hatching-season/Screen/01 The Third Knock.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-01-the-third-knock.mp4",
+    "bytes": 4735602,
+    "sha256": "2e6bd0072592ff943fa6e1a86aaec59e36f361f9004ef61d2e51949165b3c81a"
+  },
+  "hatching-season/Screen/02 Pecking Order.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-02-pecking-order.mp4",
+    "bytes": 4889535,
+    "sha256": "ca002a4c67f94f0887e227e1307285635b5d384e42d3718291157ca71819779b"
+  },
+  "hatching-season/Screen/03 The Wrong End.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-03-the-wrong-end.mp4",
+    "bytes": 4491497,
+    "sha256": "7a53f36495cf737bb64ae327db3bfa2c75581d3c6ebb32a3bf82d2e50658f168"
+  },
+  "hatching-season/Screen/04 Catherine Wheel.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-04-catherine-wheel.mp4",
+    "bytes": 4876148,
+    "sha256": "eefa7f3f45c18d695ecb5b0d70f418c0e00e57b33f42cf47e4f44b9353e8ae6e"
+  },
+  "hatching-season/Screen/05 Pollen Count.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-05-pollen-count.mp4",
+    "bytes": 4764753,
+    "sha256": "e8742966b3d124874d1c1683b9fc15f56efb90baa5ca1352f74e851faaa21601"
+  },
+  "hatching-season/Screen/06 The Straggler.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-06-the-straggler.mp4",
+    "bytes": 4043272,
+    "sha256": "d6757983d22ffc6ea1b22a1823f04b2fd6f22748e7f43712d90bc9ccc5cca713"
+  },
+  "hatching-season/Screen/07 Cat’s Cradle.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-07-cats-cradle.mp4",
+    "bytes": 4873035,
+    "sha256": "6407bd5e7784a4155ba5e86eac36ffdafe69dfd5c4172aaa8c229e78d41f560a"
+  },
+  "hatching-season/Screen/08 Love Lies Bleeding.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-08-love-lies-bleeding.mp4",
+    "bytes": 4594153,
+    "sha256": "872f79baa2ce450d1bf4b6af25914b2f081a6d667b740c0867ef334731e134ec"
+  },
+  "hatching-season/Screen/09 Double Yolk.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-09-double-yolk.mp4",
+    "bytes": 4401675,
+    "sha256": "e73699f76b41b8bdfc95e2b7b12a79e555882554cbcf04e0c63e4fe162a130eb"
+  },
+  "hatching-season/Screen/Roll Call.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/34-hatching-season-roll-call.mp4",
+    "bytes": 3573891,
+    "sha256": "824a9401d3319fe701cc00ac752ecf02b21ff689518de2628d2eaa965ac8978b"
+  },
+  "one-more-direction/Screen/One More Direction.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-complete.mp4",
+    "bytes": 33426120,
+    "sha256": "8cab6780ebd889508fa55054eeac50b178e550e0e68d792226276e298dc59106"
+  },
+  "out-of-register/Screen/01 The Gutter.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-01-the-gutter.mp4",
+    "bytes": 3607280,
+    "sha256": "c0d1edb1eaae037ed50f144a79de13e914752421aae150f486c0ecaf4573e05f"
+  },
+  "out-of-register/Screen/02 Dog-Ear.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-02-dog-ear.mp4",
+    "bytes": 2807706,
+    "sha256": "f1914bb4b218ad244179781424c1647246c015a3ea282710aad62f63d4365442"
+  },
+  "out-of-register/Screen/03 Accordion Fold.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-03-accordion-fold.mp4",
+    "bytes": 2923060,
+    "sha256": "d7d02a3a3a0ca08421ffdfdb916c0bb93fa1bf849fe8c3da5e8619648254968e"
+  },
+  "out-of-register/Screen/04 Loose Type.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-04-loose-type.mp4",
+    "bytes": 4937022,
+    "sha256": "3d2de1d614e61bdd387fde1cc77d432a5a0632c1f1b4317340fb75c2483bd18e"
+  },
+  "out-of-register/Screen/05 Full Bleed.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-05-full-bleed.mp4",
+    "bytes": 6335128,
+    "sha256": "ef247506cead6d392ad66a9ab20612a5d914a718e4c410ee0ae4718ece428a3f"
+  },
+  "out-of-register/Screen/Out of Register.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/36-out-of-register-complete.mp4",
+    "bytes": 20691798,
+    "sha256": "ebc0495d83991cc7e19fdff88d45cd17fe4eaac66ae6f9cc473d0b59c38cffbf"
+  },
+  "soft-voltage/Screen/02 Wild Heart.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/19-soft-voltage-02-wild-heart.mp4",
+    "bytes": 3364839,
+    "sha256": "dace0edcbefebf486324b61c0ea40739edf6fa048490d1762843347adbba5445"
+  },
+  "soft-voltage/Screen/03 Did You Say Outside.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/19-soft-voltage-03-did-you-say-outside.mp4",
+    "bytes": 1519481,
+    "sha256": "ab468f73e229a327b71cf6b850f023975674678cae45a40f4dc0bb3095676022"
+  },
+  "soft-voltage/Screen/05 One More Run.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/19-soft-voltage-05-one-more-run.mp4",
+    "bytes": 6602284,
+    "sha256": "b43574934835af2fbdab47b3e9cc483c824db5e0bcf835ac07df33e73d9acbe4"
+  },
+  "soft-voltage/Soft Voltage.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/19-soft-voltage-complete.mp4",
+    "bytes": 22461405,
+    "sha256": "aa5747c3c9f8f470bb173376262f9adbcbb95cc010886d4d583b962da7697687"
+  },
+  "the-blue-dimension/Films/01 Porcelain.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/18-the-blue-dimension-01-porcelain.mp4",
+    "bytes": 5756376,
+    "sha256": "50e995d39c636a57a690e53a202e9f5f899e286708e4bb8e2e5d0e397c130b3b"
+  },
+  "the-blue-dimension/Films/02 Bathypelagic.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/18-the-blue-dimension-02-bathypelagic.mp4",
+    "bytes": 4612101,
+    "sha256": "ea981d64a8696d2346f3952b0d8a5d483930b1c8aac4668f5cd8b0df78780551"
+  },
+  "the-blue-dimension/Films/06 The Fourth Sea.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/18-the-blue-dimension-06-the-fourth-sea.mp4",
+    "bytes": 3338984,
+    "sha256": "aba37f8255d9763424750d6476cb3f3353f92b214ef34b7850d4688922b08b17"
+  },
+  "the-breathing-reef/Screen/01 Ember Tide.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-01-ember-tide.mp4",
+    "bytes": 4441898,
+    "sha256": "4d6aeff7a01da201150053ae95aa6e12ec36f2aa73ac8a3ee0986738e33dfaa3"
+  },
+  "the-breathing-reef/Screen/02 Moon Jelly.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-02-moon-jelly.mp4",
+    "bytes": 1426715,
+    "sha256": "a1fe69cad44f2862c7e9c62b756a9b49a9fae71e35e9d1bdb15812b85752550d"
+  },
+  "the-breathing-reef/Screen/03 Gills.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-03-gills.mp4",
+    "bytes": 815586,
+    "sha256": "daf689b914b1926b1796dda895f655f598da96c97fc5cae48113c7d50d6368b8"
+  },
+  "the-breathing-reef/Screen/04 Black Pearl.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-04-black-pearl.mp4",
+    "bytes": 1063261,
+    "sha256": "5250842b162a627479678c60d25693444e4806be2310815fa8745b7cac86ec67"
+  },
+  "the-breathing-reef/Screen/05 The Sleeping Garden.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-05-the-sleeping-garden.mp4",
+    "bytes": 2741565,
+    "sha256": "ccc18192c0750a1363cd653f897208a5710c3d813d57d36dac71bec2317fe404"
+  },
+  "the-breathing-reef/Screen/06 Bioluminescence.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-06-bioluminescence.mp4",
+    "bytes": 2181489,
+    "sha256": "0931db128ed2a6dc5cb5503f929d0364f19eecb55656c902b67715471a4b5fa1"
+  },
+  "the-breathing-reef/Screen/07 The Fiddler.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-07-the-fiddler.mp4",
+    "bytes": 448026,
+    "sha256": "b4409ff4d987391bf0f1475565bd1017d7de714945f27ffcdaeb298d60defa0a"
+  },
+  "the-breathing-reef/Screen/08 Undertow.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-08-undertow.mp4",
+    "bytes": 19400588,
+    "sha256": "913d480559a59af218b6bef399379540be72e5b03ab8479d8cf59f9c5697503b"
+  },
+  "the-breathing-reef/Screen/09 Roe.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-09-roe.mp4",
+    "bytes": 739450,
+    "sha256": "7633078a923ae2b58d84592ece0f936791c9b4853b8e6f98263a84715d16e583"
+  },
+  "the-breathing-reef/Screen/The Breathing Reef.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/30-the-breathing-reef-complete.mp4",
+    "bytes": 31078126,
+    "sha256": "d7715fcc85479f03d217471038c06260421bcae36416a1f716a981953b49ac54"
+  },
+  "the-days-between/Screen/01 The Last Star.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/20-the-days-between-01-the-last-star.mp4",
+    "bytes": 4875969,
+    "sha256": "ad24292a6fd5be14b1a990fbd44e658af3c7094fee1f7bc0be2461b3c8f252f9"
+  },
+  "the-days-between/Screen/02 Rime.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/20-the-days-between-02-rime.mp4",
+    "bytes": 7611408,
+    "sha256": "6ad8150c42d2cadbf930227a5168c7cc5bb4f04455d01ff564b4a1decb02037e"
+  },
+  "the-days-between/Screen/04 The Hour Keepers.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/20-the-days-between-04-the-hour-keepers.mp4",
+    "bytes": 9408224,
+    "sha256": "4a924bfcc98ba03946c41c06580845a5c6e8baef1171b821021af41c0a2e4939"
+  },
+  "the-inward-sea/Screen/01 First Breath.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-01-first-breath.mp4",
+    "bytes": 8123536,
+    "sha256": "99aed2f597ea8bb93384f15b9194f8d52a35a8419db8d337be27dbd4c70557e4"
+  },
+  "the-inward-sea/Screen/02 Chromatic Current.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-02-chromatic-current.mp4",
+    "bytes": 6669867,
+    "sha256": "d1ddfea7f4c71a17a4dd3b6056c8bb3e4f969529b4a3a84b43916476cc92bb39"
+  },
+  "the-inward-sea/Screen/03 The Cathedral of Sleep.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-03-the-cathedral-of-sleep.mp4",
+    "bytes": 4947061,
+    "sha256": "4e08f5ebc57c6ec1912b83153ace8cae4c23e33c7e97c2ec1429ac31d5a9f7d6"
+  },
+  "the-inward-sea/Screen/04 Synesthesia.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-04-synesthesia.mp4",
+    "bytes": 7571593,
+    "sha256": "721b462231c70f63fb62f2deef538b2170ced222c720bf3da0d075a6f8bfa70c"
+  },
+  "the-inward-sea/Screen/05 Ego Dissolution.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-05-ego-dissolution.mp4",
+    "bytes": 12946820,
+    "sha256": "73b669450ea474ac9d1d1b6a38d2a363dc1cf4d4446ac13fce7875d17f0630bf"
+  },
+  "the-inward-sea/Screen/06 Coming Home.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-06-coming-home.mp4",
+    "bytes": 4210082,
+    "sha256": "f6f4b863cc510befb240bca07f672a14a2812fbb5a052df40ac66e427858161d"
+  },
+  "the-inward-sea/Screen/The Inward Sea.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/31-the-inward-sea-complete.mp4",
+    "bytes": 34384280,
+    "sha256": "7cb5ff3702a04451d866ced93016d7cf19cf6be265669227cd5403fc204a228b"
+  },
+  "the-last-cathedral/Screen/03 A Clock Made of Air.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/24-the-last-cathedral-03-a-clock-made-of-air.mp4",
+    "bytes": 2541467,
+    "sha256": "440dd9ec7d87a0d987af30f58534adc27be3b90a1e20fff01a6af281d40dfeab"
+  },
+  "the-mineral-kingdom/Screen/03 Eight Seconds to Noon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/25-the-mineral-kingdom-03-eight-seconds-to-noon.mp4",
+    "bytes": 8499633,
+    "sha256": "82fc9d64b541cc84b3aa2d464ddcd92e88f6c42e424b9cb3da693217cffaf85f"
+  },
+  "the-museum-of-extinct-life/Screen/04 A Creature That Remembered the Sea.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/23-the-museum-of-extinct-life-04-a-creature-that-remembered-the-sea.mp4",
+    "bytes": 4765873,
+    "sha256": "79d016501f0427e748b54902eac67b915929adfdb3e3d74e0874f0bd4207d538"
+  },
+  "the-museum-of-extinct-life/Screen/06 The Empty Exhibit.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/23-the-museum-of-extinct-life-06-the-empty-exhibit.mp4",
+    "bytes": 4732061,
+    "sha256": "843ca590e87fec858fe32b8db134b26567f6a627e3d36ccd5869054c726660f2"
+  },
+  "the-narrowest-garden/Screen/03 Halfway to the Heart.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/26-the-narrowest-garden-03-halfway-to-the-heart.mp4",
+    "bytes": 8126209,
+    "sha256": "1ea571b14ebad9749354ce8d8f4d72698793911ce973c0a77e977c711b5843bc"
+  },
+  "the-second-pulse/Screen/01 A Mouthful of Air.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-01-a-mouthful-of-air.mp4",
+    "bytes": 7291315,
+    "sha256": "5dad8b8c8115dcb7dee8e4c148fac9b6d08cf89ecb18557762a671b8effbc1a8"
+  },
+  "the-second-pulse/Screen/02 Selvedge.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-02-selvedge.mp4",
+    "bytes": 3606812,
+    "sha256": "c7c38cceffee5511adb998a066071acacb3df8703d919e249b1802f208bc8fdb"
+  },
+  "the-second-pulse/Screen/03 Undertow.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-03-undertow.mp4",
+    "bytes": 4835116,
+    "sha256": "b2a72885039a32a993c7b664eb9ac6aa80d3b2b88a192c47c53d6ce5e1b54c86"
+  },
+  "the-second-pulse/Screen/04 The Glaze Gives Way.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-04-the-glaze-gives-way.mp4",
+    "bytes": 3936335,
+    "sha256": "72abd8b3e4e867481719fe7096c0d02ba7600b160f84c934a5f14a8e83e40514"
+  },
+  "the-second-pulse/Screen/05 What Wax Remembers.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-05-what-wax-remembers.mp4",
+    "bytes": 1784244,
+    "sha256": "316cffed50f03d6018a17b3e15cc6e452d9bfad114b250300a5c0baf58f41cf7"
+  },
+  "the-second-pulse/Screen/06 The Second Pulse.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/16-the-second-pulse-06-the-second-pulse.mp4",
+    "bytes": 5347060,
+    "sha256": "fa648c31d4a9f28066518ccfa9e96c70232a9aca0086da1cc8b16ca90b4ee3f3"
+  },
+  "the-secret-life-of-dust/Screen/01 Caught on the Light.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-01-caught-on-the-light.mp4",
+    "bytes": 5225211,
+    "sha256": "ac8015090277d54f7b2201a8da412eeff523c5cd5ae17b79c96ec76a6c4aa14b"
+  },
+  "the-secret-life-of-dust/Screen/02 A Borrowed Coat.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-02-a-borrowed-coat.mp4",
+    "bytes": 4682650,
+    "sha256": "7b53cb77f6dcb5bc3fa66c5c4aae037ae22e6f4814ca5f73962a6bdf43ada608"
+  },
+  "the-secret-life-of-dust/Screen/03 The Last Thread.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-03-the-last-thread.mp4",
+    "bytes": 2480426,
+    "sha256": "b0de3a528af16205fd89949bfc174a288309ed38e2b5ac01ff1fba94e45b85e9"
+  },
+  "the-secret-life-of-dust/Screen/04 Carbon Paper.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-04-carbon-paper.mp4",
+    "bytes": 1764021,
+    "sha256": "59fa58dd14b2313264672ea66c7561e2d7b3185dd30b41e798093b887d8c55fb"
+  },
+  "the-secret-life-of-dust/Screen/05 Night Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-05-night-orchard.mp4",
+    "bytes": 6185961,
+    "sha256": "a2c285343c065b77bb9ec335a534628eebdb6a891ff93cae6581689b23fe2ff4"
+  },
+  "the-secret-life-of-dust/Screen/06 What the Sheet Kept.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-06-what-the-sheet-kept.mp4",
+    "bytes": 7089527,
+    "sha256": "0a3ab512b6ea31330461a2cd9fa69a666b8d61351d68011b2875992c7bd376f7"
+  },
+  "the-shadow-keeps-dancing/Screen/01 May I.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-01-may-i.mp4",
+    "bytes": 589461,
+    "sha256": "d30bc6927e1908b75389ae9d3878565b3e5e92c9c76b703f963b0cf1d5a788d0"
+  },
+  "the-shadow-keeps-dancing/Screen/02 Three on One Leg.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-02-three-on-one-leg.mp4",
+    "bytes": 454413,
+    "sha256": "e6ed12ea8e8a15ab47dbc355b89063923d42534485e703799a6b2635e722a9be"
+  },
+  "the-shadow-keeps-dancing/Screen/03 The Little Day.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-03-the-little-day.mp4",
+    "bytes": 1327733,
+    "sha256": "607c6a4cb445bec8f4d6a00841fa08e36272b9b6284fa2585d5960edca95035d"
+  },
+  "the-shadow-keeps-dancing/Screen/04 The Skip.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-04-the-skip.mp4",
+    "bytes": 2360399,
+    "sha256": "7cd5a8a207f890441ff3842a018f7b73e87f916a3a576484716c138ee6d6b45f"
+  },
+  "the-shadow-keeps-dancing/Screen/05 A Waltz in Glass.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-05-a-waltz-in-glass.mp4",
+    "bytes": 3367998,
+    "sha256": "5cbddb373ab8ad8222a088f08f17bc4941260ea7d7646f8169bf3f03c97b1b35"
+  },
+  "the-shadow-keeps-dancing/Screen/06 Curtain Call.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-06-curtain-call.mp4",
+    "bytes": 941868,
+    "sha256": "1b05e5a0e9dc8bbd7b499f499f4719d0a9369091cf2f5747ac6f6302237acc74"
+  },
+  "the-tailors-window/Screen/03 After Closing.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/27-the-tailors-window-03-after-closing.mp4",
+    "bytes": 3800070,
+    "sha256": "277fce5886eaa6de32143c4e5c0ae2f43b157ab046557ab998d547d14bce5bde"
+  },
+  "the-thin-places/Screen/01 Under the Glaze.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/38-the-thin-places-01-under-the-glaze.mp4",
+    "bytes": 973313,
+    "sha256": "2c1cf26c596ef6e46fe045c58e1116d9ec36863e2b493b0129f126d09d6fecab"
+  },
+  "the-thin-places/Screen/02 One Bee Left.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/38-the-thin-places-02-one-bee-left.mp4",
+    "bytes": 1921267,
+    "sha256": "a59f8e4d032cccfb7abd413eb55c242c9d661e71e2ab136daf0e7e694fc14716"
+  },
+  "the-thin-places/Screen/03 Cricket Cage.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/38-the-thin-places-03-cricket-cage.mp4",
+    "bytes": 2181281,
+    "sha256": "48d612f4fcc0c710f07b1399d00844bdb29e27b4c83fba59d16c5d1f2237dca3"
+  },
+  "the-thin-places/Screen/04 Orchard at Dawn.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/38-the-thin-places-04-orchard-at-dawn.mp4",
+    "bytes": 1574566,
+    "sha256": "c4df9114f900a16fb9e222a2fe273652a800635864135f0fb363fb1eb1c9966b"
+  },
+  "the-thin-places/Screen/05 A Second Match.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/38-the-thin-places-05-a-second-match.mp4",
+    "bytes": 875311,
+    "sha256": "abde2762a7c7919058f4d4838155cadd011f60061f0cbb3cc5983be6f415334b"
+  },
+  "the-weather-inside/Screen/01 Rose Window.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/32-the-weather-inside-01-rose-window.mp4",
+    "bytes": 10400139,
+    "sha256": "11f885455d6a5220b53ded616dd7a992ab1ab16bf9d821718cb4b8561009dfcd"
+  },
+  "the-weather-inside/Screen/02 The Far Lantern.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/32-the-weather-inside-02-the-far-lantern.mp4",
+    "bytes": 16756351,
+    "sha256": "4a9fba9b4c20356dde08d672e4193e794396d492b9b3a70411c59c784992d9c8"
+  },
+  "the-weather-inside/Screen/03 Parhelion.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/32-the-weather-inside-03-parhelion.mp4",
+    "bytes": 25200956,
+    "sha256": "d041aa46d3c9e4228a58285fd20a54fe8f5dfbcb9ef2ff3f07a1d1b9776f7abd"
+  },
+  "the-weather-inside/Screen/04 After Rain.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/32-the-weather-inside-04-after-rain.mp4",
+    "bytes": 5375277,
+    "sha256": "c053db53c76a62f7f672c46852724c6d8399fbc063301c199c7502c1c427e994"
+  },
+  "the-weather-inside/Screen/The Weather Inside.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/32-the-weather-inside-complete.mp4",
+    "bytes": 34402201,
+    "sha256": "113aa257b8790838e5022687076292b520a502e4e5df8637c2035c2c40554af9"
+  },
+  "what-the-lamp-finds/Screen/01 No Doors.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-01-no-doors.mp4",
+    "bytes": 3501722,
+    "sha256": "5a33bdec63cad3dd2fade8e8872fbbe6a21bcb9c35e42f737cb3518d4ea23946"
+  },
+  "what-the-lamp-finds/Screen/02 The Sill.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-02-the-sill.mp4",
+    "bytes": 5078906,
+    "sha256": "00bfb2b3acbf2cc6fab7bed554f27433de5ddb7602576f7b8a1d4688976fc20d"
+  },
+  "what-the-lamp-finds/Screen/03 Cast Iron.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-03-cast-iron.mp4",
+    "bytes": 4649195,
+    "sha256": "caeda4f97bf50aa4df723799e99ccaf6db2919ca67b73ba8900847e8a8343663"
+  },
+  "what-the-lamp-finds/Screen/04 Hold It Steady.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-04-hold-it-steady.mp4",
+    "bytes": 4943455,
+    "sha256": "d19005b1d3222306ecccd20ae031439ca6262f1e067fe15b974752015216d2f5"
+  },
+  "what-the-lamp-finds/Screen/05 Two More Steps.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-05-two-more-steps.mp4",
+    "bytes": 4453432,
+    "sha256": "091d987f0b61eb2912ff47d481d0d34942c85ba21df761bb9cc15d63a54d10f7"
+  },
+  "what-the-lamp-finds/Screen/What the Lamp Finds.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/35-what-the-lamp-finds-complete.mp4",
+    "bytes": 22648455,
+    "sha256": "a377ca0a7264f55a02aaea0719133d2887002d827a49b6e7026a950d79151b2a"
+  },
+  "when-the-glass-wakes/Screen/01 Matins.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-01-matins.mp4",
+    "bytes": 13854002,
+    "sha256": "4235bd410c77f474813984d8b5c7f43b9930283351472bcfb72f7d1a7e50f280"
+  },
+  "when-the-glass-wakes/Screen/02 Gold Thread.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-02-gold-thread.mp4",
+    "bytes": 13364240,
+    "sha256": "5a117e5cffb50fd2939fda7b3afc3e55f972184c66d7b8eda1e67a95ddfa0bf3"
+  },
+  "when-the-glass-wakes/Screen/03 Liquid Staircase.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-03-liquid-staircase.mp4",
+    "bytes": 12819930,
+    "sha256": "e3195df99d328acd6e772ac58ee4ccafc40a3d7961031e1537be82f7dcd30cbf"
+  },
+  "when-the-glass-wakes/Screen/04 Snapdragon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-04-snapdragon.mp4",
+    "bytes": 12453794,
+    "sha256": "82d42cd41dc147d214010fafdff3d591cacbd4df134a6c06b558f5042d017353"
+  },
+  "when-the-glass-wakes/Screen/05 The Thirteenth Color.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-05-the-thirteenth-color.mp4",
+    "bytes": 14510901,
+    "sha256": "523cb2707aa5d3b0b7be9822e6888070d01ec0148d0488aaf9bd020b92ffd421"
+  },
+  "when-the-glass-wakes/Screen/When the Glass Wakes.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-complete.mp4",
+    "bytes": 42869146,
+    "sha256": "6588cf0a0e30188fa5c1dff55e2e23dbfa755497c3ab8c69ae19609f8eeb7013"
+  },
+  "where-the-red-lands/Screen/05 Afterglow.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/22-where-the-red-lands-05-afterglow.mp4",
+    "bytes": 1971551,
+    "sha256": "26ce03dd7496d2295e2e1fbbc26a0fa4972d61bd7ef04d2f9dc8c72ad664cbcc"
+  },
+  "wind-up-worlds/Screen/01 One Light.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-01-one-light.mp4",
+    "bytes": 3638285,
+    "sha256": "b88a35592c0e80e8a4acbc00a0daaf252c32a8843c3cee5c2e25fb302082c8a4"
+  },
+  "wind-up-worlds/Screen/02 The Watchmaker.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-02-the-watchmaker.mp4",
+    "bytes": 3159255,
+    "sha256": "dd2772d6007d54e9f9ef00cbaa5356ff9f04bf93065b0f8c115556077afa43ca"
+  },
+  "wind-up-worlds/Screen/03 Inside Out.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-03-inside-out.mp4",
+    "bytes": 3062939,
+    "sha256": "87e8f1a457760407b9c608aeb53f3edf7d1b316acdaf8d3d612d37e0f8edc28f"
+  },
+  "wind-up-worlds/Screen/04 The Glass Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-04-the-glass-orchard.mp4",
+    "bytes": 3235315,
+    "sha256": "262cdfc5aa84d50d0471b77a54d08303726379a9e120cdfd6f83aec001a1f571"
+  },
+  "wind-up-worlds/Screen/05 Black Tie.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-05-black-tie.mp4",
+    "bytes": 3013800,
+    "sha256": "95c3dec9ed6018003b6d585a2ac9736b6480cd93e2c55dcd7c742fb24685c51d"
+  },
+  "wind-up-worlds/Screen/06 The Lighthouse.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-06-the-lighthouse.mp4",
+    "bytes": 2571239,
+    "sha256": "2b02029a5c60b14042243712e860bda27abf15946713795a7e4056e41708e1b7"
+  },
+  "wind-up-worlds/Screen/07 Quicksilver.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-07-quicksilver.mp4",
+    "bytes": 2570258,
+    "sha256": "b970a2fe8e9d77dad36a7b824a962934dc21ac1f45070208e15053e7bace2621"
+  },
+  "wind-up-worlds/Screen/08 The Bell.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-08-the-bell.mp4",
+    "bytes": 4836720,
+    "sha256": "1acabdaaedc35b188ba44cebd430d93bb20af4420ca809e85a3bd70d5cd7d110"
+  },
+  "wind-up-worlds/Screen/09 Paper Planets.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-09-paper-planets.mp4",
+    "bytes": 2757649,
+    "sha256": "7c14283b366df3c5a0c1cf1f88e09f217da228ec681337396a0fb473721d962f"
+  },
+  "wind-up-worlds/Screen/10 Goodnight.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-10-goodnight.mp4",
+    "bytes": 1389709,
+    "sha256": "bb337e4dde2303d5a881283b52ca265944572616b7fdc3a571264ade788d2f4a"
+  },
+  "one-more-direction/Chapters/01 The Guest.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-01-the-guest.mp4",
+    "bytes": 3997919,
+    "sha256": "362872223ed14b0e64222052d8075b3045651684b713737de66c2d31d57bef9d"
+  },
+  "one-more-direction/Chapters/02 A Spare Moon.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-02-a-spare-moon.mp4",
+    "bytes": 3952690,
+    "sha256": "1fdb3ef48d0ecb202d1700f50bd121650aed93a4ee1b0642369e4d97841e3bf9"
+  },
+  "one-more-direction/Chapters/03 It Blinks First.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-03-it-blinks-first.mp4",
+    "bytes": 8003701,
+    "sha256": "8c7544afc906a65fd06c149510bbe2ec3195e690e66fbb202959e1d5d7627bb6"
+  },
+  "one-more-direction/Chapters/04 Almost.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-04-almost.mp4",
+    "bytes": 7164735,
+    "sha256": "d990a2ac817aa550d711b70f5157142cd90ac812ea0388cce655e6a91edf635e"
+  },
+  "one-more-direction/Chapters/05 In Bloom.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-05-in-bloom.mp4",
+    "bytes": 10310755,
+    "sha256": "64bce16eefe460a9df2df81748b2c0f0632fffbc27ed2c8a498f9bd6b69ad9eb"
+  }
+}

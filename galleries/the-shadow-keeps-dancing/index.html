@@ -261,6 +261,7 @@ body:has(#viewer[open]){overflow:hidden}
 #all svg{width:13px;height:13px;stroke:none;fill:currentColor}
 #all:hover{text-decoration:underline;text-underline-offset:4px}
 </style>
+<script src="../../assets/playback.js"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -413,7 +414,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "May I?",
         "note": "I gave each of them a heart. It took me a while to notice they were carrying them on the same side.",
         "alt": "Two looped figures with heart-shaped arms, one vermilion and one turquoise, overlapping on warm ivory.",
-        "film": "Screen/01 May I.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-01-may-i.mp4",
         "print": "preview/Prints/01 May I.webp",
         "scene": "Scenes/01 May I.foldscape",
         "thumb": "thumb/Prints/01 May I.webp",
@@ -423,7 +424,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "Three on One Leg",
         "note": "One bird picks up its foot. Two others remember appointments elsewhere. Every so often the three of them agree on where to stand.",
         "alt": "A cyan, a pink and an ochre bird balance on long legs against pale lilac. Their angular outlines cross.",
-        "film": "Screen/02 Three on One Leg.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-02-three-on-one-leg.mp4",
         "print": "preview/Prints/02 Three on One Leg.webp",
         "scene": "Scenes/02 Three on One Leg.foldscape",
         "thumb": "thumb/Prints/02 Three on One Leg.webp",
@@ -433,7 +434,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "The Little Day",
         "note": "There’s a little seven-pointed star at the heart of the sun. Stay until nightfall. The moon knows the same trick.",
         "alt": "Magenta and marigold wheels meet on the peach horizon of a tiny round world. Their shared petals turn violet.",
-        "film": "Screen/03 The Little Day.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-03-the-little-day.mp4",
         "print": "preview/Prints/03 The Little Day.webp",
         "scene": "Scenes/03 The Little Day.foldscape",
         "thumb": "thumb/Prints/03 The Little Day.webp",
@@ -443,7 +444,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "The Skip",
         "note": "A needle catches in the pink grooves. I kept expecting the blue one to get impatient and go on without us.",
         "alt": "Two bristling shadows in red and blue on a rose-colored disc, with a silver streak across its grooves.",
-        "film": "Screen/04 The Skip.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-04-the-skip.mp4",
         "print": "preview/Prints/04 The Skip.webp",
         "scene": "Scenes/04 The Skip.foldscape",
         "thumb": "thumb/Prints/04 The Skip.webp",
@@ -453,7 +454,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "A Waltz in Glass",
         "note": "Three lamps take turns coming closer. Watch the outer edge of the window. Each color gets a turn at being the frame.",
         "alt": "A pierced medallion of deep violet, scarlet, lime and turquoise on a field of jade.",
-        "film": "Screen/05 A Waltz in Glass.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-05-a-waltz-in-glass.mp4",
         "print": "preview/Prints/05 A Waltz in Glass.webp",
         "scene": "Scenes/05 A Waltz in Glass.foldscape",
         "thumb": "thumb/Prints/05 A Waltz in Glass.webp",
@@ -463,7 +464,7 @@ body:has(#viewer[open]){overflow:hidden}
         "title": "Curtain Call",
         "note": "I promised the two from the first dance a proper bow. Somebody else came out for it.",
         "alt": "The heart-shaped figures return, one leaning down to meet the other against a warm cream backdrop.",
-        "film": "Screen/06 Curtain Call.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/41-the-shadow-keeps-dancing-06-curtain-call.mp4",
         "print": "preview/Prints/06 Curtain Call.webp",
         "scene": "Scenes/06 Curtain Call.foldscape",
         "thumb": "thumb/Prints/06 Curtain Call.webp",
@@ -573,7 +574,7 @@ body:has(#viewer[open]){overflow:hidden}
   id('art').onclick = () => watching ? toggle() : id('expand').click();
   for (const event of ['loadedmetadata','timeupdate','durationchange','seeked']) film.addEventListener(event,time);
   film.onpause = () => { if (film.paused && playing) { playing = false; display(); } };
-  film.onerror = () => { if (film.error) failed(); };
+  film.onerror = () => { if (filmSource(film)) failed(); };
   document.addEventListener('visibilitychange',() => { if (document.hidden) pause(); });
   scrub.addEventListener('pointerdown',() => {
     const wasPlaying = playing;
@@ -611,8 +612,7 @@ body:has(#viewer[open]){overflow:hidden}
     plate.alt = work.alt || work.title + ', print';
     plate.src = work.print;
     film.poster = work.print;
-    film.src = work.film;
-    film.load();
+    setFilm(film, work.film);
     cards.forEach((a,j) => {
       if (current === j) a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');

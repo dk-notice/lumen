@@ -204,6 +204,7 @@ body:has(#viewer[open]){overflow:hidden}
   .section-title p{display:none}
 }
 </style>
+<script src="../../assets/playback.js"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -314,7 +315,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "A loose copper net hangs over a dark, downy curl against blue-gray light.",
         "print": "preview/Prints/01 Caught on the Light.webp",
         "scene": "Scenes/01 Caught on the Light.foldscape",
-        "film": "Screen/01 Caught on the Light.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-01-caught-on-the-light.mp4",
         "thumb": "thumb/Prints/01 Caught on the Light.webp",
         "png": "Prints/01 Caught on the Light.png"
     },
@@ -324,7 +325,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "A small brown seed surrounded by a fan of wheat-colored fibers on dark violet.",
         "print": "preview/Prints/02 A Borrowed Coat.webp",
         "scene": "Scenes/02 A Borrowed Coat.foldscape",
-        "film": "Screen/02 A Borrowed Coat.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-02-a-borrowed-coat.mp4",
         "thumb": "thumb/Prints/02 A Borrowed Coat.webp",
         "png": "Prints/02 A Borrowed Coat.png"
     },
@@ -334,7 +335,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "Two rose-gold tangles suspended from a fraying bridge against a burgundy field.",
         "print": "preview/Prints/03 The Last Thread.webp",
         "scene": "Scenes/03 The Last Thread.foldscape",
-        "film": "Screen/03 The Last Thread.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-03-the-last-thread.mp4",
         "thumb": "thumb/Prints/03 The Last Thread.webp",
         "png": "Prints/03 The Last Thread.png"
     },
@@ -344,7 +345,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "Fine navy strokes spread into a fan of blue and green filaments on warm cream.",
         "print": "preview/Prints/04 Carbon Paper.webp",
         "scene": "Scenes/04 Carbon Paper.foldscape",
-        "film": "Screen/04 Carbon Paper.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-04-carbon-paper.mp4",
         "thumb": "thumb/Prints/04 Carbon Paper.webp",
         "png": "Prints/04 Carbon Paper.png"
     },
@@ -354,7 +355,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "A close passage among blue and violet clusters, flecked with warm light.",
         "print": "preview/Prints/05 Night Orchard.webp",
         "scene": "Scenes/05 Night Orchard.foldscape",
-        "film": "Screen/05 Night Orchard.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-05-night-orchard.mp4",
         "thumb": "thumb/Prints/05 Night Orchard.webp",
         "png": "Prints/05 Night Orchard.png"
     },
@@ -364,7 +365,7 @@ body:has(#viewer[open]){overflow:hidden}
         "alt": "A web of ivory looping lines turns across a lilac cloud.",
         "print": "preview/Prints/06 What the Sheet Kept.webp",
         "scene": "Scenes/06 What the Sheet Kept.foldscape",
-        "film": "Screen/06 What the Sheet Kept.mp4",
+        "film": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/40-the-secret-life-of-dust-06-what-the-sheet-kept.mp4",
         "thumb": "thumb/Prints/06 What the Sheet Kept.webp",
         "png": "Prints/06 What the Sheet Kept.png"
     }
@@ -449,7 +450,7 @@ body:has(#viewer[open]){overflow:hidden}
   id('art').onclick = () => watching ? toggle() : id('expand').click();
   for (const event of ['loadedmetadata','timeupdate','durationchange','seeked']) film.addEventListener(event,time);
   film.onpause = () => { if (film.paused && playing) { playing = false; display(); } };
-  film.onerror = () => { if (film.error) failed(); };
+  film.onerror = () => { if (filmSource(film)) failed(); };
   document.addEventListener('visibilitychange',() => { if (document.hidden) pause(); });
   scrub.addEventListener('pointerdown',() => {
     const wasPlaying = playing;
@@ -487,8 +488,7 @@ body:has(#viewer[open]){overflow:hidden}
     plate.alt = work.alt;
     plate.src = work.print;
     film.poster = work.print;
-    film.src = work.film;
-    film.load();
+    setFilm(film, work.film);
     cards.forEach((a,j) => {
       if (current === j) a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');

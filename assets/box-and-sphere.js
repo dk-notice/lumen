@@ -37,7 +37,7 @@
       player.setAttribute('aria-label', item.name + '. ' + item.alt);
       // Keep the full Foldscape export available on every screen via the MP4 link.
       const clip = matchMedia('(max-width: 830px)').matches ? item.mobile : src;
-      if (player.getAttribute('src') !== clip) player.src = clip;
+      if (filmSource(player) !== clip) setFilm(player, clip);
       // A time chosen from a direct link may precede the first metadata load.
       player.onloadedmetadata = null;
       if (player.readyState > 0 || !start) player.currentTime = start;

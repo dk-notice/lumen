@@ -351,7 +351,7 @@ def journal():
         if c['slug']=='the-substance-of-infinity':
             extra=f'<a class="textlink" href="@/galleries/the-substance-of-infinity/sheets/index.html">All three comparison sheets {A}</a>'
         if c['slug']=='soft-voltage':
-            extra=f'<a class="textlink" href="@/galleries/soft-voltage/Soft%20Voltage.mp4">Watch the film · 53s {A}</a>'
+            extra=f'<a class="textlink" href="@/galleries/soft-voltage/index.html#film">Watch the film · 53s {A}</a>'
         if c['slug']=='the-living-machine':
             extra=f'<a class="textlink" href="{gallery(c)}#unfold">Try 4D Unfold {A}</a>'
         page('journal/'+c['slug'],c['title']+' — Lumen','Studio journal',f"""

@@ -380,6 +380,7 @@ body:has(.wide){overflow:hidden}
  #lights .rocker:before{background:ButtonText}
 }
 </style>
+<script src="../../assets/playback.js"></script>
 </head>
 <body id="top">
 <header class="frame">
@@ -391,8 +392,8 @@ body:has(.wide){overflow:hidden}
   <section class="exhibition" aria-label="Watch the films">
     <div id="stage" class="suite">
       <div class="screen">
-        <video id="movie" src="Screen/When%20the%20Glass%20Wakes.mp4" muted playsinline controls preload="metadata" loop
-          poster="Posters/01%20Matins.jpg" aria-labelledby="work-title" aria-describedby="work-note"></video>
+        <video id="movie" muted playsinline controls preload="metadata" loop
+          poster="Posters/01%20Matins.jpg" aria-labelledby="work-title" aria-describedby="work-note"><source src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-complete.mp4" type="video/mp4"></video>
         <div id="problem" hidden><p role="alert">This film couldn’t play. <a id="direct" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4">Open the MP4</a></p></div>
       </div>
       <div class="controls">
@@ -425,12 +426,12 @@ body:has(.wide){overflow:hidden}
     </div>
     <nav class="choices" aria-label="Choose a film">
       <div class="feature-bar">
-        <a id="feature" data-src="Screen/When%20the%20Glass%20Wakes.mp4" href="Screen/When%20the%20Glass%20Wakes.mp4" data-duration="142" aria-current="true" aria-controls="movie"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Full film<span class="runtime">2:22</span></a>
+        <a id="feature" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-complete.mp4" href="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-complete.mp4" data-duration="142" aria-current="true" aria-controls="movie"><svg aria-hidden="true" class="icon play" viewBox="0 0 24 24"><path d="M5.5 3.2v17.6L20 12Z" stroke="none" fill="currentColor"/></svg><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Full film<span class="runtime">2:22</span></a>
         <a id="feature-file" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-complete.mp4" download aria-label="Download the full film" title="Download the full film"><svg aria-hidden="true" class="icon file" viewBox="0 0 24 24"><path d="M12 2.5v13M6 10l6 6 6-6M4 19v1.5h16V19"/></svg></a>
       </div>
       <div class="kicker"><svg aria-hidden="true" class="icon repeat" viewBox="0 0 24 24"><path d="M3 12V9a3 3 0 0 1 3-3h13M16 3l3 3-3 3m5 3v3a3 3 0 0 1-3 3H5m3 3-3-3 3-3"/></svg>Individual loops</div>
       <div class="films">
-        <a class="chapter" data-src="Screen/01%20Matins.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.mp4" data-poster="Posters/01%20Matins.jpg"
+        <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-01-matins.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.mp4" data-poster="Posters/01%20Matins.jpg"
             data-scene="Scenes/01%20Matins.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-01-matins.png" data-duration="34"
             data-title="Matins" data-note="The sun goes out. A little circle of flowers stays lit." data-number="01" data-start="0"
             aria-label="Loop 01, Matins, 0:34" aria-controls="movie">
@@ -438,7 +439,7 @@ body:has(.wide){overflow:hidden}
           <span class="legend"><span class="number">01 <span></span> 0:34</span>
           <span class="name">Matins</span></span>
         </a>
-        <a class="chapter" data-src="Screen/02%20Gold%20Thread.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.mp4" data-poster="Posters/02%20Gold%20Thread.jpg"
+        <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-02-gold-thread.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.mp4" data-poster="Posters/02%20Gold%20Thread.jpg"
             data-scene="Scenes/02%20Gold%20Thread.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-02-gold-thread.png" data-duration="30"
             data-title="Gold Thread" data-note="A wheel of tiny branches borrows a few seconds from the clock." data-number="02" data-start="28.5"
             aria-label="Loop 02, Gold Thread, 0:30" aria-controls="movie">
@@ -446,7 +447,7 @@ body:has(.wide){overflow:hidden}
           <span class="legend"><span class="number">02 <span></span> 0:30</span>
           <span class="name">Gold Thread</span></span>
         </a>
-        <a class="chapter" data-src="Screen/03%20Liquid%20Staircase.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.mp4" data-poster="Posters/03%20Liquid%20Staircase.jpg"
+        <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-03-liquid-staircase.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.mp4" data-poster="Posters/03%20Liquid%20Staircase.jpg"
             data-scene="Scenes/03%20Liquid%20Staircase.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-03-liquid-staircase.png" data-duration="32"
             data-title="Liquid Staircase" data-note="The steps come loose and the landing turns to water." data-number="03" data-start="55.75"
             aria-label="Loop 03, Liquid Staircase, 0:32" aria-controls="movie">
@@ -454,7 +455,7 @@ body:has(.wide){overflow:hidden}
           <span class="legend"><span class="number">03 <span></span> 0:32</span>
           <span class="name">Liquid Staircase</span></span>
         </a>
-        <a class="chapter" data-src="Screen/04%20Snapdragon.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.mp4" data-poster="Posters/04%20Snapdragon.jpg"
+        <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-04-snapdragon.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.mp4" data-poster="Posters/04%20Snapdragon.jpg"
             data-scene="Scenes/04%20Snapdragon.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-04-snapdragon.png" data-duration="28"
             data-title="Snapdragon" data-note="A mouthful of yellow. Then the flower bites down." data-number="04" data-start="85.25"
             aria-label="Loop 04, Snapdragon, 0:28" aria-controls="movie">
@@ -462,7 +463,7 @@ body:has(.wide){overflow:hidden}
           <span class="legend"><span class="number">04 <span></span> 0:28</span>
           <span class="name">Snapdragon</span></span>
         </a>
-        <a class="chapter" data-src="Screen/05%20The%20Thirteenth%20Color.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.mp4" data-poster="Posters/05%20The%20Thirteenth%20Color.jpg"
+        <a class="chapter" data-src="https://github.com/dk-notice/lumen/releases/download/screenings-08-41/33-when-the-glass-wakes-05-the-thirteenth-color.mp4" href="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.mp4" data-poster="Posters/05%20The%20Thirteenth%20Color.jpg"
             data-scene="Scenes/05%20The%20Thirteenth%20Color.foldscape" data-print="https://github.com/dk-notice/lumen/releases/download/prints-33-when-the-glass-wakes/33-when-the-glass-wakes-05-the-thirteenth-color.png" data-duration="32"
             data-title="The Thirteenth Color" data-note="A small dark opening slips away just as your eye catches up." data-number="05" data-start="111"
             aria-label="Loop 05, The Thirteenth Color, 0:32" aria-controls="movie">
@@ -593,7 +594,7 @@ body:has(.wide){overflow:hidden}
   }
   function playPause() {
     wanted = film.paused;
-    if (wanted && film.error) {
+    if (wanted && (film.error || !$("problem").hidden)) {
       $("problem").hidden = true;
       film.load();
     }
@@ -634,10 +635,9 @@ body:has(.wide){overflow:hidden}
     $("problem").hidden = true;
     seek.max = chosen.dataset.duration;
     $("duration").textContent = clock(Number(seek.max));
-    if (movie !== film.getAttribute("src")) {
+    if (movie !== filmSource(film)) {
       film.poster = choices[n].dataset.poster;
-      film.src = movie;
-      film.load();
+      setFilm(film, movie);
     }
     jump(start);
     if (update) address();
@@ -688,7 +688,7 @@ body:has(.wide){overflow:hidden}
   film.addEventListener("pause", status);
   film.addEventListener("seeked", progress);
   film.addEventListener("error", () => {
-    if (film.error) {
+    if (filmSource(film)) {
       $("problem").hidden = false;
       status();
     }
