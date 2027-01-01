@@ -579,5 +579,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side.mp4",
     "bytes": 119003429,
     "sha256": "6e3c51e10ac15c8c76a5f56e5bd218b2c76f5680c6acfcb11b58ea522ff15300"
+  },
+  "the-machinery-of-life/Screen/01 Ommatidia.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-01-ommatidia.mp4",
+    "bytes": 46606075,
+    "sha256": "95127868036f93bc09f3178b93b158ec3126c0bfbb9c056a70ea5abdb1b14f6f"
+  },
+  "the-machinery-of-life/Screen/02 Ember Pump.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-02-ember-pump.mp4",
+    "bytes": 74864380,
+    "sha256": "448e355a58d95282ac0beba3244a41c34899ffc3920d7eb9d5d0a43fdb46a800"
+  },
+  "the-machinery-of-life/Screen/03 Honey Lung.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-03-honey-lung.mp4",
+    "bytes": 167151878,
+    "sha256": "aec6ddf76800aebdf902e851fc35434ea4fb3597c4b40565d7824584c233fe82"
+  },
+  "the-machinery-of-life/Screen/04 Frost Antennae.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-04-frost-antennae.mp4",
+    "bytes": 111632201,
+    "sha256": "983c5bf64bbaddcc4ff564efd280dc26dc2ccf0b17af34c609f3dd28e3b1b0df"
+  },
+  "the-machinery-of-life/Screen/05 Memory Lattice.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-05-memory-lattice.mp4",
+    "bytes": 76283927,
+    "sha256": "078d7d590c9cc8570505acb181ba44db5c54f18d5aceb0e11c57c32ec4bfbd3e"
+  },
+  "the-machinery-of-life/Screen/06 The Escapement.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement.mp4",
+    "bytes": 48530606,
+    "sha256": "f507317d1ec7b46f78912b1a365b47aa3f549d9da92421cbe0b020be2da644cf"
   }
 }

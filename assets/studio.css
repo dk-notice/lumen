@@ -645,3 +645,15 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.worlds-within-worlds .heroart{height:clamp(248px,81vw,44svh);mask-image:none;margin-bottom:14px}
  .slide.worlds-within-worlds :is(h1,h2){font-size:clamp(40px,13.1vw,74px)}
 }
+
+.slide.the-machinery-of-life i{color:#efb467}
+.slide.the-machinery-of-life .heroart img{object-fit:cover;mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 62%,transparent 100%)}
+@media(min-width:791px){
+ .slide.the-machinery-of-life .heroart{width:61%;right:-5%;top:-5%;bottom:1%}
+ .slide.the-machinery-of-life .herotext p{max-width:22em}
+ .slide.the-machinery-of-life :is(h1,h2){font-size:clamp(43px,6.85vw,110px)}
+}
+@media(max-width:790px){
+ .slide.the-machinery-of-life .heroart{height:clamp(248px,77vw,44svh);mask-image:none;margin-bottom:14px}
+ .slide.the-machinery-of-life :is(h1,h2){font-size:clamp(34px,12.1vw,74px)}
+}

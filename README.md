@@ -20,6 +20,8 @@ For offline playback, [download the snapshot of collections 01–41](https://git
 
 [Collection 44 · Worlds Within Worlds](https://dk-notice.github.io/lumen/galleries/worlds-within-worlds/) follows six continuous camera flights through fixed fractals. The [offline gallery and scene pack](https://github.com/dk-notice/lumen/releases/tag/prints-44-worlds-within-worlds) include the six films, seven stills and editable timelines. Open the unzipped gallery’s `index.html` to watch all six in sequence.
 
+[Collection 45 · The Machinery of Life](https://dk-notice.github.io/lumen/galleries/the-machinery-of-life/) revisits the six sculptures in [The Living Machine](https://dk-notice.github.io/lumen/galleries/the-living-machine/). Choose **Original plates** to find the matching close-up in each film. The [offline edition and scene pack](https://github.com/dk-notice/lumen/releases/tag/prints-45-the-machinery-of-life) preserve all six flights and their editable timelines.
+
 The published site uses the root of `main`.
 
 The [early films and studies](https://github.com/dk-notice/lumen/releases/tag/films-and-studies-04-06-16) include the six original exports from *The Second Pulse*, *The Escapement* from *The Living Machine* and all eight early landscapes from *Rift*. Choose **Compare** in *Rift* to download a study alongside its final print. The [picture book PDF](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/the-tide-at-the-windowsill.pdf) is in the archive too.

@@ -653,5 +653,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-06-the-other-side-screen.mp4",
     "bytes": 36529550,
     "sha256": "5be084279aa8786dd17e72eec4fee37874f6e9d641add906a7715cb92bda4db4"
+  },
+  "the-machinery-of-life/Screen/01 Ommatidia.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-01-ommatidia-screen.mp4",
+    "bytes": 13890546,
+    "sha256": "ff5155f60fee73492e166e7b1ed81de7f2003c1e84dcb7d08320804a7e9c4883"
+  },
+  "the-machinery-of-life/Screen/02 Ember Pump.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-02-ember-pump-screen.mp4",
+    "bytes": 24144648,
+    "sha256": "14a954585bca712b7d566207b0b8ff91ef896374928cc98b01c52812ad123996"
+  },
+  "the-machinery-of-life/Screen/03 Honey Lung.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-03-honey-lung-screen.mp4",
+    "bytes": 50299004,
+    "sha256": "6c36a5c1a20e904cb5b325bc509d0bd4d8d052d909b3a2d2bd3a0e56096f758a"
+  },
+  "the-machinery-of-life/Screen/04 Frost Antennae.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-04-frost-antennae-screen.mp4",
+    "bytes": 40810845,
+    "sha256": "6e9cca213a251be0373249353f6f59c1a181003d2c6de4918057d482ff37d889"
+  },
+  "the-machinery-of-life/Screen/05 Memory Lattice.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-05-memory-lattice-screen.mp4",
+    "bytes": 25536587,
+    "sha256": "b3e6e5df46be2304e5aab8c5c99ea3fe239822d5a1a53ba7dc13aa01e40b4611"
+  },
+  "the-machinery-of-life/Screen/06 The Escapement.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement-screen.mp4",
+    "bytes": 14841194,
+    "sha256": "15fdefa3b3f9608a402873d92164521c2ab319663738e86de06561d9b58e112f"
   }
 }

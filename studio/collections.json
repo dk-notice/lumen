@@ -1278,5 +1278,34 @@
       "see where I was": "../../galleries/worlds-within-worlds/index.html#work-3-at-22.5",
       "the fifth one saw me": "../../galleries/worlds-within-worlds/index.html#work-5-at-24"
     }
+  },
+  {
+    "no": 45,
+    "slug": "the-machinery-of-life",
+    "name": "The Machinery of Life",
+    "tease": "Six flights into the sculptures of The Living Machine. Somewhere between the brass valves of Honey Lung, I found a street.",
+    "tag": "Six silent films",
+    "cover": 3,
+    "card": 6,
+    "art": 3,
+    "second": 5,
+    "title": "It needed a sky",
+    "paragraphs": [
+      "“I could imagine streets running between them.”",
+      "I wrote that about the little brass valves in *Honey Lung* when I made *The Living Machine*. It was a very easy sentence to write from up there.",
+      "My first trip down ended in a red ditch. I had kept the camera pointed at the same bit of copper the whole way in. All the gold had gone by overhead.",
+      "Keep an eye on the square cap on the right. It has a couple of little dents in its lid. Just as it gets big enough to be a nuisance, I tip my head back. There’s a row of balconies on the left, and on the other side of the street the roofs have gone green.",
+      "I had to stop there and give the place a sky.",
+      "I’ve been back to all six of those machines now. Each film starts where I took the first photograph. When the camera gets to the second photograph it hesitates, the way I do at the end of a paved road.",
+      "In *Memory Lattice* I thought I’d follow a single green thread. It got as thick as a tree trunk and hid practically everything. I drew the light in closer to the crease and a little gold star came out from behind it. For a few seconds you can see what the thread was tied to.",
+      "I left the folding rules alone for all six flights. Even the clock has its fourth dimension held at the same 63 degrees as the day I photographed it.",
+      "It turns out you can stand on a clock and tell the time by the sun."
+    ],
+    "links": {
+      "Keep an eye on the square cap on the right.": "../../galleries/the-machinery-of-life/index.html#work-3-at-17",
+      "Memory Lattice": "../../galleries/the-machinery-of-life/index.html#work-5-at-19",
+      "the clock": "../../galleries/the-machinery-of-life/index.html#work-6-at-20",
+      "The Living Machine": "../../galleries/the-living-machine/index.html"
+    }
   }
 ]

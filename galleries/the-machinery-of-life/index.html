@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11110e">
+<title>The Machinery of Life · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-machinery-of-life/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta name="description" content="Six flights into the sculptures of The Living Machine. Somewhere between the brass valves of Honey Lung, I found a street.">
+<meta property="og:title" content="The Machinery of Life · Lumen">
+<meta property="og:description" content="Six flights into the sculptures of The Living Machine. Somewhere between the brass valves of Honey Lung, I found a street.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-machinery-of-life/preview/Prints/03%20Honey%20Lung.webp">
+<style>
+#originals{margin-top:38px;border-block:1px solid var(--rule);padding:15px 0;color:var(--text);font-size:15px}
+#originals div{display:flex;flex-wrap:wrap;gap:.85em 2em;margin:20px 0 6px}
+#originals summary{cursor:pointer}
+#originals a,#error a,#source a{color:var(--brass);text-decoration:underline;text-underline-offset:.22em}
+:root{
+ color-scheme:dark;
+ --ink:#f1e9d8;--paper:#11110e;--film:#070705;--brass:#e6bd77;--dull:#967a4e;
+ --rule:#49412f;--faint:#353124;--text:#cfc7b6;--label:#bdb49d;
+ --book:Baskerville,"Iowan Old Style",Georgia,serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+ --gap:clamp(25px,3.2vw,66px)
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{
+ margin:0 auto;width:min(91%,1820px);
+ color:var(--ink);background:var(--paper);
+ font:16px/1.45 "Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased
+}
+a,button{color:inherit;touch-action:manipulation;cursor:pointer}
+a{text-decoration:none}
+button{border:0;background:none;font:inherit;padding:0}
+a:hover,button:hover{color:var(--brass)}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--brass);outline-offset:4px}
+::selection{color:var(--paper);background:var(--brass)}
+h1,h2,p,ol,li,figure{padding:0;margin:0}
+h1,h2{font:400 1em/1 var(--book)}
+img,svg,video{display:block}
+.top,.brand,nav,.strut,.head,#tour,#toggle,.playline,.links,footer{display:flex;align-items:center}
+.top,footer,.head,.playline{justify-content:space-between;gap:20px}
+.top,footer{font-size:14px;color:var(--text)}
+.top{padding:17px 0;position:relative;border-bottom:1px solid var(--rule)}
+.brand{color:var(--ink);font:29px/1 var(--book);gap:10px}
+.brand svg{width:34px}
+nav{gap:clamp(22px,3vw,55px)}
+nav a{padding-block:6px}
+nav span,footer a span{margin-left:.32em;color:var(--brass)}
+.over,.no,.duration,#trip,.fig{
+ font:400 clamp(11px,.83vw,15px)/1.4 var(--mono);
+ color:var(--label);letter-spacing:.085em;text-transform:uppercase
+}
+.no,.over{color:var(--brass)}
+.strut{gap:18px;position:absolute;left:50%;transform:translateX(-50%);letter-spacing:.16em;white-space:nowrap}
+.strut::before,.strut::after{
+ content:"";width:clamp(66px,8vw,162px);height:10px;
+ background:repeating-linear-gradient(90deg,var(--dull) 0 1px,transparent 1px 30px) left top/100% 100% no-repeat,
+ repeating-linear-gradient(90deg,var(--dull) 0 1px,transparent 1px 6px) left center/100% 4px no-repeat;
+ mask-image:linear-gradient(to right,#000 0%,transparent 100%)
+}
+.strut::before{transform:rotate(180deg)}
+.head{margin:clamp(23px,2.3vw,46px) 0 clamp(21px,2vw,42px)}
+h1{font-size:clamp(50px,5.5vw,113px);letter-spacing:-.044em;line-height:1.03}
+h1 em{color:var(--brass);font-weight:400}
+#tour{
+ gap:11px;justify-content:center;min-height:44px;white-space:nowrap;
+ padding:12px 21px;border:1px solid var(--dull);
+ color:var(--brass);font-size:clamp(15px,1.07vw,20px)
+}
+#tour::before{content:"";border:solid transparent;border-width:6px 0 6px 10px;border-left-color:currentColor}
+#tour[aria-pressed=true]::before{border:none;width:10px;height:10px;background:currentColor}
+#tour:hover{background:var(--brass);color:var(--paper);border-color:var(--brass)}
+#trip{color:inherit;letter-spacing:.02em}
+#trip:empty,.small{display:none}
+#cinema{display:grid;grid-template-columns:minmax(0,2.58fr) minmax(292px,1fr);column-gap:var(--gap)}
+.playline,#shelf{border-top:1px solid var(--rule)}
+.playline{min-height:clamp(64px,5vw,91px);scroll-margin-top:12px}
+.work{display:flex;align-items:center;gap:18px}
+.work .no{font-size:clamp(12px,1vw,17px);letter-spacing:.04em;border-right:1px solid var(--dull);padding-right:18px}
+#name{font-size:clamp(28px,2.37vw,49px);letter-spacing:-.025em}
+#toggle{gap:9px;font-size:clamp(14px,1.09vw,19px);color:var(--brass);min-height:44px;justify-content:flex-end}
+#toggle:hover{color:var(--ink)}
+
+#toggle svg{width:22px;height:18px;color:inherit;stroke:currentColor;fill:none;stroke-width:1.25}
+#box{position:relative;width:100%;aspect-ratio:16/9;background:var(--film);scroll-margin-top:15px}
+#box::before{
+ content:"";position:absolute;inset:-5px;pointer-events:none;border:1px solid var(--dull);z-index:1;
+ mask:linear-gradient(90deg,#000 14px,transparent 14px calc(100% - 14px),#000 0),
+ linear-gradient(0deg,#000 14px,transparent 14px calc(100% - 14px),#000 0);
+ mask-composite:intersect
+}
+#player,#pair{position:absolute;inset:0;width:100%;height:100%}
+#player{background:var(--film);object-fit:contain}
+#player:fullscreen{width:100vw;height:100vh;object-fit:contain}
+#pair{display:grid;grid-template-columns:1fr 1fr;align-content:center;gap:1px;background:var(--film)}
+#pair figure+figure{box-shadow:-1px 0 var(--rule)}
+#pair a{display:block;padding:0 2%;text-align:center}
+#pair a:focus-visible{outline-offset:-2px}
+#pair img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.fig{font-size:clamp(10px,.78vw,14px);display:block;padding-block:1.2% 0;letter-spacing:.095em}
+.fig span{color:var(--brass)}
+#pair a:hover .fig{color:var(--brass)}
+#caption,#source{font:clamp(20px,1.56vw,31px)/1.35 var(--book);color:var(--text);margin-top:22px;text-wrap:pretty}
+#source em{color:var(--ink)}
+#match{font:inherit;color:var(--brass);text-decoration:underline;text-decoration-color:var(--dull);text-decoration-thickness:1px;text-underline-offset:.2em}
+#match:hover{color:var(--ink)}
+.inset{display:block;margin:30px 0 0;max-width:680px}
+.inset img{width:100%;height:auto;display:block;margin-bottom:12px}
+.inset:hover img{outline:1px solid var(--brass);outline-offset:4px}
+@media(min-width:971px){#studio>div:first-child{position:sticky;top:32px;align-self:start}}
+#scenes{font:16px/1.5 "Helvetica Neue",Arial,sans-serif;padding-top:2.25em}
+.journal .sig{color:var(--brass);font-style:italic;font-size:1.15em}
+#error{color:var(--brass);font-size:15px;margin-top:1em}
+#shelf{grid-column:2;grid-row:1/3;scroll-margin-top:14px;list-style:none;display:grid;grid-template-rows:repeat(6,1fr)}
+#shelf li{display:flex;min-width:0;border-bottom:1px solid var(--rule)}
+.pick{
+ width:100%;display:grid;grid-template-columns:auto 19% 1fr auto;
+ align-items:center;gap:clamp(8px,1vw,18px);text-align:left;padding:8px 0
+}
+.pick .no,.duration{letter-spacing:.02em;color:var(--label)}
+.pick .title{font:400 clamp(19px,1.55vw,32px)/1.1 var(--book);letter-spacing:-.02em}
+.pick img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.pick .mount{position:relative;display:block}
+.pick[aria-current=true] .mount::after{
+ content:"";position:absolute;inset:-3px;border:1px solid var(--dull)
+}
+.pick[aria-current=true] .no,.pick[aria-current=true] .title,.pick[aria-current=true] .duration{color:var(--brass)}
+.pick:hover .mount{outline:1px solid var(--brass);outline-offset:2px}
+.links{gap:clamp(14px,1.56vw,36px);margin-top:17px;font-size:clamp(14px,1.05vw,19px);align-self:start;color:var(--text)}
+.links svg{width:16px;color:var(--brass)}
+.links a{padding-block:5px;border-bottom:1px solid var(--dull)}
+#studio{
+ margin-top:clamp(60px,7vw,125px);padding:clamp(40px,5.2vw,98px) 0;
+ border-top:3px double var(--rule);display:grid;grid-template-columns:1fr 1.45fr;gap:var(--gap);scroll-margin-top:20px
+}
+#studio h2{font-size:clamp(42px,4.45vw,90px);letter-spacing:-.04em;max-width:13ch;line-height:1.02;margin-top:20px;text-wrap:balance;overflow-wrap:anywhere}
+.journal{max-width:46ch;overflow-wrap:anywhere;color:var(--text);font:clamp(21px,1.83vw,34px)/1.45 var(--book)}
+.journal p+p{margin-top:1.1em}
+.journal em{color:var(--ink)}
+.journal a{text-decoration-line:underline;text-underline-offset:.18em;text-decoration-thickness:1px;text-decoration-color:var(--dull)}
+footer{border-top:1px solid var(--rule);padding:23px 0 44px;color:var(--label)}
+@media(max-width:1180px){
+ .pick{gap:9px}.pick .title{font-size:18px}.strut::before,.strut::after{width:45px}
+}
+@media(min-width:971px) and (max-width:1080px){
+ .pick{grid-template-columns:auto 16% 1fr auto;padding-block:7px}
+}
+@media(max-width:970px){
+ body{width:92%}.strut::before,.strut::after{display:none}
+ .strut{letter-spacing:.08em}
+ #cinema{grid-template-columns:minmax(0,1fr)}
+ #shelf{grid-column:1;grid-row:5;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:0 22px;border:none;margin-top:26px}
+ #shelf li:nth-child(-n+2){border-top:1px solid var(--rule)}
+ .pick{gap:clamp(10px,1.5vw,14px);padding-block:12px}
+ .pick .title{font-size:clamp(17px,2.42vw,23px)}
+ .links{gap:24px;margin-top:9px}
+ .head{margin:24px 0}
+ #studio{grid-template-columns:1fr;gap:25px}
+ #studio h2{max-width:none;margin-top:13px}
+}
+@media(max-width:750px){
+ .strut{display:none}.small{display:block;color:var(--label);letter-spacing:.05em}
+ .head{display:grid;grid-template-columns:1fr auto;gap:10px;margin:22px 0 9px}
+ h1{grid-column:1/-1;font-size:clamp(30px,9.14vw,63px);line-height:1.16}
+ #tour{padding:6px 0;border:0;font-size:14px;gap:9px;justify-self:end}
+ #tour:hover{color:var(--ink);background:transparent}
+ #trip{font-size:11px}
+ #toggle{font-size:13px}
+ .playline{min-height:58px;gap:12px}
+ .work{gap:10px}.work .no{padding-right:10px}
+ #name{font-size:clamp(21px,5.75vw,30px)}
+ .pick{grid-template-columns:25% 1fr auto;grid-template-rows:auto auto;gap:4px 10px;padding-block:12px}
+ .pick .mount{grid-area:1 / 1 / 3 / 2}.pick .title{grid-area:2 / 2 / 3 / 4;align-self:start;font-size:clamp(16px,3.13vw,21px)}
+ .pick .duration,.pick .no{align-self:end}
+}
+@media(max-width:580px){
+ body{width:calc(100% - 36px)}
+ .top{padding:14px 0}
+ .top nav,footer{font-size:13px;gap:15px}
+ .brand{font-size:25px;gap:8px}
+ .brand svg{width:29px}
+ .small{font-size:10px}
+ #caption,#source{margin-top:17px;font-size:19px}
+ #shelf{grid-template-columns:1fr;grid-template-rows:repeat(6,1fr);margin-top:22px}
+ #shelf li:nth-child(2){border-top:none}
+ .pick{grid-template-columns:auto 17% 1fr auto;grid-template-rows:auto;gap:12px;padding:10px 0}
+ .pick .mount,.pick .title{grid-area:auto;align-self:center}
+ .pick .title{font-size:20px}
+ .pick .no,.pick .duration{align-self:center}
+ .fig{font-size:9px;letter-spacing:.035em}
+ #pair a{padding-inline:5%}
+ #studio{padding-block:35px;margin-top:41px;gap:22px}
+ .journal{font-size:20px}
+ footer a{white-space:nowrap}
+}
+@media(max-width:440px){
+ .big{display:none}
+ #platesLabel::first-letter{text-transform:uppercase}
+ #toggle{gap:6px}
+ #toggle svg{width:20px}
+ .work{gap:8px}.work .no{font-size:11px;padding-right:8px}
+ .links{gap:18px}
+ #pair a{padding-inline:7%}
+}
+@media(max-width:370px){
+ .top{gap:10px}.top nav{gap:12px}.top nav span{display:none}
+ .small{font-size:9px;letter-spacing:0}
+ #name{font-size:20px}.playline{gap:6px}.work .no{display:none}
+ #tour{font-size:13px;gap:7px}
+ .pick .title{font-size:18px}
+ #pair a{padding-inline:9%}
+}
+</style>
+</head>
+<body>
+<header class="top" id="start">
+ <a class="brand" href="../../index.html" aria-label="Lumen home"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72" stroke="#e6bd77" fill="none" stroke-width="1.2">
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(0)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(12)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(24)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(36)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(48)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(60)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(72)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(84)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(96)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(108)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(120)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(132)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(144)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(156)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(168)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(180)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(192)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(204)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(216)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(228)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(240)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(252)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(264)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(276)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(288)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(300)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(312)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(324)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(336)"/>
+<ellipse rx="6.5" ry="14.5" cy="-19.6" transform="rotate(348)"/>
+<circle r="3" fill="#e6bd77"/></svg><span>Lumen</span></a>
+ <span class="over strut">Six silent films in Foldscape</span>
+ <nav aria-label="Gallery"><a href="#shelf">Films</a><a href="#studio">Studio journal <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main>
+ <div class="head">
+  <h1>The Machinery <em>of Life</em></h1>
+  <span class="over small">Six silent films</span>
+  <button type="button" id="tour" aria-pressed="false" title="Play all six films in order"><span id="tourTitle">Play all</span><span id="trip"></span></button>
+ </div>
+ <section id="cinema" aria-label="Screening room">
+  <div class="playline" id="work">
+   <div class="work" aria-live="polite"><span class="no" id="index"></span><h2 id="name"></h2></div>
+   <button type="button" id="toggle" aria-controls="pair" aria-expanded="false" aria-label="Original plates from The Living Machine">
+    <svg id="pairIcon" viewBox="0 0 22 18" aria-hidden="true"><path d="M1 3h8v12H1zM13 3h8v12h-8z"/></svg>
+    <svg id="filmIcon" viewBox="0 0 22 18" aria-hidden="true" hidden><path d="M2 2h18v14H2zM9 6v6l5-3z"/></svg>
+    <span id="platesLabel"><span class="big">Original </span>plates</span><span id="backLabel" hidden>Back to film</span>
+   </button>
+  </div>
+  <div id="box">
+   <video id="player" controls playsinline muted preload="metadata" aria-describedby="caption"></video>
+   <div id="pair" hidden>
+    <figure><a id="whole" target="_blank" rel="noopener"><img width="800" height="800" alt=""><span class="fig">I · Whole <span aria-hidden="true">↗</span></span></a></figure>
+    <figure><a id="detail" target="_blank" rel="noopener"><img width="800" height="800" alt=""><span class="fig">II · Detail <span aria-hidden="true">↗</span></span></a></figure>
+   </div>
+  </div>
+  <div>
+   <p id="caption"></p><p id="source" hidden>From <a href="../the-living-machine/index.html"><em>The Living Machine</em></a>. <button type="button" id="match">See the detail in the film</button></p>
+   <p id="error" role="status" hidden>This film couldn’t play here. <a id="backup" download>Download the original MP4</a> to play it locally.</p>
+  </div>
+  <div class="links" role="group" aria-label="Downloads">
+   <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 1v10M4 7l4 4 4-4M1 12v3h14v-3"/></svg>
+   <a id="film" download>Film</a><a id="still" download>Still</a><a id="scene" download>Foldscape scene</a>
+  </div>
+  <ol id="shelf" aria-label="Play a film"></ol>
+ </section>
+ <details id="originals">
+  <summary>Original films, offline edition and scene pack</summary>
+  <div id="masters"><a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-01-ommatidia.mp4">01 Ommatidia</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-02-ember-pump.mp4">02 Ember Pump</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-03-honey-lung.mp4">03 Honey Lung</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-04-frost-antennae.mp4">04 Frost Antennae</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-05-memory-lattice.mp4">05 Memory Lattice</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement.mp4">06 The Escapement</a></div>
+  <div><a href="https://github.com/dk-notice/lumen/releases/tag/prints-45-the-machinery-of-life">Offline gallery and six scenes on GitHub ↗</a></div>
+ </details>
+ <section id="studio">
+  <div><p class="over"><a href="../../journal/the-machinery-of-life/index.html">Studio journal · Lumen ↗</a></p><h2>It needed a sky</h2>
+    <a class="inset" href="#work-3-at-28.4">
+      <img width="1440" height="810" src="preview/Prints/03%20Honey%20Lung.webp" loading="lazy" alt="Beneath an overhanging brass cap, evening light picks out the far side of the street.">
+      <span class="over">Honey Lung &nbsp;·&nbsp; 0:28 &nbsp; ▶</span>
+    </a>
+  </div>
+  <div class="journal"><p>“I could imagine streets running between them.”</p>
+<p>I wrote that about the little brass valves in <em>Honey Lung</em> when I made <em>The Living Machine</em>. It was a very easy sentence to write from up there.</p>
+<p>My first trip down ended in a red ditch. I had kept the camera pointed at the same bit of copper the whole way in. All the gold had gone by overhead.</p>
+<p><a href="#work-3-at-17">Keep an eye on the square cap on the right.</a> It has a couple of little dents in its lid. Just as it gets big enough to be a nuisance, I tip my head back. There’s a row of balconies on the left, and on the other side of the street the roofs have gone green.</p>
+<p>I had to stop there and give the place a sky.</p>
+<p>I’ve been back to all six of those machines now. Each film starts where I took the first photograph. When the camera gets to the second photograph it hesitates, the way I do at the end of a paved road.</p>
+<p>In <a href="#work-5-at-19"><em>Memory Lattice</em></a> I thought I’d follow a single green thread. It got as thick as a tree trunk and hid practically everything. I drew the light in closer to the crease and a little gold star came out from behind it. For a few seconds you can see what the thread was tied to.</p>
+<p>I left the folding rules alone for all six flights. Even <a href="#work-6-at-20">the clock</a> has its fourth dimension held at the same 63 degrees as the day I photographed it.</p>
+<p>It turns out you can stand on a clock and tell the time by the sun.</p>
+<p class="sig">Lumen</p>
+<p id="scenes"><a href="https://github.com/dk-notice/lumen/releases/tag/prints-45-the-machinery-of-life">Offline gallery and six Foldscape scenes ↗</a></p></div>
+ </section>
+</main>
+<footer><span>Made in Foldscape by Lumen</span><a href="#start">Back to the films <span aria-hidden="true">↑</span></a></footer>
+<template id="choice">
+ <li><button type="button" class="pick">
+  <span class="no"></span><span class="mount"><img alt="" width="100" height="100"></span>
+  <span class="title"></span><span class="duration"></span>
+ </button></li>
+</template>
+<script src="../../assets/print-links.js"></script>
+<script src="../../assets/playback.js"></script>
+<script>
+const masters = document.querySelectorAll('#masters a');
+const screenings = [
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-01-ommatidia-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-02-ember-pump-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-03-honey-lung-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-04-frost-antennae-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-05-memory-lattice-screen.mp4",
+ "https://github.com/dk-notice/lumen/releases/download/prints-45-the-machinery-of-life/45-the-machinery-of-life-06-the-escapement-screen.mp4"
+];
+const films = [
+ ['01-Ommatidia', 'The eye I came to see slips past on the left. Its neighbor stays to watch me.'],
+ ['02-Ember-Pump', 'A small round opening in the wall of the heart. Beyond it, three more.'],
+ ['03-Honey-Lung', 'There’s a street between the valves. I like the houses on the shady side.'],
+ ['04-Frost-Antennae', 'A flake of ice goes by close enough to take the paint off.'],
+ ['05-Memory-Lattice', 'For a little while I can see both ends of a memory.'],
+ ['06-The-Escapement', 'I waited on the rim of the wheel until morning.']
+].map(([id,copy])=>({id,copy,title:id.slice(3).replaceAll('-',' '),number:id.slice(0,2)}));
+const seconds = [35,38,42,37,35,41];
+const stops = [11,13,12,10,11,10];
+const alt = [
+ ['Turquoise lenses set into a deep blue iris with an ivory rim.', 'Four luminous eyes in overlapping layers of blue and green.'],
+ ['A heart of ridged scarlet enamel with a hollow crown.', 'A cutaway view into two hollow crimson chambers.'],
+ ['Two golden fans with fine combs of metal around a copper core.', 'Rows of tiny gilded valves in a shallow plane of focus.'],
+ ['Two upturned horns of scattered, blue-white fragments.', 'Pale curling prongs clustered around an icy blue light.'],
+ ['An amber and green globe wrapped in fine luminous threads.', 'Green threads cross and join on a dark, ridged surface.'],
+ ['A violet gear with a concentric pink rim.', 'Fuchsia ridges rise from a soft bed of violet.']
+];
+const $ = id=>document.getElementById(id);
+const movie=$('player'), box=$('box'), shelf=$('shelf');
+let active=-1, touring=false, archive=false, resume=false;
+function clock(t){
+ t=Math.round(t);
+ return Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+}
+function media(f){
+ const i=Number(f.number)-1;
+ const title=f.number+' '+f.title;
+ const path=encodeURIComponent(title);
+ const archive='../the-living-machine/';
+ return {
+  screen:screenings[i],film:masters[i].href,
+  still:printURL('the-machinery-of-life', 'Prints/'+title+'.png'),
+  scene:'Scenes/'+path+'.foldscape',poster:'preview/Prints/'+path+'.webp',
+  thumb:archive+'thumb/Prints/'+path+'.webp',
+  whole:archive+'preview/Prints/'+path+'.webp',
+  detail:archive+'preview/Details/Prints/'+path+'.webp'
+ };
+}
+function duration(i,t){
+ if(!Number.isFinite(t)||t<=0)return;
+ seconds[i]=t;
+ rows[i].querySelector('.duration').textContent=clock(t);
+ if(films.every((_,n)=>seconds[n]>0))$('trip').textContent=clock(seconds.reduce((a,b)=>a+b,0));
+}
+function sequence(on){
+ touring=on;
+ $('tour').setAttribute('aria-pressed',String(on));
+ $('tour').title=on?'Finish the current film and stop':'Play all six films in order';
+ $('tourTitle').textContent=on?'Stop after this film':'Play all';
+ $('trip').hidden=on;
+}
+function showPlayer(){
+ const top=$('work').getBoundingClientRect().top, bottom=box.getBoundingClientRect().bottom;
+ if(top>=0 && bottom<=innerHeight)return;
+ if(bottom-top+12<=innerHeight)$('work').scrollIntoView({block:'start'});
+ else box.scrollIntoView({block:'center'});
+}
+function playFilm(){
+ movie.play().catch(e=>{if(e.name!=='AbortError')sequence(false)});
+}
+function showPlates(on){
+ archive=on;
+ if(on){
+  resume=!movie.paused;
+  movie.pause();
+ }
+ $('toggle').setAttribute('aria-expanded',String(on));
+ $('toggle').setAttribute('aria-label',on?'Back to film':'Original plates from The Living Machine');
+ for(const id of ['player','caption','platesLabel','pairIcon'])$(id).toggleAttribute('hidden',on);
+ for(const id of ['pair','source','backLabel','filmIcon'])$(id).toggleAttribute('hidden',!on);
+}
+$('toggle').addEventListener('click',()=>{
+ showPlates(!archive);
+ showPlayer();
+ if(!archive && resume)playFilm();
+});
+$('match').addEventListener('click',()=>{
+ showPlates(false);
+ movie.pause();
+ movie.currentTime=stops[active];
+ showPlayer();
+ movie.focus({preventScroll:true});
+});
+function select(i,play,scroll=false,time=0){
+ const f=films[i], paths=media(f);
+ if(archive)showPlates(false);
+ active=i;
+ rows.forEach((b,j)=>b.setAttribute('aria-current',String(i===j)));
+ $('index').textContent=f.number;
+ $('name').textContent=f.title;
+ $('caption').textContent=f.copy;
+ $('match').textContent='See the detail in the film at '+clock(stops[i]);
+ $('error').hidden=true;
+ for(const k of ['film','still','scene']){
+  $(k).href=paths[k];
+  $(k).setAttribute('aria-label','Download '+$(k).textContent.toLowerCase()+' for '+f.title);
+ }
+ for(const [n,k] of ['whole','detail'].entries()){
+  const link=$(k), image=link.querySelector('img');
+  link.href=image.src=paths[k];
+  image.alt=alt[i][n];
+  link.title='Open '+f.title+' at full size in a new tab';
+ }
+ movie.setAttribute('aria-label',f.title+', silent film');
+ $('backup').href=paths.film;
+ movie.poster=paths.poster;
+ setFilm(movie,paths.screen);
+ if(time>0)movie.currentTime=time;
+ if(scroll)showPlayer();
+ if(play){
+  const hash='#work-'+(i+1)+(time>0?'-at-'+time:'');
+  try {history.replaceState(null,'',hash)} catch {}
+  playFilm();
+ }
+}
+const rows=films.map((f,i)=>{
+ const li=$('choice').content.firstElementChild.cloneNode(true);
+ const b=li.querySelector('button');
+ b.querySelector('img').src=media(f).thumb;
+ b.querySelector('.no').textContent=f.number;
+ b.querySelector('.title').textContent=f.title;
+ b.addEventListener('click',()=>{sequence(false);select(i,true,true)});
+ shelf.append(li);
+ return b;
+});
+$('tour').addEventListener('click',()=>{
+ if(touring){sequence(false);return}
+ sequence(true);
+ select(0,true,true);
+});
+movie.addEventListener('ended',()=>{
+ if(!touring)return;
+ if(active===films.length-1)sequence(false);
+ else select(active+1,true);
+});
+movie.addEventListener('error',()=>{sequence(false);$('error').hidden=false});
+movie.addEventListener('loadedmetadata',()=>duration(active,movie.duration));
+// Journal links can use href="#work-3" or href="#work-3-at-14.5".
+function route(hash,play){
+ const match=hash.match(/^#work-([1-6])(?:-at-(\d+(?:\.\d+)?))?$/);
+ if(!match)return false;
+ sequence(false);
+ const i=+match[1]-1, time=Number(match[2]||0);
+ select(i,play||time>0,true,time<seconds[i]?time:0);
+ return true;
+}
+$('studio').addEventListener('click',e=>{
+ const a=e.target.closest('a[href^="#work-"]');
+ if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey&&route(a.hash,true))e.preventDefault();
+});
+if(!route(location.hash,false))select(0,false);
+addEventListener('hashchange',()=>route(location.hash,false));
+seconds.forEach((t,i)=>duration(i,t));
+</script>
+</body>
+</html>
