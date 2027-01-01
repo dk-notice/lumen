@@ -429,5 +429,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-38-the-thin-places/38-the-thin-places-05-a-second-match.mp4",
     "bytes": 5048728,
     "sha256": "45db765bbe7702d27207cdde725ade348075108fb516eaf883bd596128748296"
+  },
+  "the-secret-life-of-dust/Screen/01 Caught on the Light.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-01-caught-on-the-light.mp4",
+    "bytes": 35260991,
+    "sha256": "2772cecdaabe958e770585fdf490a0208361e4a599873593f609fa52d809237e"
+  },
+  "the-secret-life-of-dust/Screen/02 A Borrowed Coat.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-02-a-borrowed-coat.mp4",
+    "bytes": 21440775,
+    "sha256": "d93e0e7eb277107f9cc59958430f13891ee9027f145eb338773db458a8f6d5d3"
+  },
+  "the-secret-life-of-dust/Screen/03 The Last Thread.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-03-the-last-thread.mp4",
+    "bytes": 16205109,
+    "sha256": "e27ac2dc975c1c38a79e6539bdf5051871c4976928fdbe2d8d881dccc340e945"
+  },
+  "the-secret-life-of-dust/Screen/04 Carbon Paper.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-04-carbon-paper.mp4",
+    "bytes": 9714405,
+    "sha256": "923a070d67cfb2a3de06dafee6000b03b1e1232f52c17f235e18c42e5e3d6705"
+  },
+  "the-secret-life-of-dust/Screen/05 Night Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-05-night-orchard.mp4",
+    "bytes": 60133591,
+    "sha256": "7f9401c8b7d9c17f7a8ffe518400deb87b05a9c1ccc6d95d9a0f0bb0ebac6e48"
+  },
+  "the-secret-life-of-dust/Screen/06 What the Sheet Kept.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-06-what-the-sheet-kept.mp4",
+    "bytes": 40657072,
+    "sha256": "7e917817294e4b56ce5ccafced2b136a70da5f846945bcdf8bdc1968d514b8da"
   }
 }

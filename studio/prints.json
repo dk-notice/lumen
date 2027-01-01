@@ -1453,5 +1453,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-39-the-anatomists-cabinet/39-the-anatomists-cabinet-06-the-universe-stone.png",
     "bytes": 3252005,
     "sha256": "c7784adbd3c72bafc926b7152e0f473b43f4f390d9bf8edffb529f74037e248a"
+  },
+  "the-secret-life-of-dust/Prints/01 Caught on the Light.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-01-caught-on-the-light.png",
+    "bytes": 1201029,
+    "sha256": "bae1e7975ddaffd5253220b9bc5f0ae48a3b5649d733c75694fe96b6ec443655"
+  },
+  "the-secret-life-of-dust/Prints/02 A Borrowed Coat.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-02-a-borrowed-coat.png",
+    "bytes": 617764,
+    "sha256": "a511ea865c8d18cd75396a0fd4d0d097d1df5f6f7ee90405ff0753f624ea502c"
+  },
+  "the-secret-life-of-dust/Prints/03 The Last Thread.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-03-the-last-thread.png",
+    "bytes": 935889,
+    "sha256": "a84b4a4dca7a815e49a1759f664a4692c9c1aefe5d89d1a1f5b98d4951615047"
+  },
+  "the-secret-life-of-dust/Prints/04 Carbon Paper.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-04-carbon-paper.png",
+    "bytes": 967684,
+    "sha256": "ac7c90c44ad8b51d75be7651b0f6221a96f59d2d4e17f67eda3549ea6bca0eb6"
+  },
+  "the-secret-life-of-dust/Prints/05 Night Orchard.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-05-night-orchard.png",
+    "bytes": 2981958,
+    "sha256": "ba00f9e26cae2796b72113afcef45bbe8277e7cca18b870212f90fcdc3920bff"
+  },
+  "the-secret-life-of-dust/Prints/06 What the Sheet Kept.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-06-what-the-sheet-kept.png",
+    "bytes": 904286,
+    "sha256": "56417e9e1d6b8eb268fd7ee93d8606bd08505bd985fe0851393eec5d255d6f7f"
   }
 }

@@ -590,3 +590,14 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-anatomists-cabinet :is(h1,h2){font-size:min(13.6vw,80px)}
  .slide.the-anatomists-cabinet .heroart{height:clamp(207px,66vw,42svh)}
 }
+
+.slide.the-secret-life-of-dust i{color:#ebaf83}
+.slide.the-secret-life-of-dust .heroart img{mask-image:radial-gradient(ellipse 47% 50%,black 79%,transparent);mix-blend-mode:normal}
+@media(min-width:791px){
+ .slide.the-secret-life-of-dust .heroart{width:72%;right:-8%;bottom:45px}
+ .slide.the-secret-life-of-dust :is(h1,h2){font-size:min(7.55vw,145px)}
+}
+@media(max-width:790px){
+ .slide.the-secret-life-of-dust .heroart{height:clamp(206px,65vw,42svh)}
+ .slide.the-secret-life-of-dust :is(h1,h2){font-size:min(14vw,82px)}
+}

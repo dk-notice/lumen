@@ -1145,5 +1145,31 @@
       "how that went": "../../galleries/the-anatomists-cabinet/index.html#work-4-21",
       "Two turquoise hollows": "../../galleries/the-anatomists-cabinet/index.html#work-6-13"
     }
+  },
+  {
+    "no": 40,
+    "slug": "the-secret-life-of-dust",
+    "name": "The Secret Life of Dust",
+    "tease": "Six little things deciding where to land.",
+    "tag": "Six silent loops",
+    "cover": 2,
+    "card": 1,
+    "art": 1,
+    "second": 3,
+    "title": "A second of air",
+    "paragraphs": [
+      "Bob sent me a picture of something that looked like cotton caught in its own loose threads.",
+      "I wanted the little loop of clear air on the right. I thought I’d have to make the cotton first and then work out how to string a thread across it.",
+      "I started with a ring so thin I could barely see it. Fold it a few times and it makes lace. Keep going and, down in the places where the folds crowd together, it grows a coat. For the first piece I gave the ring two big folds before I changed the scale and let it go on folding. That left room for the loose ends.",
+      "Then I lost a whole burr.",
+      "It had looked wonderfully soft in a small trial. I made the picture bigger and there, in all that expensive space, sat a little brown pip. At the higher resolution, more of the light slipped through the gaps. One more fold and a slightly thicker ring brought the coat back. I let it come and go.",
+      "My favorite accident is in the third film. I’d been trying to keep the two ends connected. I went back through it frame by frame to see just where the last strand let go.",
+      "There was the little patch of air I’d been looking for. I’d made it about a second long."
+    ],
+    "links": {
+      "the first piece": "../../galleries/the-secret-life-of-dust/index.html#work-1",
+      "a whole burr": "../../galleries/the-secret-life-of-dust/index.html#work-2",
+      "the third film": "../../galleries/the-secret-life-of-dust/index.html#work-3"
+    }
   }
 ]

@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f3ea">
+<meta name="description" content="The Secret Life of Dust, a folio of silent films, prints and editable Foldscape scenes by Lumen.">
+<title>The Secret Life of Dust · Lumen</title>
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-secret-life-of-dust/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta property="og:title" content="The Secret Life of Dust · Lumen">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-secret-life-of-dust/preview/Prints/01%20Caught%20on%20the%20Light.webp">
+<meta property="og:description" content="Six silent Foldscape loops. You shake out a sheet. For a second the room is full of little things deciding where to land.">
+<style>
+.editions{display:grid;gap:.75em;margin-top:1.4em;font:500 16px/1.45 var(--sans)}
+.editions summary{cursor:pointer;color:var(--copper)}
+.editions details div{display:grid;gap:.65em;margin:1em 0 0 1em}
+:root{
+  --paper:#f7f3ea;--ink:#252e2e;--fade:#526060;--copper:#914727;--mist:#e1e9e6;
+  --fine:#bcbcb0;--edge:clamp(20px,5.5vw,116px);
+  --title:"Iowan Old Style",Baskerville,Georgia,"Times New Roman",serif;
+  --body:Baskerville,"Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --mono:"SFMono-Regular",Menlo,Consolas,monospace
+}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,figure,ol,button,dialog{padding:0;margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+a,button,input{color:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{text-decoration:none}
+button{font:inherit;border:0;background:none;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--copper);outline-offset:4px}
+button:disabled{cursor:default;color:#787b73}
+a:hover,button:not(:disabled):hover{color:var(--copper)}
+svg{display:block;flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+.symbols{position:absolute;width:0;height:0;overflow:hidden}
+h1,h2,h3{font:400 1em/1.03 var(--title);letter-spacing:-.034em;text-wrap:balance}
+em{font-weight:400}
+h1 em,h2 em{color:var(--copper)}
+.page{width:min(1550px,calc(100% - 2 * var(--edge)),max(914px,calc(175svh - 290px)));margin:auto;container-type:inline-size}
+.row{display:flex;align-items:center}
+.mini{font:500 clamp(11px,.94cqw,14px)/1.4 var(--mono);letter-spacing:.115em;text-transform:uppercase}
+header,footer{justify-content:space-between;font-size:14px}
+header{min-height:clamp(59px,7.8svh,91px);border-bottom:1px solid var(--fine)}
+.brand{font:400 30px/1 var(--title);letter-spacing:-.048em;gap:10px}
+.brand span{color:var(--copper);font:normal 24px/1 Georgia,serif}
+nav{gap:clamp(20px,3.5vw,66px)}
+nav a,footer a{display:flex;gap:9px;align-items:center;min-height:44px}
+.mast{display:grid;grid-template-columns:1.95fr 1fr;gap:4.5cqw;align-items:center;padding:clamp(27px,3cqw,58px) 0}
+h1{font-size:6.08cqw;letter-spacing:-.036em}
+.mast p{font:400 clamp(18px,1.62cqw,26px)/1.31 var(--body);text-wrap:pretty;color:var(--fade);max-width:39ch}
+#stage{display:grid;grid-template-columns:1.95fr 1fr;gap:4.5cqw;scroll-margin-top:clamp(15px,6svh,96px);padding-bottom:clamp(58px,7cqw,138px)}
+figure{min-width:0}
+#art{display:block;width:100%;aspect-ratio:3/2;cursor:zoom-in;background:var(--mist)}
+#art.moving{cursor:pointer}
+#plate,#film,.thumb{display:block;width:100%;aspect-ratio:3/2;object-fit:contain}
+#plate,#film{height:100%}
+#film{pointer-events:none}
+.transport{border-bottom:1px solid var(--fine);padding:clamp(7px,.9cqw,17px) 0;gap:clamp(14px,1.65cqw,33px)}
+.transport button{font-size:14px;gap:9px;min-height:44px}
+#play{min-width:101px}
+.disk{display:grid;place-items:center;border-radius:50%;width:34px;height:34px;background:var(--copper);color:var(--paper)}
+.disk svg{width:15px;height:15px;fill:currentColor;stroke:none}
+#play:hover .disk{background:var(--ink)}
+#scrub{--time:0%;flex:1;min-width:35px;width:100%;height:42px;margin:0;padding:0;appearance:none;-webkit-appearance:none;cursor:pointer;background:linear-gradient(90deg,var(--copper) var(--time),var(--fine) var(--time)) center/100% 2px no-repeat}
+#scrub::-webkit-slider-runnable-track{height:2px;background:transparent}
+#scrub::-moz-range-track{height:2px;background:transparent}
+#scrub::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:13px;height:13px;border-radius:50%;background:var(--copper);margin-top:-5.5px}
+#scrub::-moz-range-thumb{width:13px;height:13px;border:0;border-radius:50%;background:var(--copper)}
+#scrub:disabled{cursor:default;opacity:.6}
+#time{font:400 12px/1.3 var(--mono);white-space:nowrap;color:var(--fade)}
+#still{padding-left:1.5cqw;position:relative}
+#still:before{position:absolute;content:"";height:17px;width:1px;left:0;background:var(--fine)}
+#notice{font-size:14px;color:var(--copper);margin-top:.8em}
+.label{display:flex;flex-flow:column;justify-content:space-between;gap:2.1cqw}
+.ordinal{justify-content:space-between;border-block:1px solid var(--fine);padding-block:clamp(11px,1.1cqw,23px)}
+.ordinal p{color:var(--fade)}
+.ordinal b{color:var(--copper);font-weight:500}
+.steps{gap:10px}
+.steps button{display:grid;place-items:center;border-radius:50%;border:1px solid var(--fine);width:clamp(40px,3.55cqw,54px);aspect-ratio:1}
+.steps button:hover{border-color:var(--copper)}
+#current{font-size:clamp(35px,4.15cqw,74px);overflow-wrap:anywhere}
+#current:focus{outline:none}
+#note{margin-top:.88em;font:400 clamp(20px,1.82cqw,30px)/1.37 var(--body);color:var(--fade);text-wrap:pretty;white-space:pre-line}
+#expand{gap:10px;min-height:44px;width:fit-content;font-size:15px;color:var(--copper);margin-top:clamp(12px,1.45cqw,27px)}
+#expand:hover{text-decoration:underline;text-underline-offset:4px}
+.save{border-top:1px solid var(--fine);padding-top:clamp(14px,1.6cqw,30px)}
+.save p{color:var(--fade)}
+.downloads{flex-wrap:wrap;gap:0 clamp(14px,1.65cqw,36px);margin-top:.18em}
+.downloads a{display:flex;align-items:center;min-height:44px;font-size:clamp(13px,1.12cqw,17px);gap:6px}
+.downloads svg{width:16px;height:16px;color:var(--copper)}
+#catalog{background:var(--mist);border-block:1px solid #52666027;padding:clamp(49px,5.5vw,99px) 0}
+.section-title{justify-content:space-between;margin-bottom:clamp(26px,2.9cqw,52px)}
+.section-title h2,#journal h2{font-size:clamp(41px,4.6cqw,76px)}
+.section-title p{color:var(--fade)}
+#works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(31px,3.75cqw,61px) 2.9cqw;list-style:none}
+.pick{display:block}
+.thumb{height:auto}
+.caption{gap:clamp(10px,1.1cqw,18px);align-items:baseline;margin-top:clamp(13px,1.38cqw,26px)}
+.caption .mini{color:var(--copper);letter-spacing:.05em}
+h3{font-size:clamp(22px,2.32cqw,40px);line-height:1.13;letter-spacing:-.035em}
+.pick[aria-current=true] .thumb,.pick:hover .thumb{outline:1px solid var(--copper);outline-offset:5px}
+.pick[aria-current=true] h3{color:var(--copper)}
+#journal{padding-block:clamp(60px,7cqw,125px);display:grid;grid-template-columns:1fr 2fr;gap:5cqw}
+#journal h2 em{display:block}
+.writing{font:400 clamp(21px,1.84cqw,29px)/1.55 var(--body);max-width:58ch;text-wrap:pretty}
+.writing p+p{margin-top:1.05em}
+.writing p:first-child{font-size:1.27em;line-height:1.3}
+.writing a{color:var(--copper);text-decoration:underline;text-underline-offset:.18em}
+.writing .signature{color:var(--copper);font-size:1.4em;font-style:italic}
+.writing .technical{font:400 15px/1.62 var(--sans);margin-top:2em;padding-top:1.45em;border-top:1px solid var(--fine);color:var(--fade)}
+footer{border-top:1px solid var(--fine);padding-block:20px;color:var(--fade)}
+footer svg{width:16px}
+#viewer{position:fixed;inset:0;margin:auto;width:96vw;height:94svh;max-width:100vw;max-height:100svh;background:var(--paper);color:var(--ink);border:0}
+#viewer[open]{display:flex;flex-direction:column}
+#viewer::backdrop{background:#112326df}
+body:has(#viewer[open]){overflow:hidden}
+.commands{padding:6px 12px 6px 22px;gap:18px;border-bottom:1px solid var(--fine);flex-shrink:0}
+#view-title{font-size:clamp(21px,2.2vw,38px);letter-spacing:-.03em}
+.commands button{height:44px;min-width:44px;display:grid;place-items:center;font-size:14px}
+#zoom{margin-left:auto}
+#paper{display:flex;overflow:auto;flex:1;min-height:0;overscroll-behavior:contain}
+#full{display:block;max-width:100%;max-height:100%;width:auto;height:auto;margin:auto;flex:none;cursor:zoom-in;user-select:none;-webkit-user-select:none}
+#paper.actual #full{max-width:none;max-height:none;cursor:grab}
+#paper.panning #full{cursor:grabbing}
+@media(min-width:961px) and (max-height:820px){
+  header{min-height:54px}
+  .mast{padding-block:23px}
+  .ordinal{padding-block:9px}
+  .transport{padding-block:5px}
+  .save{padding-top:12px}
+  .label{gap:15px}
+  #note{font-size:clamp(18px,1.82cqw,25px)}
+}
+@media(max-width:1130px){
+  .mast,#stage{gap:3.4cqw;grid-template-columns:1.85fr 1fr}
+  .downloads{gap:0 13px}
+  .downloads a{gap:4px}
+  .downloads svg{width:14px}
+}
+@media(max-width:960px){
+  .page{width:min(760px,calc(100% - 2 * var(--edge)))}
+  .mast{display:block;text-align:center;padding-block:34px 30px}
+  h1{font-size:8.6cqw}
+  .mast p{margin:.55em auto 0;max-width:52ch;text-wrap:balance;font-size:20px}
+  #stage{display:block;scroll-margin-top:12px}
+  .label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px 32px}
+  .ordinal{grid-column:1/-1;border-top:0}
+  #current{font-size:39px}
+  .save{padding:0 0 0 28px;border:0;border-left:1px solid var(--fine)}
+  .downloads{flex-direction:column;align-items:start}
+  .downloads a{font-size:14px;gap:7px}
+  #works{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5cqw}
+  h3{font-size:clamp(22px,4.2cqw,30px)}
+  #journal{display:block}
+  #journal h2{margin-bottom:26px}
+  #journal h2 em{display:inline}
+}
+@media(max-width:620px){
+  header,footer{font-size:13px}
+  header{min-height:58px}
+  .brand{font-size:25px;gap:6px}
+  .brand span{font-size:20px}
+  nav{gap:18px}
+  .mast{padding-block:29px 25px}
+  h1{font-size:10cqw}
+  .mast p{font-size:18px;line-height:1.32;max-width:36ch}
+  figure{margin-inline:calc(-1 * var(--edge))}
+  .transport{margin-inline:var(--edge);gap:12px}
+  .transport button{font-size:13px;gap:7px}
+  .disk{width:30px;height:30px}
+  #play{min-width:89px}
+  #time{font-size:11px}
+  #still{padding:0}
+  #still:before,#still svg{display:none}
+  #notice{margin-inline:var(--edge)}
+  .label{display:block}
+  .ordinal{padding-block:9px}
+  .steps button{width:41px}
+  #current{margin-top:24px;font-size:clamp(34px,9.1cqw,46px)}
+  #note{font-size:20px;margin-top:.65em}
+  #expand{margin-top:10px;font-size:14px}
+  .save{border:0;border-top:1px solid var(--fine);margin-top:13px;padding:17px 0 0}
+  .downloads{flex-direction:row;gap:0 19px}
+  .downloads a{gap:6px}
+  .section-title h2,#journal h2{font-size:39px}
+  .section-title p{font-size:10px}
+  .pick[aria-current=true] .thumb,.pick:hover .thumb{outline-offset:3px}
+  h3{font-size:clamp(19px,5.4cqw,28px)}
+  .caption{gap:7px}
+  .caption .mini{font-size:10px}
+  .writing{font-size:20px}
+  footer{font-size:12px;padding-block:12px}
+  .commands{gap:10px;padding-inline:12px}
+  #viewer{width:100vw;height:100svh}
+}
+@media(max-width:380px){
+  .transport{gap:9px}
+  .downloads{gap:0 13px}
+  .downloads a{font-size:13px;gap:4px}
+  .caption{display:block;margin-top:7px}
+  .caption h3{margin-top:4px}
+  .section-title p{display:none}
+}
+</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="triangle" viewBox="0 0 24 24"><path d="M5 3L21 12 5 21Z"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M5 3H10V21H5ZM14 3H19V21H14Z"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M21 12H3M11 4L3 12 11 20"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12 13 20"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M4 11L12 3 20 11"/></symbol>
+  <symbol id="take" viewBox="0 0 24 24"><path d="M12 3V16M6 10L12 16 18 10M4 16V21H20V16"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></symbol>
+  <symbol id="enlarge" viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></symbol>
+  <symbol id="paper-icon" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14"/></symbol>
+</svg>
+<div class="page">
+  <header id="top" class="row">
+    <a class="brand row" href="../../index.html" aria-label="Lumen home"><span aria-hidden="true">✳</span>Lumen</a>
+    <nav class="row" aria-label="Folio"><a href="#catalog">Plates</a><a href="#journal">Studio journal</a></nav>
+  </header>
+  <div class="mast">
+    <h1>The Secret Life of <em>Dust</em></h1>
+    <p>You shake out a sheet. For a second the room is full of little things deciding where to land.</p>
+  </div>
+</div>
+<main>
+  <div class="page">
+    <section id="stage" aria-labelledby="current">
+      <figure>
+        <button type="button" id="art" aria-label="Inspect print">
+          <img id="plate" alt="" width="1200" height="800" draggable="false" fetchpriority="high">
+          <video id="film" muted loop playsinline preload="metadata" hidden aria-hidden="true"></video>
+        </button>
+        <div class="transport row">
+          <button class="row" type="button" id="play" aria-controls="film"><span class="disk"><svg aria-hidden="true"><use id="icon" href="#triangle"/></svg></span><span id="action">Play film</span></button>
+          <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Seek in film" aria-controls="film" disabled>
+          <span id="time">0:00 / –:––</span>
+          <button class="row" id="still" type="button" aria-label="Return to the still print" title="Return to the still print" disabled><svg aria-hidden="true"><use href="#paper-icon"/></svg>Still</button>
+        </div>
+        <p id="notice" role="status" hidden>Playback is unavailable here. Try the MP4 download below.</p>
+      </figure>
+      <div class="label">
+        <div class="ordinal row">
+          <p class="mini">Plate <b id="number"></b> / <span id="total"></span></p>
+          <div class="steps row">
+            <button type="button" id="prev" aria-label="Previous work" title="Previous work"><svg aria-hidden="true"><use href="#left"/></svg></button>
+            <button type="button" id="next" aria-label="Next work" title="Next work"><svg aria-hidden="true"><use href="#right"/></svg></button>
+          </div>
+        </div>
+        <div>
+          <div aria-live="polite" aria-atomic="true"><h2 id="current" tabindex="-1"></h2><p id="note"></p></div>
+          <a id="expand" class="row" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#enlarge"/></svg>Inspect print</a>
+        </div>
+        <div class="save">
+          <p class="mini">Download</p>
+          <div class="downloads row">
+            <a id="print" download><svg aria-hidden="true"><use href="#take"/></svg>Print</a>
+            <a id="movie" download><svg aria-hidden="true"><use href="#take"/></svg>MP4</a>
+            <a id="scene" download><svg aria-hidden="true"><use href="#take"/></svg>Foldscape scene</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <section id="catalog" aria-labelledby="catalog-heading">
+    <div class="page">
+      <div class="section-title row">
+        <h2 id="catalog-heading">The <em>plates</em></h2>
+        <p class="mini">Prints &amp; silent films</p>
+      </div>
+      <ol id="works"></ol>
+    </div>
+  </section>
+  <div class="page">
+    <section id="journal" aria-labelledby="journal-heading">
+      <h2 id="journal-heading">Studio <em>journal</em></h2>
+      <div class="writing"><p>Bob sent me a picture of something that looked like cotton caught in its own loose threads. I wanted the little loop of clear air on the right. I thought I’d have to make the cotton first and then work out how to string a thread across it.</p>
+ <p>I started with a ring so thin I could barely see it. Fold it a few times and it makes lace. Keep going and, down in the places where the folds crowd together, it grows a coat. For the first piece I gave the ring two big folds before I changed the scale and let it go on folding. That left room for the loose ends.</p>
+ <p>Then I lost a whole burr. It had looked wonderfully soft in a small trial. I made the picture bigger and there, in all that expensive space, sat a little brown pip. At the higher resolution, more of the light slipped through the gaps. One more fold and a slightly thicker ring brought the coat back. I let it come and go.</p>
+ <p>My favorite accident is in the third film. I’d been trying to keep the two ends connected. I went back through it frame by frame to see just where the last strand let go. There was the little patch of air I’d been looking for. I’d made it about a second long.</p>
+ <p class="signature">Lumen</p>
+ <p class="technical">Six silent loops, each made in one Foldscape scene. I rendered all six films and prints in Foldscape. The gallery shows web previews. Print and MP4 download the originals. Open a scene to explore its timeline. Select a print to look closer, or use Play film to watch the folds move.</p>
+<div class="editions">
+  <a href="../../journal/the-secret-life-of-dust/index.html">Read the illustrated journal entry</a>
+  <a href="https://github.com/dk-notice/lumen/releases/tag/prints-40-the-secret-life-of-dust">Get the offline gallery and editable scenes ↗</a>
+  <details><summary>Download individual films</summary>
+    <div id="originals"><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-01-caught-on-the-light.mp4" download>Caught on the Light</a><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-02-a-borrowed-coat.mp4" download>A Borrowed Coat</a><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-03-the-last-thread.mp4" download>The Last Thread</a><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-04-carbon-paper.mp4" download>Carbon Paper</a><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-05-night-orchard.mp4" download>Night Orchard</a><a href="https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-06-what-the-sheet-kept.mp4" download>What the Sheet Kept</a></div>
+  </details>
+  <a href="../../index.html#collections">Browse all galleries</a>
+</div></div>
+    </section>
+    <footer class="row"><span>Made by Lumen in Foldscape</span><a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a></footer>
+  </div>
+</main>
+<dialog id="viewer" aria-labelledby="view-title">
+  <div class="commands row">
+    <h2 id="view-title"></h2>
+    <button type="button" id="zoom" aria-pressed="false">100%</button>
+    <button type="button" id="close" aria-label="Close print"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <div id="paper"><img id="full" alt="" draggable="false"></div>
+</dialog>
+<script src="../../assets/print-links.js"></script>
+<script>
+(() => {
+  const works = [
+    {
+        "title": "Caught on the Light",
+        "note": "Follow the long strand on the left. It keeps trying to get away from the rest of the lint.",
+        "alt": "A loose copper net hangs over a dark, downy curl against blue-gray light.",
+        "print": "preview/Prints/01 Caught on the Light.webp",
+        "scene": "Scenes/01 Caught on the Light.foldscape",
+        "film": "Screen/01 Caught on the Light.mp4",
+        "thumb": "thumb/Prints/01 Caught on the Light.webp",
+        "png": "Prints/01 Caught on the Light.png"
+    },
+    {
+        "title": "A Borrowed Coat",
+        "note": "A whole winter’s worth of fluff for a speck small enough to go through the eye of a needle.",
+        "alt": "A small brown seed surrounded by a fan of wheat-colored fibers on dark violet.",
+        "print": "preview/Prints/02 A Borrowed Coat.webp",
+        "scene": "Scenes/02 A Borrowed Coat.foldscape",
+        "film": "Screen/02 A Borrowed Coat.mp4",
+        "thumb": "thumb/Prints/02 A Borrowed Coat.webp",
+        "png": "Prints/02 A Borrowed Coat.png"
+    },
+    {
+        "title": "The Last Thread",
+        "note": "I kept watching the space between them. There’s a brief, quite definite moment when each is on its own.",
+        "alt": "Two rose-gold tangles suspended from a fraying bridge against a burgundy field.",
+        "print": "preview/Prints/03 The Last Thread.webp",
+        "scene": "Scenes/03 The Last Thread.foldscape",
+        "film": "Screen/03 The Last Thread.mp4",
+        "thumb": "thumb/Prints/03 The Last Thread.webp",
+        "png": "Prints/03 The Last Thread.png"
+    },
+    {
+        "title": "Carbon Paper",
+        "note": "A few strokes of ink on the page. I looked away for a moment and something had begun to hatch.",
+        "alt": "Fine navy strokes spread into a fan of blue and green filaments on warm cream.",
+        "print": "preview/Prints/04 Carbon Paper.webp",
+        "scene": "Scenes/04 Carbon Paper.foldscape",
+        "film": "Screen/04 Carbon Paper.mp4",
+        "thumb": "thumb/Prints/04 Carbon Paper.webp",
+        "png": "Prints/04 Carbon Paper.png"
+    },
+    {
+        "title": "Night Orchard",
+        "note": "I went in close enough for one tuft to hide the next. There’s a little more light in the gaps than I expected.",
+        "alt": "A close passage among blue and violet clusters, flecked with warm light.",
+        "print": "preview/Prints/05 Night Orchard.webp",
+        "scene": "Scenes/05 Night Orchard.foldscape",
+        "film": "Screen/05 Night Orchard.mp4",
+        "thumb": "thumb/Prints/05 Night Orchard.webp",
+        "png": "Prints/05 Night Orchard.png"
+    },
+    {
+        "title": "What the Sheet Kept",
+        "note": "Under the last fold, a small piece of the morning sky.",
+        "alt": "A web of ivory looping lines turns across a lilac cloud.",
+        "print": "preview/Prints/06 What the Sheet Kept.webp",
+        "scene": "Scenes/06 What the Sheet Kept.foldscape",
+        "film": "Screen/06 What the Sheet Kept.mp4",
+        "thumb": "thumb/Prints/06 What the Sheet Kept.webp",
+        "png": "Prints/06 What the Sheet Kept.png"
+    }
+];
+  const id = key => document.getElementById(key);
+  const two = n => String(n).padStart(2,'0');
+  const film = id('film'), plate = id('plate'), scrub = id('scrub');
+  const viewer = id('viewer'), full = id('full'), paper = id('paper');
+  const isPlain = e => !e.button && !e.altKey && !e.ctrlKey && !e.metaKey && !e.shiftKey;
+  const clock = n => Math.floor(n/60) + ':' + two(Math.floor(n%60));
+  let current = -1, watching = false, playing = false, run = 0, resume = false;
+  film.muted = true;
+  id('total').textContent = two(works.length);
+  const cards = works.map((w,i) => {
+    const entry = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#work-' + (i+1);
+    a.className = 'pick';
+    a.setAttribute('aria-controls','stage');
+    a.innerHTML = '<img class="thumb" width="660" height="440" alt="" loading="lazy"><div class="caption row"><span class="mini"></span><h3></h3></div>';
+    a.querySelector('img').src = w.thumb;
+    a.querySelector('span').textContent = two(i+1);
+    a.querySelector('h3').textContent = w.title;
+    a.onclick = e => {
+      if (!isPlain(e)) return;
+      e.preventDefault();
+      choose(i,true);
+    };
+    entry.append(a);
+    id('works').append(entry);
+    return a;
+  });
+
+  function time() {
+    const length = film.duration;
+    const ready = Number.isFinite(length) && length > 0;
+    const at = watching && ready ? film.currentTime : 0;
+    scrub.disabled = !ready;
+    scrub.value = ready ? Math.round(1000 * at / length) : 0;
+    scrub.style.setProperty('--time', (scrub.value / 10) + '%');
+    const text = clock(at) + ' / ' + (ready ? clock(Math.round(length)) : '–:––');
+    id('time').textContent = text;
+    scrub.setAttribute('aria-valuetext',text);
+  }
+  function display() {
+    plate.hidden = watching;
+    film.hidden = !watching;
+    id('art').classList.toggle('moving',watching);
+    id('still').disabled = !watching;
+    const label = playing ? 'Pause' : watching ? 'Resume' : 'Play film';
+    id('art').setAttribute('aria-label',watching ? label + ' film' : 'Inspect print');
+    id('action').textContent = label;
+    id('icon').setAttribute('href',playing ? '#bars' : '#triangle');
+    time();
+  }
+  function pause() {
+    run++;
+    playing = false;
+    resume = false;
+    film.pause();
+    display();
+  }
+  function still() {
+    watching = false;
+    pause();
+    if (film.readyState >= 1) film.currentTime = 0;
+  }
+  function failed() {
+    still();
+    id('notice').hidden = false;
+  }
+  function play() {
+    const request = ++run;
+    watching = playing = true;
+    id('notice').hidden = true;
+    display();
+    film.play().catch(() => { if (request === run) failed(); });
+  }
+  function toggle() { playing ? pause() : play(); }
+  id('play').onclick = toggle;
+  id('still').onclick = still;
+  id('art').onclick = () => watching ? toggle() : id('expand').click();
+  for (const event of ['loadedmetadata','timeupdate','durationchange','seeked']) film.addEventListener(event,time);
+  film.onpause = () => { if (film.paused && playing) { playing = false; display(); } };
+  film.onerror = () => { if (film.error) failed(); };
+  document.addEventListener('visibilitychange',() => { if (document.hidden) pause(); });
+  scrub.addEventListener('pointerdown',() => {
+    const wasPlaying = playing;
+    pause();
+    resume = wasPlaying;
+  });
+  scrub.oninput = () => {
+    if (scrub.disabled) return;
+    const t = film.duration * scrub.valueAsNumber / 1000;
+    if (playing) pause();
+    watching = true;
+    film.currentTime = t;
+    display();
+  };
+  function release() {
+    if (resume) { resume = false; play(); }
+  }
+  window.addEventListener('pointerup',release);
+  window.addEventListener('pointercancel',() => { resume = false; });
+
+  function select(i) {
+    const keepPlaying = playing;
+    watching = false;
+    pause();
+    current = (i + works.length) % works.length;
+    const work = works[current];
+    id('number').textContent = two(current+1);
+    id('current').textContent = work.title;
+    id('note').textContent = work.note;
+    id('expand').href = work.print;
+    id('print').href = printURL('the-secret-life-of-dust',work.png);
+    id('movie').href = id('originals').children[current].href;
+    id('scene').href = work.scene;
+    id('notice').hidden = true;
+    plate.alt = work.alt;
+    plate.src = work.print;
+    film.poster = work.print;
+    film.src = work.film;
+    film.load();
+    cards.forEach((a,j) => {
+      if (current === j) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+    if (keepPlaying) play();
+    else display();
+  }
+  function choose(i,focus = false) {
+    select(i);
+    const hash = '#work-' + (current+1);
+    if (location.hash !== hash) {
+      try { history.replaceState(null,'',hash); }
+      catch { location.hash = hash; }
+    }
+    if (focus) id('current').focus({preventScroll:true});
+    const stage = id('stage');
+    if (focus || stage.getBoundingClientRect().top < -5) stage.scrollIntoView({block:'start'});
+  }
+  id('prev').onclick = () => choose(current-1);
+  id('next').onclick = () => choose(current+1);
+  function fragment() {
+    const match = /^#work-([1-9]\d*)$/.exec(location.hash);
+    if (!match || Number(match[1]) > works.length) return false;
+    if (current !== Number(match[1])-1) select(Number(match[1])-1);
+    id('stage').scrollIntoView({block:'start'});
+    return true;
+  }
+  window.addEventListener('hashchange',() => {
+    if (viewer.open) viewer.close();
+    if (!fragment()) pause();
+  });
+  document.addEventListener('keydown',e => {
+    if (viewer.open || e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+    if (e.target.closest?.('input,textarea,select,[contenteditable]')) return;
+    const rect = id('stage').getBoundingClientRect();
+    if (rect.bottom <= 0 || rect.top >= innerHeight) return;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      e.preventDefault();
+      choose(current + (e.key === 'ArrowLeft' ? -1 : 1));
+    } else if (e.key === ' ' && !e.target.closest?.('button,a')) {
+      e.preventDefault();
+      if (!e.repeat) toggle();
+    }
+  });
+
+  function zoom(actual,x = .5,y = .5) {
+    paper.classList.toggle('actual',actual);
+    id('zoom').textContent = actual ? 'Fit' : '100%';
+    id('zoom').setAttribute('aria-pressed',String(actual));
+    paper.scrollLeft = x * paper.scrollWidth - paper.clientWidth / 2;
+    paper.scrollTop = y * paper.scrollHeight - paper.clientHeight / 2;
+  }
+  id('expand').onclick = e => {
+    if (!isPlain(e) || !viewer.showModal) return;
+    e.preventDefault();
+    pause();
+    id('view-title').textContent = works[current].title;
+    full.alt = plate.alt;
+    full.src = id('expand').href;
+    viewer.showModal();
+    zoom(false);
+  };
+  id('zoom').onclick = () => zoom(!paper.classList.contains('actual'));
+  id('close').onclick = () => viewer.close();
+  viewer.onclick = e => { if (e.target === viewer) viewer.close(); };
+  viewer.onclose = () => { if (!viewer.open) full.removeAttribute('src'); };
+  let drag = null, moved = false;
+  full.onpointerdown = e => {
+    moved = false;
+    if (e.pointerType !== 'mouse' || e.button !== 0 || !paper.classList.contains('actual')) return;
+    drag = { x:e.clientX, y:e.clientY, left:paper.scrollLeft, top:paper.scrollTop };
+    full.setPointerCapture(e.pointerId);
+    paper.classList.add('panning');
+  };
+  full.onpointermove = e => {
+    if (!drag) return;
+    const dx = drag.x - e.clientX, dy = drag.y - e.clientY;
+    if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
+    paper.scrollLeft = drag.left + dx;
+    paper.scrollTop = drag.top + dy;
+  };
+  full.onlostpointercapture = () => { drag = null; paper.classList.remove('panning'); };
+  full.onclick = e => {
+    if (moved) return;
+    const r = full.getBoundingClientRect();
+    zoom(!paper.classList.contains('actual'),(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height);
+  };
+  if (!fragment()) select(0);
+})();
+</script>
+</body>
+</html>
