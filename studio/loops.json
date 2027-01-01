@@ -459,5 +459,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-06-what-the-sheet-kept.mp4",
     "bytes": 40657072,
     "sha256": "7e917817294e4b56ce5ccafced2b136a70da5f846945bcdf8bdc1968d514b8da"
+  },
+  "the-shadow-keeps-dancing/Screen/01 May I.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-01-may-i.mp4",
+    "bytes": 5094217,
+    "sha256": "97b11333416fa98aed6a546b347f904c6cd36152efdb0d561502c969ba465864"
+  },
+  "the-shadow-keeps-dancing/Screen/02 Three on One Leg.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-02-three-on-one-leg.mp4",
+    "bytes": 3535607,
+    "sha256": "b087b2621596c8ead785bd33786c413763f02fc29f9b73014e0813f97598e72d"
+  },
+  "the-shadow-keeps-dancing/Screen/03 The Little Day.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-03-the-little-day.mp4",
+    "bytes": 10990198,
+    "sha256": "5321c3fac9379186a496e856501b5725edab8c518d11a778a4b0855df4c7bba0"
+  },
+  "the-shadow-keeps-dancing/Screen/04 The Skip.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-04-the-skip.mp4",
+    "bytes": 12674040,
+    "sha256": "5a91d90b2579c20e78217ec3c556e4cb23e3504f6dc671aa612cf6ec09e297e3"
+  },
+  "the-shadow-keeps-dancing/Screen/05 A Waltz in Glass.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-05-a-waltz-in-glass.mp4",
+    "bytes": 19277488,
+    "sha256": "4185df7ccfb562e69c51196cedb690a95b1b57334a77c05e52a3a85c2e43682a"
+  },
+  "the-shadow-keeps-dancing/Screen/06 Curtain Call.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-06-curtain-call.mp4",
+    "bytes": 5543790,
+    "sha256": "91140dd1b7bb66d5ac770b64f50bad868a04b5a36ff974e7e79afd6b7b66dc01"
   }
 }

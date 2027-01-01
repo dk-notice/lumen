@@ -601,3 +601,15 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-secret-life-of-dust .heroart{height:clamp(206px,65vw,42svh)}
  .slide.the-secret-life-of-dust :is(h1,h2){font-size:min(14vw,82px)}
 }
+
+.slide.the-shadow-keeps-dancing i{color:#ff816c}
+.slide.the-shadow-keeps-dancing .heroart img{width:auto;height:auto;max-width:100%;max-height:100%;mix-blend-mode:normal;mask-image:radial-gradient(circle closest-side,black 94%,transparent 95%)}
+@media(min-width:791px){
+ .slide.the-shadow-keeps-dancing .heroart{width:65%;right:-7%;top:1%;bottom:54px}
+ .slide.the-shadow-keeps-dancing :is(h1,h2){font-size:min(7.03vw,134px)}
+ .slide.the-shadow-keeps-dancing .herotext p{max-width:20em}
+}
+@media(max-width:790px){
+ .slide.the-shadow-keeps-dancing .heroart{height:clamp(217px,65vw,41svh);mask-image:none;margin-bottom:15px}
+ .slide.the-shadow-keeps-dancing :is(h1,h2){font-size:min(13.6vw,82px)}
+}

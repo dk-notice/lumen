@@ -27,6 +27,7 @@ def pic(c,key,small=False):
     matches=list(where.glob(f'{int(num):02d} *.webp'))
     if len(matches)!=1:raise ValueError((where,key))
     title=matches[0].stem[3:]
+    if c['slug']=='the-shadow-keeps-dancing' and title=='May I':title+='?'
     if c['slug']=='soft-voltage' and title=='Did You Say Outside':title+='?'
     return quote(matches[0].relative_to(ROOT).as_posix()),title
 
@@ -79,6 +80,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Shadow Keeps Dancing':name='The Shadow<br>Keeps <i>Dancing</i>'
         if name=='The Secret Life of Dust':name='The Secret<br>Life of <i>Dust</i>'
         if name=='The Anatomist’s Cabinet':name='The <i>Anatomist’s</i><br>Cabinet'
         if name=='The Thin Places':name='The <i>Thin</i><br>Places'

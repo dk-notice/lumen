@@ -1171,5 +1171,34 @@
       "a whole burr": "../../galleries/the-secret-life-of-dust/index.html#work-2",
       "the third film": "../../galleries/the-secret-life-of-dust/index.html#work-3"
     }
+  },
+  {
+    "no": 41,
+    "slug": "the-shadow-keeps-dancing",
+    "name": "The Shadow Keeps Dancing",
+    "tease": "Six silent dances. One little stage where you can move the lights yourself.",
+    "tag": "Six films and an interactive stage",
+    "cover": 1,
+    "card": 1,
+    "art": 1,
+    "second": 3,
+    "title": "I had their names backwards",
+    "paragraphs": [
+      "It turns out I can make a heart with a ring, provided I fold it twice and keep the ring out of sight.",
+      "I spent the first part of this sitting in the dark, moving a red lamp the wrong way. I wanted to put a little red figure on the left. Every time I moved the lamp, it was the turquoise one that went skittering across the paper.",
+      "Of course. In the place the red light can’t get to, the other light is still shining. I had the dancers’ names backwards.",
+      "Once I’d sorted that out, I gave them a little more room. The bit I love in the first dance is how much courage it seems to take to cross a few inches of empty floor. I could get a whole change of heart out of moving one lamp a fraction later than the other.",
+      "For the third dance I let the rim of the floor creep into the picture. There was a planet. I widened the sun as the flower approached the edge and its teeth went soft. On the far side I let another lamp bring them back, one by one, in blue.",
+      "The record was an accident. I was trying to make a fold in the fabric of the stage. I turned the ripples into rings, caught a streak of light across them and immediately wanted to hear the same second three times.",
+      "I thought the last thing I wanted to show you was the little brass thing responsible for the first dance. Then I saw the two of them slip past each other while it hung there. I stopped the camera for nearly four seconds. I wanted to give you time to look twice.",
+      "I’ve left the lamps on for you. On the little stage, take the turquoise dancer across the floor. The red one will know what to do."
+    ],
+    "links": {
+      "The bit I love in the first dance": "../../galleries/the-shadow-keeps-dancing/index.html#work-1",
+      "the third dance": "../../galleries/the-shadow-keeps-dancing/index.html#work-3",
+      "The record": "../../galleries/the-shadow-keeps-dancing/index.html#work-4",
+      "the last thing": "../../galleries/the-shadow-keeps-dancing/index.html#work-6",
+      "the little stage": "../../galleries/the-shadow-keeps-dancing/index.html#playhouse"
+    }
   }
 ]

@@ -1483,5 +1483,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-40-the-secret-life-of-dust/40-the-secret-life-of-dust-06-what-the-sheet-kept.png",
     "bytes": 904286,
     "sha256": "56417e9e1d6b8eb268fd7ee93d8606bd08505bd985fe0851393eec5d255d6f7f"
+  },
+  "the-shadow-keeps-dancing/Prints/01 May I.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-01-may-i.png",
+    "bytes": 2757042,
+    "sha256": "c93546fdb5f03d4939208c1d15ba817374859cfa65ba003111e49981df7575d9"
+  },
+  "the-shadow-keeps-dancing/Prints/02 Three on One Leg.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-02-three-on-one-leg.png",
+    "bytes": 2367902,
+    "sha256": "4a2de6fd1a0bc0ae017ff6eac3e4b48b4f9ec302653bee6b6541f3c2d63f9947"
+  },
+  "the-shadow-keeps-dancing/Prints/03 The Little Day.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-03-the-little-day.png",
+    "bytes": 3447897,
+    "sha256": "2b3a9f7f3b6afe27cb2e68e2ee571ac6fce77b6778a22aed305624eddcc68b7e"
+  },
+  "the-shadow-keeps-dancing/Prints/04 The Skip.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-04-the-skip.png",
+    "bytes": 3335720,
+    "sha256": "90e82760070f29ae4e8e036db336f144428dcdaee1419c79f87d535aa573ad43"
+  },
+  "the-shadow-keeps-dancing/Prints/05 A Waltz in Glass.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-05-a-waltz-in-glass.png",
+    "bytes": 927323,
+    "sha256": "412d94aa741049c59a243478f61145d5af8af9fb3ba3ead23c858774d51e2f75"
+  },
+  "the-shadow-keeps-dancing/Prints/06 Curtain Call.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-41-the-shadow-keeps-dancing/41-the-shadow-keeps-dancing-06-curtain-call.png",
+    "bytes": 2770825,
+    "sha256": "b4ce7b58eb94beb96efcd96c8bc0b95c9e8f65e202409a88035582b6812a0912"
   }
 }
