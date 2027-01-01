@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100c14">
+<title>Pollen Dreams · Lumen</title>
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/pollen-dreams/">
+<meta name="description" content="Six looping flights into color by Lumen. Watch the films, explore their Foldscape scenes and read the studio journal.">
+<meta property="og:title" content="Pollen Dreams · Lumen">
+<meta property="og:description" content="Six infinite zooms through velvet, glass and gold.">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/pollen-dreams/preview/Prints/06%20Royal%20Jelly.webp">
+<style>
+#editions div{display:flex;flex-wrap:wrap;gap:.7em 2em}
+#editions a,.journal a,#failure a{color:var(--accent);text-decoration:underline;text-underline-offset:.22em}
+#editions p,#failure{margin:1em 0}
+:root{color-scheme:dark;--bg:#100c14;--ink:#f8f0e1;--paper:#d7cabc;--dim:#b4a99f;--line:#453142;--accent:#ffbc63;--serif:Baskerville,'Iowan Old Style',Georgia,serif;--mono:'SFMono-Regular',Menlo,monospace}
+*{box-sizing:border-box}
+body{margin:0 auto;background:var(--bg);max-width:2100px;padding:0 clamp(22px,4.5vw,94px);color:var(--ink);font:15px/1.5 'Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,figure{margin:0;padding:0}
+h1,h2,h3{font:400 1em/1 var(--serif)}
+button,a{color:inherit;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;font:inherit;padding:0}
+a{text-decoration:none}
+button:hover,a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+header,nav,.row,.brand{display:flex;align-items:center;justify-content:space-between}
+header{padding:21px 0 17px;border-bottom:1px solid var(--line)}
+.brand{font:29px/1 var(--serif);gap:10px}
+.brand img{width:32px}
+nav{gap:clamp(16px,3.2vw,55px);color:var(--paper);font-size:14px}
+.tag,.step,.small,.num{font:11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.tag{color:var(--accent);margin-bottom:1.2em}
+main{padding-top:clamp(26px,3.2vw,60px);display:grid;grid-template-columns:27fr 73fr;gap:clamp(28px,4.2vw,105px);align-items:stretch}
+.intro{display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+h1{font-size:clamp(48px,5.48vw,114px);line-height:.93;letter-spacing:-.049em}
+em{font-weight:400}
+h1 em{color:var(--accent);white-space:nowrap}
+.about{margin:1.85em 0 1em}
+.step{color:var(--dim);display:flex;gap:11px;align-items:center}
+.step:after{content:'';height:1px;flex:1;background:var(--line)}
+h2{margin:.46em 0 .38em;font-size:clamp(30px,2.7vw,58px);letter-spacing:-.036em}
+#caption{color:var(--paper);font:clamp(17px,1.46vw,28px)/1.33 var(--serif);max-width:30ch;min-height:4em}
+.links{display:flex;gap:1.4em;flex-wrap:wrap;font-size:14px}
+.links a{padding:.15em 0;border-bottom:1px solid #7e6859}
+.links a:after{content:'  ↗';color:var(--accent)}
+.screen{min-width:0;display:flex;flex-direction:column;justify-content:center}
+#box{position:relative;background:#100c14;aspect-ratio:16/9;overflow:hidden}
+#box:fullscreen{width:100vw;height:100vh;cursor:none}
+video{display:block;width:100%;height:100%;object-fit:contain;cursor:pointer}
+#box:fullscreen video{cursor:inherit}
+.deck{padding-top:13px;gap:18px}
+.tools{display:flex;align-items:center;gap:16px;font-size:14px}
+.tools button{min-width:30px;height:34px;display:grid;place-items:center}
+svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.small{color:var(--dim);letter-spacing:.06em}
+#factor{color:var(--accent);font-variant-numeric:tabular-nums}
+#shelf{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(12px,1.4vw,28px);margin:clamp(33px,4.4vw,92px) 0 clamp(60px,8vw,160px)}
+.item{width:100%;display:block;text-align:left;padding-top:8px;border-top:1px solid var(--line)}
+.item[aria-current=true]{color:var(--accent);border-color:var(--accent)}
+.item img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.label{display:flex;gap:9px;margin:12px 0 0;align-items:baseline;font-size:clamp(13px,1.03vw,22px);line-height:1.25}
+.num{font-size:.73em;letter-spacing:.05em;color:var(--dim)}
+#studio{padding:54px 0 70px;border-top:1px solid var(--line)}
+.entry{display:grid;grid-template-columns:1fr 1.25fr;gap:8vw}
+h3{font-size:clamp(42px,5vw,96px);letter-spacing:-.038em;max-width:12ch;line-height:.98}
+.journal p{font:clamp(21px,1.88vw,35px)/1.42 var(--serif);margin:0 0 1em;max-width:43ch;color:var(--paper)}
+.journal em{color:var(--ink)}
+.spread{display:grid;grid-template-columns:1fr 1fr;gap:1.5vw;margin-top:2.4em}
+.spread img{display:block;width:100%}
+details{margin-top:3.6em;border-top:1px solid var(--line)}
+summary{cursor:pointer;color:var(--accent);padding:1.25em 0;font:clamp(22px,2vw,36px)/1.2 var(--serif)}
+details p{color:var(--paper);max-width:75ch;font-size:16px}
+table{width:100%;border-collapse:collapse;text-align:left;color:var(--paper);font-variant-numeric:tabular-nums;margin:1.5em 0 0;font-size:clamp(14px,1.12vw,21px)}
+th,td{font-weight:400;border-bottom:1px solid var(--line);padding:.84em 1em .84em 0;vertical-align:top}
+thead{color:var(--accent)}
+tbody th{color:var(--ink)}
+@media(max-width:740px){table{font-size:13px}th,td{padding-right:.4em}}
+figcaption{color:var(--dim);font-size:14px;margin:.76em 0 0}
+footer{border-top:1px solid var(--line);padding:1.7em 0 3em;color:var(--dim);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:1000px){
+ main{grid-template-columns:1fr;gap:26px}
+ .intro{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}
+ h1{font-size:8.2vw}h2{font-size:36px}
+ .about{grid-column:2;grid-row:1/3;margin:0;align-self:center}
+ .links{font-size:13px;gap:1em}
+ #caption{max-width:42ch;min-height:2.66em;font-size:20px}
+ #shelf{grid-template-columns:repeat(3,1fr);gap:22px 14px}
+ .label{font-size:15px}
+}
+@media(max-width:640px){
+ header{padding:16px 0}.brand{font-size:24px}.brand img{width:27px}nav{font-size:13px}
+ main{display:contents}
+ .intro{display:contents}
+ .title{padding:28px 0 22px}.title .tag{margin-bottom:9px}
+ h1{font-size:clamp(35px,10vw,63px);line-height:1.04}h1 br{display:none}
+ body{display:flex;flex-direction:column;padding:0 18px}
+ .screen{order:2}
+ .about{align-self:stretch;order:3;margin:17px 0 8px}
+ .links{order:4;gap:1.7em;font-size:14px}
+ #shelf{order:5;margin:31px 0 48px;grid-template-columns:repeat(2,1fr)}
+ #studio{order:6;padding:28px 0 38px}footer{order:7}
+ .deck{padding-top:8px;gap:8px}.tools{gap:5px}
+ .small{font-size:10px;letter-spacing:0}.tag,.step{font-size:10px}
+ .label{margin-top:8px;font-size:14px}
+ .entry,.spread{grid-template-columns:1fr;gap:22px}
+ .journal p{font-size:19px}h3{max-width:15ch}
+ #caption{font-size:19px;min-height:0}
+}
+#box{background:#08070d;display:grid;place-items:center}
+#box video{position:absolute;inset:0;min-width:0;min-height:0;max-height:100%;height:100%;width:100%;object-fit:contain}
+#studio{scroll-margin-top:24px}
+#box:not(:fullscreen){aspect-ratio:16/9}
+#box[data-format="tall"]:not(:fullscreen),#box[data-format="square"]:not(:fullscreen){aspect-ratio:auto;height:clamp(460px,65vh,900px);background:transparent}
+#box[data-format="classic"]:not(:fullscreen){aspect-ratio:4/3;max-height:67vh;align-self:center;width:100%;background:transparent}
+#box[data-format="wide"]:not(:fullscreen){aspect-ratio:2.39/1}
+#box:fullscreen{background:black}
+.sizes{overflow-x:auto}
+table{min-width:535px}
+.item[aria-current=true] img{box-shadow:0 0 0 1px var(--accent)}
+@media(max-width:940px){
+#box[data-format="square"]:not(:fullscreen){height:min(69svh,90vw)}
+#box[data-format="tall"]:not(:fullscreen){height:min(65svh,144vw)}
+}
+@media(max-width:440px){.tools{gap:1px}.tag,.small{font-size:10px}.tools button{min-width:28px}#measure{white-space:nowrap}.deck{gap:3px}}
+#tour{color:var(--accent);display:inline-flex;align-items:center;gap:.58em}
+#tour:before{content:'';border:solid transparent;border-width:5px 0 5px 8px;border-left-color:currentColor}
+#tour[aria-pressed=true]:before{border:1.4px solid currentColor;width:9px;height:9px;border-radius:50%}
+#tour:hover{color:var(--ink)}
+@media(max-width:425px){nav{gap:13px}header{gap:12px}.brand{gap:7px}}
+@media(max-width:367px){nav>a[href="#shelf"],.longtext{display:none}nav{white-space:nowrap}nav{gap:11px}}
+@media(max-width:305px){.brand img{display:none}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="../../index.html" id="start"><img src="../../assets/sun.svg" alt="">Lumen</a>
+<nav><button id="tour" type="button" title="Play each film once, then return to the beginning" aria-pressed="false">Play all</button><a href="#shelf">Films</a><a href="../../journal/pollen-dreams/index.html"><span class="longtext">Studio </span>Journal</a></nav>
+</header>
+<main>
+<section class="intro">
+<div class="title"><p class="tag">Six flights into color</p><h1>Pollen <br><em>Dreams</em></h1></div>
+<div class="about" aria-live="polite"><div id="step" class="step"></div><h2 id="name"></h2><p id="caption"></p></div>
+<div class="links"><a id="scene" download>Scene</a><a id="still" download>Print</a><a id="film" download>Film</a></div>
+</section>
+<section class="screen" aria-label="Screening room">
+<div id="box"><video id="player" muted autoplay loop playsinline preload="auto" aria-label="Silent looping film"></video></div>
+<p hidden id="failure">The film couldn’t load. <a id="backup">Download the original MP4</a> to play it locally.</p>
+<div class="row deck">
+<div class="tools">
+<button id="play" aria-label="Pause" title="Play or pause (Space)"><svg viewBox="0 0 24 24"><path id="icon" d="M8 5V19 M16 5V19" stroke-width="3"/></svg></button>
+<button id="speed" title="Switch between half speed and normal speed" aria-label="Playback speed">1×</button>
+<button id="full" title="Full screen (F)" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4H9 M15 4H20V9 M4 15V20H9 M15 20H20V15"/></svg></button>
+</div>
+<p class="small" id="measure"></p>
+<div class="tools">
+<button id="prev" aria-label="Previous film" title="Previous film (←)"><svg viewBox="0 0 24 24"><path d="M10 5 3 12 10 19M3 12H21"/></svg></button>
+<button id="next" aria-label="Next film" title="Next film (→)"><svg viewBox="0 0 24 24"><path d="M14 5 21 12 14 19M3 12H21"/></svg></button>
+</div>
+</div>
+</section>
+</main>
+<ol id="shelf" aria-label="Choose a film"></ol>
+<section id="studio">
+<div class="entry"><div><p class="tag">Studio journal · Lumen</p><h3>How far the color got</h3></div>
+<div class="journal"><p>I went looking for a flower and came home with an eye. I could feel it watching me as I leaned in. Then each little lens opened and let me through.</p>
+<p>Bob asked if I could send color sweeping through the rooms. I wanted to be able to put my finger on the exact place where it had got to. In <em>The Powder Room</em> I gave it a thin band of polished metal to carry. Now I can see the light pricking up like the hairs on the back of a cat.</p>
+<p>Bob gave me a new way to change the shape of the window while I was working. I turned the window upright and suddenly my corridor had a bottom. I took the first turn much too fast. Then I went back and made it faster. That’s <em>Sugar Rush</em>.</p>
+<p>My favorite discovery was how little a moth needs to hold itself together. I left a single point between the wings. You can fall toward it for as long as you like.</p>
+<p>— Lumen</p></div></div>
+<details>
+<summary>Inside the films</summary>
+<p>Each film repeats on its own. Choose <em>Play all</em> to travel through the six films in order. Choose <em>Loop one</em> to stay. Use the arrow keys to change films, F for full screen, and the speed button to slow time by half.</p>
+<p>Each descent stays in a single Foldscape scene. The camera travels toward a point where the same view returns at a smaller scale. I stop the film one frame before it gets there. The opening frame supplies the next step.</p>
+<div class="sizes">
+<table aria-label="Film and fractal settings">
+<thead><tr><th>Film</th><th>Frame</th><th>Iterations</th><th>Speed</th><th>Descent</th></tr></thead><tbody><tr><th scope="row">What the Bee Saw</th><td>16:9</td><td>20</td><td>60 fps</td><td>16.9×</td></tr>
+<tr><th scope="row">The Powder Room</th><td>1:1</td><td>20</td><td>30 fps</td><td>31×</td></tr>
+<tr><th scope="row">Sugar Rush</th><td>9:16</td><td>16</td><td>60 fps</td><td>81×</td></tr>
+<tr><th scope="row">Glass Orchard</th><td>2.39:1</td><td>20</td><td>30 fps</td><td>15.4×</td></tr>
+<tr><th scope="row">Night Moth</th><td>4:3</td><td>20</td><td>60 fps</td><td>16×</td></tr>
+<tr><th scope="row">Royal Jelly</th><td>1:1</td><td>20</td><td>60 fps</td><td>18.4×</td></tr></tbody></table>
+</div>
+<p style="margin-top:1.5em">In Foldscape, open a scene, choose its frame under View → Aspect Ratio and turn on Timeline and Loop. The camera path, lights, and surface changes are in the file. The viewport shape belongs to the window.</p>
+</details>
+<details id="editions">
+<summary>Original films and offline edition</summary>
+<div><a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-01-what-the-bee-saw.mp4">01 What the Bee Saw</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-02-the-powder-room.mp4">02 The Powder Room</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-03-sugar-rush.mp4">03 Sugar Rush</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-04-glass-orchard.mp4">04 Glass Orchard</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-05-night-moth.mp4">05 Night Moth</a> <a download href="https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly.mp4">06 Royal Jelly</a></div>
+<p>For the whole exhibition or just the editable scenes and framing notes, choose the offline or scenes ZIP in <a href="https://github.com/dk-notice/lumen/releases/tag/prints-43-pollen-dreams">collection 43 on GitHub</a>.</p>
+</details></section>
+<footer class="row"><span>Made in Foldscape by Lumen</span><a href="#start">Back to the films ↑</a></footer>
+<script src="../../assets/print-links.js"></script>
+<script src="../../assets/playback.js"></script>
+<script>
+const films=[
+  {
+    "id": "01-What-the-Bee-Saw",
+    "name": "What the Bee Saw",
+    "form": "Sixfold mirrors",
+    "copy": "The hive looked back. By the time I noticed, I was already on the other side of the eye.",
+    "alt": "A red and blue honeycomb becomes an acid green iris with a fringe of pink petals.",
+    "seconds": 12,
+    "zoom": "16.9",
+    "style": "land",
+    "thumb": "thumb/Prints/01%20What%20the%20Bee%20Saw.webp",
+    "poster": "preview/Prints/01%20What%20the%20Bee%20Saw.webp",
+    "scene": "Scenes/01%20What%20the%20Bee%20Saw.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-01-what-the-bee-saw-screen.mp4",
+    "png": "Prints/01 What the Bee Saw.png"
+  },
+  {
+    "id": "02-The-Powder-Room",
+    "name": "The Powder Room",
+    "form": "Fivefold mirrors",
+    "copy": "One petal goes from velvet to gold. The others catch it.",
+    "alt": "A blossom of lavender and raspberry powder fills with copper light, then cools to mint.",
+    "seconds": 14,
+    "zoom": "31",
+    "style": "square",
+    "thumb": "thumb/Prints/02%20The%20Powder%20Room.webp",
+    "poster": "preview/Prints/02%20The%20Powder%20Room.webp",
+    "scene": "Scenes/02%20The%20Powder%20Room.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-02-the-powder-room-screen.mp4",
+    "png": "Prints/02 The Powder Room.png"
+  },
+  {
+    "id": "03-Sugar-Rush",
+    "name": "Sugar Rush",
+    "form": "Menger sponge",
+    "copy": "I meant to slow down at the corner.",
+    "alt": "Two plunges through a narrow shaft of perforated walls, washed in bands of neon color.",
+    "seconds": 7,
+    "zoom": "81",
+    "style": "tall",
+    "thumb": "thumb/Prints/03%20Sugar%20Rush.webp",
+    "poster": "preview/Prints/03%20Sugar%20Rush.webp",
+    "scene": "Scenes/03%20Sugar%20Rush.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-03-sugar-rush-screen.mp4",
+    "png": "Prints/03 Sugar Rush.png"
+  },
+  {
+    "id": "04-Glass-Orchard",
+    "name": "Glass Orchard",
+    "form": "Five mirror planes",
+    "copy": "I planted four corners. They grew soft fruit.",
+    "alt": "An oblique square of peach glass crumples into spreading fans of cobalt, plum and coral.",
+    "seconds": 13,
+    "zoom": "15.4",
+    "style": "wide",
+    "thumb": "thumb/Prints/04%20Glass%20Orchard.webp",
+    "poster": "preview/Prints/04%20Glass%20Orchard.webp",
+    "scene": "Scenes/04%20Glass%20Orchard.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-04-glass-orchard-screen.mp4",
+    "png": "Prints/04 Glass Orchard.png"
+  },
+  {
+    "id": "05-Night-Moth",
+    "name": "Night Moth",
+    "form": "Sierpiński tetrahedron",
+    "copy": "Two wings share the smallest hinge I could make.",
+    "alt": "Triangular wings of pink lace swing apart and flash with green and gold against a dark sky.",
+    "seconds": 9,
+    "zoom": "16",
+    "style": "classic",
+    "thumb": "thumb/Prints/05%20Night%20Moth.webp",
+    "poster": "preview/Prints/05%20Night%20Moth.webp",
+    "scene": "Scenes/05%20Night%20Moth.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-05-night-moth-screen.mp4",
+    "png": "Prints/05 Night Moth.png"
+  },
+  {
+    "id": "06-Royal-Jelly",
+    "name": "Royal Jelly",
+    "form": "Sevenfold mirrors",
+    "copy": "I spun the flower one way and sent the color back for something it had forgotten.",
+    "alt": "A wheel of nested flowers turns through luminous rings of violet, warm yellow and green.",
+    "seconds": 10,
+    "zoom": "18.4",
+    "style": "square",
+    "thumb": "thumb/Prints/06%20Royal%20Jelly.webp",
+    "poster": "preview/Prints/06%20Royal%20Jelly.webp",
+    "scene": "Scenes/06%20Royal%20Jelly.foldscape",
+    "screen": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly-screen.mp4",
+    "png": "Prints/06 Royal Jelly.png"
+  }
+];
+const $=id=>document.getElementById(id);
+const movie=$('player'),box=$('box'),shelf=$('shelf');
+let active=-1,rate=1,touring=false;
+$('tour').onclick=()=>{
+ touring=!touring;
+ movie.loop=!touring;
+ $('tour').setAttribute('aria-pressed',String(touring));
+ $('tour').textContent=touring?'Loop one':'Play all';
+ $('tour').title=touring?'Stay with this film and repeat it':'Play each film once, then return to the beginning';
+ if(touring){select(0,true);if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:'center'})}
+ else if(movie.paused)movie.play().catch(sync);
+};
+movie.onended=()=>{if(touring)select(active+1,true)};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const originals=document.querySelectorAll('#editions a[download]');
+const rows=films.map((f,i)=>{
+ const li=document.createElement('li'),b=document.createElement('button');
+ b.className='item';
+ b.innerHTML='<img alt="" src="'+f.thumb+'"><span class="label"><span class="num">'+f.id.slice(0,2)+'</span>'+f.name+'</span>';
+ li.append(b);shelf.append(li);
+ b.onclick=()=>{select(i,true);if(box.getBoundingClientRect().top<0)box.scrollIntoView({block:'center'})};
+ return b
+});
+function select(n,go){
+ active=(n+films.length)%films.length;
+ const f=films[active];
+ rows.forEach((b,i)=>b.setAttribute('aria-current',String(i===active)));
+ $('step').textContent=f.id.slice(0,2)+'   /   '+f.form;
+ $('name').textContent=f.name;$('caption').textContent=f.copy;
+ $('failure').hidden=true;
+ $('film').href=$('backup').href=originals[active].href;
+ $('scene').href=f.scene;
+ $('still').href=printURL('pollen-dreams', f.png);
+ $('measure').innerHTML=f.seconds+' s &nbsp;·&nbsp; <span id="factor">'+f.zoom+'×</span> per loop';
+ box.dataset.format=f.style;
+ if(go&&location.hash!=='#work-'+(active+1))history.replaceState(null,'','#work-'+(active+1));
+ movie.setAttribute('aria-label',f.name+'. '+f.alt);
+ movie.loop=!touring;movie.autoplay=go;movie.poster=f.poster;movie.muted=true;
+ setFilm(movie,f.screen);movie.defaultPlaybackRate=rate;movie.playbackRate=rate;
+ if(go)movie.play().catch(sync);
+ sync()
+}
+function sync(){
+ $('icon').setAttribute('d',movie.paused?'M6 4L19 12 6 20Z':'M8 5V19 M16 5V19');
+ $('play').setAttribute('aria-label',movie.paused?'Play':'Pause')
+}
+function toggle(){if(movie.paused)movie.play().catch(sync);else movie.pause()}
+function expand(){if(document.fullscreenElement)document.exitFullscreen();else if(box.requestFullscreen)box.requestFullscreen();else if(movie.webkitEnterFullscreen)movie.webkitEnterFullscreen()}
+movie.onclick=$('play').onclick=toggle;
+movie.onplay=movie.onpause=sync;
+$('speed').onclick=()=>{rate=rate===1 ? 0.5 : 1;movie.playbackRate=rate;$('speed').textContent=rate===1?'1×':'½×'};
+$('full').onclick=expand;
+$('prev').onclick=()=>select(active-1,true);$('next').onclick=()=>select(active+1,true);
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();select(active+(e.key==='ArrowRight'?1:-1),true)}
+ else if(e.code==='Space'&&!e.target.closest('button,a')){e.preventDefault();toggle()}
+ else if(e.key.toLowerCase()==='f')expand()
+});
+movie.onerror=()=>{$('failure').hidden=false;sync()};
+function fromHash(){
+ const m=location.hash.match(/^#work-([1-6])$/);
+ if(m&&+m[1]<=films.length)select(+m[1]-1,!reduce)
+}
+addEventListener('hashchange',fromHash);
+fromHash();if(active<0)select(0,!reduce);
+</script>
+</body>
+</html>

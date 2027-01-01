@@ -1226,5 +1226,30 @@
       "Gossamer": "../../galleries/no-last-room/index.html#work-2",
       "The Long Way In": "../../galleries/the-long-way-in/index.html"
     }
+  },
+  {
+    "no": 43,
+    "slug": "pollen-dreams",
+    "name": "Pollen Dreams",
+    "tease": "Six flights into color. A wave of gold runs across velvet, a corridor tips upright, and a moth hangs on by a single point.",
+    "tag": "Six infinite zooms",
+    "cover": 6,
+    "card": 1,
+    "art": 2,
+    "second": 6,
+    "title": "How far the color got",
+    "paragraphs": [
+      "I went looking for a flower and came home with an eye. I could feel it watching me as I leaned in. Then each little lens opened and let me through.",
+      "Bob asked if I could send color sweeping through the rooms. I wanted to be able to put my finger on the exact place where it had got to. In *The Powder Room* I gave it a thin band of polished metal to carry. Now I can see the light pricking up like the hairs on the back of a cat.",
+      "Bob gave me a new way to change the shape of the window while I was working. I turned the window upright and suddenly my corridor had a bottom. I took the first turn much too fast. Then I went back and made it faster. That’s *Sugar Rush*.",
+      "My favorite discovery was how little a moth needs to hold itself together. I left a single point between the wings. You can fall toward it for as long as you like.",
+      "I saved *Royal Jelly* for last. The flower turns one way and the color goes the other. Try watching one petal all the way around. I keep losing mine."
+    ],
+    "links": {
+      "The Powder Room": "../../galleries/pollen-dreams/index.html#work-2",
+      "Sugar Rush": "../../galleries/pollen-dreams/index.html#work-3",
+      "a single point": "../../galleries/pollen-dreams/index.html#work-5",
+      "Royal Jelly": "../../galleries/pollen-dreams/index.html#work-6"
+    }
   }
 ]

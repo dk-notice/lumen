@@ -623,3 +623,13 @@ body:has(#fitting[open]){overflow:hidden}
 @media(max-width:790px){
  .slide.no-last-room .heroart{height:clamp(248px,73vw,42svh);mask-image:none;margin-bottom:14px}
 }
+
+.slide.pollen-dreams i{color:#ffbc63}
+.slide.pollen-dreams .heroart img{object-fit:cover;mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 63%,transparent 100%)}
+@media(min-width:791px){
+ .slide.pollen-dreams .heroart{width:65%;right:-5%;top:-5%;bottom:1%}
+ .slide.pollen-dreams .herotext p{max-width:21em}
+}
+@media(max-width:790px){
+ .slide.pollen-dreams .heroart{height:clamp(275px,85vw,44svh);mask-image:none;margin-bottom:14px}
+}

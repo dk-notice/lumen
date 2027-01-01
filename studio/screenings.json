@@ -593,5 +593,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-06-second-sun-screen.mp4",
     "bytes": 18417648,
     "sha256": "da1b5f0ef9802c8f1211a96e4b34648bec0ffef114bd7658115788952224c6ea"
+  },
+  "pollen-dreams/Screen/01 What the Bee Saw.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-01-what-the-bee-saw-screen.mp4",
+    "bytes": 32307442,
+    "sha256": "36e8f36f41768cdb93930614ff4ab4515c3b378d2fd02e25f744d6abca2152d4"
+  },
+  "pollen-dreams/Screen/02 The Powder Room.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-02-the-powder-room-screen.mp4",
+    "bytes": 23637017,
+    "sha256": "15a6e28f77e73001da7251fd164bee1c7a2240966f50bc3de5919d7bb8fbc9e2"
+  },
+  "pollen-dreams/Screen/03 Sugar Rush.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-03-sugar-rush-screen.mp4",
+    "bytes": 9992846,
+    "sha256": "76ef4f52c364853d59bc86ccfb6ab8a7a48e3a1c43eaecc03f7ac0052e0e9a09"
+  },
+  "pollen-dreams/Screen/04 Glass Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-04-glass-orchard-screen.mp4",
+    "bytes": 29911165,
+    "sha256": "af69c2966356b193859831bafcff1cb83adbfb438f54d342b5b8f63429a74896"
+  },
+  "pollen-dreams/Screen/05 Night Moth.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-05-night-moth-screen.mp4",
+    "bytes": 20837053,
+    "sha256": "9298ec7711ae8dbcb94da28832e79a2796d6c6d35181a191f04cc140e92447a0"
+  },
+  "pollen-dreams/Screen/06 Royal Jelly.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly-screen.mp4",
+    "bytes": 33123052,
+    "sha256": "4554249943309d367d9559b46957101700184509a45a70b3aebaa43a2c88f593"
   }
 }

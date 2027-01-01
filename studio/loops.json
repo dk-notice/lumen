@@ -519,5 +519,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-06-second-sun.mp4",
     "bytes": 301357945,
     "sha256": "74048aeacd22ad425d501722bb1af77efbab044468b802a12484684fad8c7f72"
+  },
+  "pollen-dreams/Screen/01 What the Bee Saw.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-01-what-the-bee-saw.mp4",
+    "bytes": 358638127,
+    "sha256": "ed4ffa0b73f27c99b3cbc88b7b7cf0e92389dae698b608fbe4bd6fc86f1d3bbd"
+  },
+  "pollen-dreams/Screen/02 The Powder Room.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-02-the-powder-room.mp4",
+    "bytes": 115396616,
+    "sha256": "5b1545795320c51665123185d49804ab35450d737ffae4ac063832403cb0e6eb"
+  },
+  "pollen-dreams/Screen/03 Sugar Rush.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-03-sugar-rush.mp4",
+    "bytes": 80271929,
+    "sha256": "8aac138a62f7ce7521617e7e4af01a799072a3d5a19d41a712d0a013a1b0a20f"
+  },
+  "pollen-dreams/Screen/04 Glass Orchard.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-04-glass-orchard.mp4",
+    "bytes": 108443628,
+    "sha256": "b792ad246d13578f57320485787bdb9710d2d1cd963a85a58772f7f28c9a8975"
+  },
+  "pollen-dreams/Screen/05 Night Moth.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-05-night-moth.mp4",
+    "bytes": 117242387,
+    "sha256": "536714188dd48f198fb9e66fe9b0265883908ded93165a2169f215591de49981"
+  },
+  "pollen-dreams/Screen/06 Royal Jelly.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-43-pollen-dreams/43-pollen-dreams-06-royal-jelly.mp4",
+    "bytes": 245759263,
+    "sha256": "2b852a49eb51566fe89ecbd0c1fcde0dca13c2c975c392c216209181beea5949"
   }
 }
