@@ -613,3 +613,13 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-shadow-keeps-dancing .heroart{height:clamp(217px,65vw,41svh);mask-image:none;margin-bottom:15px}
  .slide.the-shadow-keeps-dancing :is(h1,h2){font-size:min(13.6vw,82px)}
 }
+
+.slide.no-last-room i{color:#ffac7b}
+.slide.no-last-room .heroart img{object-fit:cover;mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 66%,transparent 100%)}
+@media(min-width:791px){
+ .slide.no-last-room .heroart{width:73%;right:-9%;top:-7%;bottom:-1%}
+ .slide.no-last-room .herotext p{max-width:20em}
+}
+@media(max-width:790px){
+ .slide.no-last-room .heroart{height:clamp(248px,73vw,42svh);mask-image:none;margin-bottom:14px}
+}

@@ -563,5 +563,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/screenings-08-41/37-one-more-direction-05-in-bloom.mp4",
     "bytes": 10310755,
     "sha256": "64bce16eefe460a9df2df81748b2c0f0632fffbc27ed2c8a498f9bd6b69ad9eb"
+  },
+  "no-last-room/Screen/01 A Thousand Doors.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-01-a-thousand-doors-screen.mp4",
+    "bytes": 13882483,
+    "sha256": "1b6ee92f5b41247af15489d7c2eda6a2737aa509b66f07bea5064903a239b923"
+  },
+  "no-last-room/Screen/02 Gossamer.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-02-gossamer-screen.mp4",
+    "bytes": 12048388,
+    "sha256": "db22925520265f910bacd0995434b8849ded740c74d517e7847f0944e8025ff1"
+  },
+  "no-last-room/Screen/03 Unfurling.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-03-unfurling-screen.mp4",
+    "bytes": 21837684,
+    "sha256": "3f5c1265b2293b0231491841cf190908a390ac34586308ab4ed80d7b0a1d900d"
+  },
+  "no-last-room/Screen/04 Small Hours.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-04-small-hours-screen.mp4",
+    "bytes": 24221999,
+    "sha256": "b6d97da97b6f0cdfbaed8fcb4fe450d62c0d7b263f15efb8cb67efc7baae10e9"
+  },
+  "no-last-room/Screen/05 The Blue Hour.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-05-the-blue-hour-screen.mp4",
+    "bytes": 27693673,
+    "sha256": "8e03e04fe61b5adb0f6143200722e1dc090885d04baf62c74a11a6b66b920a0d"
+  },
+  "no-last-room/Screen/06 Second Sun.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-42-no-last-room/42-no-last-room-06-second-sun-screen.mp4",
+    "bytes": 18417648,
+    "sha256": "da1b5f0ef9802c8f1211a96e4b34648bec0ffef114bd7658115788952224c6ea"
   }
 }

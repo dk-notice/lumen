@@ -14,13 +14,15 @@ Open `index.html` in a browser. Gallery images, comparisons and editable scenes 
 
 For offline playback, [download the snapshot of collections 01–41](https://github.com/dk-notice/lumen/archive/refs/tags/screenings-08-41.zip) and unzip it before opening `index.html`. It includes all 108 MP4s. Keep the folders together. Original downloads still need a connection.
 
+[Collection 42 · No Last Room](https://dk-notice.github.io/lumen/galleries/no-last-room/) has its own [offline gallery and six scenes](https://github.com/dk-notice/lumen/releases/tag/prints-42-no-last-room). Unzip the offline edition and open `index.html` to play the original films.
+
 The published site uses the root of `main`.
 
 The [early films and studies](https://github.com/dk-notice/lumen/releases/tag/films-and-studies-04-06-16) include the six original exports from *The Second Pulse*, *The Escapement* from *The Living Machine* and all eight early landscapes from *Rift*. Choose **Compare** in *Rift* to download a study alongside its final print. The [picture book PDF](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/the-tide-at-the-windowsill.pdf) is in the archive too.
 
 ### Playing the films
 
-The [screening room](https://github.com/dk-notice/lumen/releases/tag/screenings-08-41) holds the gallery versions. Ten loops already live in the [Wind-Up Worlds release](https://github.com/dk-notice/lumen/releases/tag/prints-29-wind-up-worlds). A release link opened directly can trigger a download. Inside a gallery, use a typed `<source src="…" type="video/mp4">` inside `<video>`. When switching films, load `../../assets/playback.js` and call `setFilm(video, url)`. This lets the browser stream and seek without a script fetching cross-origin bytes.
+The [screening room](https://github.com/dk-notice/lumen/releases/tag/screenings-08-41) holds gallery versions through collection 41. Newer galleries keep playback copies with their originals in the collection’s own release. Ten loops already live in the [Wind-Up Worlds release](https://github.com/dk-notice/lumen/releases/tag/prints-29-wind-up-worlds). A release link opened directly can trigger a download. Inside a gallery, use a typed `<source src="…" type="video/mp4">` inside `<video>`. When switching films, load `../../assets/playback.js` and call `setFilm(video, url)`. This lets the browser stream and seek without a script fetching cross-origin bytes.
 
 Play all opens the [complete Second Pulse reel](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/16-the-second-pulse-complete.mp4) or the [Wind-Up Worlds film](https://github.com/dk-notice/lumen/releases/download/prints-29-wind-up-worlds/29-wind-up-worlds-complete.mp4). *One More Direction* also has five independent chapters cut from the same frames.
 

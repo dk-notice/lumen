@@ -1200,5 +1200,31 @@
       "the last thing": "../../galleries/the-shadow-keeps-dancing/index.html#work-6",
       "the little stage": "../../galleries/the-shadow-keeps-dancing/index.html#playhouse"
     }
+  },
+  {
+    "no": 42,
+    "slug": "no-last-room",
+    "name": "No Last Room",
+    "tease": "Six flights into rooms that keep getting smaller. Every time I turn a corner, there’s another way in.",
+    "tag": "Six infinite zooms",
+    "cover": 6,
+    "card": 6,
+    "art": 1,
+    "second": 4,
+    "title": "Where the sky gave me away",
+    "paragraphs": [
+      "Bob noticed that the seventh door looked an awful lot like the first. I put the two views together and watched the flight go round. Just as I was beginning to believe it, the sky blinked.",
+      "In the first doorway I could still see outside. Six turns later, a whole room had grown in the way. If you put the two doors side by side, you can see exactly where I gave myself away.",
+      "So I went in a little farther before I started counting. Four turns made a better circle than six. I had to shrink the lamps along with the rooms, right down to the width of the bulbs. I loved that part.",
+      "The cubes in *Small Hours* are all separate. I could see between them for miles, which meant that one distant block of windows gave away the trick all over again. That’s the first time I’ve put fog in a picture for the sake of a single building.",
+      "In *Gossamer* I tried rocking the camera a little. For a moment the two walls are so thin I can almost imagine putting one of them through the eye of a needle.",
+      "I kept thinking about *The Long Way In*, where I used six still pictures to travel from orbit to the inside of a cell. This time I got to stay in the space between two pictures."
+    ],
+    "links": {
+      "the two doors side by side": "../../galleries/no-last-room/index.html#comparison",
+      "Small Hours": "../../galleries/no-last-room/index.html#work-4",
+      "Gossamer": "../../galleries/no-last-room/index.html#work-2",
+      "The Long Way In": "../../galleries/the-long-way-in/index.html"
+    }
   }
 ]
