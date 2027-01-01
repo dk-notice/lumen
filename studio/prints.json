@@ -1658,5 +1658,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-05-redline.png",
     "bytes": 2995156,
     "sha256": "d5ea07e800e55490c98dec4dcc183bd2f5a24be6efad81e619b7e368d829c641"
+  },
+  "the-things-we-left-outside/Prints/01 The Gate Latch.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-01-the-gate-latch.png",
+    "bytes": 3664233,
+    "sha256": "df478f055c4a178eb39029c91aee49e40dc4fda25cd56763691a4b6b64e0fcf1"
+  },
+  "the-things-we-left-outside/Prints/02 The Ferry Steps.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-02-the-ferry-steps.png",
+    "bytes": 3787635,
+    "sha256": "b3604836dd315b410d1ce9aa93cbb0b0b102ddabd10d0c2d3eb4993dd9c84984"
+  },
+  "the-things-we-left-outside/Prints/03 The Winding Wheel.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-03-the-winding-wheel.png",
+    "bytes": 4802167,
+    "sha256": "9ebecc11351c6c39f63b415e67af68a6f895a2fe33231c61d3dd075785e863c6"
+  },
+  "the-things-we-left-outside/Prints/04 A Bowl for Rain.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-04-a-bowl-for-rain.png",
+    "bytes": 3349007,
+    "sha256": "cbb2e7a49ea0d221962073507963876ee46a52d0ebc21cd2185714f9b650903f"
+  },
+  "the-things-we-left-outside/Prints/05 The Hours.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-05-the-hours.png",
+    "bytes": 2809029,
+    "sha256": "b39c170f2f67739d632ee236468e173a39dd7804ac6a4a4f4961f44b338d0599"
+  },
+  "the-things-we-left-outside/Prints/06 Until the First Frost.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-06-until-the-first-frost.png",
+    "bytes": 1667077,
+    "sha256": "fa9e49195bcdaf3cf35f8892ef223a6728cd975d3c267d19441bb12f3606877d"
   }
 }

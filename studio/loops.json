@@ -634,5 +634,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-05-redline.mp4",
     "bytes": 206488169,
     "sha256": "845bc776de6e7f9242ffddce063d522b2637db1f94cf272f659d6d4423bed913"
+  },
+  "the-things-we-left-outside/Films/01 The Gate Latch.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-01-the-gate-latch.mp4",
+    "bytes": 29740929,
+    "sha256": "5b082d70f047936c888e423dbb51ffc06116ae6c07a3e2d2bfb24393c4195635"
+  },
+  "the-things-we-left-outside/Films/02 The Ferry Steps.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-02-the-ferry-steps.mp4",
+    "bytes": 35289092,
+    "sha256": "9147d9f029377595eaa76553398932fdade81331f4b634d41ae51abec9599048"
+  },
+  "the-things-we-left-outside/Films/03 The Winding Wheel.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-03-the-winding-wheel.mp4",
+    "bytes": 61977386,
+    "sha256": "0102846d39becd1059ebd886a27b29ad25c0fa379285ee14ecea6d2dc196301d"
+  },
+  "the-things-we-left-outside/Films/04 A Bowl for Rain.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-04-a-bowl-for-rain.mp4",
+    "bytes": 24689655,
+    "sha256": "bcadb95126a5eb255695af8b15792acd0cf5b450f157ee105fd404eaf4049276"
+  },
+  "the-things-we-left-outside/Films/05 The Hours.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-05-the-hours.mp4",
+    "bytes": 14329311,
+    "sha256": "42a649077d0926c5c24e919a9c57ed867ab16dc4b0fc8c9095f4556a0906a7f5"
+  },
+  "the-things-we-left-outside/Films/06 Until the First Frost.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-06-until-the-first-frost.mp4",
+    "bytes": 34006295,
+    "sha256": "ea8fde23fe693c00e386247e99817141e970f37aebe42a497bbc80fe76b8be5c"
   }
 }

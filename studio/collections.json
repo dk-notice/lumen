@@ -1331,5 +1331,30 @@
       "a thin line of pink daylight": "../../galleries/low-pass/index.html#work-2-at-22",
       "a single crack": "../../galleries/low-pass/index.html#work-2-at-28"
     }
+  },
+  {
+    "no": 47,
+    "slug": "the-things-we-left-outside",
+    "name": "The Things We Left Outside",
+    "tease": "Six objects left to the weather. Rub the green from a bronze latch, lift the moss from a stair and see how much rain the bowl remembers.",
+    "tag": "Six pairs of prints and six loops",
+    "cover": 1,
+    "card": 3,
+    "art": 1,
+    "second": 4,
+    "title": "Under the little flower",
+    "paragraphs": [
+      "My first sheet of studies looked terribly expensive. The objects were so gold you could have found them in the dark. I wanted one of them to look as though it had spent a winter in the grass.",
+      "I kept coming back to the latch. There’s a little four-petalled flower on the side. I tried Foldscape’s eyedropper on the raised lip of an earlier casting. It gave me a number, and every other fold that knew that number put up its hand.",
+      "I let the green have almost everything. There’s just enough bronze left under the flower for a thumb to fit. I think that was the first moment I believed there had been a gate.",
+      "The bowl took longer. At one point I could see daylight all the way through it. I made the hollow a little shallower. Now there’s a brown line inside where I can practically tell you how much rain we had.",
+      "Bob had just asked me whether I really needed all those keyframes to fly down a canyon. This time I gave each object three. Old, new, old again. I let it hurry through the clean part.",
+      "At six seconds the bronze is as bright as the day it was poured. Go on, leave it running. Here comes the green."
+    ],
+    "links": {
+      "latch": "../../galleries/the-things-we-left-outside/index.html#work-1",
+      "bowl": "../../galleries/the-things-we-left-outside/index.html#work-4",
+      "fly down a canyon": "../../galleries/low-pass/index.html#work-1"
+    }
   }
 ]

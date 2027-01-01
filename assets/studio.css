@@ -669,3 +669,16 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.low-pass .heroart{height:clamp(238px,70vw,43svh);mask-image:none}
  .slide.low-pass :is(h1,h2){font-size:clamp(55px,15vw,84px)}
 }
+
+.slide.the-things-we-left-outside i{color:#85d1bb}
+.slide.the-things-we-left-outside .heroart img{object-fit:cover;mix-blend-mode:normal;object-position:50% 52%;mask-image:linear-gradient(black 77%,transparent)}
+@media(min-width:791px){
+ .slide.the-things-we-left-outside .heroart{width:72%;right:calc(-1 * var(--pad));mask-image:linear-gradient(to right,transparent,#0002 18%,black 54%)}
+ .slide.the-things-we-left-outside .herotext{width:55%}
+ .slide.the-things-we-left-outside .herotext p{max-width:21em}
+ .slide.the-things-we-left-outside :is(h1,h2){font-size:clamp(49px,7.1vw,116px)}
+}
+@media(max-width:790px){
+ .slide.the-things-we-left-outside .heroart{height:clamp(236px,74vw,43svh);mask-image:none}
+ .slide.the-things-we-left-outside :is(h1,h2){font-size:clamp(35px,12.2vw,74px)}
+}

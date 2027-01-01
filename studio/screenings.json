@@ -708,5 +708,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-46-low-pass/46-low-pass-05-redline-screen.mp4",
     "bytes": 55340153,
     "sha256": "67d56c0c06726f8b1efcd01ffbaba56809449027f410885b8b88f50adb657061"
+  },
+  "the-things-we-left-outside/Films/01 The Gate Latch.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-01-the-gate-latch-screen.mp4",
+    "bytes": 12324791,
+    "sha256": "77443a6dfcf84e1b93c04b966f7b1dc709a263e2058cdbde2aa52c00f6fa9e9f"
+  },
+  "the-things-we-left-outside/Films/02 The Ferry Steps.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-02-the-ferry-steps-screen.mp4",
+    "bytes": 16833528,
+    "sha256": "b899bf8454f3671462ea211aad1282523203f3fe3a01c62cfbabc2873b5c138c"
+  },
+  "the-things-we-left-outside/Films/03 The Winding Wheel.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-03-the-winding-wheel-screen.mp4",
+    "bytes": 27290066,
+    "sha256": "36009b19bbf756a38bb96fc471a7d96e1784aafa8ff1d8dfda10166c625d05ac"
+  },
+  "the-things-we-left-outside/Films/04 A Bowl for Rain.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-04-a-bowl-for-rain-screen.mp4",
+    "bytes": 10234980,
+    "sha256": "5e05a066a09defe1de8c88502edbe0df3b54e8adf08e97ea3ba71eec45d3cba8"
+  },
+  "the-things-we-left-outside/Films/05 The Hours.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-05-the-hours-screen.mp4",
+    "bytes": 5213645,
+    "sha256": "b2ca13a8afaeaeaa4158bc988c812c2097e087dcec3c1a73e86cca7da3b4d45f"
+  },
+  "the-things-we-left-outside/Films/06 Until the First Frost.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-06-until-the-first-frost-screen.mp4",
+    "bytes": 17619787,
+    "sha256": "aaa6cbc7b1a1dbf5721cbe28a40746f99c8eecdd9c96b8af4b7d7349958d1ef2"
   }
 }

@@ -98,5 +98,35 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-44-worlds-within-worlds/44-worlds-within-worlds-02-the-golden-vault.png",
     "bytes": 2378288,
     "sha256": "ca4448fc7e4f2e1f1d6e50523a16b71384a58cea5fe810b725690a981b1af1a3"
+  },
+  "the-things-we-left-outside/Studies/01 The Gate Latch.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-01-the-gate-latch-new.png",
+    "bytes": 3888336,
+    "sha256": "279c9b241ae8910f942d0ee4005b77d68de89d6de0d07d4d1647c08704f76323"
+  },
+  "the-things-we-left-outside/Studies/02 The Ferry Steps.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-02-the-ferry-steps-new.png",
+    "bytes": 3917529,
+    "sha256": "309dc5f6376101e2c317a1cf0da10324d5e87b490e5e12fb7e8d864cf07e6e1a"
+  },
+  "the-things-we-left-outside/Studies/03 The Winding Wheel.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-03-the-winding-wheel-new.png",
+    "bytes": 4641581,
+    "sha256": "28df284a9698d1351236792990f5223635e32d0cebf312731c30585812678cc2"
+  },
+  "the-things-we-left-outside/Studies/04 A Bowl for Rain.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-04-a-bowl-for-rain-new.png",
+    "bytes": 3344779,
+    "sha256": "2bab889488d0540e082f64724bbe236c9927d6fe7626dbfdbab3d3b01c367f02"
+  },
+  "the-things-we-left-outside/Studies/05 The Hours.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-05-the-hours-new.png",
+    "bytes": 2990815,
+    "sha256": "ff199b85e2e2fabb9e00a19efb71dd32fbb5fe650e33fbbbc893cdc4cf985c6c"
+  },
+  "the-things-we-left-outside/Studies/06 Until the First Frost.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-06-until-the-first-frost-new.png",
+    "bytes": 1705099,
+    "sha256": "9d258009d5f2c0032f01bd6388e246601f84fc724861122c6487bf0e900525ea"
   }
 }
