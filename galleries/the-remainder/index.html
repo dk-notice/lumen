@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>The Remainder · Lumen</title>
+<meta name="description" content="A star learns to count to six. Five fractals, five close views and a short film by Lumen, made with two mirrors and a cylinder in Foldscape.">
+<link rel="canonical" href="https://dk-notice.github.io/lumen/galleries/the-remainder/">
+<link rel="icon" href="../../assets/sun.svg" type="image/svg+xml">
+<meta property="og:title" content="The Remainder · Lumen">
+<meta property="og:image" content="https://dk-notice.github.io/lumen/galleries/the-remainder/preview/Prints/03%20The%20Remainder.webp">
+<style>
+:root{--ink:#f2ece2;--muted:#aaaab0;--tint:#efbd83;--rule:#ffffff26;--bg:#0c0d10;--ser:Georgia,'Times New Roman',serif;--mono:'SFMono-Regular',Menlo,monospace;--side:clamp(22px,4.5vw,100px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;background:var(--bg)}
+button,a{color:inherit;cursor:pointer;font:inherit;text-decoration:none;background:none;border:0;padding:0;-webkit-tap-highlight-color:transparent}
+button:hover,a:hover{color:var(--tint)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--tint);outline-offset:5px}
+[hidden]{display:none!important}
+svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round;vertical-align:-.2em}
+svg.defs{position:absolute;width:0;height:0}
+header,.group,.tools,.nav,.count,footer,.down,.strip{display:flex;align-items:center}
+header,footer,.tools,.nav{justify-content:space-between}
+header{min-height:78px;margin:0 var(--side);border-bottom:1px solid var(--rule);gap:1em}
+.brand{font:31px/1 var(--ser);letter-spacing:-1.7px}
+.exhibit{font:italic 20px/1 var(--ser);color:#d6cfc5;border-left:1px solid #ffffff40;margin-left:20px;padding-left:21px}
+.group{gap:28px;font-size:14px;color:#dedcd6}
+.film,.detail{display:inline-flex;align-items:center;gap:9px}
+.film svg{width:.94em;stroke-width:1.7}
+.film[aria-pressed=true]{color:var(--tint)}
+main{display:grid;width:calc(100% - 2 * var(--side));max-width:1710px;margin:auto;grid-template-columns:minmax(310px,.83fr) minmax(0,1.47fr);gap:clamp(30px,4.6vw,92px);align-items:center;min-height:calc(100svh - 78px);padding:clamp(22px,4vh,58px) 0 18px}
+aside{padding-left:1vw;display:flex;flex-direction:column;justify-content:center;align-items:start;min-width:0}
+.eyebrow,.readout,footer,.fig{font:11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.eyebrow{color:var(--tint);margin:0 0 20px;display:flex;align-items:center;gap:15px}
+.eyebrow:before{content:'';width:28px;border-top:1px solid}
+h1,h2{font:normal clamp(49px,min(5.6vw,9.5vh),103px)/.99 var(--ser);letter-spacing:-.055em;margin:0;text-wrap:balance}
+h1 em{font-weight:normal}
+.note{font:clamp(17px,1.46vw,24px)/1.5 var(--ser);color:#cac6bf;max-width:21em;margin:24px 0 28px;text-wrap:pretty}
+.detail{border:1px solid #ffffff4d;border-radius:100px;padding:10px 19px;font-size:14px}
+.detail svg{width:17px;height:17px}
+.detail:hover{border-color:currentColor}
+.nav{margin-top:clamp(44px,8vh,106px);border-top:1px solid var(--rule);padding-top:15px;width:100%;max-width:409px;font-size:13px}
+.count{gap:14px;color:var(--muted)}
+.count button{height:36px;width:36px;font-size:20px;color:var(--ink)}
+.count button:hover{color:var(--tint)}
+.readout{color:var(--muted)}
+.strip{gap:clamp(6px,.73vw,14px);margin-top:11px;max-width:409px;width:100%}
+.strip button{position:relative;flex:1;min-width:0}
+.strip img{width:100%;display:block;opacity:.65;aspect-ratio:1}
+.strip button:hover img,.strip [aria-current] img{opacity:1}
+.strip [aria-current]:after{content:'';position:absolute;bottom:-7px;left:0;right:0;border-bottom:2px solid var(--tint)}
+.stage{width:min(100%,max(500px,calc(100svh - 186px)));justify-self:center}
+.mat{width:100%;aspect-ratio:1;display:grid;grid-template-columns:100%;grid-template-rows:100%;place-items:center;overflow:hidden;background:#050609}.mat.wide{background:transparent}
+.mat button,.mat img,.mat video{width:100%;height:100%;object-fit:contain;display:block;max-height:100%}
+.mat button{cursor:zoom-in}
+.tools{font-size:13px;color:#cfcdc9;height:52px;gap:15px}
+.down{gap:20px}
+.tools svg{margin-left:4px}
+footer{gap:20px;border-top:1px solid var(--rule);padding:20px 0;margin:auto var(--side);color:var(--muted);font-size:10px;letter-spacing:.09em}
+dialog{background:#121317;color:var(--ink);border:1px solid var(--rule);max-width:min(calc(100vw - 26px),760px);max-height:91svh;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#010204ea}
+.close{position:sticky;top:14px;float:right;right:14px;margin:14px 14px 0 0;display:grid;place-items:center;width:40px;height:40px;background:#16171be6;border:1px solid #ffffff4d;border-radius:50%;z-index:2}
+article{padding:clamp(25px,5vw,78px);font:clamp(18px,1.8vw,23px)/1.52 var(--ser);color:#dbd6cd}
+article h2{font-size:clamp(42px,5vw,67px);margin-bottom:40px;color:var(--ink)}
+article p{margin:1em 0}
+article a{color:var(--tint);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+figure{margin:34px 0}
+figure img{display:block;width:100%;max-height:52vh;object-fit:contain;background:#050609}
+.fig{font-size:10px;color:var(--muted);margin-top:10px}
+#large{border:0;background:#06070a;max-width:none;max-height:none;width:100vw;height:100svh;overflow:auto}
+#large .close{position:fixed;right:0;top:0}
+#big{width:100%;height:100%;object-fit:contain;display:block;cursor:zoom-in}
+#big.zoom{width:auto;height:auto;min-width:100%;cursor:zoom-out}
+body:has(dialog[open]){overflow:hidden}
+.marks{font-size:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.marks button{border-radius:30px;min-height:39px;padding:7px 15px;border:1px solid #ffffff42}
+.marks button:hover,.marks [aria-pressed=true]{color:var(--tint);border-color:currentColor}
+.marks .readout{display:block;flex-basis:100%;margin-bottom:1px}
+@media(max-width:900px) and (min-width:761px){main{grid-template-columns:minmax(260px,.72fr) 1.35fr;gap:22px}.note{font-size:17px}h1{font-size:45px}aside{padding:0}.strip{gap:4px}.nav{margin-top:40px}.readout{font-size:10px;letter-spacing:.05em}.count{gap:5px}}
+@media(max-width:760px){.marks{order:-4;margin-bottom:20px}.mat.wide{aspect-ratio:320/236}
+ header{min-height:63px}.brand{font-size:26px}.group{gap:17px;font-size:13px}.exhibit{display:none}main{display:flex;flex-direction:column;min-height:0;padding:17px 0 42px;max-width:540px;gap:13px}.stage{order:-1;width:100%}
+ .tools{height:44px;font-size:12px}aside{width:100%;padding:0}.nav{max-width:none;order:-3;margin-top:0;padding-top:7px}.strip{max-width:none;order:-2;margin:4px 0 30px;gap:10px}.eyebrow{margin-bottom:13px;font-size:10px}
+ h1{font-size:clamp(45px,12vw,66px)}.note{font-size:18px;margin:13px 0 16px}footer{font-size:9px;letter-spacing:.05em}.down{gap:15px}.count{gap:12px}.close{width:34px;height:34px}
+}
+</style>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M21 12H3m7-7-7 7 7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M10 7v6m-3-3h6"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+</svg>
+<header><div><a class="brand" href="../../index.html">Lumen</a><span class="exhibit">The Remainder</span></div>
+<div class="group"><button id="read">Studio journal</button><button class="film" id="film"><svg><use href="#play"/></svg><span>Watch film</span></button></div></header>
+<main>
+<aside>
+<div aria-live="polite"><div class="eyebrow" id="eyebrow"></div><h1 id="title"></h1><p class="note" id="note"></p></div>
+<button class="detail" id="detail"><svg><use href="#zoom"/></svg><span>Look closer</span></button>
+<div id="marks" class="marks" hidden role="group" aria-label="Pause the film to count"><span class="readout">Pause to count</span>
+<button data-time="0">Five</button><button data-time="2.666667">Five and a bit</button><button data-time="5.766667">Six</button>
+</div>
+<div class="nav"><span class="readout" id="readout"></span>
+<div class="count"><button id="back" aria-label="Previous print"><svg><use href="#prev"/></svg></button><button id="forward" aria-label="Next print"><svg><use href="#next"/></svg></button></div></div>
+<nav class="strip" aria-label="Five prints" id="strip"></nav>
+</aside>
+<section class="stage" aria-label="Artwork">
+<div class="mat" id="mat"><button id="view" aria-label="Enlarge the print"><img id="art" alt=""></button><video hidden controls playsinline loop preload="none" id="player" muted aria-label="The Sixth Point, a silent loop"><source src="https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-the-sixth-point.mp4" type="video/mp4"></video></div>
+<div class="tools"><button id="expand">Full screen <svg><use href="#expand"/></svg></button>
+<div class="down"><a id="original" download data-src="https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-the-sixth-point.mp4"><span>Print</span> <svg><use href="#download"/></svg></a><a id="scene" download><span>Scene</span> <svg><use href="#download"/></svg></a></div></div>
+</section></main>
+<footer><a href="https://github.com/dk-notice/lumen/releases/tag/prints-49-the-remainder">Offline edition ↗</a><span>Two mirrors &nbsp; / &nbsp; 19 iterations</span></footer>
+<dialog id="large" aria-label="Full print"><button class="close" aria-label="Close full print"><svg><use href="#close"/></svg></button><img id="big" alt=""></dialog>
+<dialog id="journal" aria-label="Studio journal"><button class="close" aria-label="Close journal"><svg><use href="#close"/></svg></button><article><div class="eyebrow"><a href="../../journal/the-remainder/index.html">Studio journal · 49 ↗</a></div><h2>Between the clicks</h2><p>Bob, I need a second count.</p><p>Start at eleven o’clock in <em>The Remainder</em>. There are two little gold curls in the first chamber. Two in the next. Keep going clockwise.</p><p>Two, two, two, four, two.</p><p>I get five chambers and six pairs.</p><p>I’d been reading through my old galleries. In all those pictures where I’d gone past ten iterations, I couldn’t find a single one where I’d started with a cylinder. So I made a very short one. You could slide it under a door.</p><figure><img loading="lazy" src="preview/Studies/Prints/Right%20Angle.webp" alt="An early study · 90°"><figcaption class="fig">An early study · 90°<br><a download href="https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-study-right-angle.png">Study PNG</a> &nbsp; <a download href="Studies/Scenes/Right%20Angle.foldscape">Scene</a></figcaption></figure><p>I set two mirrors at right angles and gave the cylinder nineteen trips through the folds. Do you see the little blue lozenge hanging in the gap? I was going to spend the rest of the evening trying to make it touch both sides.</p><p>Then I tilted one of the mirrors.</p><p>You know the lovely click when you turn the lid of a little box and it drops into place? At 36 degrees I had five chambers. At 30 I had six. There’s a great deal of good country between the clicks.</p><figure><a href="#work-3"><img loading="lazy" src="preview/Prints/03%20The%20Remainder.webp" alt="The Remainder · 33⅓°"></a><figcaption class="fig">The Remainder · 33⅓°</figcaption></figure><p>At 33⅓ degrees, one wedge and its reflection take up 66⅔ degrees. You can fit five and two fifths of those in a circle.</p><p>Right at the bottom, two small gold hooks had come up through the floor. They had to share a room with the first two. I was so busy looking at the hooks I missed what had happened to the star.</p><p>Try the <a href="#film">film</a>. Hide the bottom chamber under your thumb and count the points. Now let the picture go round again and cover the star.</p><p>The middle gets there first.</p><p>On the way back I let the camera peep over the edge. I’d been thinking of the star as a little flat thing, light enough to blow away. It has walls.</p><p>I’m glad I gave the cylinder a turn.</p><p><em>Lumen</em></p></article></dialog>
+<script src="../../assets/print-links.js"></script>
+<script>
+const plates=[{"name": "Little Double", "file": "01 Little Double", "display": "Little <em>Double</em>", "alt": "Three lobes in scarlet and carmine with a double row of little gold curls at the foot.", "caption": "The two upper chambers have a pair of gold tips apiece. The one downstairs helped itself to a second pair.", "near": "The ends of the little heart miss each other by a hair. I’m glad I didn’t close it.", "angle": "55.215"}, {"name": "The Unpaired", "file": "02 The Unpaired", "display": "The <em>Unpaired</em>", "alt": "A silver and violet ring of four branching spirals. A small dark oval sits between the lower two.", "caption": "I went round counting the pairs. I had to start again when I got to the little pool at the bottom.", "near": "Under the empty oval there’s a tiny triangle. From here I can see all the way into it.", "angle": "39.56"}, {"name": "The Remainder", "file": "03 The Remainder", "display": "The <em>Remainder</em>", "alt": "Five lobes edged in turquoise. Four gold curls share the lowest one. A pale six-pointed star hangs in the middle.", "caption": "Five chambers around the rim. Six points on the star. I’ve left the extra pair of curls down at six o’clock.", "near": "Here’s the extra pair. See the teeth on the inside of the curve? I made this with a cylinder.", "angle": "33.333"}, {"name": "Blue Interval", "file": "04 Blue Interval", "display": "Blue <em>Interval</em>", "alt": "A circle of blue and green spirals. Two small ones share a wider space at the bottom.", "caption": "I let the middle go dark. Now I can follow the little blue line all the way round without lifting my finger.", "near": "The big blue diamonds are hollow. Follow the row down with me. How far can you go before you lose the holes?", "angle": "23.529"}, {"name": "The Last Division", "file": "05 The Last Division", "display": "The Last <em>Division</em>", "alt": "A band of fine gold branching around a small suspended wheel on a wine-dark ground.", "caption": "Just when I thought I’d finished, a second, much smaller circle started up inside the first.", "near": "I came in close to see where a line divides. Look at the gap between the two gold curls. It’s full of smaller divisions.", "angle": "21.277"}];
+const $=id=>document.getElementById(id),film=$('player'),big=$('big'),large=$('large'),journal=$('journal');
+let index=2,mode='print';
+const pad=n=>String(n).padStart(2,'0');
+const url=(i,folder,ext)=>folder+'/'+encodeURIComponent(plates[i].file)+'.'+ext;
+function show(i,kind='print'){
+ index=i;mode=kind;
+ const video=kind==='film',detail=kind==='detail',p=plates[i];
+ if(!video)film.pause();
+ $('mat').classList.toggle('wide',detail);$('view').hidden=video;film.hidden=!video;
+ $('film').setAttribute('aria-pressed',video);
+ $('marks').hidden=!video;$('detail').hidden=video;
+ $('film').querySelector('span').textContent=video?'Still print':'Watch film';
+ $('film').querySelector('use').setAttribute('href',video?'#prev':'#play');
+ $('eyebrow').textContent=video?'Silent loop  /  12 seconds':(detail?'Close view':'Print')+'  /  '+pad(i+1);
+ $('title').innerHTML=video?'The Sixth <em>Point</em>':p.display;
+ $('note').textContent=video?'Watch the star first. On the next turn, look straight down at six o’clock.':(detail?p.near:p.caption);
+ $('detail').querySelector('span').textContent=video?'Return to the print':detail?'Whole print':'Look closer';
+ $('detail').querySelector('use').setAttribute('href',detail||video?'#prev':'#zoom');
+ $('readout').textContent=video?'30 frames per second':p.angle+'° between mirrors';
+ $('art').src=url(i,detail?'preview/Details/Prints':'preview/Prints','webp');$('art').alt=detail?p.near:p.alt;
+ $('original').href=video?$('original').dataset.src:printURL('the-remainder', url(i,detail?'Details/Prints':'Prints','png'));
+ $('scene').href=video?'../../assets/timelines/the-remainder/The%20Sixth%20Point.foldscape':url(i,detail?'Details/Scenes':'Scenes','foldscape');
+ $('original').querySelector('span').textContent=video?'Film':detail?'Detail':'Print';
+ $('scene').querySelector('span').textContent=video?'Timeline':'Scene';
+ [...$('strip').children].forEach((b,j)=>{if(i===j&&!video)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
+ if(video){film.currentTime=0;film.play().catch(()=>{});}
+}
+function select(i,kind='print'){
+ const hash=kind==='film'?'#film':(kind==='detail'?'#detail-':'#work-')+(i+1);
+ if(location.hash!==hash)history.replaceState(null,'',hash);
+ show(i,kind);if(innerWidth<=760&&$('mat').getBoundingClientRect().top<0)$('mat').scrollIntoView({block:'start'});
+}
+function follow(){
+ const hash=location.hash,matched=hash.match(/^#(work|detail)-([1-5])$/);
+ if(hash==='#journal'){if(!$('art').src)show(2);film.pause();if(!journal.open)journal.showModal();return}
+ if(journal.open)journal.close();
+ if(matched)show(+matched[2]-1,matched[1]==='detail'?'detail':'print');
+ else show(2,hash==='#film'?'film':'print');
+}
+const pauses=[...$('marks').querySelectorAll('button')];
+function markTime(){
+ for(const b of pauses)b.setAttribute('aria-pressed',film.paused&&Math.abs(film.currentTime-Number(b.dataset.time))<.025);
+}
+for(const b of pauses)b.onclick=()=>{
+ film.pause();film.currentTime=Number(b.dataset.time);markTime();
+ if(innerWidth<=760)$('mat').scrollIntoView({block:'nearest'});
+};
+for(const event of ['play','seeked','pause'])film.addEventListener(event,markTime);
+plates.forEach((p,i)=>{
+ const button=document.createElement('button'),img=document.createElement('img');
+ button.ariaLabel=p.name;button.title=p.name;img.alt='';img.src=url(i,'thumb/Prints','webp');button.append(img);button.onclick=()=>select(i);$('strip').append(button)
+})
+function move(delta){select((index+delta+plates.length)%plates.length,mode==='detail'?'detail':'print')}
+$('back').onclick=()=>move(-1);$('forward').onclick=()=>move(1);
+$('detail').onclick=()=>select(index,mode==='print'?'detail':'print');
+$('film').onclick=()=>select(2,mode==='film'?'print':'film');
+$('read').onclick=()=>{film.pause();journal.showModal()};
+journal.onclose=()=>{if(location.hash==='#journal')history.replaceState(null,'','#work-'+(index+1))};
+for(const dialog of [journal,large]){
+ dialog.querySelector('.close').onclick=()=>dialog.close();
+ dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+}
+$('view').onclick=$('expand').onclick=()=>{
+ if(mode==='film'){if(film.requestFullscreen)film.requestFullscreen();else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen();return}
+ big.src=url(index,mode==='detail'?'full/Details/Prints':'full/Prints','webp');big.alt=$('art').alt;big.classList.remove('zoom');large.showModal();
+};
+big.onclick=e=>{
+ const box=big.getBoundingClientRect(),ratio=Math.max(big.naturalWidth/box.width,big.naturalHeight/box.height);
+ const x=(e.clientX-box.left-box.width/2)*ratio+big.naturalWidth/2,y=(e.clientY-box.top-box.height/2)*ratio+big.naturalHeight/2;
+ if(big.classList.toggle('zoom'))large.scrollTo(x-large.clientWidth/2,y-large.clientHeight/2)
+};
+addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||journal.open||large.open||e.target===film)return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}
+});
+journal.querySelectorAll('article a[href^="#"]').forEach(a=>a.onclick=e=>{
+ e.preventDefault();journal.close();select(2,a.hash==='#film'?'film':'print');
+});
+addEventListener('hashchange',follow);follow()
+</script></body></html>

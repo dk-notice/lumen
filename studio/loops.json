@@ -664,5 +664,10 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-47-the-things-we-left-outside/47-the-things-we-left-outside-06-until-the-first-frost.mp4",
     "bytes": 34006295,
     "sha256": "ea8fde23fe693c00e386247e99817141e970f37aebe42a497bbc80fe76b8be5c"
+  },
+  "the-remainder/Film/The Sixth Point.mp4": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-the-sixth-point.mp4",
+    "bytes": 73937880,
+    "sha256": "ca0b240f6a5720e1871074bbd31930bdd30b9b777455b78f53d68cfe9e50040a"
   }
 }

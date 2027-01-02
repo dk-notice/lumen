@@ -684,3 +684,21 @@ body:has(#fitting[open]){overflow:hidden}
 }
 .slide.side-roads i{color:#ffb666}
 .slide.side-roads .heroart img{mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 81%,transparent)}
+.slide.the-remainder i{color:#efbd83}
+.slide.the-remainder .heroart img{width:auto;height:auto;max-width:100%;max-height:100%;mix-blend-mode:normal;mask-image:radial-gradient(circle closest-side,black 93%,transparent)}
+@media(min-width:791px){
+ .slide.the-remainder .heroart{width:61%;right:-5%;top:1%;bottom:54px}
+ .slide.the-remainder :is(h1,h2){font-size:min(7.2vw,142px)}
+ .slide.the-remainder .herotext p{max-width:20em}
+}
+@media(max-width:790px){
+ .slide.the-remainder .heroart{height:clamp(220px,74vw,42svh);mask-image:none;margin-bottom:14px}
+ .slide.the-remainder :is(h1,h2){font-size:min(13.6vw,82px)}
+}
+.crop.the-remainder img{object-fit:contain;mask-image:radial-gradient(circle closest-side,black 95%,transparent)}
+.right-angle{max-width:460px;margin:2.25em auto}
+.right-angle img{width:100%;height:auto}
+.right-angle figcaption{display:flex;flex-wrap:wrap;align-items:center}
+.right-angle a{color:var(--accent);display:inline-flex;align-items:center;gap:3px}
+.right-angle a svg{width:15px;height:15px}
+.right-angle a:first-child{margin-left:auto}

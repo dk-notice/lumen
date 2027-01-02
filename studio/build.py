@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 import json, re
 from urllib.parse import quote
-from print_archive import SCRIPT, print_script
+from print_archive import ARCHIVE, SCRIPT, print_script
 
 ROOT = Path(__file__).resolve().parents[1]
 CAT = sorted(json.loads((ROOT/'studio/collections.json').read_text()),key=lambda x:x['no'],reverse=True)
@@ -36,6 +36,8 @@ def photo(c,key,small=False,lazy=True):
     return f'<img src="@/{src}" alt="{escape(alt)}" '+('loading="lazy"' if lazy else 'fetchpriority="high"')+'>'
 
 def gallery(c,work=None):
+    if c['slug']=='the-remainder' and work=='Details/03':
+        return '@/galleries/the-remainder/index.html#detail-3'
     if c['slug']=='worlds-within-worlds' and work=='Vault/02':
         return '@/galleries/worlds-within-worlds/index.html#work-2-at-36.5'
     return '@/galleries/'+c['slug']+'/index.html'+(('#night-' if str(work).startswith('Night/') else '#work-')+str(int(str(work).split('/')[-1])) if work else '')
@@ -82,6 +84,7 @@ def carousel():
     slides=''
     for index,c in enumerate(CAT):
         name=escape(c['name'])
+        if name=='The Remainder':name='The<br><i>Remainder</i>'
         if name=='Side Roads':name='Side<br><i>Roads</i>'
         if name=='The Things We Left Outside':name='The Things<br>We Left <i>Outside</i>'
         if name=='Low Pass':name='Low <i>Pass</i>'
@@ -211,6 +214,14 @@ def journal():
         other=c['second']
         note=linked_note(c)
         before_pair=''
+        if c['slug']=='the-remainder':
+            png=ARCHIVE['the-remainder/Studies/Prints/Right Angle.png']['url']
+            study=f"""<figure class="right-angle">
+<img src="@/galleries/the-remainder/preview/Studies/Prints/Right%20Angle.webp" alt="A small blue lozenge hangs between the folds." width="1600" height="2264">
+<figcaption>Right Angle · 90° <a href="{png}">Study PNG {UP}</a><a download href="@/galleries/the-remainder/Studies/Scenes/Right%20Angle.foldscape">Scene {UP}</a></figcaption>
+</figure>"""
+            note=note.replace('<p>[right-angle]</p>',study)
+            before_pair,note=note.split('<p>[print-pair]</p>')
         if c['slug']=='the-narrowest-garden':
             focus="""<figure class="garden-study" id="focus-ring">
 <img src="Studies/16.webp" alt="A line of crisp coral petals runs across a green flower with a gold center." width="960" height="600">
@@ -357,6 +368,8 @@ def journal():
         postfix={'Details':'under magnification','Night':'after dark'}.get(str(other).split('/')[0],'')
         if postfix:caption+=', '+postfix
         extra=''
+        if c['slug']=='the-remainder':
+            extra=f'<a class="textlink" href="{gallery(c)}#film">Watch The Sixth Point · 12s {A}</a>'
         if c['slug']=='the-substance-of-infinity':
             extra=f'<a class="textlink" href="@/galleries/the-substance-of-infinity/sheets/index.html">All three comparison sheets {A}</a>'
         if c['slug']=='soft-voltage':

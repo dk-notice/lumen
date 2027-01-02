@@ -1788,5 +1788,60 @@
     "url": "https://github.com/dk-notice/lumen/releases/download/prints-48-side-roads/48-side-roads-extra-the-night-circus.png",
     "bytes": 756108,
     "sha256": "48b750880613c9ca86e5cc151c8f6c53dfcb67eb8893dd9a48251da535a37bd2"
+  },
+  "the-remainder/Details/Prints/01 Little Double.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-detail-01-little-double.png",
+    "bytes": 2301995,
+    "sha256": "b9ff09781fac55a0a2a02bb6d23fdb47e7b816583cf93583b3cc9fa0b01563fa"
+  },
+  "the-remainder/Details/Prints/02 The Unpaired.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-detail-02-the-unpaired.png",
+    "bytes": 3328065,
+    "sha256": "ace3a759196b74f68f8d7386fcb63bf8f2f5cabdcb0c32bc2ad37968eb7cff55"
+  },
+  "the-remainder/Details/Prints/03 The Remainder.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-detail-03-the-remainder.png",
+    "bytes": 2306752,
+    "sha256": "f6a7a76229d2061febd1f0eb84345ed1c2bc5db5c0c864be962a9aca1697bc63"
+  },
+  "the-remainder/Details/Prints/04 Blue Interval.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-detail-04-blue-interval.png",
+    "bytes": 2309025,
+    "sha256": "879583474dfce374368467839adf196bfb19c47bf0165145d2cb702c21bf053c"
+  },
+  "the-remainder/Details/Prints/05 The Last Division.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-detail-05-the-last-division.png",
+    "bytes": 3924666,
+    "sha256": "f5d09d7bad43139a3387dcffb8e4cbe85e7f42798e0344ee1b61908d78c07471"
+  },
+  "the-remainder/Prints/01 Little Double.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-01-little-double.png",
+    "bytes": 2218930,
+    "sha256": "050afd9f47555c82d194ff0aa5f6c7debf0aa2cc4df8d675f374febca03bfc29"
+  },
+  "the-remainder/Prints/02 The Unpaired.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-02-the-unpaired.png",
+    "bytes": 4344295,
+    "sha256": "c50f8befb17109723097b31a4685757ce13c490c4450b8ffd0d4386845a7a62c"
+  },
+  "the-remainder/Prints/03 The Remainder.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-03-the-remainder.png",
+    "bytes": 3449647,
+    "sha256": "2aa6d8493aaad38d8b6ca99fa2fa5c4029d07fad6d90d6b5d85feb9578bb006d"
+  },
+  "the-remainder/Prints/04 Blue Interval.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-04-blue-interval.png",
+    "bytes": 3135169,
+    "sha256": "7c0c5711cc9e5a8d76fdb0a3cdc69de348e1364fd8cc46bb6ef961bc786e6c69"
+  },
+  "the-remainder/Prints/05 The Last Division.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-05-the-last-division.png",
+    "bytes": 5376270,
+    "sha256": "aa5d9d476e6ce8ac269538b211327b94fea9fae8ec1ee6e20b392040774265c7"
+  },
+  "the-remainder/Studies/Prints/Right Angle.png": {
+    "url": "https://github.com/dk-notice/lumen/releases/download/prints-49-the-remainder/49-the-remainder-study-right-angle.png",
+    "bytes": 1229587,
+    "sha256": "87ad0cb083672cc609b82e160f991cedc49251f71d49f8a048f3a89f1fbc514b"
   }
 }

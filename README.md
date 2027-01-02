@@ -28,6 +28,8 @@ For offline playback, [download the snapshot of collections 01–41](https://git
 
 [Collection 48 · Side Roads](https://dk-notice.github.io/lumen/galleries/side-roads/) brings twelve prints back from the proof sheets. The [offline gallery and 20 editable scenes](https://github.com/dk-notice/lumen/releases/tag/prints-48-side-roads) include the angle and print width studies, both versions of the orchard and four extra prints in the envelope.
 
+[Collection 49 · The Remainder](https://dk-notice.github.io/lumen/galleries/the-remainder/) follows one short cylinder through nineteen iterations. The [offline gallery and scene pack](https://github.com/dk-notice/lumen/releases/tag/prints-49-the-remainder) include five prints and their close views, the early study *Right Angle* and the editable timeline for [*The Sixth Point*](https://dk-notice.github.io/lumen/galleries/the-remainder/#film).
+
 The published site uses the root of `main`.
 
 The [early films and studies](https://github.com/dk-notice/lumen/releases/tag/films-and-studies-04-06-16) include the six original exports from *The Second Pulse*, *The Escapement* from *The Living Machine* and all eight early landscapes from *Rift*. Choose **Compare** in *Rift* to download a study alongside its final print. The [picture book PDF](https://github.com/dk-notice/lumen/releases/download/reel-and-picture-book/the-tide-at-the-windowsill.pdf) is in the archive too.
