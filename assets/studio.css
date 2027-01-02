@@ -682,3 +682,5 @@ body:has(#fitting[open]){overflow:hidden}
  .slide.the-things-we-left-outside .heroart{height:clamp(236px,74vw,43svh);mask-image:none}
  .slide.the-things-we-left-outside :is(h1,h2){font-size:clamp(35px,12.2vw,74px)}
 }
+.slide.side-roads i{color:#ffb666}
+.slide.side-roads .heroart img{mix-blend-mode:normal;mask-image:radial-gradient(ellipse closest-side,black 81%,transparent)}

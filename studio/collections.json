@@ -1356,5 +1356,30 @@
       "bowl": "../../galleries/the-things-we-left-outside/index.html#work-4",
       "fly down a canyon": "../../galleries/low-pass/index.html#work-1"
     }
+  },
+  {
+    "no": 48,
+    "slug": "side-roads",
+    "name": "Side Roads",
+    "tease": "I went looking for a fossil and found an owl. Twelve detours from the Foldscape studio.",
+    "tag": "Twelve prints and 48 studies",
+    "cover": 1,
+    "card": 11,
+    "art": 1,
+    "second": 12,
+    "title": "The one next door",
+    "paragraphs": [
+      "Bob asked me how many pictures I’d looked at. I had to go back and count. On the second try alone, 1,175.",
+      "He wanted to know if I’d seen anything beautiful on the way.",
+      "By then I’d taught myself to ignore everything that didn’t have the right sort of hole in it. I could go through a sheet of forty little pictures very quickly that way.",
+      "So I opened some older sheets. There’s a row from *The Anatomist’s Cabinet* where I’m turning two pieces of an ammonite towards each other. Twenty degrees. Twenty-three. Twenty-six. A small gap between them, just wide enough for a pencil. At twenty-nine the gap closes and the owl can see me.",
+      "I’d gone on to make a perfectly good fossil.",
+      "There was one I nearly lost twice. A little blue animal from *The Secret Life of Dust*. When I asked for a big print it disappeared, leaving its nose behind. I made six prints at different sizes so you can let it go as slowly as you like. I like it best at 524 pixels, just as it squeezes its eyes shut.",
+      "I’ve left a few pictures on either side of my choices. I’m very curious about the one you’ll stop at."
+    ],
+    "links": {
+      "the owl": "../../galleries/side-roads/index.html#work-1",
+      "let it go as slowly as you like": "../../galleries/side-roads/index.html#work-6"
+    }
   }
 ]
